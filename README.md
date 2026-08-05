@@ -15,8 +15,8 @@ Telegram text messages are stored in `data/market_twits.sqlite3` with:
 - extracted hashtags
 
 The normalized `message_hashtags` table makes hashtag queries efficient. The
-`sync_coverage` table also records successfully downloaded date ranges, including
-ranges containing no messages, so empty ranges are not downloaded repeatedly.
+`sync_coverage_ranges` table records successfully downloaded intervals, including
+empty ones, without concealing gaps between disjoint downloads.
 
 Every Telegram fetch is appended to `data/download_control.csv` with:
 
@@ -112,10 +112,18 @@ codex mcp add market-twits --url http://127.0.0.1:8020/mcp
 ```text
 asset_twits(
   instrument="WBD",
-  datetime="2026-07-22T23:00:00+03:00",
-  days=2
+  start="2026-07-20T19:00:00Z",
+  end="2026-07-22T19:00:00Z",
+  format="structured"
 )
 ```
+
+`start` and `end` are inclusive. Both accept ISO-8601 timestamps;
+values without an offset are interpreted as UTC and values with an offset are
+converted to UTC. `end` defaults to the current UTC time. If `start` is omitted,
+the legacy `days` parameter calculates `start = end - days` and defaults to five
+days. A request with `start > end` returns an error; equal values request that
+exact timestamp.
 
 `instrument` accepts either a bare symbol or TradingView-style
 `EXCHANGE:SYMBOL`. The exchange prefix is discarded before mapping. Supported
@@ -124,24 +132,38 @@ examples include `CME_MINI:NQ1!`, `RUS:MX1!`, `ICEEUR:BRN1!`,
 to `USDRUB`. Instrument aliases are configured in `instrument_aliases.json`.
 
 Before querying SQLite, the tool downloads any part of the requested date window
-not recorded in `sync_coverage`. Results are newest first:
+not recorded in `sync_coverage_ranges`. Results are newest first. `format="text"` is
+the default and returns timestamp-prefixed strings. `format="structured"`
+returns message objects:
 
 ```json
 {
   "instrument": "WBD",
-  "hashtags": ["#wbd"],
+  "start": "2026-07-20T19:00:00Z",
+  "end": "2026-07-22T19:00:00Z",
+  "format": "structured",
   "count": 1,
+  "truncated": false,
   "messages": [
-    "[22-Jul-26 19:27 UTC] 🇺🇸#PSKY #WBD\nЕС одобрил слияние Warner Bros. и Paramount"
+    {
+      "id": "-1001203560567:123456",
+      "ts": "2026-07-22T18:27:00Z",
+      "text": "ЕС одобрил слияние Warner Bros. и Paramount",
+      "hashtags": ["#PSKY", "#WBD"]
+    }
   ]
 }
 ```
 
-Displayed message times are explicitly marked UTC. `requested_at` and sync-range
-timestamps use ISO-8601 `Z` notation. Inputs with an offset are converted to UTC;
-inputs without an offset are interpreted as UTC. The full response also reports the requested
-window, whether output was truncated, and how many messages were fetched during
-that call. `query.max_results` in `config.yaml` defaults to 1,000.
+Structured IDs combine the Telegram channel and message IDs, so they remain
+stable across overlapping requests. Message bodies have country flags,
+promotional/legal footers, repeated whitespace, and inline hashtags removed;
+warning markers are retained and hashtags are returned in their own array.
+Structured timestamps and sync ranges use ISO-8601 UTC with `Z` notation.
+
+Every bounded window is returned in full: there is no result cap or silent
+truncation, and `truncated` is therefore `false`. The response also reports how
+many Telegram messages were fetched during that call.
 
 ## Notes
 

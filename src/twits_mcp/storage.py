@@ -62,11 +62,12 @@ class MessageStorage:
                 CREATE INDEX IF NOT EXISTS hashtags_lookup
                     ON message_hashtags(channel_id, hashtag, message_id);
 
-                CREATE TABLE IF NOT EXISTS sync_coverage (
-                    channel_id INTEGER PRIMARY KEY,
+                CREATE TABLE IF NOT EXISTS sync_coverage_ranges (
+                    channel_id INTEGER NOT NULL,
                     covered_from TEXT NOT NULL,
                     covered_to TEXT NOT NULL,
-                    updated_at TEXT NOT NULL
+                    updated_at TEXT NOT NULL,
+                    PRIMARY KEY (channel_id, covered_from, covered_to)
                 );
                 """
             )
@@ -112,30 +113,69 @@ class MessageStorage:
     def coverage(self, channel_id: int) -> tuple[datetime, datetime] | None:
         with self._connect() as connection:
             row = connection.execute(
-                "SELECT covered_from, covered_to FROM sync_coverage WHERE channel_id=?",
+                """SELECT MIN(covered_from) AS covered_from,
+                          MAX(covered_to) AS covered_to
+                   FROM sync_coverage_ranges WHERE channel_id=?""",
                 (channel_id,),
             ).fetchone()
-        if row is None:
+        if row is None or row["covered_from"] is None:
             return None
         return parse_utc(row["covered_from"]), parse_utc(row["covered_to"])
 
+    def missing_ranges(
+        self, channel_id: int, start: datetime, end: datetime
+    ) -> list[tuple[datetime, datetime]]:
+        with self._connect() as connection:
+            rows = connection.execute(
+                """SELECT covered_from, covered_to
+                   FROM sync_coverage_ranges
+                   WHERE channel_id=? AND covered_to>=? AND covered_from<=?
+                   ORDER BY covered_from""",
+                (channel_id, utc_iso(start), utc_iso(end)),
+            ).fetchall()
+        if start == end:
+            return [] if rows else [(start, end)]
+        missing: list[tuple[datetime, datetime]] = []
+        cursor = start
+        for row in rows:
+            covered_from = parse_utc(row["covered_from"])
+            covered_to = parse_utc(row["covered_to"])
+            if covered_from > cursor:
+                missing.append((cursor, min(covered_from, end)))
+            cursor = max(cursor, covered_to)
+            if cursor >= end:
+                break
+        if cursor < end:
+            missing.append((cursor, end))
+        return missing
+
     def extend_coverage(self, channel_id: int, start: datetime, end: datetime) -> None:
-        existing = self.coverage(channel_id)
-        if existing:
-            start = min(start, existing[0])
-            end = max(end, existing[1])
         now = utc_iso(datetime.now(timezone.utc))
         with self._connect() as connection:
+            rows = connection.execute(
+                """SELECT covered_from, covered_to FROM sync_coverage_ranges
+                   WHERE channel_id=? ORDER BY covered_from""",
+                (channel_id,),
+            ).fetchall()
+            ranges = [(parse_utc(row[0]), parse_utc(row[1])) for row in rows]
+            ranges.append((start, end))
+            merged: list[tuple[datetime, datetime]] = []
+            for range_start, range_end in sorted(ranges):
+                if merged and range_start <= merged[-1][1]:
+                    merged[-1] = (merged[-1][0], max(merged[-1][1], range_end))
+                else:
+                    merged.append((range_start, range_end))
             connection.execute(
-                """
-                INSERT INTO sync_coverage(channel_id, covered_from, covered_to, updated_at)
-                VALUES (?, ?, ?, ?)
-                ON CONFLICT(channel_id) DO UPDATE SET
-                    covered_from=excluded.covered_from,
-                    covered_to=excluded.covered_to,
-                    updated_at=excluded.updated_at
-                """,
-                (channel_id, utc_iso(start), utc_iso(end), now),
+                "DELETE FROM sync_coverage_ranges WHERE channel_id=?", (channel_id,)
+            )
+            connection.executemany(
+                """INSERT INTO sync_coverage_ranges(
+                       channel_id, covered_from, covered_to, updated_at
+                   ) VALUES (?, ?, ?, ?)""",
+                [
+                    (channel_id, utc_iso(range_start), utc_iso(range_end), now)
+                    for range_start, range_end in merged
+                ],
             )
 
     def newest_message(self, channel_id: int) -> tuple[int | None, datetime | None]:
@@ -155,12 +195,12 @@ class MessageStorage:
         hashtags: tuple[str, ...],
         start: datetime,
         end: datetime,
-        limit: int,
+        limit: int | None,
     ) -> tuple[list[sqlite3.Row], bool]:
         placeholders = ",".join("?" for _ in hashtags)
-        parameters = [channel_id, utc_iso(start), utc_iso(end), *hashtags, limit + 1]
+        parameters = [channel_id, utc_iso(start), utc_iso(end), *hashtags]
         sql = f"""
-            SELECT DISTINCT m.message_datetime, m.message, m.message_id
+            SELECT DISTINCT m.message_datetime, m.message, m.message_id, m.hashtags_json
             FROM messages AS m
             JOIN message_hashtags AS h
               ON h.channel_id=m.channel_id AND h.message_id=m.message_id
@@ -168,10 +208,14 @@ class MessageStorage:
               AND m.message_datetime>=? AND m.message_datetime<=?
               AND h.hashtag IN ({placeholders})
             ORDER BY m.message_datetime DESC, m.message_id DESC
-            LIMIT ?
         """
+        if limit is not None:
+            sql += " LIMIT ?"
+            parameters.append(limit + 1)
         with self._connect() as connection:
             rows = connection.execute(sql, parameters).fetchall()
+        if limit is None:
+            return rows, False
         return rows[:limit], len(rows) > limit
 
 

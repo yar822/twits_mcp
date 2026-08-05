@@ -5,6 +5,8 @@ import asyncio
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pytest
+
 from twits_mcp.config import Settings
 from twits_mcp.hashtags import extract_hashtags
 from twits_mcp.mapping import InstrumentMapping
@@ -53,7 +55,6 @@ def settings(tmp_path: Path) -> Settings:
         audit_path=tmp_path / "data" / "download_control.csv",
         mapping_path=tmp_path / "mapping.csv",
         session_path=tmp_path / "data" / "telegram_user",
-        max_results=1000,
         host="127.0.0.1",
         port=8020,
     )
@@ -81,13 +82,15 @@ async def test_service_fetches_missing_window_then_uses_local_coverage(tmp_path:
         configured, storage, synchronizer, InstrumentMapping(configured.mapping_path)
     )
 
-    first = await service.asset_twits("wbd", requested_at.isoformat(), 1)
-    second = await service.asset_twits("WBD", requested_at.isoformat(), 1)
+    first = await service.asset_twits("wbd", end=requested_at.isoformat(), days=1)
+    second = await service.asset_twits("WBD", end=requested_at.isoformat(), days=1)
 
     assert first["count"] == 1
     assert " UTC] " in first["messages"][0]
-    assert first["messages"][0].endswith("🇺🇸#PSKY #WBD\nMerger approved")
-    assert first["requested_at"].endswith("Z")
+    assert first["messages"][0].endswith("#PSKY #WBD Merger approved")
+    assert "\n" not in first["messages"][0]
+    assert first["start"].endswith("Z")
+    assert first["end"].endswith("Z")
     assert first["sync"]["fetched"] == 2
     assert second["sync"]["fetched"] == 0
     assert len(provider.requests) == 1
@@ -96,6 +99,136 @@ async def test_service_fetches_missing_window_then_uses_local_coverage(tmp_path:
     assert len(audit) == 1
     assert audit[0]["messages_requested"] == "2"
     assert audit[0]["status"] == "success"
+
+
+async def test_service_uses_inclusive_start_and_end(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    configured.mapping_path.write_text("instrument,hashtag\nWBD,#WBD\n", encoding="utf-8")
+    start = datetime(2026, 7, 22, 18, tzinfo=UTC)
+    end = datetime(2026, 7, 22, 20, tzinfo=UTC)
+    provider = FakeProvider(
+        [
+            item(1, start, "at start #WBD"),
+            item(2, end - timedelta(seconds=1), "before end #WBD"),
+            item(3, end, "at end #WBD"),
+        ]
+    )
+    storage = MessageStorage(configured.database_path)
+    service = TwitsService(
+        configured,
+        storage,
+        HistorySynchronizer(configured, provider, storage),
+        InstrumentMapping(configured.mapping_path),
+    )
+
+    result = await service.asset_twits(
+        "WBD", start=start.isoformat(), end=end.isoformat(), days=7
+    )
+
+    assert result["days"] is None
+    assert result["count"] == 3
+    assert result["messages"][0].endswith("at end #WBD")
+    assert result["messages"][1].endswith("before end #WBD")
+    assert result["messages"][2].endswith("at start #WBD")
+
+
+async def test_window_parameter_precedence_and_defaults(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    configured.mapping_path.write_text("instrument,hashtag\nWBD,#WBD\n", encoding="utf-8")
+    storage = MessageStorage(configured.database_path)
+    service = TwitsService(
+        configured,
+        storage,
+        HistorySynchronizer(configured, FakeProvider([]), storage),
+        InstrumentMapping(configured.mapping_path),
+    )
+    fixed_end = datetime.now(UTC) - timedelta(days=10)
+
+    end_only = await service.asset_twits("WBD", end=fixed_end.isoformat())
+    one_day = await service.asset_twits("WBD", end=fixed_end.isoformat(), days=1)
+    before = datetime.now(UTC)
+    neither = await service.asset_twits("WBD")
+    start_only = await service.asset_twits("WBD", start=before.isoformat(), days=1)
+    after = datetime.now(UTC)
+
+    assert parse_datetime(end_only["end"]) - parse_datetime(end_only["start"]) == timedelta(days=5)
+    assert end_only["days"] == 5
+    assert parse_datetime(one_day["end"]) - parse_datetime(one_day["start"]) == timedelta(days=1)
+    assert one_day["days"] == 1
+    assert parse_datetime(neither["end"]) - parse_datetime(neither["start"]) == timedelta(days=5)
+    assert neither["days"] == 5
+    assert parse_datetime(start_only["start"]) == before
+    assert before <= parse_datetime(start_only["end"]) <= after
+    assert start_only["days"] is None
+
+
+async def test_structured_output_is_stable_clean_and_complete(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    configured.mapping_path.write_text("instrument,hashtag\nWBD,#WBD\n", encoding="utf-8")
+    start = datetime(2026, 7, 22, 18, tzinfo=UTC)
+    end = start + timedelta(hours=1)
+    text = (
+        "🇺🇸⚠️#WBD  Headline\n\nDetails"
+        "\n\n(*признана экстремистской и запрещена)"
+    )
+    provider = FakeProvider([item(42, start, text)])
+    storage = MessageStorage(configured.database_path)
+    service = TwitsService(
+        configured,
+        storage,
+        HistorySynchronizer(configured, provider, storage),
+        InstrumentMapping(configured.mapping_path),
+    )
+
+    result = await service.asset_twits(
+        "WBD", start=start.isoformat(), end=end.isoformat(), format="structured"
+    )
+
+    assert result["truncated"] is False
+    assert result["messages"] == [
+        {
+            "id": f"{CHANNEL_ID}:42",
+            "ts": "2026-07-22T18:00:00Z",
+            "text": "⚠️ Headline Details",
+            "hashtags": ["#WBD"],
+        }
+    ]
+
+
+async def test_service_rejects_empty_or_reversed_window(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    configured.mapping_path.write_text("instrument,hashtag\nWBD,#WBD\n", encoding="utf-8")
+    storage = MessageStorage(configured.database_path)
+    service = TwitsService(
+        configured,
+        storage,
+        HistorySynchronizer(configured, FakeProvider([]), storage),
+        InstrumentMapping(configured.mapping_path),
+    )
+
+    with pytest.raises(ValueError, match="start must not be later"):
+        await service.asset_twits(
+            "WBD", start="2026-07-22T21:00:00Z", end="2026-07-22T20:00:00Z"
+        )
+
+
+async def test_equal_start_and_end_requests_exact_timestamp(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    configured.mapping_path.write_text("instrument,hashtag\nWBD,#WBD\n", encoding="utf-8")
+    at = datetime(2026, 7, 22, 20, tzinfo=UTC)
+    provider = FakeProvider([item(9, at, "exact #WBD")])
+    storage = MessageStorage(configured.database_path)
+    service = TwitsService(
+        configured,
+        storage,
+        HistorySynchronizer(configured, provider, storage),
+        InstrumentMapping(configured.mapping_path),
+    )
+
+    result = await service.asset_twits("WBD", start=at.isoformat(), end=at.isoformat())
+
+    assert result["count"] == 1
+    assert result["messages"][0].endswith("exact #WBD")
 
 
 async def test_extending_coverage_fetches_only_missing_side(tmp_path: Path) -> None:
@@ -111,6 +244,23 @@ async def test_extending_coverage_fetches_only_missing_side(tmp_path: Path) -> N
     assert len(provider.requests) == 2
     assert provider.requests[1][0] == end - timedelta(days=3)
     assert provider.requests[1][1] == end - timedelta(days=2)
+
+
+async def test_disjoint_coverage_does_not_hide_middle_gap(tmp_path: Path) -> None:
+    configured = settings(tmp_path)
+    storage = MessageStorage(configured.database_path)
+    provider = FakeProvider([])
+    synchronizer = HistorySynchronizer(configured, provider, storage)
+    start = datetime(2026, 7, 20, tzinfo=UTC)
+
+    await synchronizer.ensure_range(start, start + timedelta(days=1))
+    await synchronizer.ensure_range(start + timedelta(days=2), start + timedelta(days=3))
+    await synchronizer.ensure_range(start, start + timedelta(days=3))
+
+    assert provider.requests[2] == (
+        start + timedelta(days=1),
+        start + timedelta(days=2),
+    )
 
 
 async def test_concurrent_requests_do_not_download_same_range_twice(tmp_path: Path) -> None:

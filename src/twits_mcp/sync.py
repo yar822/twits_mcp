@@ -30,16 +30,7 @@ class HistorySynchronizer:
         if start > end:
             return {"fetched": 0, "ranges": []}
 
-        coverage = self.storage.coverage(self.settings.channel_id)
-        ranges: list[tuple[datetime, datetime]] = []
-        if coverage is None:
-            ranges.append((start, end))
-        else:
-            covered_from, covered_to = coverage
-            if start < covered_from:
-                ranges.append((start, min(end, covered_from)))
-            if end > covered_to:
-                ranges.append((max(start, covered_to), end))
+        ranges = self.storage.missing_ranges(self.settings.channel_id, start, end)
 
         total = 0
         for range_start, range_end in ranges:
@@ -106,7 +97,7 @@ def parse_datetime(value: str | None) -> datetime:
     try:
         parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
     except (AttributeError, ValueError) as exc:
-        raise ValueError("datetime must be an ISO-8601 timestamp") from exc
+        raise ValueError("timestamp must be an ISO-8601 value") from exc
     if parsed.tzinfo is None:
         parsed = parsed.replace(tzinfo=timezone.utc)
     return parsed.astimezone(timezone.utc)

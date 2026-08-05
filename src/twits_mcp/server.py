@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import argparse
-from typing import Annotated
+from typing import Annotated, Literal
 
 from mcp.server.fastmcp import FastMCP
 from pydantic import Field
@@ -40,25 +40,42 @@ async def asset_twits(
             )
         ),
     ],
-    datetime: Annotated[
+    start: Annotated[
         str | None,
         Field(
             description=(
-                "ISO-8601 end time converted to UTC; a value without an offset is "
+                "Inclusive ISO-8601 UTC window start. Values without an offset are "
+                "interpreted as UTC. When omitted, start is end minus days"
+            )
+        ),
+    ] = None,
+    end: Annotated[
+        str | None,
+        Field(
+            description=(
+                "Inclusive ISO-8601 UTC window end. Values without an offset are "
                 "interpreted as UTC. Defaults to current UTC time"
             )
         ),
     ] = None,
-    days: Annotated[int, Field(ge=1, le=3650, description="Calendar days to look back")] = 1,
+    days: Annotated[
+        int | None,
+        Field(ge=1, le=3650, description="Legacy lookback used only when start is omitted"),
+    ] = 5,
+    format: Annotated[
+        Literal["text", "structured"],
+        Field(description="Text output or structured message objects"),
+    ] = "text",
 ) -> dict:
     """Return relevant MarketTwits messages, newest first.
 
     Relevance is defined exclusively by the instrument-to-hashtag links in
     instrument_hashtags.csv. An optional exchange prefix is discarded, and
-    SI1! is treated as USDRUB. Each returned message is formatted as
-    ``[22-Jul-26 19:27 UTC] message text``.
+    SI1! is treated as USDRUB. Both range boundaries are inclusive.
+    Text messages use ``[22-Jul-26 19:27 UTC] message text``; structured messages
+    contain a stable ID, ISO-8601 UTC timestamp, cleaned body, and hashtags.
     """
-    return await service.asset_twits(instrument, datetime, days)
+    return await service.asset_twits(instrument, start, end, days, format)
 
 
 def main() -> None:

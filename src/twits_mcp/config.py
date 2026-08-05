@@ -19,7 +19,6 @@ class Settings:
     audit_path: Path
     mapping_path: Path
     session_path: Path
-    max_results: int
     host: str
     port: int
 
@@ -31,7 +30,6 @@ def load_settings(path: str | Path | None = None) -> Settings:
     raw = yaml.safe_load(config_path.read_text(encoding="utf-8"))
     telegram = raw["telegram"]
     storage = raw["storage"]
-    query = raw.get("query", {})
     mcp = raw.get("mcp", {})
 
     def resolve(value: str) -> Path:
@@ -48,7 +46,6 @@ def load_settings(path: str | Path | None = None) -> Settings:
         audit_path=resolve(storage["audit_csv"]),
         mapping_path=resolve(storage["mapping_csv"]),
         session_path=resolve(storage["session"]),
-        max_results=int(query.get("max_results", 1000)),
         host=str(mcp.get("host", "127.0.0.1")),
         port=int(mcp.get("port", 8020)),
     )

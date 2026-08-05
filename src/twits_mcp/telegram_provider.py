@@ -46,10 +46,11 @@ class TelegramHistoryProvider:
         self, start: datetime, end: datetime
     ) -> AsyncIterator[ChannelMessage]:
         client, entity = await self._connect()
-        # iter_messages is newest-first and offset_date is exclusive. A small
-        # positive offset includes messages exactly at the requested end.
-        offset = end.astimezone(timezone.utc) + timedelta(microseconds=1)
-        async for message in client.iter_messages(entity, offset_date=offset):
+        # iter_messages uses an exclusive offset, so move it minimally past the
+        # requested end to preserve the inclusive [start, end] boundary.
+        async for message in client.iter_messages(
+            entity, offset_date=end.astimezone(timezone.utc) + timedelta(microseconds=1)
+        ):
             message_datetime = message.date.astimezone(timezone.utc)
             if message_datetime < start:
                 break

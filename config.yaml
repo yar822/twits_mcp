@@ -1,0 +1,18 @@
+telegram:
+  channel_id: -1001203560567
+  channel_title: MarketTwits
+  channel_username: markettwits
+  history_start: "2024-01-01T00:00:00Z"
+
+storage:
+  database: data/market_twits.sqlite3
+  audit_csv: data/download_control.csv
+  mapping_csv: instrument_hashtags.csv
+  session: data/telegram_user
+
+query:
+  max_results: 1000
+
+mcp:
+  host: 127.0.0.1
+  port: 8020

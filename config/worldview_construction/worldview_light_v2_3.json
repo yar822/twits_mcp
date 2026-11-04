@@ -1,0 +1,49 @@
+{
+  "version": "light-worldview-v2.3",
+  "status": "draft_pending_authorized_rebuild",
+  "created_at_utc": "2026-10-27T10:43:06Z",
+  "parent": "light-worldview-v2.2",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_3.txt",
+      "sha256": "f46a2d8dabbf2084317ff815e1c724ae0442cc7aa3d8ceb46b225c6cbfc2ff91"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_3.txt",
+      "sha256": "b444f43521b8bc1bd412d13ce9747ddb90e83098fc78236dca23681259857d74"
+    }
+  },
+  "added_topic_fields": [],
+  "strength_evidence_fields": {
+    "summary": "short text",
+    "strong_basis": "observed|inferred|insufficient",
+    "weak_basis": "observed|inferred|insufficient",
+    "evidence_ids": "up to3 supplied numeric IDs; empty only if strength evidence insufficient"
+  },
+  "input_contract": "Numeric source ID and full original text only; cutoff and dates validated locally; no later evidence.",
+  "execution_note": "Before a future authorized run, adapt validator/report renderer to these new fields and freeze new prompt/harness provenance. Existing runners/worldviews remain unchanged.",
+  "new_llm_calls": 0,
+  "previous_bundle_path": "worldview_light_v2_2.json",
+  "previous_bundle_sha256": "4d814333b31b2ce8f2cc0552506e265b4f5b977eb13d870179bb575c80d0af70",
+  "change": "Stronger generic aggregation; explicit magnitude versus direction; historical measurements confined to evidence notes with explicit or unspecified horizons;60/180/40 word budgets.",
+  "inherited_strength_fields": [
+    "potentially_strong_when",
+    "usually_weak_when",
+    "strength_evidence"
+  ],
+  "subtopics_schema": "List of short strings; no nested full cards. Subtopic conditions stay in shared scenario/strength text and precise retrieval alternatives.",
+  "schema_change": false,
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "strength_summary_words": 40,
+    "excludes": [
+      "keyword_rules",
+      "source IDs"
+    ],
+    "includes": [
+      "all narrative field values",
+      "subtopic labels"
+    ]
+  }
+}

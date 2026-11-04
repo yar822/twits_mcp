@@ -1,0 +1,60 @@
+{
+  "version": "light-worldview-judge-v2.4-draft",
+  "status": "draft_saved_not_activated",
+  "created_at_utc": "2026-10-27T15:52:26+00:00",
+  "parent": "light-worldview-judge-v2.3-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_4_draft.txt",
+    "sha256": "39d036d8d3481e4ac49f080a36bed31573f683f3590680fa2e02c8e7738b018c"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_3_draft.txt",
+    "sha256": "8b99c215664ad8a5834900d0fcc5287038a2b20eaa0eb9efa727a583cab34812"
+  },
+  "change": "Judge owns consequence-based importance; worldview supplies mechanisms only. Attached calibration and reason guidance; same seven-field output.",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "other",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/other:strength=null,direction=unclear;uncertain:strength=pending.",
+  "compatibility": "Cooked prompt prepared offline; previous frozen/default runners unchanged. Future calls must pin the new prompt/reference layout explicitly.",
+  "worldview_compatibility": "Mechanism-only projection preferred. Ignore embedded grading labels in legacy cards while retaining factual conditions/limitations.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "example_json_parses": true,
+    "same_seven_field_contract": true,
+    "importance_owned_by_judge": true,
+    "model_quality_tested": false
+  }
+}

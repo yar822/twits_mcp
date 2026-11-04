@@ -1,0 +1,78 @@
+{
+  "version": "light-worldview-judge-v2.6-draft",
+  "status": "draft_saved_not_model_tested_not_activated",
+  "created_at_utc": "2026-10-27T20:39:39+00:00",
+  "parent": "light-worldview-judge-v2.5-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_6_draft.txt",
+    "sha256": "2317cb1a7f98abc29865ab0ee16a8f129a1af68a8f2504e51abacbf3c66eb04a"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_5_draft.txt",
+    "sha256": "d7d0a817f5ed15cf07bc51714677192b10d2a5fc3a767311c7079ab8755dbe4b"
+  },
+  "change": "Add meaningful Medium protection and source-importance versus peer novelty separation. Existing High definition, interpretation safeguards, kinds and seven-field contract unchanged.",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "other",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/other:strength=null,direction=unclear;uncertain:strength=pending.",
+  "compatibility": "Standalone prompt saved offline. Existing cooked Gold system prompt still contains judge v2.5; create a new versioned combined bundle before any v2.6 run. Previous frozen/default runners remain unchanged.",
+  "worldview_compatibility": "Mechanism-only projection preferred. Ignore embedded grading labels in legacy cards while retaining factual conditions/limitations.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "example_json_parses": true,
+    "same_seven_field_contract": true,
+    "importance_owned_by_judge": true,
+    "high_definition_exactly_unchanged": true,
+    "kind_and_output_tail_exactly_unchanged": true,
+    "only_two_blocks_added": true,
+    "model_quality_tested": false
+  },
+  "cooked_reference_version": "gold-worldview-v2.4.1-mechanisms-v2",
+  "high_definition_sha256": "6e7fa7b985bd1d84d27700e17383a56117514f0efb0dddc974e1fc00b80b9707",
+  "reference_compatibility": {
+    "version": "gold-worldview-v2.4.1-mechanisms-v2",
+    "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+    "path": "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\reference_payload.json",
+    "sha256": "16f0547ed9d129e3f78e7a6a6020eb14ee2af323123ba576f265e7741b154d60",
+    "worldview_change_required": false,
+    "cooked_bundle_repacked": false
+  },
+  "limitations": [
+    "Prompt-only source independence is not proven when batch peers remain visible.",
+    "Medium safeguard does not make every numerical miss automatically Medium.",
+    "No guarantee of retaining individual High outputs; definition unchanged, execution untested."
+  ]
+}

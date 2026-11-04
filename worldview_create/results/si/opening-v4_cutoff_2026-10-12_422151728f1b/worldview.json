@@ -1,0 +1,1261 @@
+{
+  "result": {
+    "asset": "USDRUB",
+    "cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+    "summary": "The main evidenced mechanism is the balance of exporter FX supply and domestic FX demand. Spring reports linked RUB strength to excess supply and weak demand; the CBR later attributed August weakness to lower FX sales. September brought expectations of renewed supply, while October announcements increased official FX purchases. These are dated claims, not a continuous price history.",
+    "drivers": [
+      {
+        "id": "official_fx_operations",
+        "name": "Official FX operations and fiscal rule",
+        "mechanism": "Combined net official FX purchases add demand and can support USD/RUB; net sales add supply and can pressure it. Ministry gross purchases and CBR offsets/mirroring must be netted, not added twice. A credible material announcement can matter before execution.",
+        "prominence": "active",
+        "state": "supported",
+        "linkage": "reported_association",
+        "why_now": "May 6 announcement separated ministry gross purchases (110.3bn rubles) from government net purchases (1.18bn/day). Early August saw a 20% increase in budget-rule FX purchases. October 7-November 6 purchases were set at 279.42bn rubles with CBR daily purchases rising to 12.12bn from 1.92bn.",
+        "evidence_ids": [
+          "markettwits:369301",
+          "markettwits:380418",
+          "markettwits:387552"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A credible new decision materially increasing combined net official FX purchases or reducing net sales, with quantities, timing and meaningful surprise, can support USD/RUB; execution may remain prospective.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:380418",
+              "markettwits:387552"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible new decision materially increasing combined net official FX sales or reducing net purchases, with quantities and timing, can pressure USD/RUB; identify CBR offsets and implementation status.",
+            "basis": "inferred_opposite",
+            "evidence_ids": [
+              "markettwits:369301"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "August ruble weakening was reported alongside a 20% increase in budget-rule FX purchases and reduced FX sales due to lower oil prices.",
+            "direction": "positive",
+            "evidence_ids": [
+              "markettwits:380418",
+              "markettwits:384908"
+            ]
+          }
+        ],
+        "keywords": [
+          "Минфин",
+          "бюджетное правило",
+          "покупки валюты",
+          "ЦБ",
+          "ФНБ",
+          "FX purchases",
+          "fiscal rule"
+        ],
+        "insufficient_for_high": [
+          "Routine monthly purchase schedules without surprise or scale change",
+          "Uncommitted forecasts or general policy preferences without a concrete material change; a credible quantified announcement does not require completed execution."
+        ],
+        "uncertainty": "Gross ministry operations, CBR mirroring and combined net figures are not always separated; a reduction in ruble-positive sales is not the same as more sales."
+      },
+      {
+        "id": "export_revenue_conversion",
+        "name": "Exporter FX revenue conversion",
+        "mechanism": "Realized export receipts converted into domestic FX supply support the ruble (USD/RUB negative). Higher Brent alone does not prove more conversions; volumes, discounts, freight, taxes, invoice currency, timing and surrender rules can offset prices.",
+        "prominence": "dominant",
+        "state": "supported",
+        "linkage": "reported_attribution",
+        "why_now": "April 14 projected larger sales; May 21 linked RUB strength to excess export supply and weak FX demand. July 8 reported June net sales of $27.7bn despite lower oil, citing 1-2 month lags. September 11 linked a RUB rally to expected future supply; September 15 retrospectively attributed August weakness to reduced sales.",
+        "evidence_ids": [
+          "markettwits:366654",
+          "markettwits:371005",
+          "markettwits:377071",
+          "markettwits:384435"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "Credible new evidence of a material fall in exporter FX conversions, or a consequential expected shortfall in receipts likely to be converted, can support USD/RUB. Preserve scale, timing and uncertainty.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:384908",
+              "markettwits:372559"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "Credible new evidence of materially larger exporter conversions, or an expected substantial receipt increase likely to become domestic FX supply, can pressure USD/RUB. Allow collection and conversion lags.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:366654",
+              "markettwits:377071",
+              "markettwits:384435"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "On May 21 the report linked RUB strength to excess exporter FX supply and low domestic FX demand; the May 19 report also associated RUB outperformance with oil gains. These do not establish an uninterrupted April-July move.",
+            "direction": "negative",
+            "evidence_ids": [
+              "markettwits:371005",
+              "markettwits:370701"
+            ]
+          }
+        ],
+        "keywords": [
+          "экспортная выручка",
+          "конверсия",
+          "нетто-продажи валюты",
+          "export revenue",
+          "FX conversion"
+        ],
+        "insufficient_for_high": [
+          "Routine tax calendar dates alone",
+          "Oil price forecasts without realized receipt or conversion evidence"
+        ],
+        "uncertainty": "Exporters may reduce conversion due to lower ruble liquidity needs even when revenue rises; invoice currency and timing lags complicate transmission. Energy receipt conversion and export FX conversion are linked stages of one supply chain, not independent shocks."
+      },
+      {
+        "id": "energy_trade_terms",
+        "name": "Energy prices and trade revenues",
+        "mechanism": "Oil/gas price, volume and collection changes can alter expected Russian export receipts and subsequent FX conversion, affecting USD/RUB with lags. Lower oil can weaken RUB if FX supply falls. This is upstream of exporter conversion, not an independent confirming shock.",
+        "prominence": "active",
+        "state": "supported",
+        "linkage": "reported_attribution",
+        "why_now": "May 19 associated RUB gains with oil. July 20 was a forecast of tax/oil support, not a realized reaction. September 15 attributed August RUB weakness to reduced FX sales after lower oil; September 11 reported a rally on expected supply. October 7 described September growth in both exporter sales and importer activity.",
+        "evidence_ids": [
+          "markettwits:378157",
+          "markettwits:384908",
+          "markettwits:382321",
+          "markettwits:384435"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A credible material deterioration in Russian energy export prices, volumes, logistics or collection that threatens FX receipts and conversion can support USD/RUB; assess offsets, timing and claim status.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:384908"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible material improvement in Russian energy export receipts, or their outlook with a supported conversion channel, can pressure USD/RUB. Higher benchmark oil alone does not establish this transmission.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:370701",
+              "markettwits:384435"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "Ruble strength in May was reported alongside high oil prices and Iran war oil gains.",
+            "direction": "negative",
+            "evidence_ids": [
+              "markettwits:370701"
+            ]
+          }
+        ],
+        "keywords": [
+          "нефть",
+          "Brent",
+          "экспорт",
+          "oil",
+          "газ",
+          "Urals"
+        ],
+        "insufficient_for_high": [
+          "Oil price forecasts or budget USD/RUB assumptions",
+          "Routine foreign production announcements without a material new implication for Russian export receipts or their conversion outlook."
+        ],
+        "uncertainty": "Volumes, discounts, freight, taxes, invoice currency and timing can offset price effects; high Brent alone does not prove more receipts or conversions. Energy receipt conversion and export FX conversion are linked stages of one supply chain, not independent shocks."
+      },
+      {
+        "id": "private_fx_demand",
+        "name": "Private and import FX demand",
+        "mechanism": "Weak import and private capital FX demand reduces pressure on USD/RUB, supporting the ruble. A rebound in import or capital FX demand can weaken the ruble.",
+        "prominence": "active",
+        "state": "supported",
+        "linkage": "reported_association",
+        "why_now": "May reports cited low FX demand and cooling imports as RUB support. A June 26 article said May exchange application counts rose nearly fivefold from April, not that executed USD volume did. October 7 described September yuan turnover growth from both exporter sales and importer operations; turnover alone gives no net direction.",
+        "evidence_ids": [
+          "markettwits:371005",
+          "markettwits:375492",
+          "markettwits:387842",
+          "markettwits:376428"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A material rebound in import or private capital FX demand, with scale and persistence, can support USD/RUB.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:375492",
+              "markettwits:387842"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A material decline in import or private capital FX demand, with scale and persistence, can pressure USD/RUB.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:371005",
+              "markettwits:376428"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "May 21 and May 25 reports associated RUB strength with low domestic FX demand and suppressed import demand. This is dated reported attribution/association, not proof of a continuous April-July move.",
+            "direction": "negative",
+            "evidence_ids": [
+              "markettwits:371005",
+              "markettwits:371406"
+            ]
+          }
+        ],
+        "keywords": [
+          "импорт",
+          "спрос на валюту",
+          "население",
+          "import demand",
+          "FX demand"
+        ],
+        "insufficient_for_high": [
+          "Routine seasonal patterns without new flow evidence",
+          "Household demand anecdotes without scale or persistence"
+        ],
+        "uncertainty": "Sanctions and capital controls segment the market; a strong dollar globally does not establish domestic RUB transmission without supporting evidence. Household application counts are not executed dollar volume; trading volume is not net demand."
+      },
+      {
+        "id": "rates_carry",
+        "name": "Rates and carry conditions",
+        "mechanism": "Unexpected relative tightening may support RUB, and easing may weaken it, through supply/demand/carry channels. A high policy-rate level is not a newly announced rate surprise.",
+        "prominence": "watch",
+        "state": "uncertain",
+        "linkage": "inferred_transmission",
+        "why_now": "May commentary paired high rates, cooling activity and suppressed imports. June 5 minister Reshetnikov cited annualized inflation below 4% and scope for easing, not a CBR decision. June 22 monitoring co-reported RUSFAR and CNYRUB rises with devaluation speculation. April 28 reported CBR discussion of yuan liquidity rules.",
+        "evidence_ids": [
+          "markettwits:373128",
+          "markettwits:374971",
+          "markettwits:368374",
+          "markettwits:371406"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "An unexpected relative easing or rate-cut signal, with scale and surprise, can support USD/RUB.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:373128"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "An unexpected relative tightening or rate-hike signal, with scale and surprise, can pressure USD/RUB.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:374971"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [],
+        "keywords": [
+          "ключевая ставка",
+          "RUSFAR",
+          "carry",
+          "ставка",
+          "rate"
+        ],
+        "insufficient_for_high": [
+          "High policy-rate level without a new surprise",
+          "Routine CBR commentary without policy change"
+        ],
+        "uncertainty": "The supply/demand/carry channel is only partially grounded; high rates can also suppress import demand and support the ruble through lower FX demand. A money-market rate co-move is not evidence of actual policy hike or an established USD/RUB carry channel."
+      },
+      {
+        "id": "sanctions_settlement",
+        "name": "Sanctions and settlement constraints",
+        "mechanism": "Sanctions can cut export FX supply OR suppress import/capital FX demand, and settlement/capital controls change market segmentation; do not assume all sanctions weaken the ruble. Diplomatic relief can reduce a risk premium while reopening import/capital demand.",
+        "prominence": "watch",
+        "state": "contested",
+        "linkage": "inferred_transmission",
+        "why_now": "April reporting described an extension of Russian oil sanctions relief; May reporting said India intended to keep buying. September coverage described a proposed sanctions bill, not enacted restrictions. The CBR extended existing nonresident broker-account transfer restrictions for six months from October 1; no target-FX reaction is established here.",
+        "evidence_ids": [
+          "markettwits:367300",
+          "marketfeed:958668",
+          "markettwits:384775",
+          "markettwits:386232"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A material new sanctions or settlement constraint that cuts export FX supply more than import/capital FX demand can support USD/RUB.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:384775"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A material sanctions relief or settlement improvement that reopens export FX supply more than import/capital FX demand can pressure USD/RUB.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:367300",
+              "marketfeed:958668"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [],
+        "keywords": [
+          "санкции",
+          "settlement",
+          "sanctions",
+          "capital controls",
+          "ограничения"
+        ],
+        "insufficient_for_high": [
+          "Routine extension of existing restrictions without new scale",
+          "Satire or opinion on sanctions without concrete flow evidence"
+        ],
+        "uncertainty": "Direction is ambiguous: sanctions can cut export FX supply or suppress import/capital FX demand; diplomatic relief can reduce risk premium while reopening import demand. Preserved transfer restrictions are an extension, not new tightening."
+      }
+    ],
+    "regime_changes": [
+      {
+        "description": "April-May reports attributed RUB strength to exporter supply, low FX demand and oil gains. These observations identify mechanisms without proving a continuous rally through July.",
+        "evidence_ids": [
+          "markettwits:366654",
+          "markettwits:370701",
+          "markettwits:371005"
+        ]
+      },
+      {
+        "description": "August episode: August 8 coverage paired higher FX quotes with an unexpected 20% rise in ministry purchases. September 15 retrospectively attributed August RUB weakness to reduced FX sales following lower oil. These are overlapping descriptions of one episode, not fresh September shocks.",
+        "evidence_ids": [
+          "markettwits:380418",
+          "markettwits:384908"
+        ]
+      },
+      {
+        "description": "September 11 reported RUB strengthening in anticipation of greater exporter FX supply after oil gains. This challenges a one-way weakening narrative; it does not establish that the expected receipts had already arrived.",
+        "evidence_ids": [
+          "markettwits:384435"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Gross ministry operations, CBR mirroring and combined net figures are not always separated; a reduction in ruble-positive sales is not the same as more sales.",
+      "CNYRUB moves are RUB-cross evidence, not identical USD/RUB moves; USD/CNY can change too.",
+      "Futures carry, funding, maturity, settlement and basis can matter; a futures-spot discrepancy or roll is not a fundamental ruble shock without evidence.",
+      "Official fixing changes or pure price ticks identify a quote, not necessarily an intervention or a driver.",
+      "Currency-denominated budget/credit amounts and routine digital-ruble launches are not USD/RUB effects by themselves.",
+      "Absence of a decision or later rally from this sample is not evidence that none occurred.",
+      "Energy receipt conversion and export FX conversion are linked stages of one supply chain, not independent shocks.",
+      "Publication date and described month differ for several reports; retrospective attributions are not fresh shocks."
+    ]
+  },
+  "available_at_utc": "2026-10-21T11:54:01.579908Z",
+  "source_cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "prompt_version": "compact-worldview-builder-v2",
+  "review_protocol_version": "compact-worldview-builder-v2",
+  "provider": "Baidu",
+  "model_response_available_at_utc": "2026-10-21T11:52:24.862661Z",
+  "asset_profile_version": "si-usdrub-compact-opening-v4",
+  "prompt_hash": "1486f9d464564868a51a1c55fd4a5874c9528d135b48dc354b9b0195c456abd5",
+  "evidence_packet_hash": "ffac397685f8c8d187caba706a6befc4301545ba5d528e41496a92a8fc26430d",
+  "source_attempt_hash": "5a87bfb3ad75bc8c5864888bc0c018f56a8d26291655acd7133c15388a9d0b8d",
+  "source_review": {
+    "source_attempt_hash": "5a87bfb3ad75bc8c5864888bc0c018f56a8d26291655acd7133c15388a9d0b8d",
+    "decision": "accept",
+    "blocking_issues": [],
+    "checks": {
+      "source_grounding": true,
+      "asset_index_linkage": true,
+      "generic_conditional_patterns": true,
+      "fundamentals_reactions_separate": true,
+      "temporal_and_claim_status": true,
+      "contradictions_and_sampling": true,
+      "no_price_confirmation_gate": true
+    },
+    "source_corrections": [
+      {
+        "path": [
+          "summary"
+        ],
+        "before_hash": "a9743d0782de43a1d293479651d57c93e70e9247da6c9939f8586314a885d0f5",
+        "replacement": "The main evidenced mechanism is the balance of exporter FX supply and domestic FX demand. Spring reports linked RUB strength to excess supply and weak demand; the CBR later attributed August weakness to lower FX sales. September brought expectations of renewed supply, while October announcements increased official FX purchases. These are dated claims, not a continuous price history.",
+        "evidence_ids": [
+          "markettwits:371005",
+          "markettwits:384908",
+          "markettwits:384435",
+          "markettwits:387552"
+        ],
+        "reason": "Sparse observations do not establish uninterrupted April-July or August-onward trends; distinguish expectations and announcements."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "mechanism"
+        ],
+        "before_hash": "8b8109d932f9db4b2fa19dd9093fe7843d5fb76a92147eebd6c0ca343cb5d76b",
+        "replacement": "Combined net official FX purchases add demand and can support USD/RUB; net sales add supply and can pressure it. Ministry gross purchases and CBR offsets/mirroring must be netted, not added twice. A credible material announcement can matter before execution.",
+        "evidence_ids": [
+          "markettwits:369301",
+          "markettwits:387552"
+        ],
+        "reason": "May source distinguishes ministry gross from combined government net; announcements need not await execution."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "high_positive_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "d1458205acb5752d33baa6bc275088942fe9be86d1100c1deeaa38f127d70286",
+        "replacement": "A credible new decision materially increasing combined net official FX purchases or reducing net sales, with quantities, timing and meaningful surprise, can support USD/RUB; execution may remain prospective.",
+        "evidence_ids": [
+          "markettwits:380418",
+          "markettwits:387552"
+        ],
+        "reason": "Avoid requiring executed flow before recognizing new consequential policy information."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "high_negative_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "e6e69e5b03dc9bbbf63b97dd4439538ae77f591d0ef56cb40d63542cd58a51d2",
+        "replacement": "A credible new decision materially increasing combined net official FX sales or reducing net purchases, with quantities and timing, can pressure USD/RUB; identify CBR offsets and implementation status.",
+        "evidence_ids": [
+          "markettwits:369301"
+        ],
+        "reason": "Inferred opposite of government net buying; private exporter sales are not official intervention."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "insufficient_for_high",
+          1
+        ],
+        "before_hash": "c91c878b6ff5a1aa03926848313672c4d981c0268239e2fca531eca7f48809ba",
+        "replacement": "Uncommitted forecasts or general policy preferences without a concrete material change; a credible quantified announcement does not require completed execution.",
+        "evidence_ids": [
+          "markettwits:369301",
+          "markettwits:387552"
+        ],
+        "reason": "Remove the draft exclusion that incorrectly required execution evidence for announced decisions."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "why_now"
+        ],
+        "before_hash": "3b84100c1fc0cb9a94d26746c057b8faaed7f157981e2c1943ddce111dd8388b",
+        "replacement": "April 14 projected larger sales; May 21 linked RUB strength to excess export supply and weak FX demand. July 8 reported June net sales of $27.7bn despite lower oil, citing 1-2 month lags. September 11 linked a RUB rally to expected future supply; September 15 retrospectively attributed August weakness to reduced sales.",
+        "evidence_ids": [
+          "markettwits:366654",
+          "markettwits:371005",
+          "markettwits:377071",
+          "markettwits:384435",
+          "markettwits:384908"
+        ],
+        "reason": "Forecasts and expected receipts are not completed flows; preserve report month versus event month."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "high_positive_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "3c1a307e5fd7e21b86632baadfb6880aaf46c75699813653a132a02b7215a9de",
+        "replacement": "Credible new evidence of a material fall in exporter FX conversions, or a consequential expected shortfall in receipts likely to be converted, can support USD/RUB. Preserve scale, timing and uncertainty.",
+        "evidence_ids": [
+          "markettwits:384908",
+          "markettwits:372559"
+        ],
+        "reason": "Consequence can be prospective; a receipts decline without a conversion channel is not automatic."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "high_negative_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "3472982a6851e68d1ba3ecea5fbdeed07d1252540c178cea276655af3d518a24",
+        "replacement": "Credible new evidence of materially larger exporter conversions, or an expected substantial receipt increase likely to become domestic FX supply, can pressure USD/RUB. Allow collection and conversion lags.",
+        "evidence_ids": [
+          "markettwits:366654",
+          "markettwits:377071",
+          "markettwits:384435"
+        ],
+        "reason": "September11 source concerns anticipation, not established realized FX supply."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "market_reaction_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "46ee27735af2dd22f4de0484a8be25031fd178097f019ae1e848531f3b391c9c",
+        "replacement": "On May 21 the report linked RUB strength to excess exporter FX supply and low domestic FX demand; the May 19 report also associated RUB outperformance with oil gains. These do not establish an uninterrupted April-July move.",
+        "evidence_ids": [
+          "markettwits:371005",
+          "markettwits:370701"
+        ],
+        "reason": "Reaction evidence is dated May, not a continuous multi-month price series."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "mechanism"
+        ],
+        "before_hash": "383007630973cce895c9911f3f0a093d0c31c4a80986a178bf1fb4b7ab94d4d5",
+        "replacement": "Oil/gas price, volume and collection changes can alter expected Russian export receipts and subsequent FX conversion, affecting USD/RUB with lags. Lower oil can weaken RUB if FX supply falls. This is upstream of exporter conversion, not an independent confirming shock.",
+        "evidence_ids": [
+          "markettwits:384908",
+          "markettwits:377071",
+          "markettwits:384435"
+        ],
+        "reason": "Make conditional transmission and shared causal chain explicit."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "why_now"
+        ],
+        "before_hash": "822d8b5a36be4d39e20f5a0b4f2275f99dbd0e4abcbc17df1eedef961ee1b97a",
+        "replacement": "May 19 associated RUB gains with oil. July 20 was a forecast of tax/oil support, not a realized reaction. September 15 attributed August RUB weakness to reduced FX sales after lower oil; September 11 reported a rally on expected supply. October 7 described September growth in both exporter sales and importer activity.",
+        "evidence_ids": [
+          "markettwits:370701",
+          "markettwits:378157",
+          "markettwits:384908",
+          "markettwits:384435",
+          "markettwits:387842"
+        ],
+        "reason": "Remove invented July export month, mark Reuters outlook as forecast, and retain recent opposing flows."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "high_positive_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "e9a3b7ab288eee144a5dc73793aaa7298b794b6e0958c8494c296a6e0bc78bb2",
+        "replacement": "A credible material deterioration in Russian energy export prices, volumes, logistics or collection that threatens FX receipts and conversion can support USD/RUB; assess offsets, timing and claim status.",
+        "evidence_ids": [
+          "markettwits:384908"
+        ],
+        "reason": "Do not require eventual realized receipts before recognizing a consequential new export-risk development."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "high_negative_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "9536ba29d7e2194a67fd20a691fa35278fc799bbac820b445bb1c77790fd614b",
+        "replacement": "A credible material improvement in Russian energy export receipts, or their outlook with a supported conversion channel, can pressure USD/RUB. Higher benchmark oil alone does not establish this transmission.",
+        "evidence_ids": [
+          "markettwits:370701",
+          "markettwits:384435"
+        ],
+        "reason": "September11 reports expectations; retain prospective causal channel rather than claim realized conversion."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "insufficient_for_high",
+          1
+        ],
+        "before_hash": "59b46e4a85e91672ade2cb0cdc9166f64f7d9da13cecd0ee6c00ee8b68a1d26c",
+        "replacement": "Routine foreign production announcements without a material new implication for Russian export receipts or their conversion outlook.",
+        "evidence_ids": [
+          "markettwits:384908",
+          "markettwits:384435"
+        ],
+        "reason": "No rigid realized-receipts gate for credible prospective export-supply information."
+      },
+      {
+        "path": [
+          "drivers",
+          3,
+          "why_now"
+        ],
+        "before_hash": "0466f677b11e6eeae800cd305874a47a32b6cb46a015e08c15959ff0cebb223d",
+        "replacement": "May reports cited low FX demand and cooling imports as RUB support. A June 26 article said May exchange application counts rose nearly fivefold from April, not that executed USD volume did. October 7 described September yuan turnover growth from both exporter sales and importer operations; turnover alone gives no net direction.",
+        "evidence_ids": [
+          "markettwits:371005",
+          "markettwits:371406",
+          "markettwits:375492",
+          "markettwits:387842"
+        ],
+        "reason": "Correct household application-count versus volume conflation and publication/event timing; avoid net-direction inference from two-sided turnover."
+      },
+      {
+        "path": [
+          "drivers",
+          3,
+          "market_reaction_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "ae5bd71f4a676d3bdddbb91520bd5e001149e9c4352d71afe1b8d17281a25a25",
+        "replacement": "May 21 and May 25 reports associated RUB strength with low domestic FX demand and suppressed import demand. This is dated reported attribution/association, not proof of a continuous April-July move.",
+        "evidence_ids": [
+          "markettwits:371005",
+          "markettwits:371406"
+        ],
+        "reason": "Both cited reaction reports are in May; do not extend them across unsampled weeks."
+      },
+      {
+        "path": [
+          "drivers",
+          4,
+          "why_now"
+        ],
+        "before_hash": "0ecf7686df5256cd89ee9b9f910c01f0ad6ba82d4f668c9d737c6deca112d215",
+        "replacement": "May commentary paired high rates, cooling activity and suppressed imports. June 5 minister Reshetnikov cited annualized inflation below 4% and scope for easing, not a CBR decision. June 22 monitoring co-reported RUSFAR and CNYRUB rises with devaluation speculation. April 28 reported CBR discussion of yuan liquidity rules.",
+        "evidence_ids": [
+          "markettwits:371406",
+          "markettwits:373128",
+          "markettwits:374971",
+          "markettwits:368374"
+        ],
+        "reason": "Separate minister commentary, speculative monitoring, money-market rates, currency cross and actual policy decisions."
+      },
+      {
+        "path": [
+          "drivers",
+          5,
+          "why_now"
+        ],
+        "before_hash": "3d655c850e2dc3003fe6ebd2674134224bc0f53a8f8941db39abc9db1286c9cc",
+        "replacement": "April reporting described an extension of Russian oil sanctions relief; May reporting said India intended to keep buying. September coverage described a proposed sanctions bill, not enacted restrictions. The CBR extended existing nonresident broker-account transfer restrictions for six months from October 1; no target-FX reaction is established here.",
+        "evidence_ids": [
+          "markettwits:367300",
+          "markettwits:384775",
+          "markettwits:386232"
+        ],
+        "reason": "Policy statuses remain extension/proposal, not new enacted tightening. India report is separately cited in driver evidence."
+      },
+      {
+        "path": [
+          "regime_changes",
+          0,
+          "description"
+        ],
+        "before_hash": "f16018b4c08be11e1222ee54f476cd3626ddfb29533333ba46bf4b07a690268b",
+        "replacement": "April-May reports attributed RUB strength to exporter supply, low FX demand and oil gains. These observations identify mechanisms without proving a continuous rally through July.",
+        "evidence_ids": [
+          "markettwits:366654",
+          "markettwits:370701",
+          "markettwits:371005"
+        ],
+        "reason": "Remove continuous price reconstruction from sparse pre-cutoff reports."
+      },
+      {
+        "path": [
+          "regime_changes",
+          1,
+          "description"
+        ],
+        "before_hash": "9cd7557cc6d9a147c7ff70f14678bd955bd6c1447298013af53c5f7ef84e52da",
+        "replacement": "August episode: August 8 coverage paired higher FX quotes with an unexpected 20% rise in ministry purchases. September 15 retrospectively attributed August RUB weakness to reduced FX sales following lower oil. These are overlapping descriptions of one episode, not fresh September shocks.",
+        "evidence_ids": [
+          "markettwits:380418",
+          "markettwits:384908"
+        ],
+        "reason": "Do not interpret retrospective attribution as a new shock or claim persistent August-onward weakness."
+      },
+      {
+        "path": [
+          "regime_changes",
+          2,
+          "description"
+        ],
+        "before_hash": "b47506a88ed1bed429f76a753ae82ae41577af1b479117b2a6e971402589abd8",
+        "replacement": "September 11 reported RUB strengthening in anticipation of greater exporter FX supply after oil gains. This challenges a one-way weakening narrative; it does not establish that the expected receipts had already arrived.",
+        "evidence_ids": [
+          "markettwits:384435"
+        ],
+        "reason": "Correct expectation-versus-realized-flow conflation."
+      }
+    ],
+    "notes": [
+      "Human-agent source review of full originals, model-visible spans and omitted candidate audit. Three audited pre-cutoff supplements were supplied on the sole model revision. Original two model replies remain immutable.",
+      "Positive means USDRUB/SI upward pressure and weaker RUB; negative means stronger RUB. No silver interpretation, futures/spot identity, continuous price path or historically available model result is asserted.",
+      "Only exporter conversion is dominant on direct attributed reactions; official operations/private demand are active, rates and sanctions conditional watch drivers. Energy/export conversion share one mechanism and should not count twice.",
+      "High patterns allow credible concrete announcements and expected supply changes before execution or price response. Routine forecasts, quoted applications, pure volume/fixes, proposal status and retrospective event times remain distinct.",
+      "Packet sampled 96 records plus 3 supplements from 143306 cached rows, April12 inclusive to October12 exclusive UTC. Four substantive October direct references are retained after routine fixes are removed; sampling and excerpt omissions remain limitations. A leaked calendar-format fragment was inspected but supplies no accepted causal claim.",
+      "Local corrections explicitly repair residual dates, claim status, unsupported time spans, gross/net terminology and a premature execution gate. No extra model request for these source-review changes. No incoming headline classification, Telegram reload, existing worldview recomputation or service process changes."
+    ]
+  },
+  "model_result_status": "corrected_after_source_review",
+  "evidence": {
+    "marketfeed:958668": {
+      "id": "marketfeed:958668",
+      "headline_id": "958668",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-18T10:56:25Z",
+      "text": "INDIA KEEPS BUYING RUSSIAN OIL DESPITE SANCTIONS\n\nINDIA SAID IT WILL CONTINUE BUYING RUSSIAN OIL REGARDLESS OF U.S. SANCTIONS WAIVERS, WITH PURCHASES DRIVEN BY COMMERCIAL INTERESTS, PETROLEUM MINISTRY OFFICIAL SUJATA SHARMA SAID.\n\nSHARMA ADDED THAT INDIA HAS SECURED ENOUGH CRUDE SUPPLIES AND SEES NO RISK OF SHORTAGES.\n\nTHE MINISTRY ALSO SAID STATE FUEL RETAILERS ARE LOSING ABOUT 7.5 BILLION RUPEES DAILY ON FUEL SALES, BUT THE GOVERNMENT DOES NOT PLAN TO SUPPORT STATE REFINERS FINANCIALLY. ...",
+      "permalink": "https://t.me/marketfeed/958668",
+      "topics": [
+        "sanctions_settlement",
+        "energy_trade"
+      ],
+      "primary_topic": "sanctions_settlement",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "INDIA KEEPS BUYING RUSSIAN OIL DESPITE SANCTIONS\n\nINDIA SAID IT WILL CONTINUE BUYING RUSSIAN OIL REGARDLESS OF U.S. SANCTIONS WAIVERS, WITH PURCHASES DRIVEN BY COMMERCIAL INTERESTS, PETROLEUM MINISTRY OFFICIAL SUJATA SHARMA SAID.\n\nSHARMA ADDED THAT INDIA HAS SECURED ENOUGH CRUDE SUPPLIES AND SEES NO RISK OF SHORTAGES.\n\nTHE MINISTRY ALSO SAID STATE FUEL RETAILERS ARE LOSING ABOUT 7.5 BILLION RUPEES DAILY ON FUEL SALES, BUT THE GOVERNMENT DOES NOT PLAN TO SUPPORT STATE REFINERS FINANCIALLY. ...",
+        "start": 0,
+        "end": 497,
+        "excerpted": false
+      },
+      "score": 13.994
+    },
+    "markettwits:366654": {
+      "id": "markettwits:366654",
+      "headline_id": "366654",
+      "channel": "markettwits",
+      "publication_time": "2026-04-14T05:03:20Z",
+      "text": "🇷🇺#fx #россия \n\nПродажи валютной выручки довели курс доллара до 76 руб./$. Объем продаж валюты в апреле может вырасти до $5–8 млрд, а в мае достичь $10 млрд. — Ъ\n\nmt в max",
+      "permalink": "https://t.me/markettwits/366654",
+      "topics": [
+        "official_fx_flows"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \n\nПродажи валютной выручки довели курс доллара до 76 руб./$. Объем продаж валюты в апреле может вырасти до $5–8 млрд, а в мае достичь $10 млрд. — Ъ\n\nmt в max",
+        "start": 0,
+        "end": 171,
+        "excerpted": false
+      },
+      "score": 14.342
+    },
+    "markettwits:367300": {
+      "id": "markettwits:367300",
+      "headline_id": "367300",
+      "channel": "markettwits",
+      "publication_time": "2026-04-18T18:59:47Z",
+      "text": "❗️Разжигатели войны резко раскритиковали решение администрации Дональда Трампа продлить санкционные послабления в отношении российской нефти\n\nПозиции политиков из Демократической партии США :👇🏻\n\nГубернатор Калифорнии Гэвин Ньюсом: \n«Путин владеет Трампом.\nАмерика на первом месте? Это ложь»\n\n\nИзвестные своими русофобскими взглядами сенаторы Шумер, Шахин, Уоррен опубликовали совместное заявление,  где назвали решение администрации «постыдным» разворотом на 180 градусов:\n«Президент Трамп должен перестать позволять Путину делать из себя дурака»\n\n\nЧлен Палаты представителей Марси Каптур:\n«Нет стоящего объяснения тому, что администрация тихо сняла санкции с России поздно вечером в пятницу.\nКонгрессу и американскому народу нужны немедленные ответы»\n\n\nБывший посол США на Украине Стивен Пайфер:\n«Позорный поступок администрации Трампа. Это будет означать миллиарды долларов для России»\n\n\nДемократы в Комитете по иностранным делам Палаты представителей о решении продлить санкционное послабление: «Эта администрация продолжает бросать России один спасательный круг за другим. Они не заслуживают доверия, и именно поэтому конгрессмены Микс и Китинг предложили законопроект о прекращении этих лицензий.»\n\n\nЦитаты из СМИ :👇🏻\n\nThe Hill:\n«Администрация Трампа в пятницу изменила курс на противоположный и расширила исключение из санкций касающееся российской нефти и топливных продуктов на фоне войны в Иране, хотя высший чиновник Кабинета Министров заявил что США не будут этого делать.»\n\n\nThe Daily Mail: \n«Федеральное правительство расширило исключение из санкций для российской нефти на месяц, что вызвало острую критику у лидеров Демпартии, которые назвали решение «позорным».\nВсего лишь двумя днями ранее, министр финансов Скотт Бессент сказал что США не будут расширять искоючение из санкций, но изменил решение в пятницу.»\n\nЖурналист The Wall Street Journal:\n«Поздно вечером в пятницу, несмотря на обещания обратного, ещё один подарок Кремлю.\nПродлено действие исключения из нефтяных санкций»\n\nКорреспондент POLITICO:\n«Это очередной удар по европейским союзникам и, по сути, скандал»\n\nКолумнист Bloomberg:\n«Заявив два дня назад, что США не продлят смягчение санкций против российской нефти, Минфин сделал ровно противоположное — продлил её.»",
+      "permalink": "https://t.me/markettwits/367300",
+      "topics": [
+        "official_fx_flows",
+        "sanctions_settlement",
+        "energy_trade"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "The Daily Mail: \n«Федеральное правительство расширило исключение из санкций для российской нефти на месяц, что вызвало острую критику у лидеров Демпартии, которые назвали решение «позорным».\nВсего лишь двумя днями ранее, министр финансов Скотт Бессент сказал что США не будут расширять искоючение из санкций, но изменил решение в пятницу.»",
+        "start": 1487,
+        "end": 1826,
+        "excerpted": true
+      },
+      "score": 14.0
+    },
+    "markettwits:368374": {
+      "id": "markettwits:368374",
+      "headline_id": "368374",
+      "channel": "markettwits",
+      "publication_time": "2026-04-28T08:25:14Z",
+      "text": "🇷🇺#fx #россия \n\nЦБ РФ снова обсудит целесообразность введения отдельного норматива валютной ликвидности из-за роста ставок по краткосрочным кредитам в юанях — Эльвира Набиуллина на ежегодном Альфа-Саммите\n\nmt в max",
+      "permalink": "https://t.me/markettwits/368374",
+      "topics": [
+        "rates_inflation",
+        "private_fx_demand"
+      ],
+      "primary_topic": "rates_inflation",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \n\nЦБ РФ снова обсудит целесообразность введения отдельного норматива валютной ликвидности из-за роста ставок по краткосрочным кредитам в юанях — Эльвира Набиуллина на ежегодном Альфа-Саммите\n\nmt в max",
+        "start": 0,
+        "end": 214,
+        "excerpted": false
+      },
+      "score": 15.428
+    },
+    "markettwits:369301": {
+      "id": "markettwits:369301",
+      "headline_id": "369301",
+      "channel": "markettwits",
+      "publication_time": "2026-05-06T09:00:30Z",
+      "text": "🔥🇷🇺#fx #россия #цб\n\nМИНФИН РФ С 8 МАЯ ПО 4 ИЮНЯ КУПИТ ВАЛЮТУ И ЗОЛОТО ПО БЮДЖЕТНОМУ ПРАВИЛУ НА 110,3 МЛРД РУБ С УЧЕТОМ ОТЛОЖЕННЫХ В МАРТЕ-АПРЕЛЕ ОПЕРАЦИЙ\n\nМИНФИН РФ С 8 МАЯ ПО 4 ИЮНЯ ПЛАНИРУЕТ ПОКУПАТЬ ВАЛЮТУ/ЗОЛОТО НА 5,8 МЛРД РУБ. В ДЕНЬ\n\nМинфин РФ с 8 мая по 4 июня планирует направить на покупку валюты/золота 110,3 млрд руб., по 5,8 млрд в день — релиз \n\nС учетом собственных операций ЦБ РФ чистая покупка иностранной валюты государством с 8 мая по 4 июня составит 1,18 млрд рублей в день\n\nmt в max",
+      "permalink": "https://t.me/markettwits/369301",
+      "topics": [
+        "official_fx_flows",
+        "rates_inflation"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "🔥🇷🇺#fx #россия #цб\n\nМИНФИН РФ С 8 МАЯ ПО 4 ИЮНЯ КУПИТ ВАЛЮТУ И ЗОЛОТО ПО БЮДЖЕТНОМУ ПРАВИЛУ НА 110,3 МЛРД РУБ С УЧЕТОМ ОТЛОЖЕННЫХ В МАРТЕ-АПРЕЛЕ ОПЕРАЦИЙ\n\nМИНФИН РФ С 8 МАЯ ПО 4 ИЮНЯ ПЛАНИРУЕТ ПОКУПАТЬ ВАЛЮТУ/ЗОЛОТО НА 5,8 МЛРД РУБ. В ДЕНЬ\n\nМинфин РФ с 8 мая по 4 июня планирует направить на покупку валюты/золота 110,3 млрд руб., по 5,8 млрд в день — релиз \n\nС учетом собственных операций ЦБ РФ чистая покупка иностранной валюты государством с 8 мая по 4 июня составит 1,18 млрд рублей в день\n\nmt в max",
+        "start": 0,
+        "end": 503,
+        "excerpted": false
+      },
+      "score": 15.0,
+      "supplement_review_reason": "May6 actual announcement separating ministry gross purchases and government net purchases; guards double counting."
+    },
+    "markettwits:370701": {
+      "id": "markettwits:370701",
+      "headline_id": "370701",
+      "channel": "markettwits",
+      "publication_time": "2026-05-19T08:18:33Z",
+      "text": "❗️🇷🇺#fx #россия #RUB \n\nРУБЛЬ опять стал лидером среди мировых валют по укреплению против доллара, а аналитики никак не могут угадать начало ослабления — BBG \n\nRUBLE TOPS GLOBAL CURRENCIES AS PUTIN REAPS IRAN WAR OIL GAIN\n\nmt в max",
+      "permalink": "https://t.me/markettwits/370701",
+      "topics": [
+        "energy_trade"
+      ],
+      "primary_topic": "energy_trade",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "❗️🇷🇺#fx #россия #RUB \n\nРУБЛЬ опять стал лидером среди мировых валют по укреплению против доллара, а аналитики никак не могут угадать начало ослабления — BBG \n\nRUBLE TOPS GLOBAL CURRENCIES AS PUTIN REAPS IRAN WAR OIL GAIN\n\nmt в max",
+        "start": 0,
+        "end": 230,
+        "excerpted": false
+      },
+      "score": 13.46
+    },
+    "markettwits:371005": {
+      "id": "markettwits:371005",
+      "headline_id": "371005",
+      "channel": "markettwits",
+      "publication_time": "2026-05-21T05:30:25Z",
+      "text": "🇷🇺#fx #россия #бюджет \nРубль не думает дешеветь. В значительной степени это связано с избыточным предложением экспортной выручки на российском рынке и низким внутренним спросом на валюту. Однако складывающаяся ситуация несет риски для бюджета, так как частично «минусует» эффект от высоких цен на нефть — Ъ",
+      "permalink": "https://t.me/markettwits/371005",
+      "topics": [
+        "official_fx_flows",
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия #бюджет \nРубль не думает дешеветь. В значительной степени это связано с избыточным предложением экспортной выручки на российском рынке и низким внутренним спросом на валюту. Однако складывающаяся ситуация несет риски для бюджета, так как частично «минусует» эффект от высоких цен на нефть — Ъ",
+        "start": 0,
+        "end": 306,
+        "excerpted": false
+      },
+      "score": 23.612000000000002
+    },
+    "markettwits:371406": {
+      "id": "markettwits:371406",
+      "headline_id": "371406",
+      "channel": "markettwits",
+      "publication_time": "2026-05-25T07:13:27Z",
+      "text": "🇷🇺#fx #россия #RUB \nFX-рынок РФ переваривает эффект высоких цен на нефть и газ в сочетании с подавленным спросом на импорт из-за охлаждения экономики. Сегодняшний курс рубля может быть не слишком комфортным для бюджета. Сверхкрепкий рубль и процентные ставки — основные причины начавшегося уже в прошлом году и, очевидно, продолжающегося спада инвестиций и заметного ухудшения динамики ВВП — эксперты, Forbes",
+      "permalink": "https://t.me/markettwits/371406",
+      "topics": [
+        "rates_inflation",
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "rates_inflation",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия #RUB \nFX-рынок РФ переваривает эффект высоких цен на нефть и газ в сочетании с подавленным спросом на импорт из-за охлаждения экономики. Сегодняшний курс рубля может быть не слишком комфортным для бюджета. Сверхкрепкий рубль и процентные ставки — основные причины начавшегося уже в прошлом году и, очевидно, продолжающегося спада инвестиций и заметного ухудшения динамики ВВП — эксперты, Forbes",
+        "start": 0,
+        "end": 408,
+        "excerpted": false
+      },
+      "score": 15.816
+    },
+    "markettwits:372559": {
+      "id": "markettwits:372559",
+      "headline_id": "372559",
+      "channel": "markettwits",
+      "publication_time": "2026-06-03T05:29:39Z",
+      "text": "🇷🇺#fx #россия \nЭкспортеры и спекулянты не спешат покупать рубли. Несмотря на рост выручки, экспортеры могли сократить конверсионные операции из-за меньшей потребности в рублевой ликвидности. — Ъ",
+      "permalink": "https://t.me/markettwits/372559",
+      "topics": [
+        "official_fx_flows",
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nЭкспортеры и спекулянты не спешат покупать рубли. Несмотря на рост выручки, экспортеры могли сократить конверсионные операции из-за меньшей потребности в рублевой ликвидности. — Ъ",
+        "start": 0,
+        "end": 194,
+        "excerpted": false
+      },
+      "score": 23.387999999999998
+    },
+    "markettwits:373128": {
+      "id": "markettwits:373128",
+      "headline_id": "373128",
+      "channel": "markettwits",
+      "publication_time": "2026-06-05T18:31:00Z",
+      "text": "🇷🇺#дкп #экономика #fx #россия \nИнфляция в РФ последние месяцы в переоценке на год сложилась ниже 4%, поэтому пространство для снижения ключевой ставки есть.\n\nОживление динамики ВВП РФ в марте - апреле 2026 года связано с календарным и климатическими факторами. В мае и июне календарный фактор также будет работать в плюс.\n\nКурс рубля по итогам 2026 года может оказаться более крепким, чем предполагает обновленный прогноз Минэкономразвития. Движение курса не обязательно будет односторонним: при ослаблении рубля часть участников рынка может увеличивать предложение валюты. Это будет сглаживать переход к \"более сбалансированным уровням\".\n\n— Решетников \n\n#пмэф",
+      "permalink": "https://t.me/markettwits/373128",
+      "topics": [
+        "rates_inflation"
+      ],
+      "primary_topic": "rates_inflation",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#дкп #экономика #fx #россия \nИнфляция в РФ последние месяцы в переоценке на год сложилась ниже 4%, поэтому пространство для снижения ключевой ставки есть.",
+        "start": 0,
+        "end": 156,
+        "excerpted": true
+      },
+      "score": 17.0
+    },
+    "markettwits:374971": {
+      "id": "markettwits:374971",
+      "headline_id": "374971",
+      "channel": "markettwits",
+      "publication_time": "2026-06-22T15:36:52Z",
+      "text": "🇷🇺#fx #россия \nCNYRUB тестирует локальный июньский пик \n\nставка RUSFAR растет \n\nвсе ставят на очередной \"девал\" и держат пальцы крестиком — мониторинг",
+      "permalink": "https://t.me/markettwits/374971",
+      "topics": [
+        "rates_inflation"
+      ],
+      "primary_topic": "rates_inflation",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nCNYRUB тестирует локальный июньский пик \n\nставка RUSFAR растет \n\nвсе ставят на очередной \"девал\" и держат пальцы крестиком — мониторинг",
+        "start": 0,
+        "end": 150,
+        "excerpted": false
+      },
+      "score": 13.3
+    },
+    "markettwits:375492": {
+      "id": "markettwits:375492",
+      "headline_id": "375492",
+      "channel": "markettwits",
+      "publication_time": "2026-06-26T05:27:36Z",
+      "text": "🇷🇺#fx #россия \nБанкиРу: Спрос на доллары резко вырос из-за снижения курса в мае\n\nLenta: в мае количество заявок на обмен увеличилось почти в пять раз по сравнению с апрелем и более чем в 12 раз по сравнению с январем",
+      "permalink": "https://t.me/markettwits/375492",
+      "topics": [
+        "private_fx_demand"
+      ],
+      "primary_topic": "private_fx_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nБанкиРу: Спрос на доллары резко вырос из-за снижения курса в мае\n\nLenta: в мае количество заявок на обмен увеличилось почти в пять раз по сравнению с апрелем и более чем в 12 раз по сравнению с январем",
+        "start": 0,
+        "end": 216,
+        "excerpted": false
+      },
+      "score": 16.432
+    },
+    "markettwits:376428": {
+      "id": "markettwits:376428",
+      "headline_id": "376428",
+      "channel": "markettwits",
+      "publication_time": "2026-07-03T05:10:58Z",
+      "text": "🇷🇺#fx #россия #прогноз \nЭкономисты ожидают, что до конца года резкого ослабления рубля не произойдет, поскольку его поддерживают ряд фундаментальных факторов, таких как снижение импорта и сокращение внешнего долга. К такому мнению пришли участники сессии «Валютный курс: формула равновесия» в рамках Финансового конгресса Банка России. Они ожидают, что на конец года курс доллара будет в диапазоне 80–85 руб./$. — Ведомости",
+      "permalink": "https://t.me/markettwits/376428",
+      "topics": [
+        "private_fx_demand"
+      ],
+      "primary_topic": "private_fx_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия #прогноз \nЭкономисты ожидают, что до конца года резкого ослабления рубля не произойдет, поскольку его поддерживают ряд фундаментальных факторов, таких как снижение импорта и сокращение внешнего долга. К такому мнению пришли участники сессии «Валютный курс: формула равновесия» в рамках Финансового конгресса Банка России. Они ожидают, что на конец года курс доллара будет в диапазоне 80–85 руб./$. — Ведомости",
+        "start": 0,
+        "end": 423,
+        "excerpted": false
+      },
+      "score": 16.846
+    },
+    "markettwits:377071": {
+      "id": "markettwits:377071",
+      "headline_id": "377071",
+      "channel": "markettwits",
+      "publication_time": "2026-07-08T16:49:44Z",
+      "text": "🇷🇺#fx #россия #cot #обзор \nСовокупный объем торгов валютного рынка спот в июне значительно вырос, до 16,8 трлн руб., – это максимальное значение с декабря 2024 г\n\nНесмотря на снижение цен на нефть, с учетом лага поступления выручки на российский рынок в 1–2 месяца объем нетто-продаж валюты нефинансовыми компаниями в июне остался на высоком уровне и составил 27,7 млрд долл. США, что сопоставимо с показателями предыдущих 2 месяцев\n\nфизические лица сократили нетто-покупки иностранной валюты\n\nобзор ЦБ",
+      "permalink": "https://t.me/markettwits/377071",
+      "topics": [
+        "official_fx_flows",
+        "rates_inflation",
+        "energy_trade"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия #cot #обзор \nСовокупный объем торгов валютного рынка спот в июне значительно вырос, до 16,8 трлн руб., – это максимальное значение с декабря 2024 г\n\nНесмотря на снижение цен на нефть, с учетом лага поступления выручки на российский рынок в 1–2 месяца объем нетто-продаж валюты нефинансовыми компаниями в июне остался на высоком уровне и составил 27,7 млрд долл. США, что сопоставимо с показателями предыдущих 2 месяцев\n\nфизические лица сократили нетто-покупки иностранной валюты\n\nобзор ЦБ",
+        "start": 0,
+        "end": 502,
+        "excerpted": false
+      },
+      "score": 23.0
+    },
+    "markettwits:378157": {
+      "id": "markettwits:378157",
+      "headline_id": "378157",
+      "channel": "markettwits",
+      "publication_time": "2026-07-20T06:50:35Z",
+      "text": "🇷🇺#fx #россия \nRTRS: Рубль на неделе получит поддержку от налоговых выплат, сегодня - от Brent дороже $90",
+      "permalink": "https://t.me/markettwits/378157",
+      "topics": [
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "energy_trade",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nRTRS: Рубль на неделе получит поддержку от налоговых выплат, сегодня - от Brent дороже $90",
+        "start": 0,
+        "end": 105,
+        "excerpted": false
+      },
+      "score": 14.21
+    },
+    "markettwits:380418": {
+      "id": "markettwits:380418",
+      "headline_id": "380418",
+      "channel": "markettwits",
+      "publication_time": "2026-08-08T07:27:27Z",
+      "text": "🇷🇺#fx #россия #прогноз \nВ начале августа курсы ведущих мировых валют на российском рынке обновили многомесячные максимумы. Вопреки ожиданиям, Минфин резко, на 20%, увеличил покупки валюты в рамках бюджетного правила. Эксперты ожидают роста курса доллара к концу месяца до 85 руб./$, в более отдаленной перспективе — до 90 руб./$ — Ъ",
+      "permalink": "https://t.me/markettwits/380418",
+      "topics": [
+        "official_fx_flows"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия #прогноз \nВ начале августа курсы ведущих мировых валют на российском рынке обновили многомесячные максимумы. Вопреки ожиданиям, Минфин резко, на 20%, увеличил покупки валюты в рамках бюджетного правила. Эксперты ожидают роста курса доллара к концу месяца до 85 руб./$, в более отдаленной перспективе — до 90 руб./$ — Ъ",
+        "start": 0,
+        "end": 332,
+        "excerpted": false
+      },
+      "score": 24.664
+    },
+    "markettwits:382321": {
+      "id": "markettwits:382321",
+      "headline_id": "382321",
+      "channel": "markettwits",
+      "publication_time": "2026-08-25T16:28:42Z",
+      "text": "🛢🇷🇺#нефть #россия \n Рублёвая налоговая цена российской нефти за период с 1 по 24 августа превысила бюджетный ориентир (5440 руб) и достигла 5562 рублей за баррель ‌благодаря ослаблению рубля и укреплению мировых цен на нефть — расчеты RTRS",
+      "permalink": "https://t.me/markettwits/382321",
+      "topics": [
+        "sanctions_settlement",
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "sanctions_settlement",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🛢🇷🇺#нефть #россия \n Рублёвая налоговая цена российской нефти за период с 1 по 24 августа превысила бюджетный ориентир (5440 руб) и достигла 5562 рублей за баррель ‌благодаря ослаблению рубля и укреплению мировых цен на нефть — расчеты RTRS",
+        "start": 0,
+        "end": 239,
+        "excerpted": false
+      },
+      "score": 11.478
+    },
+    "markettwits:384435": {
+      "id": "markettwits:384435",
+      "headline_id": "384435",
+      "channel": "markettwits",
+      "publication_time": "2026-09-11T06:42:27Z",
+      "text": "🇷🇺#fx #россия \nРубль укрепляется в ожидании резкого роста предложения экспортной валютной выручки из-за скачка цен на нефть — Ъ",
+      "permalink": "https://t.me/markettwits/384435",
+      "topics": [
+        "official_fx_flows",
+        "energy_trade"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nРубль укрепляется в ожидании резкого роста предложения экспортной валютной выручки из-за скачка цен на нефть — Ъ",
+        "start": 0,
+        "end": 127,
+        "excerpted": false
+      },
+      "score": 15.254,
+      "supplement_review_reason": "September11 ruble rally attributed to expected export FX supply after oil rise; contradict continuous August-onward weakness."
+    },
+    "markettwits:384775": {
+      "id": "markettwits:384775",
+      "headline_id": "384775",
+      "channel": "markettwits",
+      "publication_time": "2026-09-15T04:33:41Z",
+      "text": "❗️🇺🇸🇷🇺#санкции #россия \nРегламент рассмотрения законопроекта об \"адских санкциях\" против России передан на рассмотрение нижней палаты полного состава. Теперь законопроект должна будет согласовать вся нижняя палата конгресса, после чего начнется обсуждение документа по существу. \n\nПосле 17 сентября конгрессмены разъедутся в свои округа для предвыборной агитации. Поэтому последний день голосований перед перерывом назначен на 17 сентября, после чего члены палаты разъедутся по округам в преддверии промежуточных выборов 3 ноября. \n\n❗️Если билль не примут сейчас, следующая возможность появится лишь во время «сессии хромой утки» — между выборами и началом работы нового состава конгресса в январе 2027г\n\nНесмотря на широкую двухпартийную поддержку в сенате, прохождение документа через палату представителей не гарантировано т.к. демократы критикуют его за то, что он дает Трампу дополнительные тарифные полномочия и одновременно широкие возможности делать исключения из санкционного режима. — RTRS",
+      "permalink": "https://t.me/markettwits/384775",
+      "topics": [
+        "sanctions_settlement"
+      ],
+      "primary_topic": "sanctions_settlement",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "❗️🇺🇸🇷🇺#санкции #россия \nРегламент рассмотрения законопроекта об \"адских санкциях\" против России передан на рассмотрение нижней палаты полного состава. Теперь законопроект должна будет согласовать вся нижняя палата конгресса, после чего начнется обсуждение документа по существу. ",
+        "start": 0,
+        "end": 279,
+        "excerpted": true
+      },
+      "score": 14.0
+    },
+    "markettwits:384908": {
+      "id": "markettwits:384908",
+      "headline_id": "384908",
+      "channel": "markettwits",
+      "publication_time": "2026-09-15T15:17:47Z",
+      "text": "🇷🇺#fx #россия \nОсновным фактором ослабления рубля в августе стало сокращение продаж валюты из-за снижения цен на нефть -- ЦБ\n\nрелиз",
+      "permalink": "https://t.me/markettwits/384908",
+      "topics": [
+        "official_fx_flows",
+        "rates_inflation",
+        "energy_trade"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #россия \nОсновным фактором ослабления рубля в августе стало сокращение продаж валюты из-за снижения цен на нефть -- ЦБ\n\nрелиз",
+        "start": 0,
+        "end": 131,
+        "excerpted": false
+      },
+      "score": 15.262
+    },
+    "markettwits:386232": {
+      "id": "markettwits:386232",
+      "headline_id": "386232",
+      "channel": "markettwits",
+      "publication_time": "2026-09-24T13:46:46Z",
+      "text": "🚫🇷🇺#fx #нерезы #россия \nЦБ РФ: Сохранены ограничения на переводы за рубеж средств нерезидентов из недружественных стран со счетов брокеров и доверительных управляющих\n\nБанк России приостанавливает такие операции с 1 октября 2026 года еще на 6 месяцев. Ограничения касаются переводов со счетов как физических, так и юридических лиц, открытых у российских брокеров и доверительных управляющих. Эти меры были введены 1 апреля 2022 года.",
+      "permalink": "https://t.me/markettwits/386232",
+      "topics": [
+        "rates_inflation",
+        "sanctions_settlement"
+      ],
+      "primary_topic": "rates_inflation",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🚫🇷🇺#fx #нерезы #россия \nЦБ РФ: Сохранены ограничения на переводы за рубеж средств нерезидентов из недружественных стран со счетов брокеров и доверительных управляющих\n\nБанк России приостанавливает такие операции с 1 октября 2026 года еще на 6 месяцев. Ограничения касаются переводов со счетов как физических, так и юридических лиц, открытых у российских брокеров и доверительных управляющих. Эти меры были введены 1 апреля 2022 года.",
+        "start": 0,
+        "end": 433,
+        "excerpted": false
+      },
+      "score": 14.866
+    },
+    "markettwits:387552": {
+      "id": "markettwits:387552",
+      "headline_id": "387552",
+      "channel": "markettwits",
+      "publication_time": "2026-10-05T09:00:10Z",
+      "text": "❗️🇷🇺#fx #россия \nМИНФИН С 7 ОКТЯБРЯ ПО 6 НОЯБРЯ КУПИТ ВАЛЮТУ И ЗОЛОТО ПО БЮДЖЕТНОМУ ПРАВИЛУ НА 279,42 МЛРД РУБ, ПО 12,7 МЛРД РУБ В ДЕНЬ\n\nЦБ С 7 ОКТЯБРЯ УВЕЛИЧИТ ПОКУПКУ ВАЛЮТЫ ДО 12,12 МЛРД РУБ. В ДЕНЬ С 1,92 МЛРД РУБ. - РАСЧЕТЫ ИФ\n\nрелиз",
+      "permalink": "https://t.me/markettwits/387552",
+      "topics": [
+        "official_fx_flows",
+        "rates_inflation",
+        "sanctions_settlement"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "❗️🇷🇺#fx #россия \nМИНФИН С 7 ОКТЯБРЯ ПО 6 НОЯБРЯ КУПИТ ВАЛЮТУ И ЗОЛОТО ПО БЮДЖЕТНОМУ ПРАВИЛУ НА 279,42 МЛРД РУБ, ПО 12,7 МЛРД РУБ В ДЕНЬ\n\nЦБ С 7 ОКТЯБРЯ УВЕЛИЧИТ ПОКУПКУ ВАЛЮТЫ ДО 12,12 МЛРД РУБ. В ДЕНЬ С 1,92 МЛРД РУБ. - РАСЧЕТЫ ИФ\n\nрелиз",
+        "start": 0,
+        "end": 238,
+        "excerpted": false
+      },
+      "score": 14.475999999999999
+    },
+    "markettwits:387842": {
+      "id": "markettwits:387842",
+      "headline_id": "387842",
+      "channel": "markettwits",
+      "publication_time": "2026-10-07T06:43:46Z",
+      "text": "🇷🇺#fx #торги #россия \nВ сентябре объем биржевых торгов юанем почти достиг 3,3 трлн руб., обновив исторический максимум августа 2023 года. Повышение активности торгов связано с увеличением продаж экспортной выручки из-за роста цен на нефть, а также из-за выросших объемов операций импортеров. — Ъ",
+      "permalink": "https://t.me/markettwits/387842",
+      "topics": [
+        "official_fx_flows",
+        "energy_trade",
+        "private_fx_demand"
+      ],
+      "primary_topic": "official_fx_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#fx #торги #россия \nВ сентябре объем биржевых торгов юанем почти достиг 3,3 трлн руб., обновив исторический максимум августа 2023 года. Повышение активности торгов связано с увеличением продаж экспортной выручки из-за роста цен на нефть, а также из-за выросших объемов операций импортеров. — Ъ",
+        "start": 0,
+        "end": 295,
+        "excerpted": false
+      },
+      "score": 16.59
+    }
+  },
+  "limitations": [
+    "Retrospectively reconstructed from pre-cutoff claims; not a proven causal model.",
+    "Mechanical sampling can miss or mis-group evidence; an inferred transmission is not an established asset sensitivity.",
+    "Not published to MCP; headline classification has not run."
+  ]
+}

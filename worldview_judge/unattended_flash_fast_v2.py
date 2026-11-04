@@ -1,0 +1,755 @@
+"""Finite unattended headline judging: frozen prepare, run, resume and status.
+
+No inference on import or preparation. CLI run/resume explicitly launch a finite
+worker from the job's copied runtime, never from newly promoted live settings.
+"""
+import argparse
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
+from datetime import datetime, timezone
+import hashlib
+import importlib
+import json
+import os
+from pathlib import Path
+import re
+import signal
+import sqlite3
+import subprocess
+import sys
+import time
+
+from llm_backend.files import save, now, digest
+from .unattended_state_v2 import State, run_lock
+from .unattended_recovery_v1 import recover
+from .unattended_config_v1 import validate as validate_config
+
+VERSION = 'light-unattended-flash-fast-v1.1-durable-seed'
+PROJECT = Path(__file__).resolve().parents[1]
+WORKFLOW = 'worldview_judging'
+MARKER = 'FROZEN MECHANISM AND OBSERVED-STRENGTH REFERENCE:'
+MARKERS = (MARKER, 'FROZEN MECHANISM REFERENCE:')
+
+
+class BackendPreflightError(ValueError):
+    """Messages are fixed local diagnostics, never raw transport/credential text."""
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def read(path):
+    return json.loads(Path(path).read_bytes())
+
+
+def instant(value):
+    result = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if result.tzinfo is None:
+        raise ValueError('Explicit UTC/timezone required')
+    return result.astimezone(timezone.utc)
+
+
+def normalized_sources(path, start, end, *, raw=None):
+    rows = []; seen = set()
+    content=Path(path).read_bytes() if raw is None else raw
+    for line in content.decode('utf-8-sig').splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        if not isinstance(row, dict):
+            raise ValueError('Each input line must be an object')
+        sid = row.get('source_id')
+        if isinstance(sid, str) and re.fullmatch(r'(?:[A-Za-z_]+:)?[1-9][0-9]*', sid):
+            sid = int(sid.split(':')[-1])
+        if type(sid) is not int or not 0 < sid < 2**63 or sid in seen:
+            raise ValueError('Require unique positive numeric source IDs')
+        if not isinstance(row.get('text'), str) or not row['text'].strip():
+            raise ValueError('Require complete nonempty source text')
+        if row.get('publication_time') and not instant(start) <= instant(row['publication_time']) < instant(end):
+            raise ValueError('Source publication outside requested window')
+        seen.add(sid)
+        metadata={k: v for k, v in row.items() if k not in ('source_id','text')}
+        if row['source_id']!=sid:metadata['original_local_source_id']=row['source_id']
+        rows.append(dict(source_id=sid, text=row['text'],metadata=metadata))
+    return rows
+
+
+def write_rows(path, rows):
+    path = Path(path); path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name+f'.{os.getpid()}.tmp')
+    temporary.write_text(''.join(json.dumps(row, ensure_ascii=False)+'\n' for row in rows), encoding='utf8')
+    temporary.replace(path)
+
+
+def resource(run, resolved, name):
+    entry = resolved['resources'][name]
+    if entry['snapshot'] != 'copy' or not entry.get('run_path'):
+        raise ValueError('Execution resources must be copied into the snapshot: '+name)
+    return Path(run) / entry['run_path']
+
+
+def frozen_module_path(path):
+    path = Path(path)
+    if path.parts[:1] == ('src',):
+        path = Path(*path.parts[1:])
+    return path
+
+
+BOOTSTRAP = '''import hashlib,json,sys
+from pathlib import Path
+run=Path(sys.argv[1]).resolve()
+try:
+    raw=(run/'protocol.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=(run/'protocol.sha256').read_text().strip():
+        raise ValueError('Frozen protocol hash mismatch')
+    p=json.loads(raw)
+    for name,expected in p['frozen_files'].items():
+        target=(run/name).resolve()
+        if not target.is_relative_to(run) or hashlib.sha256(target.read_bytes()).hexdigest()!=expected:
+            raise ValueError('Frozen input/runtime hash mismatch: '+name)
+except Exception as error:
+    failure=dict(status='failed_preflight',error_type=type(error).__name__,new_model_calls=0)
+    (run/'preflight_failure.json').write_text(json.dumps(failure,indent=2))
+    (run/'LAST_FAILURE.md').write_text('Frozen job integrity check failed before inference. Check protocol/settings/runtime hashes; earlier exports were not rewritten.')
+    print(json.dumps(failure));raise SystemExit(3)
+sys.path.insert(0,str(run/'runtime'))
+from worldview_judge.unattended_flash_fast_v2 import worker_main
+raise SystemExit(worker_main(run,sys.argv[2:]))
+'''
+
+
+
+def validate_retrospective_authorization(value, asset, start, end, worldview_hash, cutoff):
+    if instant(cutoff) <= instant(start):
+        if value is not None:
+            raise ValueError('Retrospective authorization is only for earlier warm-up windows')
+        return None
+    expected = {'asset', 'start_utc', 'end_exclusive_utc', 'worldview_sha256',
+                'risk_accepted', 'purpose', 'authorized_at_utc'}
+    if (not isinstance(value, dict) or set(value) != expected or value['risk_accepted'] is not True
+            or value['asset'] != asset or value['worldview_sha256'] != worldview_hash
+            or instant(value['start_utc']) != instant(start)
+            or instant(value['end_exclusive_utc']) != instant(end)
+            or instant(end) > instant(cutoff)
+            or value['purpose'] != 'prior_seven_day_gate_warmup'):
+        raise ValueError('Future-cutoff worldview requires explicit exact-window warm-up risk acceptance')
+    instant(value['authorized_at_utc'])
+    return dict(value)
+
+
+def prepare(run, asset, sources, start, end, *, overrides=None, project=PROJECT):
+    from twits_mcp import workflow_settings as settings
+    run, project, sources = Path(run).resolve(), Path(project).resolve(), Path(sources).resolve()
+    if instant(start) >= instant(end):
+        raise ValueError('Start must precede exclusive end')
+    original_bytes=sources.read_bytes(); original_hash=hashlib.sha256(original_bytes).hexdigest()
+    rows = normalized_sources(sources, start, end, raw=original_bytes)
+    with settings.promotion_lock(project):
+        active=settings.load_active(project=project)
+        if active['schema_version'] != settings.SCHEMA or asset not in active['instruments']:
+            raise ValueError('No active workflow/instrument configuration')
+        workflow=active['instruments'][asset]['workflows'][WORKFLOW]
+        selected_runner=workflow.get('runner_resource')
+        if not selected_runner or selected_runner not in workflow['resources']:
+            raise ValueError('No explicit selected runner binding')
+        runner_entry=active['resources'][selected_runner]
+        if runner_entry['path']!='worldview_judge/'+Path(__file__).name or runner_entry['sha256']!=sha(__file__):
+            raise ValueError('This module is not the instrument selected runner')
+        for name in workflow['resources']:
+            parts=Path(active['resources'][name]['path']).parts
+            if any(part.lower()in('_secrets','secrets','runtime')or part.lower().startswith('.env')for part in parts):
+                raise ValueError('Credential/runtime state cannot be copied into a job snapshot')
+        resolved = settings.snapshot_run(run, WORKFLOW, asset, overrides=overrides,
+            scope=dict(start_utc=start, end_exclusive_utc=end, input_manifest_path=str(sources),
+                       input_manifest_sha256=original_hash), project=project)
+    # Preparation failures leave an explicit non-executable container for inspection.
+    try:
+        bindings = resolved['asset_settings']['unattended_bindings']
+        paths = {role: resource(run, resolved, name) for role, name in bindings.items()}
+        required = {'worldview', 'reference', 'prefix'}
+        if set(paths) != required:
+            raise ValueError('Explicit worldview/reference/prefix resource bindings required')
+        bundle = read(resource(run, resolved, 'judge_bundle'))
+        validator = resolved['resources']['judge_validator']
+        world, reference = read(paths['worldview']), read(paths['reference'])
+        prefix = paths['prefix'].read_text(encoding='utf8')
+        instruction = resource(run, resolved, 'judge_prompt').read_text(encoding='utf8')
+        if (bundle['version'] != resolved['workflow_version'] or
+                bundle['validator']['sha256'] != validator['sha256'] or
+                bundle['validator']['version'] != resolved['effective_settings']['output_layout']):
+            raise ValueError('Judge bundle/validator/contract mismatch')
+        matching = [m for m in MARKERS if m in prefix]
+        if len(matching)!=1:raise ValueError('Ambiguous prepared reference separator')
+        before, after = prefix.split(matching[0], 1)
+        if before.strip() != instruction.strip() or json.loads(after) != reference:
+            raise ValueError('Prepared prefix is not bound to the selected judge and reference')
+        binding = resolved['asset_settings'].get('prepared_prefix_worldview_sha256')
+        if not binding or sha(paths['worldview']) != binding:
+            raise ValueError('Prepared prefix/worldview hash mismatch')
+        pending = bundle.get('pending_worldview', {})
+        if pending.get('selected_reference_sha256') != sha(paths['reference']):
+            raise ValueError('Judge bundle reference binding mismatch')
+        authorization = validate_retrospective_authorization(
+            resolved['asset_settings'].get('retrospective_authorization'), asset, start, end,
+            binding, world['cutoff_exclusive_utc'])
+        capabilities=read(resource(run,resolved,'judge_unattended_manifest'))
+        if capabilities['runner']!=VERSION:raise ValueError('Runner/capabilities version mismatch')
+        config = validate_config(resolved['effective_settings'],capabilities,bundle['validator']['version'])
+        if config['concurrency']>config['concurrency_cap']:
+            raise ValueError('Starting concurrency exceeds frozen hard cap')
+        runtime = run / 'runtime'; runtime.mkdir()
+        # Copy selected Python/Node dependencies from the snapshot, not live files.
+        for entry in resolved['resources'].values():
+            if entry['snapshot'] == 'copy' and Path(entry['path']).suffix in ('.py', '.cjs'):
+                target = runtime / frozen_module_path(entry['path'])
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes((run / entry['run_path']).read_bytes())
+        from llm_backend.execution import dependency_hashes
+        required_modules = ['worldview_judge/seed_validation_v1.py','llm_backend/adapters/zcode_fast_v1.py','llm_backend/adapters/zcode_key_guard_fast_v1.cjs','llm_backend/adapters/cli_rate_limit_fast_v1.cjs','worldview_judge/unattended_flash_fast_v2.py', 'worldview_judge/unattended_state_v2.py',
+                            'worldview_judge/unattended_config_v1.py', 'worldview_judge/adaptive_capacity_v1.py',
+                            'llm_backend/capacity_learning_v1.py', 'worldview_judge/transport_recovery_v1.py',
+                            'llm_backend/transport_recovery_v1.cjs', 'llm_backend/transport_recovery_v2.cjs', 'worldview_judge/transport_recovery_v2.py', 'worldview_judge/transport_fast_supervisor_v2.py', 'worldview_judge/transport_reconcile_v2.py',
+                            'worldview_judge/unattended_recovery_v1.py', 'worldview_judge/light_output_recovery_v1.py',
+                            'worldview_judge/light_contract_v27.py', 'worldview_judge/light_failure_scope_v1.py',
+                            'twits_mcp/workflow_settings.py'] + ['llm_backend/'+name for name in dependency_hashes('zcode_cli')]
+        if any(not (runtime/name).exists() for name in required_modules):
+            raise ValueError('Active snapshot is missing unattended runtime dependencies')
+        if sha(runtime/'worldview_judge/unattended_flash_fast_v2.py') != sha(__file__):
+            raise ValueError('Live preparation module differs from selected runner version')
+        for file in list(runtime.rglob('*')):
+            if file.is_file():
+                parent = file.parent
+                while parent != runtime:
+                    (parent/'__init__.py').write_text('', encoding='utf8'); parent = parent.parent
+        (runtime/'bootstrap.py').write_text(BOOTSTRAP, encoding='utf8')
+        write_rows(run/'inputs/sources.jsonl', rows)
+        (run/'inputs/original_sources.jsonl').write_bytes(original_bytes)
+        protocol = dict(version=VERSION, created_at_utc=now(), asset=asset, project=str(project),
+            workflow_version=resolved['workflow_version'], validator_version=bundle['validator']['version'],
+            validator_module=str(frozen_module_path(validator['path']).with_suffix('')).replace('\\','.').replace('/','.'),
+            worldview_version=world['version'], worldview_sha256=binding,
+            cutoff_exclusive_utc=world['cutoff_exclusive_utc'], worldview_available_at_utc=world['available_at_utc'],
+            start_utc=start, end_exclusive_utc=end, total_sources=len(rows),
+            system_prefix=str(paths['prefix'].relative_to(run)), reference=str(paths['reference'].relative_to(run)),
+            effective_settings=config, selected_input='preselected JSONL; no additional keyword retrieval',
+            shared_rate_runtime=str(project/'llm_backend/runtime'), batch_max_bytes=config['batch_max_bytes'],
+            capabilities_path=str(resource(run,resolved,'judge_unattended_manifest').relative_to(run)),
+            settings_revision=resolved['active_revision'],instrument_revision=resolved.get('instrument_revision'),
+            effective_overrides=resolved['overrides'],
+            runner_resource=selected_runner,
+            resource_hashes={name:entry['sha256']for name,entry in resolved['resources'].items()},
+            original_input_sha256=original_hash, retrospective_authorization=authorization,
+            application='retrospective_warmup' if authorization else 'cutoff_compliant',
+            transport_policy=read(resource(run,resolved,'judge_fast_transport_policy')),published=False, activated=False)
+        protocol['frozen_files'] = {str(p.relative_to(run)): sha(p) for folder in [run/'settings', runtime, run/'inputs']
+                                    for p in folder.rglob('*') if p.is_file()}
+        save(run/'protocol.json', protocol)
+        (run/'protocol.sha256').write_text(sha(run/'protocol.json'), encoding='ascii')
+        with run_lock(run):
+            state = State(run)
+            try:
+                state.initialize(rows)
+            finally:
+                state.close()
+        return protocol
+    except BaseException as exc:
+        save(run/'preparation_failure.json', dict(at_utc=now(), error_type=type(exc).__name__, message=str(exc)[:300]))
+        raise
+
+
+def verify(run):
+    run = Path(run).resolve()
+    if sha(run/'protocol.json') != (run/'protocol.sha256').read_text().strip():
+        raise ValueError('Frozen protocol hash mismatch')
+    protocol = read(run/'protocol.json')
+    for name, expected in protocol['frozen_files'].items():
+        target = (run/name).resolve()
+        if not target.is_relative_to(run) or sha(target) != expected:
+            raise ValueError('Frozen input/runtime hash mismatch: '+name)
+    validate_config(protocol['effective_settings'],read(run/protocol['capabilities_path']),protocol['validator_version'])
+    if protocol['effective_settings']['concurrency']>protocol['effective_settings']['concurrency_cap']:
+        raise ValueError('Starting concurrency exceeds frozen hard cap')
+    if protocol['batch_max_bytes']!=protocol['effective_settings']['batch_max_bytes']:
+        raise ValueError('Batch payload limit differs from frozen effective settings')
+    return protocol
+
+
+def batch_ids(ids, source_map, size, byte_limit):
+    result = []; current = []
+    for sid in ids:
+        trial = current+[sid]
+        payload = {'sources': [dict(source_id=i, text=source_map[i]['text']) for i in trial]}
+        if current and (len(trial)>size or len(json.dumps(payload, ensure_ascii=False).encode())>byte_limit):
+            result.append(current); current=[]
+        current.append(sid)
+    if current:
+        result.append(current)
+    return result
+
+
+def completed_outcome(run, request, source_map, names, contract):
+    """Recover saved execution only; None means it never created a request envelope."""
+    from .light_failure_scope_v1 import classify
+    folder = Path(run)/'requests'/request['token']
+    ids = json.loads(request['sources'])
+    sources = [dict(source_id=sid, text=source_map[sid]['text']) for sid in ids]
+    envelopes = list((folder/'execution/requests').glob('*/request.json'))
+    if not envelopes:
+        return None
+    if len(envelopes) != 1:
+        raise ValueError('Multiple execution envelopes for one claimed request')
+    envelope = envelopes[0]; evidence = read(envelope)
+    record_path = envelope.with_name('result.json')
+    attempt_folder = envelope.parent/'attempt'
+    metadata_file = attempt_folder/'response_metadata.json'
+    metadata = read(metadata_file) if metadata_file.exists() else {}
+    attempt={}
+    if record_path.exists():
+        record = read(record_path)
+        if record['record_hash'] != digest({k:v for k,v in record.items() if k!='record_hash'}):
+            raise ValueError('Corrupt saved execution record')
+        if record['request_id']!=evidence['request_id'] or record['request']!=evidence['request']:
+            raise ValueError('Saved request/result mismatch')
+        attempt = record['attempt']; at = record['available_at_utc']
+        scope = classify(attempt, metadata)
+        if attempt.get('http_status')is None:
+            from .transport_recovery_v1 import no_delivery
+            proven_unsent,_=no_delivery(record_path,request['token'],ids)
+            if not proven_unsent:scope='uncertain_delivery'
+        if (attempt.get('http_status')==429 and str(attempt.get('code'))=='1302'
+                and attempt.get('delivery_status')=='http_response_received' and not attempt.get('timed_out')
+                and not attempt.get('raw') and not (attempt_folder/'response_text.txt').read_text(encoding='utf8').strip()):
+            scope='rate_limited'
+    else:
+        # A complete saved adapter response can survive a crash before result.json.
+        audit_file = attempt_folder/'audit.jsonl'
+        events = []
+        if audit_file.exists():
+            for line in audit_file.read_text().splitlines():
+                try: events.append(json.loads(line))
+                except ValueError: pass  # An interrupted final audit line proves no completion.
+        responses = [event for event in events if event.get('event')=='model_response']
+        last = responses[-1] if responses else {}
+        if last.get('status')==200 and metadata.get('stop_reason')=='end_turn' and (attempt_folder/'response_text.txt').exists():
+            scope='completed_output'
+        elif last.get('status')==400 and str(last.get('code'))=='1301':
+            scope='request_rejected'
+        else:
+            scope='uncertain_delivery'
+        at=now()
+    if scope in ('completed_output','rate_limited'):
+        spec=evidence['request'];messages=spec['body']['messages']
+        p=read(Path(run)/'protocol.json')
+        if (digest(spec)!=evidence['request_id'] or
+                messages[0]!=dict(role='system',content=(Path(run)/p['system_prefix']).read_text(encoding='utf8')) or
+                json.loads(messages[1]['content'].split('\n\n')[-1])!={'sources':sources} or
+                spec['provenance']['request_token']!=request['token'] or
+                spec['provenance']['protocol_sha256']!=sha(Path(run)/'protocol.json')):
+            raise ValueError('Saved model input differs from frozen request source/prefix binding')
+        if scope=='rate_limited':
+            return dict(valid=[],errors={},extras=[],held={},rate_limited=True,backend_stop=False,
+                retry_after_seconds=attempt.get('retry_after_seconds'),request_id=evidence['request_id'],available_at_utc=at)
+        try:
+            outcome=recover((attempt_folder/'response_text.txt').read_text(encoding='utf8'), sources, names, contract)
+        except ValueError as exc:
+            outcome=dict(valid=[], errors={sid:'Unrecoverable completed JSON: '+type(exc).__name__ for sid in ids}, extras=[], recovery=None)
+        outcome['held']={}
+    else:
+        backend_reason=('Backend failure: HTTP '+str(attempt.get('http_status'))+
+            ', provider code '+str(attempt.get('code'))+', transport '+str(attempt.get('transport_error_code'))+
+            '; stop scheduling, resolve credentials/quota/network as applicable, then explicitly resume')
+        outcome=dict(valid=[],errors={},extras=[],held={sid:dict(scope=scope,reason={
+            'request_rejected':'Request-specific provider rejection; held without replay',
+            'uncertain_delivery':'Uncertain completion/delivery; held without replay',
+            'backend_stop':backend_reason}[scope]) for sid in ids})
+    outcome.update(request_id=evidence['request_id'], available_at_utc=at, backend_stop=scope=='backend_stop',
+        native_completion=scope=='completed_output' and attempt.get('http_status')==200)
+    if record_path.exists() and attempt.get('http_status')is None and scope=='backend_stop':
+        outcome['local_transport_failure']=True
+    save(folder/'outcome.json', outcome)
+    return outcome
+
+
+def send_zcode(run, protocol, token, phase, sources, key_file):
+    from llm_backend.execution import execute, ExecutionConfig, ExecutionFailure
+    from llm_backend.adapters.zcode_fast_v1 import ZCodeCLI
+    from llm_backend import rate_limit
+    # The frozen transport must still share the original key-wide gate, not a new job-local gate.
+    rate_limit.RUNTIME_DIRECTORY=Path(protocol['shared_rate_runtime'])
+    key=Path(key_file).read_text(encoding='utf-8-sig').strip()
+    shared=rate_limit.api_key_rate_directory('zcode_cli',key)/'state.json'
+    if shared.exists() and read(shared).get('fatal') and not (read(shared)['fatal'].get('code')=='transport_exhausted' and read(shared)['fatal'].get('status')is None):
+        raise BackendPreflightError('Shared backend fatal stop retained; resolve its cause before explicit resume')
+    config=protocol['effective_settings']
+    payload={'sources':sources}
+    user=json.dumps(payload,ensure_ascii=False,separators=(',',':'))
+    if phase=='correction':
+        user=('The prior completed outputs for these sources failed technical validation. '
+              'Judge each source independently using the system instructions and exact numeric IDs. '
+              'Return the agreed results JSON. Do not borrow facts from neighboring sources.\n\n'+user)
+    execution=ExecutionConfig(backend=config['backend'],model=config['model'],
+        provider_slug=config['provider_slug'],provider_response_name=config['provider_response_name'],
+        reasoning_effort=config['reasoning'],timeout_seconds=config['timeout_seconds'],max_output_tokens=config['max_output_tokens'])
+    try:
+        return execute(execution,[dict(role='system',content=(Path(run)/protocol['system_prefix']).read_text(encoding='utf8')),
+                                 dict(role='user',content=user)], root=Path(run)/'requests'/token/'execution',
+            provenance=dict(protocol_sha256=sha(Path(run)/'protocol.json'),request_token=token,phase=phase),
+            key_file=key_file,transport=ZCodeCLI(normal_interval_ms=config['normal_interval_ms'],
+                max_connect_attempts=config['max_connect_attempts'],allow_json_commentary=True,
+                connect_timeout_ms=protocol['transport_policy']['connect_timeout_ms'],retry_delays_ms=tuple(protocol['transport_policy']['retry_delays_ms'])))
+    except ExecutionFailure as failure:
+        return failure.record
+
+
+def policy_exclusions(state, contract):
+    if 'excluded' not in contract.KINDS:
+        return
+    from worldview_create.digest_filter import digest_exclusion_reason, VERSION as policy
+    for source in state.all_sources():
+        if source['status']!='untouched':
+            continue
+        if json.loads(source['metadata']).get('eligibility_curated'):continue
+        reason=digest_exclusion_reason(source['text'])
+        if reason:
+            judgment=dict(source_id=source['id'],text=source['text'],topics=[],reason=reason,
+                          direction='unclear',kind='excluded',strength=None)
+            state.exclude(source['id'],judgment,policy)
+
+
+def report(run, state, status, error=None):
+    run=Path(run); protocol=read(run/'protocol.json'); rows=state.all_sources()
+    accepted=[json.loads(r['judgment']) for r in rows if r['status']=='accepted']
+    counts=Counter(row['status'] for row in rows)
+    if counts['running']:
+        raise ValueError('Cannot finalize with unaccounted active requests')
+    kinds=dict(Counter(r['kind']for r in accepted));strengths=dict(Counter(str(r['strength'])for r in accepted))
+    pending=[dict(source_id=r['id'],text=r['text'],status=r['status'],scope=r['scope'],
+                  reason=r['error'],correction_attempts=r['corrections'],metadata=json.loads(r['metadata']))
+             for r in rows if r['status']!='accepted']
+    source_text={r['id']:r['text']for r in rows}
+    original_inputs=[json.loads(line)for line in(run/'inputs/sources.jsonl').read_text(encoding='utf8').splitlines()]
+    audit=dict(unique_ids=len(source_text)==len(rows),
+        frozen_input_match=[(r['id'],r['text'],json.loads(r['metadata']))for r in rows]==
+                           [(r['source_id'],r['text'],r['metadata'])for r in original_inputs],
+        full_accounting=len(accepted)+len(pending)==protocol['total_sources'],
+        canonical_text=all(j['text']==source_text[j['source_id']]for j in accepted),
+        correction_budget=all(r['corrections']<=protocol['effective_settings']['max_correction_rounds']for r in rows),
+        no_accepted_retry=True,no_held_retry=True,attempt_accounting=True)
+    request_rows=state.requests();sent={};metrics=[];connections=0
+    for request in request_rows:
+        if request['status']=='not_submitted':
+            continue
+        for sid in json.loads(request['sources']):
+            sent.setdefault(sid,[]).append(request)
+        result_files=list((run/'requests'/request['token']/'execution/requests').glob('*/result.json'))
+        for path in result_files:
+            record=read(path);metrics.append(record['attempt'].get('cache_metrics')or{})
+            connections+=record['attempt'].get('connection_attempts')or 0
+    # Accepted sources must have no later submission than their accepted request.
+    for row in rows:
+        submitted=sent.get(row['id'],[])
+        submitted=[r for r in submitted if not(r['outcome'] and json.loads(r['outcome']).get('rate_limited'))
+                   and r['token']not in state.get('transport_released_requests',[])]
+        audit['attempt_accounting'] &= sum(r['phase']=='initial'for r in submitted)<=1
+        audit['attempt_accounting'] &= sum(r['phase']=='correction'for r in submitted)==row['corrections']-state.get('imported_correction_attempts',{}).get(str(row['id']),0)
+        held_requests=[r for r in submitted if r['outcome'] and str(row['id'])in json.loads(r['outcome'])['held']]
+        if held_requests:
+            audit['no_held_retry'] &= submitted[-1]['token']==held_requests[0]['token']
+        if row['status']=='accepted':
+            provenance=json.loads(row['provenance'])
+            if provenance.get('request_token'):
+                audit['no_accepted_retry'] &= sent[row['id']][-1]['token']==provenance['request_token']
+    audit['peak_within_cap']=state.get('peak_dispatched_requests',0)<=protocol['effective_settings']['concurrency_cap']
+    integrity_passed=all(audit.values())
+    if not integrity_passed:
+        status='failed';error='Final source accounting/integrity audit failed; exports were not rewritten'
+    known=sum(sum((m.get('raw_usage')or{}).get(k)or 0 for k in
+        ['input_tokens','cache_read_input_tokens','cache_creation_input_tokens'])for m in metrics)
+    summary=dict(version=VERSION,at_utc=now(),status=status,total=len(rows),accepted=len(accepted),
+        pending=len(pending),held=counts['held'],exhausted=counts['exhausted'],untouched=counts['untouched'],
+        technical=counts['technical'],kinds=kinds,strengths=strengths,
+        logical_requests=sum(r['status']!='not_submitted'for r in request_rows),connections=connections,
+        cache_hits=sum(m.get('cache_hit')is True for m in metrics),
+        cache_read_tokens=sum(m.get('cache_read_tokens')or 0 for m in metrics),
+        known_input_including_cache=known,output_tokens=sum((m.get('raw_usage')or{}).get('output_tokens')or 0 for m in metrics),
+        usage_unreported_requests=sum(r['status']!='not_submitted'for r in request_rows)-len(metrics)+
+                                  sum(not m.get('raw_usage')for m in metrics),cost_usd=None,
+        invocation_elapsed_seconds=state.get('invocation_elapsed_seconds'),
+        lifetime_started_at_utc=state.get('lifetime_started_at_utc'),error=error,
+        capacity_learning=state.get('capacity_learning'),rate_rejection_events=state.get('capacity_event_count',0),
+        audit=audit,audit_scope='Continuation requests and verified immutable imports; parent violations remain in migration evidence',published=False,activated=False,
+        applied_settings=protocol['effective_settings'],effective_overrides=protocol['effective_overrides'],
+        settings_revision=protocol['settings_revision'],instrument_revision=protocol['instrument_revision'],
+        resource_hashes=protocol['resource_hashes'],peak_dispatched_requests=state.get('peak_dispatched_requests',0))
+    if not integrity_passed:
+        save(run/'FINAL_AUDIT.json',dict(at_utc=now(),status='failed',checks=audit))
+        save(run/'summary.json',summary)
+        (run/'REPORT.md').write_text('# Job integrity failure\n\n'+error+'\n\nSee summary.json and FINAL_AUDIT.json. No model replay or publication occurred.\n',encoding='utf8')
+        return summary
+    write_rows(run/'judgments.jsonl',accepted)
+    write_rows(run/'judgment_provenance.jsonl',[dict(source_id=r['id'],**json.loads(r['provenance']))for r in rows if r['status']=='accepted'])
+    write_rows(run/'pending.jsonl',pending)
+    for name in ['held','exhausted','untouched','technical']:
+        write_rows(run/f'{name}.jsonl',[r for r in pending if r['status']==name])
+    write_rows(run/'high.jsonl',[r for r in accepted if r['strength']=='high'])
+    save(run/'FINAL_AUDIT.json',dict(at_utc=now(),status='passed',checks=audit))
+    save(run/'summary.json',summary)
+    settings_table='\n'.join(f'| {name} | {value} |'for name,value in protocol['effective_settings'].items())
+    text=f'''# Unattended headline job
+
+Status: **{status}**. Accepted {len(accepted)} of {len(rows)} sources; pending {len(pending)}.
+Held {counts['held']}; exhausted {counts['exhausted']}; untouched {counts['untouched']}; technical {counts['technical']}.
+
+Frozen judge: {protocol['workflow_version']}; validator: {protocol['validator_version']}.
+Worldview: {protocol['worldview_version']}; cutoff {protocol['cutoff_exclusive_utc']};
+actual availability {protocol['worldview_available_at_utc']}.
+Window: {protocol['start_utc']} inclusive to {protocol['end_exclusive_utc']} exclusive.
+This runner consumes preselected sources; it does not perform additional keyword retrieval.
+
+Settings revision {protocol['settings_revision']}; instrument revision {protocol['instrument_revision']}.
+Effective overrides: {protocol['effective_overrides']}.
+Peak dispatched requests: {summary['peak_dispatched_requests']}.
+
+| Applied parameter | Value |
+| --- | --- |
+{settings_table}
+
+Kinds: {kinds}. Strengths: {strengths}. Local policy exclusions and valid semantic
+uncertainty are accepted outcomes, not technical retry targets.
+
+Requests {summary['logical_requests']}; connections {connections}; cache hits {summary['cache_hits']};
+cache-read tokens {summary['cache_read_tokens']}; known input including cache {known};
+output {summary['output_tokens']}. Missing usage and dollar cost are unknown.
+Latest invocation {summary['invocation_elapsed_seconds']} seconds; lifetime start {summary['lifetime_started_at_utc']}.
+
+Error: {error or 'none'}. Backend stops require resolving the reported cause before
+explicit resume. Held uncertain-delivery or rejected sources are never blindly replayed.
+Final audit passed. No publication or activation. Contract validity does not establish judgment accuracy.
+
+[Judgments](judgments.jsonl) · [High](high.jsonl) · [All pending](pending.jsonl) ·
+[Held](held.jsonl) · [Exhausted](exhausted.jsonl) · [Untouched](untouched.jsonl) ·
+[Summary](summary.json) · [Audit](FINAL_AUDIT.json)
+'''
+    (run/'REPORT.md').write_text(text,encoding='utf8')
+    return summary
+
+
+def run_engine(run, *, send=None, key_file=None, contract=None, stop_requested=None):
+    """All checkpoint mutations are on the owner thread; workers only save evidence."""
+    run=Path(run).resolve(); protocol=verify(run)
+    if contract is None:
+        contract=importlib.import_module(protocol['validator_module'])
+    if contract.VERSION!=protocol['validator_version']:
+        raise ValueError('Loaded validator does not match frozen job')
+    stopped=[False];state=None
+    def stop():
+        expired=state is not None and time.time()-state.get('recovery_last_progress_at',time.time())>=protocol['effective_settings']['transport_no_progress_seconds']
+        expired=expired and state is not None and any(r['status']in('untouched','technical','running')for r in state.all_sources())
+        return expired or stopped[0] or (run/'stop_after_active.json').exists() or bool(stop_requested and stop_requested())
+    previous_signals={}
+    if __import__('threading').current_thread() is __import__('threading').main_thread():
+        for sig in [signal.SIGINT,signal.SIGTERM]:
+            previous_signals[sig]=signal.signal(sig,lambda *_:stopped.__setitem__(0,True))
+    try:
+        with run_lock(run):
+            state=State(run); started=time.monotonic(); status='running'; error=None; backend_stop=False; inputs_validated=False
+            try:
+                if not state.get('lifetime_started_at_utc'):
+                    with state.db: state.set('lifetime_started_at_utc',now())
+                source_map={r['id']:r for r in state.all_sources()}
+                state.validate_inputs([json.loads(line)for line in(run/'inputs/sources.jsonl').read_text(encoding='utf8').splitlines()])
+                inputs_validated=True
+                names={t['name']for t in read(run/protocol['reference'])['topics']}
+                from .adaptive_capacity_v1 import Controller
+                controller=Controller(state,run,protocol['effective_settings'])
+                policy_exclusions(state,contract)
+                # Reconcile claims before scheduling. A saved complete response costs no new call.
+                for request in state.requests('running'):
+                    outcome=completed_outcome(run,request,source_map,names,contract)
+                    if outcome is None:
+                        state.release_unsubmitted(request)
+                    else:
+                        if outcome.get('rate_limited'):controller.rejected(request,outcome)
+                        else:state.commit_outcome(request,outcome)
+                        backend_stop |= outcome['backend_stop'] and not outcome.get('local_transport_failure')
+                        if outcome['backend_stop']:error=next(iter(outcome['held'].values()))['reason']
+                config=protocol['effective_settings']; maximum=config['max_correction_rounds']
+                from .seed_validation_v1 import restore as restore_seed,mark as mark_seed
+                seeded=bool(restore_seed(run,protocol,state))
+                def collect(token):
+                    nonlocal seeded,backend_stop,error
+                    request=next(r for r in state.requests('running')if r['token']==token)
+                    outcome=completed_outcome(run,request,source_map,names,contract)
+                    if outcome is None:
+                        # Worker returned without a request envelope: a preflight/backend error.
+                        state.release_unsubmitted(request)
+                        backend_stop=True
+                        return
+                    if outcome.get('rate_limited'):controller.rejected(request,outcome)
+                    else:
+                        state.commit_outcome(request,outcome)
+                        controller.success(request,outcome)
+                        if outcome.get('local_transport_failure'):
+                            streak=state.get('local_transport_streak',0)+1
+                            with state.db:state.set('local_transport_streak',streak)
+                            if streak>=protocol['transport_policy']['transport_failures_before_cycle_wait']:backend_stop=True
+                        if outcome.get('native_completion') and outcome.get('valid'):
+                            with state.db:state.set('local_transport_streak',0)
+                            with state.db:state.set('recovery_last_progress_at',time.time())
+                    backend_stop |= outcome['backend_stop'] and not outcome.get('local_transport_failure')
+                    if outcome['backend_stop']:error=next(iter(outcome['held'].values()))['reason']
+                    if (len(outcome['valid'])==len(json.loads(request['sources'])) and not outcome['errors'] and not outcome['held']
+                            and not outcome.get('extras') and outcome.get('native_completion')):
+                        mark_seed(run,protocol,state,request)
+                        seeded=True
+                    save(run/'progress.json',dict(at_utc=now(),status='running',
+                        counts=state.counts(),capacity=controller.capacity.state))
+                    return request,outcome
+
+                for phase in ['initial','correction']:
+                    if backend_stop or stop(): break
+                    if phase=='correction' and any(not r['initial_done']for r in state.all_sources()):
+                        raise ValueError('Cannot correct before full initial pass')
+                    while not backend_stop and not stop():
+                        number=0 if phase=='initial' else state.get('correction_pass',1)
+                        if number>maximum and phase=='correction': break
+                        ids=state.pending_ids(phase,number,maximum)
+                        if not ids:
+                            if phase=='initial': break
+                            with state.db: state.set('correction_pass',number+1)
+                            continue
+                        batches=batch_ids(ids,source_map,config['batch_size'],protocol['batch_max_bytes'])
+                        active={}; index=0
+                        with ThreadPoolExecutor(max_workers=config['concurrency_cap']) as pool:
+                            while index<len(batches) or active:
+                                learned=controller.tick(index<len(batches))
+                                capacity=learned if seeded else min(1,learned)
+                                while index<len(batches) and len(active)<capacity and not backend_stop and not stop():
+                                    batch=batches[index];index+=1
+                                    token=state.claim(batch,phase,number)
+                                    payload=[dict(source_id=sid,text=source_map[sid]['text'])for sid in batch]
+                                    callback=send or send_zcode
+                                    active[pool.submit(callback,run,protocol,token,phase,payload,key_file)]=token
+                                    controller.dispatched(token,len(active))
+                                    with state.db:
+                                        state.set('peak_dispatched_requests',max(state.get('peak_dispatched_requests',0),len(active)))
+                                if not active:
+                                    if index<len(batches) and not backend_stop and not stop():
+                                        time.sleep(min(1.,max(.01,controller.retry_until-controller.clock())))
+                                        continue
+                                    break
+                                done,_=wait(active,timeout=1,return_when=FIRST_COMPLETED)
+                                for future in done:
+                                    token=active.pop(future)
+                                    try:
+                                        future.result()
+                                    except BaseException as exc:
+                                        error=str(exc) if isinstance(exc,BackendPreflightError) else 'Request worker failed: '+type(exc).__name__
+                                        if isinstance(exc,FileNotFoundError):
+                                            error='Required credential/runtime file is missing; check --key-file and the installed ZCode runtime'
+                                        backend_stop=True
+                                    collected=collect(token)
+                                    if collected is None:continue
+                                    completed_request,outcome=collected
+                                    if outcome.get('rate_limited') and not outcome['backend_stop']:
+                                        batches.append(json.loads(completed_request['sources']))
+                        if phase=='initial': break
+                        if not backend_stop and not stop():
+                            with state.db: state.set('correction_pass',number+1)
+                state.finish_budget(maximum)
+                status='blocked_backend' if backend_stop else 'stopped_after_active' if stop() else 'completed'
+                if backend_stop and not error: error='Backend-wide failure; inspect held request evidence and shared stop'
+            except BaseException as exc:
+                status='failed';error='Runner failure: '+type(exc).__name__
+                # Avoid losing completed responses when an unrelated local exception occurs.
+                for request in state.requests('running'):
+                    try:
+                        if not inputs_validated: raise ValueError('Checkpoint input integrity failure')
+                        outcome=completed_outcome(run,request,source_map,names,contract)
+                        if outcome is None: state.release_unsubmitted(request)
+                        else: state.commit_outcome(request,outcome)
+                    except Exception:
+                        ids=json.loads(request['sources'])
+                        state.commit_outcome(request,dict(valid=[],errors={},held={sid:dict(
+                            scope='uncertain_delivery',reason='Local failure; reconcile saved evidence before any replay')for sid in ids},
+                            request_id=None,available_at_utc=now()))
+            finally:
+                with state.db: state.set('invocation_elapsed_seconds',time.monotonic()-started)
+                try:
+                    summary=report(run,state,status,error)
+                finally:
+                    state.close()
+            return summary
+    finally:
+        for sig,previous in previous_signals.items(): signal.signal(sig,previous)
+
+
+def worker_main(run, arguments):
+    from twits_mcp.workflow_settings import snapshot_run, mark_run_used
+    parser=argparse.ArgumentParser();parser.add_argument('--key-file',type=Path)
+    args=parser.parse_args(arguments)
+    processing_started=False
+    try:
+        p=verify(run)
+        snapshot_run(run,WORKFLOW,p['asset'],resume=True,project=p['project'])
+        try:
+            mark_run_used(run, project=p['project'])
+        except Exception as usage_error:
+            # Operational metadata must not rebase or block a verified frozen job.
+            save(Path(run)/'usage_tracking_warning.json', dict(at_utc=now(),
+                error_type=type(usage_error).__name__, recorded_in_active_settings=False))
+        processing_started=True
+        from .transport_fast_supervisor_v2 import supervise
+        summary=supervise(run,args.key_file or Path(p['project'])/'_secrets/zcode_api.txt',run_engine,verify)
+    except Exception as exc:
+        diagnostic=dict(at_utc=now(),status='failed',error_type=type(exc).__name__,new_model_calls=None if processing_started else 0)
+        save(Path(run)/'worker_failure.json',diagnostic)
+        (Path(run)/'LAST_FAILURE.md').write_text('Job could not start or finalize. Inspect worker_failure.json and saved checkpoints; earlier exports are retained. No automatic replay was attempted.\n')
+        print(json.dumps(diagnostic));return 3
+    print(json.dumps({k:summary[k]for k in ['status','accepted','pending','held','exhausted','untouched','error']}))
+    return 3 if summary['status'] in ('failed','blocked_backend') else 4 if summary['status']=='stopped_after_active' else 2 if summary['pending'] else 0
+
+
+def status(run):
+    p=verify(run);state=State(Path(run).resolve(),readonly=True)
+    try:
+        return dict(version=p['version'],asset=p['asset'],counts=state.counts(),
+                    report=str(Path(run).resolve()/'REPORT.md'),new_model_calls=0)
+    finally:
+        state.close()
+
+
+def launch(run,key_file=None):
+    run=Path(run).resolve()
+    try: verify(run)
+    except Exception as exc:
+        diagnostic=dict(at_utc=now(),status='failed_preflight',error_type=type(exc).__name__,new_model_calls=0)
+        save(run/'preflight_failure.json',diagnostic)
+        (run/'LAST_FAILURE.md').write_text('Frozen job integrity check failed before inference. Earlier outputs were not rewritten. Inspect protocol/settings/runtime hashes.\n',encoding='utf8')
+        print(json.dumps(diagnostic));return 3
+    command=[sys.executable,'-I',str(run/'runtime/bootstrap.py'),str(run)]
+    if key_file is not None: command.extend(['--key-file',str(Path(key_file).resolve())])
+    return subprocess.run(command,cwd=run/'runtime',check=False).returncode
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    commands=parser.add_subparsers(dest='command',required=True)
+    for name in ['prepare','run']:
+        cmd=commands.add_parser(name);cmd.add_argument('--run',type=Path,required=True)
+        cmd.add_argument('--asset',required=True);cmd.add_argument('--sources',type=Path,required=True)
+        cmd.add_argument('--start-utc',required=True);cmd.add_argument('--end-exclusive-utc',required=True)
+        cmd.add_argument('--overrides',type=Path);cmd.add_argument('--key-file',type=Path)
+    cmd=commands.add_parser('resume');cmd.add_argument('--run',type=Path,required=True);cmd.add_argument('--key-file',type=Path)
+    cmd=commands.add_parser('status');cmd.add_argument('--run',type=Path,required=True)
+    args=parser.parse_args()
+    if args.command=='status': print(json.dumps(status(args.run),indent=2));return 0
+    if args.command in ('prepare','run'):
+        prepare(args.run,args.asset,args.sources,args.start_utc,args.end_exclusive_utc,
+                overrides=read(args.overrides)if args.overrides else None)
+    if args.command=='prepare': print(json.dumps(dict(status='prepared',new_model_calls=0,run=str(args.run.resolve()))));return 0
+    return launch(args.run,args.key_file)
+
+
+if __name__=='__main__':raise SystemExit(main())

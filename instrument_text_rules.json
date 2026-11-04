@@ -1,0 +1,14 @@
+{
+  "NQ1!": [
+    {"reason":"Nasdaq index reference","pattern":"\\b(?:nasdaq|NDX|QQQ|NQ1)\\b"},
+    {"reason":"Technology constituent or AI infrastructure company","pattern":"\\b(?:nvidia|NVDA|AMD|broadcom|AVGO|microsoft|MSFT|apple|AAPL|amazon|AMZN|alphabet|GOOGL?|google|meta|tesla|TSLA|netflix|NFLX|micron|intel|INTC|coreweave|CRWV|oracle|ORCL)\\b"},
+    {"reason":"US monetary policy","pattern":"\\b(?:federal reserve|FOMC|Fed(?:['’]s)?)\\b"},
+    {"reason":"US macroeconomic data or Treasury market","pattern":"\\b(?:US|U\\.S\\.|United States)[\\s:—–-]+(?:(?:[A-Za-z]+|\\d+)[ -]+){0,4}(?:Treasury|Treasuries|yields?|bonds?|CPI|PPI|inflation|payrolls?|jobs|employment|GDP|PMI|ISM|PCE|industrial production|capacity utilization|import prices|export prices|retail sales|jobless claims)\\b|\\bTreasury\\s+(?:yields?|bonds?)\\b"},
+    {"reason":"AI commercial or semiconductor development","pattern":"\\b(?:AI|artificial intelligence|cloud|data[ -]?cent(?:er|re)s?|semiconductors?|chips?|OpenAI|Anthropic)\\b[\\s\\S]{0,100}\\b(?:revenue|earnings|guidance|demand|capex|spending|debt|credit|CDS|default|refinanc\\w*|export|restriction\\w*|ban|funding|investment|valuation|IPO)\\b"}
+  ],
+  "BTCUSD":[{"reason":"Cryptocurrency reference","pattern":"\\b(?:bitcoin|BTC|crypto(?:currency|currencies)?|stablecoins?)\\b"}],
+  "GC1!":[{"reason":"Gold reference","pattern":"\\b(?:gold|XAUUSD|bullion)\\b"}],
+  "BRN1!":[{"reason":"Oil supply or price reference","pattern":"\\b(?:brent|crude|OPEC|oil|Hormuz)\\b"}],
+  "USDRUB":[{"reason":"Ruble or Russian currency policy","pattern":"\\b(?:USDRUB|ruble|rouble|Bank of Russia|Russian central bank)\\b"}],
+  "MX1!":[{"reason":"Russian equities reference","pattern":"\\b(?:MOEX|IMOEX|Russian (?:stocks|equities|stock market))\\b"}]
+}

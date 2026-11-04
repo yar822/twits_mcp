@@ -1,0 +1,1204 @@
+{
+  "schema_version": "active-workflows-v2",
+  "revision": 95,
+  "last_updated_at_utc": "2026-11-04T07:11:11.434161Z",
+  "last_used_at_utc": "2026-11-01T20:39:28.274429Z",
+  "last_use": {
+    "at_utc": "2026-11-01T20:39:28.274429Z",
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\results\\gold\\gold_light_judge294_world257_20260620_20261101_low_20261101_v3_relay_renewed",
+    "instrument": "gold",
+    "workflow": "worldview_judging",
+    "workflow_version": "light-worldview-judge-v2.9.4-draft",
+    "snapshot_revision": 85,
+    "instrument_revision": 81,
+    "snapshot_settings_sha256": "b55cf2f7ee3c7f276de8f1682d0df5b47c3059cd148e84bb527e3ed7ae2dcd0f",
+    "snapshot_configuration_sha256": "daaefec465e993780defe68ec12c34e5c72e7a5916a113cd71ed7c602ff24dd8",
+    "active_revision_at_use": 86,
+    "current_instrument_revision_at_use": 82,
+    "used_current_instrument_settings": false
+  },
+  "resources": {
+    "settings_resolver": {
+      "path": "src/twits_mcp/workflow_settings.py",
+      "sha256": "56df5fc2bc4b28735f35afac90ea453eb3fdbac970dc7d334ba4afab67a790dc",
+      "snapshot": "copy",
+      "version": "active-workflows-v2"
+    },
+    "digest_filter": {
+      "path": "worldview_create/digest_filter_v3.py",
+      "version": "news-digest-exclusion-v3",
+      "snapshot": "copy",
+      "sha256": "9b37e66c81a41feed6d8323cc6299da1c833cebc55e0a4913e83d8a62c7d07c0"
+    },
+    "backend_execution_py": {
+      "path": "llm_backend/execution.py",
+      "sha256": "830fde8d6a9bc10cfa1246aaef2cc5d93d485c46d5a624a6667f3b193a67943f",
+      "snapshot": "copy"
+    },
+    "backend_files_py": {
+      "path": "llm_backend/files.py",
+      "sha256": "24dd19ff4f6af1757803511b200fa82674ba24e742b5188bebdc447d82cb5611",
+      "snapshot": "copy"
+    },
+    "backend_parsing_py": {
+      "path": "llm_backend/parsing.py",
+      "sha256": "03e989334c422fffb1e5f15167575d0189a66703afaec8f56e9a03eded2318bf",
+      "snapshot": "copy"
+    },
+    "backend_prompt_layout_py": {
+      "path": "llm_backend/prompt_layout.py",
+      "sha256": "eed7639d017d42e777f0d0c0eecdeff60da0c729e5df46ce34e436db6ca585d4",
+      "snapshot": "copy"
+    },
+    "backend_rate_limit_py": {
+      "path": "llm_backend/rate_limit.py",
+      "sha256": "191bb765ffe9f789d411fd66a4acdc44d8445a1dba8e2fb5a4fd765058640636",
+      "snapshot": "copy"
+    },
+    "backend_adapters_cli_rate_limit_cjs": {
+      "path": "llm_backend/adapters/cli_rate_limit.cjs",
+      "sha256": "aaf31afab43aa6b007583e8d2214ef74b7b73b6a3699329530fb8fee38e43bbb",
+      "snapshot": "copy"
+    },
+    "backend_adapters_cli_rate_bridge_cjs": {
+      "path": "llm_backend/adapters/cli_rate_bridge.cjs",
+      "sha256": "8d36adb7916a00602d57097378f92e1e5d003ff0824be60d3f16e906914280e1",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_py": {
+      "path": "llm_backend/adapters/zcode.py",
+      "sha256": "7c62f50edcada4c0ea1b4d6b1ddebd90e0da04597ee9b1886ae295775e51535e",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_key_guard_cjs": {
+      "path": "llm_backend/adapters/zcode_key_guard.cjs",
+      "sha256": "770b07b6d05b37de93ba1869fbd3a191b49862e722a16461573c038a5dff7d12",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_rate_limit_cjs": {
+      "path": "llm_backend/adapters/zcode_rate_limit.cjs",
+      "sha256": "7e9145f50412316c081f2a55a871086d6889c5cc9336c1c5957f51a275504307",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_stream_py": {
+      "path": "llm_backend/adapters/zcode_stream.py",
+      "sha256": "f2c905dd251a1c64173d611c772cdffe2da0af4fea2d86d1d139b920e68f1e4b",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_stream_cjs": {
+      "path": "llm_backend/adapters/zcode_stream.cjs",
+      "sha256": "f6c82058592b8fd5f2542514ede08e2e4755e7004f4f0b6bc1b5c2b93447c7ed",
+      "snapshot": "copy"
+    },
+    "backend_pool": {
+      "path": "llm_backend/pool.py",
+      "sha256": "b4f19296fd5e8ef65801879b0ab02447e15597192e9a9e41b75ea9722457f14e",
+      "snapshot": "copy"
+    },
+    "background_selection_bundle": {
+      "path": "config/worldview_construction/asset_evidence_selection_v6_2_4.json",
+      "version": "generic_asset_v6_2_4_draft",
+      "snapshot": "copy",
+      "sha256": "8f76201fc67867642c97415c8c1351c30d1c456a4356cab128d92bd4e769d3c5"
+    },
+    "background_selection_prompt": {
+      "path": "config/worldview_construction/asset_evidence_select_v6_2_4_draft.txt",
+      "version": "generic_asset_v6_2_4_draft",
+      "snapshot": "copy",
+      "sha256": "a1d3865d1397b709dce6f62c2289269e62ceab34770b8409043e92839fee4585"
+    },
+    "background_selection_harness": {
+      "path": "worldview_create/evidence_selection.py",
+      "sha256": "dbc68b102b11f4114c726d37e1aa219a40c3b81ef01cdaf469cba51ac2f4e251",
+      "snapshot": "copy",
+      "version": "source-evidence-selection-v2.11"
+    },
+    "background_candidate_harness": {
+      "path": "worldview_create/evidence_candidates_v3_2.py",
+      "version": "asset-evidence-preparation-v3.2",
+      "snapshot": "copy",
+      "sha256": "a51350547c76693b0eaf3d9ddedc6147fdcf4131899c8f964904a5892c5578d5"
+    },
+    "background_reader_descriptor": {
+      "path": "worldview_create/background_versions/v3-evidence-v621-r2/version.json",
+      "sha256": "59b3e23e2f91e661a8525ffb709f8c4a5f905f84ae554cc48c9127ad7d4bbeba",
+      "snapshot": "copy",
+      "version": "v3-evidence-v621-r2"
+    },
+    "background_reader": {
+      "path": "worldview_create/background_evidence.py",
+      "sha256": "f98edba453176c00e18b3cf1b698901e3aace942182618dc188b62d06d01fda3",
+      "snapshot": "copy"
+    },
+    "gold_candidate_filter": {
+      "path": "config/worldview_construction/gold_evidence_candidates_v2_8.json",
+      "version": "gold-evidence-candidates-v2.8",
+      "snapshot": "copy",
+      "sha256": "ca2abc53c8b36331fd82f299424c5e62fdd060c2b8ef2656df8412bf8834a19d"
+    },
+    "gold_asset_settings": {
+      "path": "config/worldview_construction/gold_evidence_asset_v1.json",
+      "sha256": "bd29a575b43a0f10a34e744e513e1c6ffbffeb1dc99dd7e7236cb8ff4a3aa182",
+      "snapshot": "copy"
+    },
+    "gold_background_dataset": {
+      "path": "worldview_judge/results/gold/gold_v6_2_1_consolidated_no_digests_20261028_v2/manifest.json",
+      "sha256": "5020ed7c30e0907b56814d8209e31eaf5239b014eab45307af982a5ab95e6f0e",
+      "snapshot": "reference",
+      "version": "gold-v6.2.1-consolidated-no-digests-v2"
+    },
+    "construction_bundle": {
+      "path": "config/worldview_construction/worldview_light_v2_5_7_digest_v3.json",
+      "version": "light-worldview-v2.5.7",
+      "snapshot": "copy",
+      "sha256": "05e116869989c15b7353b954501e54afd03587ffb4c18e7dcca38d22269242ce"
+    },
+    "construction_prompt": {
+      "path": "config/worldview_construction/worldview_light_construct_v2_5_7.txt",
+      "sha256": "e19dfdfdd4904612f18673d369c0320b805ef5eb6af7a98c5934fa9f6a1af00c",
+      "snapshot": "copy"
+    },
+    "refinement_prompt": {
+      "path": "config/worldview_construction/worldview_light_refine_v2_5_7.txt",
+      "sha256": "d42a3328963315d4faa69dc83f4e6e8024f176e83da4beb30624e0537a67b1f7",
+      "snapshot": "copy"
+    },
+    "construction_budget_execution": {
+      "path": "research/llm_benchmarks/worldview_budget_execution_v3.py",
+      "sha256": "8dfccaae5acae8c7f07489e4c7f5a2e0e2983c9a706f4e24fd82c176805394b8",
+      "snapshot": "copy"
+    },
+    "construction_budget_transport": {
+      "path": "research/llm_benchmarks/worldview_budget_zcode_v2.py",
+      "sha256": "98fe66b4dec97e254b4dae47cca0065896ea982e1348739cbb4cd5593f4e9401",
+      "snapshot": "copy",
+      "version": "worldview-zcode-local-transport-v2"
+    },
+    "construction_helper_worldview_checks_v2": {
+      "path": "research/llm_benchmarks/worldview_checks_v2.py",
+      "sha256": "0f21e155a16c5ac9bd9b38ccf45a21388014aaf73842bf744f574080678269e8",
+      "snapshot": "copy"
+    },
+    "construction_helper_worldview_preview_v2": {
+      "path": "research/llm_benchmarks/worldview_preview_v2.py",
+      "sha256": "215d911c8162f6c9e8e5d07244549f297efa09bf77b8af5c8216ea5349436fa4",
+      "snapshot": "copy"
+    },
+    "construction_helper_worldview_partial_preview_v1": {
+      "path": "research/llm_benchmarks/worldview_partial_preview_v1.py",
+      "sha256": "c7d7ca5ab1bdcc326ebc1bf467dab79f0449d610265308816b2a06cd8b6d8257",
+      "snapshot": "copy"
+    },
+    "construction_helper_worldview_inflections_v1": {
+      "path": "research/llm_benchmarks/worldview_inflections_v1.py",
+      "sha256": "c23cc66b24d1e249371ab7af5d6087dca8b68a610de4187183ff79adfeb9dd0b",
+      "snapshot": "copy"
+    },
+    "gold_reviewed_worldview": {
+      "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/worldview.json",
+      "sha256": "546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41",
+      "snapshot": "copy",
+      "version": "gold-light-worldview-v2.5.4-observed-reviewed-v1"
+    },
+    "gold_reviewed_reference": {
+      "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/reference_payload.json",
+      "sha256": "0ace63c68374932583a282b6e2759b42ed33ce15889ce0b65611bcd2ef1b7199",
+      "snapshot": "copy"
+    },
+    "gold_reviewed_manifest": {
+      "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/judge_reference_manifest.json",
+      "sha256": "363b8977ca8b367d8fce94960055b4a7eb0be2de6a749d0e91ffe090a3e5609a",
+      "snapshot": "copy"
+    },
+    "judge_bundle": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_world257reviewed_v2.json",
+      "version": "light-worldview-judge-v2.9.5-draft",
+      "snapshot": "copy",
+      "sha256": "4c67dba0d63e35ba7ff9c556af823129a69a191fbd606265a53e0c93d7a17e73"
+    },
+    "judge_prompt": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_draft.txt",
+      "version": "light-worldview-judge-v2.9.5-draft",
+      "snapshot": "copy",
+      "sha256": "389f43d4246c5d32de9c66a32855ef60f5cdb7259ff78b6e076538ec055d9e0e"
+    },
+    "judge_workflow_bundle": {
+      "path": "config/worldview_judging/light_digest_workflow_v1_8_market_movers.json",
+      "version": "light-digest-workflow-v1.8-market-movers",
+      "snapshot": "copy",
+      "sha256": "9f8db6fcb52856058ba44670f0c6d59d16d8c330890a97b78cd93892fec0ed5d"
+    },
+    "judge_pipeline": {
+      "path": "worldview_judge/light_digest_pipeline_v2.py",
+      "version": "light-digest-workflow-v1.8-market-movers",
+      "snapshot": "copy",
+      "sha256": "c96178cb276a669c3d0227983cb6e16d7850dfb12dcb4fff8f72f39a6f7d8993"
+    },
+    "judge_validator": {
+      "path": "worldview_judge/light_contract_v291.py",
+      "version": "light-seven-field-contract-v2.9.1-digest-v3",
+      "snapshot": "copy",
+      "sha256": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb"
+    },
+    "judge_dependency_digest_filter": {
+      "path": "worldview_create/digest_filter_v3.py",
+      "version": "news-digest-exclusion-v3",
+      "snapshot": "copy",
+      "sha256": "9b37e66c81a41feed6d8323cc6299da1c833cebc55e0a4913e83d8a62c7d07c0"
+    },
+    "judge_dependency_worldview_inflections_v1": {
+      "path": "research/llm_benchmarks/worldview_inflections_v1.py",
+      "sha256": "c23cc66b24d1e249371ab7af5d6087dca8b68a610de4187183ff79adfeb9dd0b",
+      "snapshot": "copy"
+    },
+    "judge_dependency_text_dedup": {
+      "path": "src/twits_mcp/text_dedup.py",
+      "sha256": "05207b2d5384378047cfefb1f0505fbd7ca300ecef41eb625d740376baaefbb3",
+      "snapshot": "copy"
+    },
+    "judge_dependency_light_output_recovery_v1": {
+      "path": "worldview_judge/light_output_recovery_v1.py",
+      "sha256": "ca3cb5c63d247dcf5843fa286ef161b82496c4ea306e6132495b81081a5873c4",
+      "snapshot": "copy"
+    },
+    "judge_dependency_light_retry_workflow_v2": {
+      "path": "worldview_judge/light_retry_workflow_v2.py",
+      "sha256": "dc33974588120cea9d73e9033116b5549f3732ce42022fa33bbafdbf49ba2738",
+      "snapshot": "copy"
+    },
+    "judge_dependency_light_failure_scope_v1": {
+      "path": "worldview_judge/light_failure_scope_v1.py",
+      "sha256": "cf9bf3bd2ff5bfc56cc9b5b634dfcc6552aedea41f72b891276627a6a2e00367",
+      "snapshot": "copy"
+    },
+    "judge_workflow_document": {
+      "path": "docs/light_worldview_judge_workflow_v2_9.md",
+      "sha256": "d9bcafb1d25da25f40d62befc0a8114570bc1b73781b1e97a6d318a063f955be",
+      "snapshot": "copy"
+    },
+    "gold_judge_prepared_prefix": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_gold_world257_20251020_system_prompt.txt",
+      "version": "light-worldview-judge-v2.9.5-draft",
+      "snapshot": "copy",
+      "sha256": "72b63ece9d620ebe5bd573cbd772f4a6ae2386a921e399844bd1673f94188258"
+    },
+    "worldview_publication": {
+      "path": "config/worldview_publication.json",
+      "sha256": "4b15597c3b817f051199fc95cb72e60e0091ae6b2884fa4b37eb602af9188aeb",
+      "snapshot": "copy",
+      "version": "worldview-publication-v3"
+    },
+    "judge_unattended_runner": {
+      "path": "worldview_judge/unattended_v18.py",
+      "sha256": "ad525f50476592a2ca5dc1b303cfefc6e41d2359b97e365aa36d573733f40419",
+      "snapshot": "copy",
+      "version": "light-unattended-runner-v2.8-openrouter-low"
+    },
+    "judge_unattended_state": {
+      "path": "worldview_judge/unattended_state_v2.py",
+      "sha256": "498a5e04d91ccb69f65e9108be3f973f612ace09d3f8b780a2b1ca2a6a978fee",
+      "snapshot": "copy"
+    },
+    "judge_unattended_recovery": {
+      "path": "worldview_judge/unattended_recovery_v1.py",
+      "sha256": "dbbae669840c3a4f741dd71fedd22ee257bbf22135e442079cb14181203a968f",
+      "snapshot": "copy"
+    },
+    "judge_unattended_syntax_contract": {
+      "path": "worldview_judge/light_contract_v27.py",
+      "sha256": "1e8b75d564bcebd3d13c0fb414f245f7fad24a6d875fa927903126faf88ea54a",
+      "snapshot": "copy"
+    },
+    "judge_unattended_manifest": {
+      "path": "config/worldview_judging/light_unattended_workflow_v18_glm53flash.json",
+      "sha256": "339f59e04763a4dc05a88c73fa081f948f6b640f81c7087513ea4b204e831cc8",
+      "snapshot": "copy"
+    },
+    "judge_unattended_document": {
+      "path": "docs/openrouter_glm53flash_v1.md",
+      "sha256": "d11c443efcce3df003189aece48afa6c0059d0ac7e86818b93130398b6515c4d",
+      "snapshot": "copy"
+    },
+    "judge_unattended_config": {
+      "path": "worldview_judge/unattended_config_v6.py",
+      "sha256": "575dd29db27b168a1ce7c8b855a934167945684f2082bae715b210a82f901d90",
+      "snapshot": "copy"
+    },
+    "judge_job_launcher": {
+      "path": "worldview_judge/job.py",
+      "version": "judge-job-launcher-v1.1-dedicated-python",
+      "snapshot": "copy",
+      "sha256": "1704352492c29e470406b825c254d94a6fef62c589935e8a5971e0a0c7aa1353"
+    },
+    "legacy_digest_filter": {
+      "path": "worldview_create/digest_filter_v1.py",
+      "sha256": "f3e6063c81c4d8914332d26cbd162aaea623b29d14bb3fcbce52899a063ea6cc",
+      "snapshot": "copy",
+      "version": "news-digest-exclusion-v1"
+    },
+    "construction_runner": {
+      "path": "worldview_create/construction_v13.py",
+      "sha256": "cb7cea02f4144f2310ab2437b83acb66a11a1d8999151af13e5237257a11654e",
+      "snapshot": "copy",
+      "version": "worldview-construction-runner-v1.12-openrouter-low"
+    },
+    "construction_job_launcher": {
+      "path": "worldview_create/job.py",
+      "version": "construction-job-launcher-v1.1-dedicated-python",
+      "snapshot": "copy",
+      "sha256": "49f30d0e3257bcb2282b4062c39741cc8e830d4eb6ec79612ff4840f8c69af9f"
+    },
+    "construction_bootstrap": {
+      "path": "worldview_create/construction_bootstrap_v13.py",
+      "sha256": "17da25bbaa8ccd71144ccc77ca4dbba2e6667b484adb4215a26263d42e3bfd07",
+      "snapshot": "copy"
+    },
+    "construction_schema": {
+      "path": "worldview_create/light_contract_v1.py",
+      "sha256": "2000371f56da000110b6721f950a4ddb2d55147e47819992140307b7e30f65ad",
+      "snapshot": "copy",
+      "version": "light-worldview-contract-v1.0"
+    },
+    "construction_runner_manifest": {
+      "path": "config/worldview_construction/construction_runner_v13.json",
+      "sha256": "b6278894b3e66ac8b6e6c3037a3c74c086c24960418c3b7e735199912a19e868",
+      "snapshot": "copy"
+    },
+    "construction_runner_document": {
+      "path": "docs/openrouter_glm53flash_v1.md",
+      "sha256": "d11c443efcce3df003189aece48afa6c0059d0ac7e86818b93130398b6515c4d",
+      "snapshot": "copy"
+    },
+    "gold_construction_profile": {
+      "path": "config/worldview_construction/gold_construction_profile_v1.json",
+      "sha256": "c3a10fc31e4c9b654536937683d8c78d5d61eed1d1ffe470aedf0350fe263c49",
+      "snapshot": "copy",
+      "version": "gold-construction-profile-v1"
+    },
+    "construction_diagnostics": {
+      "path": "config/worldview_construction/gold_lexical_regression_v3.json",
+      "sha256": "970d0580175b7205cde57cb10f112a04183516621ee29a0ff5cbf343e020cc64",
+      "snapshot": "copy",
+      "version": "gold-lexical-regression-v3"
+    },
+    "judge_adaptive_capacity": {
+      "path": "worldview_judge/adaptive_capacity_v1.py",
+      "sha256": "a5967553b53bf005a386ac7d69b2dfadb985420462de4858c05f0d99dad8eefe",
+      "snapshot": "copy"
+    },
+    "backend_capacity_learning": {
+      "path": "llm_backend/capacity_learning_v1.py",
+      "sha256": "14e0e052252e27d2d4fce7e1f399f560ce4d21ca3e55eb4406c6c20bb16f159c",
+      "snapshot": "copy"
+    },
+    "construction_companion_judge_bundle": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_draft.json",
+      "version": "light-worldview-judge-v2.9.5-draft",
+      "snapshot": "copy",
+      "sha256": "a4601e7eeadb2ff153eb744e10546a945aa4ae1486f1c6429bc1b1b37afa3481"
+    },
+    "judge_transport_recovery": {
+      "path": "worldview_judge/transport_recovery_v1.py",
+      "sha256": "97b0a1f5fdbd18d1eb85352dc0162404987a09078d2f55ba4d56aa8fa134d054",
+      "snapshot": "copy"
+    },
+    "backend_transport_recovery_cjs": {
+      "path": "llm_backend/transport_recovery_v1.cjs",
+      "sha256": "e55953f575af5e2d55346c492621334577cfd0bda46cd7603b0d0e4f0d67b74c",
+      "snapshot": "copy"
+    },
+    "judge_transport_recovery_v2": {
+      "path": "worldview_judge/transport_recovery_v2.py",
+      "version": "light-transport-recovery-supervisor-v2.0-cycles",
+      "snapshot": "copy",
+      "sha256": "fed1ca41972844ed1acf9257597de37f446e57ee0a69558f39fb6211f6cf04dc"
+    },
+    "backend_transport_recovery_v2_cjs": {
+      "path": "llm_backend/transport_recovery_v2.cjs",
+      "version": "light-transport-recovery-helper-v2.0-cycles",
+      "snapshot": "copy",
+      "sha256": "124cb2eb678d26b2049d5c456e4181c50cbcb09ec0917975c1844e6610430b76"
+    },
+    "judge_transport_recovery_v3": {
+      "path": "worldview_judge/transport_recovery_v3.py",
+      "version": "light-transport-recovery-supervisor-v2.1-owned-cycles",
+      "snapshot": "copy",
+      "sha256": "0978d7b34a56ef87f06e32f6043c426887512e8fe06d33cf63a5cd66a0e1f546"
+    },
+    "judge_transport_reconcile_v2": {
+      "path": "worldview_judge/transport_reconcile_v2.py",
+      "version": "light-transport-reconciliation-v2.0-owned-idempotent",
+      "snapshot": "copy",
+      "sha256": "fc5a33f6af64b686cd81630bb367414b40d714c3d90acb0a844200ebe0d9ce68"
+    },
+    "legacy_digest_filter_v2": {
+      "path": "worldview_create/digest_filter.py",
+      "version": "news-digest-exclusion-v2",
+      "snapshot": "copy",
+      "sha256": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c"
+    },
+    "judge_transport_recovery_v4": {
+      "path": "worldview_judge/transport_recovery_v4.py",
+      "version": "light-transport-recovery-supervisor-v2.2-digest-v3",
+      "snapshot": "copy",
+      "sha256": "aac1f8c3a21174ba6fa95f243504d45bf821e7c7a1e4f1a5790448a256c83f4c"
+    },
+    "construction_transport_supervisor": {
+      "path": "worldview_create/transport_supervisor_v7.py",
+      "sha256": "056e6b4296a1e0a709eaa86582f59998646a4e090f864da7a09b8ce829b96b91",
+      "snapshot": "copy",
+      "version": "construction-transport-supervisor-v1.1-direct-key"
+    },
+    "construction_request_local_guard": {
+      "path": "llm_backend/adapters/zcode_key_guard_v2.cjs",
+      "sha256": "5fc93296ee5584f84491696a8b4542928bba6ba2bd4dd26dd88bd4b798204e09",
+      "snapshot": "copy"
+    },
+    "construction_request_local_pacing": {
+      "path": "llm_backend/adapters/cli_rate_limit_v2.cjs",
+      "sha256": "78e8776725461571a64bb5d72bf96e82964103d66f210ccd0c5c4a3917292c28",
+      "snapshot": "copy"
+    },
+    "backend_scheduler_profile": {
+      "path": "config/workflow_request_recovery_v1.json",
+      "sha256": "67b351326f6bb022f50fd51fe09c54ed686d8710c05e5c128f005b1ebca0657f",
+      "snapshot": "copy"
+    },
+    "backend_scheduled_executor": {
+      "path": "llm_backend/adapters/zcode_relay_v1.py",
+      "sha256": "f15652556f000d366cc93d648e2b2f9d2c8a469efda7c1e0b382a2a0a6bc4d80",
+      "snapshot": "copy"
+    },
+    "backend_scheduled_guard": {
+      "path": "llm_backend/adapters/zcode_relay_guard_v1.cjs",
+      "sha256": "42ef27c03e498c0e770ee1ff058d9e954c9e1a6c8792fabbd3504879a574a820",
+      "snapshot": "copy"
+    },
+    "backend_scheduled_utilities": {
+      "path": "llm_backend/adapters/cli_rate_limit_fast_v1.cjs",
+      "sha256": "d26319faf339f87c092bf0525e4365014407c98e5cf41e7df04b3b5fc5033480",
+      "snapshot": "copy"
+    },
+    "judge_workflow_tasks": {
+      "path": "worldview_judge/scheduled_tasks_v2.py",
+      "sha256": "0765244e7ed606fe9b47933c21aec08ba1786c9d3e9c6b71ec43a3946e55ac84",
+      "snapshot": "copy"
+    },
+    "judge_scheduled_engine": {
+      "path": "worldview_judge/relay_engine_v6.py",
+      "sha256": "5ab0d358e9b523f6c4b243e4f6e7f2f555e56981816576a23a257a40c5f5824a",
+      "snapshot": "copy"
+    },
+    "judge_scheduled_delivery": {
+      "path": "worldview_judge/scheduled_delivery_v1.py",
+      "sha256": "319a73acd9436151e8852559532d437fb4be20da159130252520481224b8377d",
+      "snapshot": "copy"
+    },
+    "judge_scheduled_reconcile": {
+      "path": "worldview_judge/scheduled_reconcile_v1.py",
+      "sha256": "6c9617a1783db42550db7becbd70331615625bec2df4dbc8b4223c12cd35bbce",
+      "snapshot": "copy"
+    },
+    "judge_durable_seed": {
+      "path": "worldview_judge/seed_validation_v2.py",
+      "sha256": "8c9c80fb6b6ca5899f634aac943449d61e2eeff6ecd4fa4dde66b13e5455b9dd",
+      "snapshot": "copy"
+    },
+    "construction_scheduled_stage_transport": {
+      "path": "llm_backend/relay_stage_transport_v7.py",
+      "sha256": "c9168928f876549effe7f94680e7599b44fbd89277e4fb49a5a860bb3efd6d1f",
+      "snapshot": "copy"
+    },
+    "backend_relay_client_py": {
+      "path": "llm_backend/relay/client.py",
+      "sha256": "ec165173040dbee421483ea8fe1ed4d8bc3e24d8157235893b5b0d4b0d32ef33",
+      "snapshot": "copy"
+    },
+    "backend_relay_client_cjs": {
+      "path": "llm_backend/relay/client.cjs",
+      "sha256": "306946be918e37bc011e3028cf398722132a633134def8f68890955ec2ff941e",
+      "snapshot": "copy"
+    },
+    "backend_relay_package": {
+      "path": "llm_backend/relay/__init__.py",
+      "sha256": "2b13032c92b05c9fe4c41f902cac69327dbd4560e357cf72980bceeead8f346b",
+      "snapshot": "copy"
+    },
+    "backend_relay_transport": {
+      "path": "config/relay_transport.json",
+      "sha256": "0bd2b495cada084cdbaa0dcc62e6898d69a5df3e80d0f8882c3abb0f7bc3042b",
+      "snapshot": "copy"
+    },
+    "backend_relay_transport_factory": {
+      "path": "llm_backend/relay_transport.py",
+      "sha256": "f90b948ce06c54a5307934232450ed46e7c827404ccff94b9173a9d361956b28",
+      "snapshot": "copy"
+    },
+    "backend_python_api_executor": {
+      "path": "llm_backend/adapters/python_api_relay_v1.py",
+      "sha256": "8c939edf3d0d787e06f70d2b760928c5eeb7723313a0fa6439fb14040549c1de",
+      "snapshot": "copy"
+    },
+    "llm_python_runtime": {
+      "path": "config/llm_runtime.json",
+      "version": "llm-python-runtime-v1",
+      "snapshot": "copy",
+      "sha256": "a69f50713dc07198c0e85e99a3a58e9803f173d89867f2157b8ac097c9a1cb90"
+    },
+    "llm_python_runtime_launcher": {
+      "path": "llm_backend/python_runtime.py",
+      "version": "llm-python-runtime-launcher-v1",
+      "snapshot": "copy",
+      "sha256": "19a7b6ac675abd80fa83ef43cd3703dda1150030120eae0dff2e4c3aa382efd1"
+    },
+    "claude_relay_llm_backend_relay_backend_v1_py": {
+      "path": "llm_backend/relay_backend_v1.py",
+      "sha256": "1f810009696596ba1acc3d877a99ca720f41d7898e7e777022b93f83ffd7c5dc",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_relay_transport_v2_py": {
+      "path": "llm_backend/relay_transport_v2.py",
+      "sha256": "7b97cd92a867c72bfb8d4d0d7472ecbc75827b47f443d7585d5a214313d4cd4a",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_adapters_claude_relay_v1_py": {
+      "path": "llm_backend/adapters/claude_relay_v1.py",
+      "sha256": "21594218b1e537fea91e104adb88e5528eae9ad31dc268b21445b25c21d4879f",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_adapters_claude_py": {
+      "path": "llm_backend/adapters/claude.py",
+      "sha256": "614ce7bc3587f4c5b9f187d3998ea43edee48dd2816def7ed3052edf6cdf48ea",
+      "snapshot": "copy"
+    },
+    "claude_relay_worldview_judge_relay_engine_v2_py": {
+      "path": "worldview_judge/relay_engine_v6.py",
+      "sha256": "5ab0d358e9b523f6c4b243e4f6e7f2f555e56981816576a23a257a40c5f5824a",
+      "snapshot": "copy"
+    },
+    "claude_relay_worldview_judge_seed_validation_v2_py": {
+      "path": "worldview_judge/seed_validation_v2.py",
+      "sha256": "8c9c80fb6b6ca5899f634aac943449d61e2eeff6ecd4fa4dde66b13e5455b9dd",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_execution_py": {
+      "path": "llm_backend/execution.py",
+      "sha256": "830fde8d6a9bc10cfa1246aaef2cc5d93d485c46d5a624a6667f3b193a67943f",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_files_py": {
+      "path": "llm_backend/files.py",
+      "sha256": "24dd19ff4f6af1757803511b200fa82674ba24e742b5188bebdc447d82cb5611",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_parsing_py": {
+      "path": "llm_backend/parsing.py",
+      "sha256": "03e989334c422fffb1e5f15167575d0189a66703afaec8f56e9a03eded2318bf",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_prompt_layout_py": {
+      "path": "llm_backend/prompt_layout.py",
+      "sha256": "eed7639d017d42e777f0d0c0eecdeff60da0c729e5df46ce34e436db6ca585d4",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_rate_limit_py": {
+      "path": "llm_backend/rate_limit.py",
+      "sha256": "191bb765ffe9f789d411fd66a4acdc44d8445a1dba8e2fb5a4fd765058640636",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_adapters_cli_rate_limit_cjs": {
+      "path": "llm_backend/adapters/cli_rate_limit.cjs",
+      "sha256": "aaf31afab43aa6b007583e8d2214ef74b7b73b6a3699329530fb8fee38e43bbb",
+      "snapshot": "copy"
+    },
+    "claude_relay_llm_backend_adapters_cli_rate_bridge_cjs": {
+      "path": "llm_backend/adapters/cli_rate_bridge.cjs",
+      "sha256": "8d36adb7916a00602d57097378f92e1e5d003ff0824be60d3f16e906914280e1",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_profile": {
+      "path": "config/openrouter_model_routes_v5.json",
+      "sha256": "ab4ec62da389db0f9ffa89052efc07c2785a7a4631838f495e7d9f402f6ff86c",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_relay_backend_v2_py": {
+      "path": "llm_backend/relay_backend_v5.py",
+      "sha256": "1c8f3192ef60dc900513a269be522f4aa6d7b2a6b651d51f8a22c26b607d964b",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_relay_transport_v3_py": {
+      "path": "llm_backend/relay_transport_v6.py",
+      "sha256": "c33233ddf14ff79d250454665be4e97dcd96d6506dd763259af82c11bb3e7b47",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_adapters_openrouter_relay_v1_py": {
+      "path": "llm_backend/adapters/openrouter_relay_v4.py",
+      "sha256": "5712fd22fa42f019c38f3e71af91157944a8273a8e5d8030ca1f44fb637ed82a",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_adapters_openrouter_py": {
+      "path": "llm_backend/adapters/openrouter.py",
+      "sha256": "b42bb35d9d54bc68099d69f8841d9b4b377cfb4cace63d665ec3f53b9fd2c4d7",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_execution_py": {
+      "path": "llm_backend/execution.py",
+      "sha256": "830fde8d6a9bc10cfa1246aaef2cc5d93d485c46d5a624a6667f3b193a67943f",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_files_py": {
+      "path": "llm_backend/files.py",
+      "sha256": "24dd19ff4f6af1757803511b200fa82674ba24e742b5188bebdc447d82cb5611",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_parsing_py": {
+      "path": "llm_backend/parsing.py",
+      "sha256": "03e989334c422fffb1e5f15167575d0189a66703afaec8f56e9a03eded2318bf",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_prompt_layout_py": {
+      "path": "llm_backend/prompt_layout.py",
+      "sha256": "eed7639d017d42e777f0d0c0eecdeff60da0c729e5df46ce34e436db6ca585d4",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_rate_limit_py": {
+      "path": "llm_backend/rate_limit.py",
+      "sha256": "191bb765ffe9f789d411fd66a4acdc44d8445a1dba8e2fb5a4fd765058640636",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_adapters_cli_rate_limit_cjs": {
+      "path": "llm_backend/adapters/cli_rate_limit.cjs",
+      "sha256": "aaf31afab43aa6b007583e8d2214ef74b7b73b6a3699329530fb8fee38e43bbb",
+      "snapshot": "copy"
+    },
+    "openrouter_relay_llm_backend_adapters_cli_rate_bridge_cjs": {
+      "path": "llm_backend/adapters/cli_rate_bridge.cjs",
+      "sha256": "8d36adb7916a00602d57097378f92e1e5d003ff0824be60d3f16e906914280e1",
+      "snapshot": "copy"
+    },
+    "openrouter_routes_llm_backend_relay_backend_v2_py": {
+      "path": "llm_backend/relay_backend_v2.py",
+      "sha256": "a82dd6b2a357df63e62a6531b0ec584365fe8f61ac2e19a186f181a52c30d1ef",
+      "snapshot": "copy"
+    },
+    "openrouter_routes_llm_backend_relay_backend_v3_py": {
+      "path": "llm_backend/relay_backend_v5.py",
+      "sha256": "1c8f3192ef60dc900513a269be522f4aa6d7b2a6b651d51f8a22c26b607d964b",
+      "snapshot": "copy"
+    },
+    "openrouter_routes_llm_backend_relay_transport_v4_py": {
+      "path": "llm_backend/relay_transport_v6.py",
+      "sha256": "c33233ddf14ff79d250454665be4e97dcd96d6506dd763259af82c11bb3e7b47",
+      "snapshot": "copy"
+    },
+    "openrouter_routes_llm_backend_adapters_openrouter_relay_v2_py": {
+      "path": "llm_backend/adapters/openrouter_relay_v4.py",
+      "sha256": "5712fd22fa42f019c38f3e71af91157944a8273a8e5d8030ca1f44fb637ed82a",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_llm_backend_relay_backend_v3_py": {
+      "path": "llm_backend/relay_backend_v3.py",
+      "sha256": "d85c87c87c8820ebf955838797e48fbf3652b202418c710c1696ac468eb73b79",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_llm_backend_relay_backend_v4_py": {
+      "path": "llm_backend/relay_backend_v5.py",
+      "sha256": "1c8f3192ef60dc900513a269be522f4aa6d7b2a6b651d51f8a22c26b607d964b",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_llm_backend_relay_transport_v5_py": {
+      "path": "llm_backend/relay_transport_v6.py",
+      "sha256": "c33233ddf14ff79d250454665be4e97dcd96d6506dd763259af82c11bb3e7b47",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_llm_backend_adapters_openrouter_relay_v3_py": {
+      "path": "llm_backend/adapters/openrouter_relay_v4.py",
+      "sha256": "5712fd22fa42f019c38f3e71af91157944a8273a8e5d8030ca1f44fb637ed82a",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_llm_backend_execution_v3_py": {
+      "path": "llm_backend/execution_v4.py",
+      "sha256": "baa3520ecf7cda0ced2a72f6fd1144c1f9585d5b33c0aea7ebe962a7b58ec09f",
+      "snapshot": "copy"
+    },
+    "openrouter_defaults_research_llm_benchmarks_worldview_budget_execution_v2_py": {
+      "path": "research/llm_benchmarks/worldview_budget_execution_v3.py",
+      "sha256": "8dfccaae5acae8c7f07489e4c7f5a2e0e2983c9a706f4e24fd82c176805394b8",
+      "snapshot": "copy"
+    },
+    "openrouter_low_llm_backend_relay_backend_v5_py": {
+      "path": "llm_backend/relay_backend_v5.py",
+      "sha256": "1c8f3192ef60dc900513a269be522f4aa6d7b2a6b651d51f8a22c26b607d964b",
+      "snapshot": "copy"
+    },
+    "openrouter_low_llm_backend_relay_transport_v6_py": {
+      "path": "llm_backend/relay_transport_v6.py",
+      "sha256": "c33233ddf14ff79d250454665be4e97dcd96d6506dd763259af82c11bb3e7b47",
+      "snapshot": "copy"
+    },
+    "openrouter_low_llm_backend_adapters_openrouter_relay_v4_py": {
+      "path": "llm_backend/adapters/openrouter_relay_v4.py",
+      "sha256": "5712fd22fa42f019c38f3e71af91157944a8273a8e5d8030ca1f44fb637ed82a",
+      "snapshot": "copy"
+    },
+    "openrouter_low_llm_backend_execution_v4_py": {
+      "path": "llm_backend/execution_v4.py",
+      "sha256": "baa3520ecf7cda0ced2a72f6fd1144c1f9585d5b33c0aea7ebe962a7b58ec09f",
+      "snapshot": "copy"
+    },
+    "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py": {
+      "path": "research/llm_benchmarks/worldview_budget_execution_v3.py",
+      "sha256": "8dfccaae5acae8c7f07489e4c7f5a2e0e2983c9a706f4e24fd82c176805394b8",
+      "snapshot": "copy"
+    }
+  },
+  "instruments": {
+    "gold": {
+      "revision": 91,
+      "last_updated_at_utc": "2026-11-04T07:11:11.434161Z",
+      "last_used_at_utc": "2026-11-01T20:39:28.274429Z",
+      "last_use": {
+        "at_utc": "2026-11-01T20:39:28.274429Z",
+        "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\results\\gold\\gold_light_judge294_world257_20260620_20261101_low_20261101_v3_relay_renewed",
+        "instrument": "gold",
+        "workflow": "worldview_judging",
+        "workflow_version": "light-worldview-judge-v2.9.4-draft",
+        "snapshot_revision": 85,
+        "instrument_revision": 81,
+        "snapshot_settings_sha256": "b55cf2f7ee3c7f276de8f1682d0df5b47c3059cd148e84bb527e3ed7ae2dcd0f",
+        "snapshot_configuration_sha256": "daaefec465e993780defe68ec12c34e5c72e7a5916a113cd71ed7c602ff24dd8",
+        "active_revision_at_use": 86,
+        "current_instrument_revision_at_use": 82,
+        "used_current_instrument_settings": false
+      },
+      "workflows": {
+        "asset_background": {
+          "version": "generic_asset_v6_2_4_draft",
+          "validation_status": "promoted_for_new_preparation; offline_tested_not_model_executed",
+          "resources": [
+            "settings_resolver",
+            "digest_filter",
+            "backend_execution_py",
+            "backend_files_py",
+            "backend_parsing_py",
+            "backend_prompt_layout_py",
+            "backend_rate_limit_py",
+            "backend_adapters_cli_rate_limit_cjs",
+            "backend_adapters_cli_rate_bridge_cjs",
+            "backend_adapters_zcode_py",
+            "backend_adapters_zcode_key_guard_cjs",
+            "backend_adapters_zcode_rate_limit_cjs",
+            "backend_adapters_zcode_stream_py",
+            "backend_adapters_zcode_stream_cjs",
+            "backend_pool",
+            "background_selection_bundle",
+            "background_selection_prompt",
+            "background_selection_harness",
+            "background_candidate_harness",
+            "background_reader_descriptor",
+            "background_reader",
+            "gold_candidate_filter",
+            "gold_asset_settings",
+            "gold_background_dataset",
+            "legacy_digest_filter",
+            "legacy_digest_filter_v2"
+          ],
+          "defaults": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low",
+            "batch_size": 20,
+            "concurrency": 2,
+            "request_schedule": "validated_seed_then_parallel",
+            "normal_interval_ms": 1000,
+            "max_connect_attempts": 3,
+            "input_layout": "numeric_message_id_text_only_v1",
+            "output_layout": "id_reason_decision_v1",
+            "provider_slug": "zcode-cli",
+            "provider_response_name": "Z.ai via ZCode CLI",
+            "timeout_seconds": 1200,
+            "max_output_tokens": 32768
+          },
+          "contracts": [
+            {
+              "resource": "background_selection_bundle",
+              "keys": [
+                "version"
+              ],
+              "equals": "generic_asset_v6_2_4_draft"
+            },
+            {
+              "resource": "background_selection_bundle",
+              "keys": [
+                "output_layout"
+              ],
+              "equals": "id_reason_decision_v1"
+            },
+            {
+              "resource": "background_selection_bundle",
+              "keys": [
+                "input_layout"
+              ],
+              "equals": "numeric_message_id_text_only_v1"
+            },
+            {
+              "resource": "background_selection_bundle",
+              "keys": [
+                "digest_policy"
+              ],
+              "equals": "news-digest-exclusion-v3"
+            }
+          ],
+          "notes": "New future selection prompt adds multi-company digest clarification; shared v3 prefilter. No new background model calls; existing v6.2.1 saved evidence retains original provenance.",
+          "asset_settings": {
+            "instrument": "GC1!",
+            "source": "marketfeed",
+            "saved_data_inference_version": "generic_asset_v6_2_1_draft",
+            "saved_data_postprocessing": "manual digest exclusions v2; do not relabel as v6.2.2"
+          }
+        },
+        "worldview_creation": {
+          "version": "light-worldview-v2.5.7",
+          "validation_status": "openrouter_glm53flash_offline_verified_no_paid_calls",
+          "resources": [
+            "settings_resolver",
+            "digest_filter",
+            "backend_execution_py",
+            "backend_files_py",
+            "backend_parsing_py",
+            "backend_prompt_layout_py",
+            "backend_rate_limit_py",
+            "backend_adapters_cli_rate_limit_cjs",
+            "backend_adapters_cli_rate_bridge_cjs",
+            "backend_adapters_zcode_py",
+            "backend_adapters_zcode_key_guard_cjs",
+            "backend_adapters_zcode_rate_limit_cjs",
+            "backend_adapters_zcode_stream_py",
+            "backend_adapters_zcode_stream_cjs",
+            "backend_pool",
+            "construction_bundle",
+            "construction_prompt",
+            "refinement_prompt",
+            "construction_budget_execution",
+            "construction_budget_transport",
+            "construction_helper_worldview_checks_v2",
+            "construction_helper_worldview_preview_v2",
+            "construction_helper_worldview_partial_preview_v1",
+            "construction_helper_worldview_inflections_v1",
+            "gold_candidate_filter",
+            "gold_asset_settings",
+            "gold_background_dataset",
+            "construction_runner",
+            "construction_job_launcher",
+            "construction_bootstrap",
+            "construction_schema",
+            "construction_runner_manifest",
+            "construction_runner_document",
+            "gold_construction_profile",
+            "construction_diagnostics",
+            "construction_companion_judge_bundle",
+            "judge_prompt",
+            "legacy_digest_filter_v2",
+            "construction_transport_supervisor",
+            "construction_request_local_guard",
+            "construction_request_local_pacing",
+            "backend_scheduler_profile",
+            "backend_scheduled_executor",
+            "backend_scheduled_guard",
+            "backend_scheduled_utilities",
+            "construction_scheduled_stage_transport",
+            "backend_relay_client_py",
+            "backend_relay_client_cjs",
+            "backend_relay_package",
+            "backend_relay_transport",
+            "backend_relay_transport_factory",
+            "backend_python_api_executor",
+            "llm_python_runtime",
+            "llm_python_runtime_launcher",
+            "claude_relay_llm_backend_relay_backend_v1_py",
+            "claude_relay_llm_backend_relay_transport_v2_py",
+            "claude_relay_llm_backend_adapters_claude_relay_v1_py",
+            "claude_relay_llm_backend_adapters_claude_py",
+            "claude_relay_worldview_judge_relay_engine_v2_py",
+            "claude_relay_worldview_judge_seed_validation_v2_py",
+            "claude_relay_llm_backend_execution_py",
+            "claude_relay_llm_backend_files_py",
+            "claude_relay_llm_backend_parsing_py",
+            "claude_relay_llm_backend_prompt_layout_py",
+            "claude_relay_llm_backend_rate_limit_py",
+            "claude_relay_llm_backend_adapters_cli_rate_limit_cjs",
+            "claude_relay_llm_backend_adapters_cli_rate_bridge_cjs",
+            "openrouter_relay_llm_backend_relay_backend_v2_py",
+            "openrouter_relay_llm_backend_relay_transport_v3_py",
+            "openrouter_relay_llm_backend_adapters_openrouter_relay_v1_py",
+            "openrouter_relay_llm_backend_adapters_openrouter_py",
+            "openrouter_relay_llm_backend_execution_py",
+            "openrouter_relay_llm_backend_files_py",
+            "openrouter_relay_llm_backend_parsing_py",
+            "openrouter_relay_llm_backend_prompt_layout_py",
+            "openrouter_relay_llm_backend_rate_limit_py",
+            "openrouter_relay_llm_backend_adapters_cli_rate_limit_cjs",
+            "openrouter_relay_llm_backend_adapters_cli_rate_bridge_cjs",
+            "openrouter_relay_profile",
+            "openrouter_routes_llm_backend_relay_backend_v2_py",
+            "openrouter_routes_llm_backend_relay_backend_v3_py",
+            "openrouter_routes_llm_backend_relay_transport_v4_py",
+            "openrouter_routes_llm_backend_adapters_openrouter_relay_v2_py",
+            "openrouter_defaults_llm_backend_relay_backend_v3_py",
+            "openrouter_defaults_llm_backend_relay_backend_v4_py",
+            "openrouter_defaults_llm_backend_relay_transport_v5_py",
+            "openrouter_defaults_llm_backend_adapters_openrouter_relay_v3_py",
+            "openrouter_defaults_llm_backend_execution_v3_py",
+            "openrouter_defaults_research_llm_benchmarks_worldview_budget_execution_v2_py",
+            "openrouter_low_llm_backend_relay_backend_v5_py",
+            "openrouter_low_llm_backend_relay_transport_v6_py",
+            "openrouter_low_llm_backend_adapters_openrouter_relay_v4_py",
+            "openrouter_low_llm_backend_execution_v4_py",
+            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py"
+          ],
+          "defaults": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "max",
+            "lookback_calendar_months": 6,
+            "max_output_tokens": 65536,
+            "input_layout": "numeric_message_id_text_only_v1",
+            "evidence_decisions": [
+              "include",
+              "uncertain"
+            ],
+            "provider_slug": "zcode-cli",
+            "provider_response_name": "Z.ai via ZCode CLI",
+            "timeout_seconds": 1200,
+            "max_connect_attempts": 3,
+            "normal_interval_ms": 1000,
+            "transport_recovery_delay_seconds": 10,
+            "transport_cycle_wait_seconds": 600,
+            "transport_no_progress_seconds": 3600,
+            "max_transport_recoveries": 3
+          },
+          "contracts": [
+            {
+              "resource": "construction_bundle",
+              "keys": [
+                "version"
+              ],
+              "equals": "light-worldview-v2.5.7"
+            }
+          ],
+          "notes": "Explicit OpenRouter GLM-5.3-Flash Low uses Together, BaseTen FP8, Z.AI FP8 in order with OpenRouter key only. Existing DeepSeek routes, no caps, shared OpenRouter budget and direct GLM backend defaults unchanged. No inference authorized by registration.",
+          "asset_settings": {
+            "instrument": "GC1!",
+            "source": "marketfeed",
+            "reviewed_reference_cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+            "reviewed_reference_available_at_utc": "2026-10-27T23:16:21.295723Z",
+            "construction_bindings": {
+              "runner": "construction_runner",
+              "profile": "gold_construction_profile",
+              "evidence": "gold_background_dataset",
+              "bundle": "construction_bundle",
+              "construction_prompt": "construction_prompt",
+              "refinement_prompt": "refinement_prompt",
+              "diagnostics": "construction_diagnostics",
+              "judge_bundle": "construction_companion_judge_bundle",
+              "judge_prompt": "judge_prompt"
+            },
+            "scheduler_profile_resource": "backend_scheduler_profile",
+            "scheduler_client_contract": "relay-rpc-v1"
+          },
+          "runner_resource": "construction_runner"
+        },
+        "worldview_judging": {
+          "version": "light-worldview-judge-v2.9.5-draft",
+          "validation_status": "openrouter_glm53flash_offline_verified_no_paid_calls",
+          "resources": [
+            "settings_resolver",
+            "digest_filter",
+            "backend_execution_py",
+            "backend_files_py",
+            "backend_parsing_py",
+            "backend_prompt_layout_py",
+            "backend_rate_limit_py",
+            "backend_adapters_cli_rate_limit_cjs",
+            "backend_adapters_cli_rate_bridge_cjs",
+            "backend_adapters_zcode_py",
+            "backend_adapters_zcode_key_guard_cjs",
+            "backend_adapters_zcode_rate_limit_cjs",
+            "backend_adapters_zcode_stream_py",
+            "backend_adapters_zcode_stream_cjs",
+            "backend_pool",
+            "judge_bundle",
+            "judge_prompt",
+            "judge_workflow_bundle",
+            "judge_pipeline",
+            "judge_validator",
+            "judge_dependency_digest_filter",
+            "judge_dependency_worldview_inflections_v1",
+            "judge_dependency_text_dedup",
+            "judge_dependency_light_output_recovery_v1",
+            "judge_dependency_light_retry_workflow_v2",
+            "judge_dependency_light_failure_scope_v1",
+            "judge_workflow_document",
+            "worldview_publication",
+            "judge_unattended_runner",
+            "judge_unattended_state",
+            "judge_unattended_recovery",
+            "judge_unattended_syntax_contract",
+            "judge_unattended_manifest",
+            "judge_unattended_document",
+            "gold_reviewed_worldview",
+            "gold_reviewed_reference",
+            "gold_reviewed_manifest",
+            "gold_judge_prepared_prefix",
+            "judge_unattended_config",
+            "judge_job_launcher",
+            "judge_adaptive_capacity",
+            "backend_capacity_learning",
+            "judge_transport_recovery",
+            "backend_transport_recovery_cjs",
+            "judge_transport_recovery_v2",
+            "backend_transport_recovery_v2_cjs",
+            "judge_transport_recovery_v3",
+            "judge_transport_reconcile_v2",
+            "legacy_digest_filter_v2",
+            "judge_transport_recovery_v4",
+            "backend_scheduler_profile",
+            "backend_scheduled_executor",
+            "backend_scheduled_guard",
+            "backend_scheduled_utilities",
+            "judge_workflow_tasks",
+            "judge_scheduled_engine",
+            "judge_scheduled_delivery",
+            "judge_scheduled_reconcile",
+            "judge_durable_seed",
+            "backend_relay_client_py",
+            "backend_relay_client_cjs",
+            "backend_relay_package",
+            "backend_relay_transport",
+            "backend_relay_transport_factory",
+            "backend_python_api_executor",
+            "llm_python_runtime",
+            "llm_python_runtime_launcher",
+            "claude_relay_llm_backend_relay_backend_v1_py",
+            "claude_relay_llm_backend_relay_transport_v2_py",
+            "claude_relay_llm_backend_adapters_claude_relay_v1_py",
+            "claude_relay_llm_backend_adapters_claude_py",
+            "claude_relay_worldview_judge_relay_engine_v2_py",
+            "claude_relay_worldview_judge_seed_validation_v2_py",
+            "claude_relay_llm_backend_execution_py",
+            "claude_relay_llm_backend_files_py",
+            "claude_relay_llm_backend_parsing_py",
+            "claude_relay_llm_backend_prompt_layout_py",
+            "claude_relay_llm_backend_rate_limit_py",
+            "claude_relay_llm_backend_adapters_cli_rate_limit_cjs",
+            "claude_relay_llm_backend_adapters_cli_rate_bridge_cjs",
+            "openrouter_relay_llm_backend_relay_backend_v2_py",
+            "openrouter_relay_llm_backend_relay_transport_v3_py",
+            "openrouter_relay_llm_backend_adapters_openrouter_relay_v1_py",
+            "openrouter_relay_llm_backend_adapters_openrouter_py",
+            "openrouter_relay_llm_backend_execution_py",
+            "openrouter_relay_llm_backend_files_py",
+            "openrouter_relay_llm_backend_parsing_py",
+            "openrouter_relay_llm_backend_prompt_layout_py",
+            "openrouter_relay_llm_backend_rate_limit_py",
+            "openrouter_relay_llm_backend_adapters_cli_rate_limit_cjs",
+            "openrouter_relay_llm_backend_adapters_cli_rate_bridge_cjs",
+            "openrouter_relay_profile",
+            "openrouter_routes_llm_backend_relay_backend_v2_py",
+            "openrouter_routes_llm_backend_relay_backend_v3_py",
+            "openrouter_routes_llm_backend_relay_transport_v4_py",
+            "openrouter_routes_llm_backend_adapters_openrouter_relay_v2_py",
+            "openrouter_defaults_llm_backend_relay_backend_v3_py",
+            "openrouter_defaults_llm_backend_relay_backend_v4_py",
+            "openrouter_defaults_llm_backend_relay_transport_v5_py",
+            "openrouter_defaults_llm_backend_adapters_openrouter_relay_v3_py",
+            "openrouter_defaults_llm_backend_execution_v3_py",
+            "openrouter_defaults_research_llm_benchmarks_worldview_budget_execution_v2_py",
+            "openrouter_low_llm_backend_relay_backend_v5_py",
+            "openrouter_low_llm_backend_relay_transport_v6_py",
+            "openrouter_low_llm_backend_adapters_openrouter_relay_v4_py",
+            "openrouter_low_llm_backend_execution_v4_py",
+            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py"
+          ],
+          "defaults": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low",
+            "batch_size": 20,
+            "concurrency": 8,
+            "request_schedule": "validated_seed_then_parallel",
+            "normal_interval_ms": 1000,
+            "max_connect_attempts": 3,
+            "input_layout": "numeric_message_id_text_only_v1",
+            "output_layout": "light-seven-field-contract-v2.9.1-digest-v3",
+            "max_correction_rounds": 3,
+            "worldview_selection": "explicit_prepared_pair_binding",
+            "provider_slug": "zcode-cli",
+            "provider_response_name": "Z.ai via ZCode CLI",
+            "timeout_seconds": 1200,
+            "max_output_tokens": 32768,
+            "batch_max_bytes": 50000,
+            "concurrency_cap": 10,
+            "max_rate_limit_attempts": 4,
+            "transport_cycle_wait_seconds": 600,
+            "transport_no_progress_seconds": 3600
+          },
+          "contracts": [
+            {
+              "resource": "judge_bundle",
+              "keys": [
+                "version"
+              ],
+              "equals": "light-worldview-judge-v2.9.5-draft"
+            },
+            {
+              "resource": "judge_bundle",
+              "keys": [
+                "ordered_fields"
+              ],
+              "equals": [
+                "source_id",
+                "text",
+                "topics",
+                "reason",
+                "direction",
+                "kind",
+                "strength"
+              ]
+            },
+            {
+              "resource": "judge_workflow_bundle",
+              "keys": [
+                "judge_version"
+              ],
+              "equals": "light-worldview-judge-v2.9.5-draft"
+            },
+            {
+              "resource": "judge_workflow_bundle",
+              "keys": [
+                "validator",
+                "version"
+              ],
+              "equals": "light-seven-field-contract-v2.9.1-digest-v3"
+            }
+          ],
+          "notes": "Explicit OpenRouter GLM-5.3-Flash Low uses Together, BaseTen FP8, Z.AI FP8 in order with OpenRouter key only. Existing DeepSeek routes, no caps, shared OpenRouter budget and direct GLM backend defaults unchanged. No inference authorized by registration.",
+          "asset_settings": {
+            "instrument": "GC1!",
+            "source": "marketfeed",
+            "prepared_prefix_worldview_sha256": "546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41",
+            "prepared_prefix_cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+            "unattended_bindings": {
+              "worldview": "gold_reviewed_worldview",
+              "reference": "gold_reviewed_reference",
+              "prefix": "gold_judge_prepared_prefix"
+            },
+            "scheduler_profile_resource": "backend_scheduler_profile",
+            "scheduler_client_contract": "relay-rpc-v1"
+          },
+          "runner_resource": "judge_unattended_runner"
+        }
+      }
+    }
+  }
+}

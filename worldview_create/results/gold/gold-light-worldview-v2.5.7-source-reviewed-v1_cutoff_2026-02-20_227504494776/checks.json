@@ -1,0 +1,514 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 58,
+  "word_budgets": [
+    {
+      "id": "gold-fed-rate-path-and-data",
+      "name": "US monetary policy path and macro data surprises",
+      "narrative_words": 220,
+      "observed_strength_words": 175,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "gold-fed-independence-leadership",
+      "name": "Federal Reserve independence and leadership risk",
+      "narrative_words": 202,
+      "observed_strength_words": 156,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "gold-us-trade-conflict",
+      "name": "US tariff conflict escalation and de-escalation",
+      "narrative_words": 198,
+      "observed_strength_words": 193,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "gold-us-shutdown",
+      "name": "US government shutdown and data disruption",
+      "narrative_words": 200,
+      "observed_strength_words": 89,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "gold-centralbank-demand-dollar-confidence",
+      "name": "Central-bank demand, reserve diversification and dollar confidence",
+      "narrative_words": 194,
+      "observed_strength_words": 172,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "gold-positioning-and-flows",
+      "name": "ETF flows, positioning and crowded-long dynamics",
+      "narrative_words": 207,
+      "observed_strength_words": 177,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "gold-access-rules-taxes-margin",
+      "name": "Gold access rules, taxes and margin requirements",
+      "narrative_words": 228,
+      "observed_strength_words": 90,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "gold-geopolitical-conflict",
+      "name": "Geopolitical conflict risk and diplomacy",
+      "narrative_words": 178,
+      "observed_strength_words": 99,
+      "over180": false,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "gold-equity-stress-sentiment",
+      "name": "Equity stress and financial-stability fears",
+      "narrative_words": 178,
+      "observed_strength_words": 132,
+      "over180": false,
+      "evidence_limits_words": 14
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "refinement_1",
+          "event_class": "monetary_action",
+          "text": "FED UNEXPECTEDLY CUTS RATES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_2",
+          "event_class": "monetary_guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_3",
+          "event_class": "monetary_action",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_4",
+          "event_class": "monetary_guidance",
+          "text": "FOMC LEAVES POLICY UNCHANGED AND SIGNALS FEWER RATE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_5",
+          "event_class": "us_data",
+          "text": "US INITIAL JOBLESS CLAIMS RISE ABOVE FORECAST",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_6",
+          "event_class": "us_data",
+          "text": "U.S. SEP CPI COMES IN BELOW EXPECTATIONS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_7",
+          "event_class": "us_data",
+          "text": "US SEPT. CONSUMER PRICES RISE LESS THAN FORECAST",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_8",
+          "event_class": "monetary_guidance",
+          "text": "FED CHAIR SAYS INFLATION RISKS REMAIN",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_9",
+          "event_class": "trade_announcement",
+          "text": "US PRESIDENT THREATENS NEW IMPORT TARIFFS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-us-trade-conflict",
+              "name": "US tariff conflict escalation and de-escalation"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_10",
+          "event_class": "trade_terms",
+          "text": "UNITED STATES AND BRAZIL ANNOUNCE NEW TRADE TERMS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-us-trade-conflict",
+              "name": "US tariff conflict escalation and de-escalation"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_11",
+          "event_class": "conflict_action",
+          "text": "ISRAEL STRIKES IRAN",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-geopolitical-conflict",
+              "name": "Geopolitical conflict risk and diplomacy"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_12",
+          "event_class": "conflict_consequence",
+          "text": "RUSSIA STRIKES UKRAINIAN ENERGY INFRASTRUCTURE",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-geopolitical-conflict",
+              "name": "Geopolitical conflict risk and diplomacy"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_13",
+          "event_class": "conflict_consequence",
+          "text": "UKRAINE REPORTS DAMAGED ENERGY GRID AFTER ATTACKS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-geopolitical-conflict",
+              "name": "Geopolitical conflict risk and diplomacy"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_14",
+          "event_class": "conflict_diplomacy",
+          "text": "RUSSIA AND UKRAINE REPORT PROGRESS IN CEASEFIRE NEGOTIATIONS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-geopolitical-conflict",
+              "name": "Geopolitical conflict risk and diplomacy"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_15",
+          "event_class": "global_gold_flows",
+          "text": "GOLD FUNDS REPORT INFLOWS OVER THE PAST QUARTER",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-positioning-and-flows",
+              "name": "ETF flows, positioning and crowded-long dynamics"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_16",
+          "event_class": "global_gold_flows",
+          "text": "GOLD RECEIVED INVESTMENT INFLOWS DURING THE LAST MONTH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-positioning-and-flows",
+              "name": "ETF flows, positioning and crowded-long dynamics"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_17",
+          "event_class": "official_gold_demand",
+          "text": "PBOC INCREASES GOLD RESERVES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-centralbank-demand-dollar-confidence",
+              "name": "Central-bank demand, reserve diversification and dollar confidence"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_18",
+          "event_class": "fiscal_data_consequence",
+          "text": "US GOVERNMENT SHUTDOWN DELAYS OFFICIAL EMPLOYMENT DATA",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-us-shutdown",
+              "name": "US government shutdown and data disruption"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_19",
+          "event_class": "us_funding",
+          "text": "US TREASURY AUCTION FACES WEAK DEMAND",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "refinement_20",
+          "event_class": "bank_funding",
+          "text": "REGIONAL BANK REPORTS FUNDING STRESS AND DEPOSIT WITHDRAWALS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-equity-stress-sentiment",
+              "name": "Equity stress and financial-stability fears"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_21",
+          "event_class": "wrong_instrument",
+          "text": "BITCOIN ETF INFLOWS SURGE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_22",
+          "event_class": "non_market_gold",
+          "text": "SPORTS FEDERATION AWARDS GOLD MEDALS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_23",
+          "event_class": "actor_without_driver",
+          "text": "RUSSIA PUBLISHES A MUSEUM OPENING SCHEDULE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "refinement_24",
+          "event_class": "actor_without_driver",
+          "text": "CHINA ANNOUNCES A CULTURAL EXHIBITION",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 23,
+      "failed": 1,
+      "not_run": 0,
+      "total": 24
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "new_policy",
+          "event_class": "policy_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND INDICATES A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "new_measurement",
+          "event_class": "us_prices",
+          "text": "US CONSUMER PRICE INDEX INCREASES FASTER THAN ECONOMISTS PROJECTED",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "new_fund",
+          "event_class": "gold_fund_flow",
+          "text": "GOLD INVESTMENT FUNDS EXPERIENCE REDEMPTIONS THIS MONTH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "gold-positioning-and-flows",
+              "name": "ETF flows, positioning and crowded-long dynamics"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "new_noise",
+          "event_class": "unrelated",
+          "text": "MORTGAGE BROKER REDUCES FEES FOR HOME BUYERS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "real_647829",
+          "event_class": "US monetary guidance",
+          "text": "FED'S GOOLSBEE STILL BELIEVES RATES WILL BE LOWER IN 12-18 MONTHS ...",
+          "expected_match": true,
+          "source_id": 647829,
+          "matched_topics": [
+            {
+              "id": "gold-fed-rate-path-and-data",
+              "name": "US monetary policy path and macro data surprises"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "real_650213",
+          "event_class": "armed conflict",
+          "text": "RUSSIAN MISSILES AND DRONES TARGET KYIV IN BIGGEST ATTACK IN MONTHS - FT ...",
+          "expected_match": true,
+          "source_id": 650213,
+          "matched_topics": [
+            {
+              "id": "gold-geopolitical-conflict",
+              "name": "Geopolitical conflict risk and diplomacy"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "real_651527",
+          "event_class": "criminal custody",
+          "text": "*WISCONSIN JUDGE IS IN FEDERAL CUSTODY, US MARSHALLS TELLS WSJ\n\n*JUDGE DUGAN WAS ARRESTED FRIDAY MORNING, US MARSHALLS TELLS WSJ ...",
+          "expected_match": false,
+          "source_id": 651527,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "real_662185",
+          "event_class": "company wage lawsuit",
+          "text": "GENERAL DYNAMICS, OTHER SHIPBUILDERS MUST FACE LAWSUIT OVER PAY, US APPEALS COURT RULES ...",
+          "expected_match": false,
+          "source_id": 662185,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 8,
+      "failed": 0,
+      "not_run": 0,
+      "total": 8
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "2d75e5edb5bfeb0de6b0a6aed7ac0a8d5e4a607bcf0993a34878bb8bcab49584",
+  "suite_sha256": "970d0580175b7205cde57cb10f112a04183516621ee29a0ff5cbf343e020cc64",
+  "confirmation_exposure": "Previously exposed diagnostics now used in local retrieval revision; not independent accuracy."
+}

@@ -1,0 +1,32 @@
+{
+  "version": "worldview-construction-runner-v1.2-fast-recovery",
+  "parent": "worldview-construction-runner-v1.1-scoped-exclusions",
+  "status": "offline_verified_supervised_transport",
+  "runner_path": "worldview_create/construction_v3.py",
+  "launcher": "python -m worldview_create.job",
+  "schema_versions": [
+    "light-worldview-v2.5.8"
+  ],
+  "supported_backends": [
+    "zcode_cli"
+  ],
+  "input_layout": "numeric_message_id_text_only_v1",
+  "stages": [
+    "prepare",
+    "construct",
+    "refine",
+    "finalize"
+  ],
+  "scope": "Instrument, UTC cutoff, calendar lookback, prompt version, evidence resources and operational values come from the selected frozen configuration. Capabilities are not defaults.",
+  "resume": "Explicit resume uses the existing copied runtime and frozen settings, without active configuration lookup or blind uncertain-delivery replay.",
+  "publication": false,
+  "recovery": {
+    "first_probe": "immediate_after_cooldown",
+    "interval_seconds": 10,
+    "timeout_seconds": 15,
+    "attempts_per_cycle": 3,
+    "failed_cycle_wait_seconds": 600,
+    "no_progress_seconds": 3600,
+    "preserve_parent_deadline": true
+  }
+}

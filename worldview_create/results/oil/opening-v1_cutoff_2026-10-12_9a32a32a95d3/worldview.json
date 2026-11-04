@@ -1,0 +1,736 @@
+{
+  "result": {
+    "asset": "BRN1!",
+    "as_of_utc": "2026-10-12T00:00:00Z",
+    "summary": "Brent enters October 12 sensitive to major-route shipping risk and accessible crude supply, countered by reserve releases, replacement flows and producer recovery. US Gulf production losses add a temporary supply constraint. Demand weakness and inventory surprises can offset or amplify supply pressure; net balance matters more than one component. Refinery and fuel-product shocks have a distinct, sometimes opposite crude channel. Relative power is learned from reported price attribution and physical consequences, not repost counts; the balance remains contested.",
+    "drivers": [
+      {
+        "id": "shipping_geopolitical_risk",
+        "name": "Shipping access and geopolitical risk premium",
+        "mechanism": "Consequential threats to a major oil route, shipping attacks and lost access can increase expected disruption and risk premium before any measured flow loss. Concrete de-escalation or restored passage can reduce that premium.",
+        "prominence": "dominant",
+        "sensitivity": "high",
+        "state": "contested",
+        "why_now": "April 17 and August 2 show reported downside on reopening/de-escalation news; October 2-8 tanker incidents and an explicitly attributed Brent rise show renewed sensitivity before the cutoff. Reports of continuing/recovered flows prevent equating every attack with lost barrels.",
+        "evidence": [
+          {
+            "source_id": "1051045",
+            "quote": "UK MARITIME AGENCY: OIL TANKER HIT BY PROJECTILE IN STRAIT OF HORMUZ",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Establishes a physical attack in the key chokepoint; confirms security risk but not a confirmed sustained flow loss.",
+            "publication_time": "2026-10-02T15:49:32Z",
+            "permalink": "https://t.me/marketfeed/1051045"
+          },
+          {
+            "source_id": "1054236",
+            "quote": "BRENT CRUDE CLIMBS TO $102.20/BARREL AS SHIPPING ATTACKS RAISE SUPPLY CONCERNS",
+            "kind": "asset_attribution",
+            "direction": "positive",
+            "interpretation": "Explicitly attributes a Brent move to shipping attacks; supports reported market sensitivity, not proven causation.",
+            "publication_time": "2026-10-08T02:49:18Z",
+            "permalink": "https://t.me/marketfeed/1054236"
+          },
+          {
+            "source_id": "938331",
+            "quote": "BRENT CRUDE OIL AND WTI FUTURES FALL OVER 8% AS IRAN'S FOREIGN MINISTER ANNOUNCES ALL COMMERCIAL VESSELS CAN PASS THROUGH THE HORMUZ STRAIT.",
+            "kind": "asset_attribution",
+            "direction": "negative",
+            "interpretation": "Explicitly links the steep decline to Iran's Hormuz-open declaration, a policy statement rather than fully normalized shipping.",
+            "publication_time": "2026-04-17T12:54:54Z",
+            "permalink": "https://t.me/marketfeed/938331"
+          },
+          {
+            "source_id": "1010695",
+            "quote": "*BRENT OIL SLUMPS 6.7% AT OPEN AS TRUMP HOLDS OFF IRAN STRIKES ...",
+            "kind": "asset_attribution",
+            "direction": "negative",
+            "interpretation": "Explicit contemporaneous Brent move down on a de-escalation signal, showing high sensitivity to US-Iran military headlines.",
+            "publication_time": "2026-08-02T22:00:51Z",
+            "permalink": "https://t.me/marketfeed/1010695"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Observed generalization: A new credible escalation or attack materially threatens a major crude shipping route or tanker access; preserve the difference between risk of disruption and reported lost supply.",
+            "evidence_ids": [
+              "1051045",
+              "1054236"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: A consequential de-escalation decision or credible reopening announcement materially lowers the risk to a major crude route; distinguish announced access from verified normal flows.",
+            "evidence_ids": [
+              "938331",
+              "1010695"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [
+          {
+            "pattern": "Observed generalization: A new material oil-market repricing is explicitly attributed to escalation, de-escalation or shipping access. Record the reported cause and direction separately from the underlying event.",
+            "evidence_ids": [
+              "1054236",
+              "938331"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "keywords": [
+          "Hormuz",
+          "Red Sea",
+          "tanker",
+          "shipping attacks",
+          "naval mine",
+          "commercial passage",
+          "blockade",
+          "ceasefire",
+          "strikes cancelled",
+          "route reopening"
+        ],
+        "not_sufficient_for_high": [
+          "Generic war commentary or repeated threats without a changed risk or action.",
+          "Treating several reports from one original claimant as independent confirmation."
+        ],
+        "uncertainty": "Headline attribution is not proven causality. A credible unconfirmed attack can be material, but its credibility must stay explicit."
+      },
+      {
+        "id": "emergency_reserve_supply",
+        "name": "Emergency reserve releases and near-term supply offsets",
+        "mechanism": "A material incremental stock release changes accessible near-term supply. Its crude/product mix, delivery schedule and usable inventory matter; releasing stocks now also reduces the future buffer.",
+        "prominence": "active",
+        "sensitivity": "high",
+        "state": "supported",
+        "why_now": "October 2 reports moved from a proposal to a G7 decision and an IEA-chief attribution of an oil drop; Germany announced a national contribution on October 9. National contributions must not be added again to an already-counted collective total.",
+        "evidence": [
+          {
+            "source_id": "1050977",
+            "quote": "MACRON: G7 DECIDED TO RELEASE DIESEL AND CRUDE STOCKS",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Marks decision-level support for releases, increasing bearish supply expectations, though details remain unresolved.",
+            "publication_time": "2026-10-02T13:59:00Z",
+            "permalink": "https://t.me/marketfeed/1050977"
+          },
+          {
+            "source_id": "1055223",
+            "quote": "GERMANY WILL RELEASE UP TO 15 MILLION BARRELS OF OIL AND PETROLEUM PRODUCTS, IMPLEMENTING THE G7 AGREEMENT ON ENERGY RESERVES.",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Concrete national contribution improves credibility that releases will reach the market.",
+            "publication_time": "2026-10-09T12:12:52Z",
+            "permalink": "https://t.me/marketfeed/1055223"
+          },
+          {
+            "source_id": "1051058",
+            "quote": "IEA'S BIROL: OIL PRICES DROPPED AT LEAST $5 AFTER OUR ANNOUNCEMENT OF RELEASING OIL AND DIESEL FROM OUR RESERVES INTO MARKET IN COMING DAYS, WEEKS",
+            "kind": "asset_attribution",
+            "direction": "negative",
+            "interpretation": "IEA head claims a direct $5 price drop from the release announcement; this is claimant-supported market attribution.",
+            "publication_time": "2026-10-02T16:42:22Z",
+            "permalink": "https://t.me/marketfeed/1051058"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Inferred opposite: A credible cancellation, substantial shortfall or delay removes a previously expected material reserve release, tightening expected near-term availability.",
+            "evidence_ids": [
+              "1050977",
+              "1055223"
+            ],
+            "pattern_basis": "inferred_opposite"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: A new consequential coordinated release or acceleration adds materially accessible crude or relevant products, with credible quantities and timing; distinguish a plan from delivery and crude from diesel.",
+            "evidence_ids": [
+              "1050977",
+              "1055223",
+              "1053846"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [
+          {
+            "pattern": "Observed generalization: A material oil decline is reported as attributable to a stock-release decision; preserve the attribution and claimant rather than counting the reaction as another supply event.",
+            "evidence_ids": [
+              "1051058"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "keywords": [
+          "IEA",
+          "G7",
+          "SPR",
+          "strategic petroleum reserve",
+          "emergency stocks",
+          "stock release",
+          "reserve swap",
+          "diesel reserves",
+          "release acceleration"
+        ],
+        "not_sufficient_for_high": [
+          "A small or routine release, an unchanged old commitment, or a repeated national contribution.",
+          "Treating proposals as delivered barrels or product stocks as identical to crude supply."
+        ],
+        "uncertainty": "The reported five-dollar impact is the IEA chief's attribution, not an independent causal estimate. Relative driver weights are not calibrated."
+      },
+      {
+        "id": "sanctions_export_access",
+        "name": "Sanctions, blockade and export market access",
+        "mechanism": "Enforcement, access restrictions or relief can change the barrels a major producer can place in global trade. Count the consequential change in accessible exports, not sanctions headlines or vessel counts alone.",
+        "prominence": "active",
+        "sensitivity": "high",
+        "state": "contested",
+        "why_now": "October reports of constrained Iranian loadings and October 8 vessel sanctions support current attention. The quoted July-August export decline is retrospective context, not a new October outage; official zero-loading claims and independent estimates retain their separate status.",
+        "evidence": [
+          {
+            "source_id": "1054802",
+            "quote": "US TREASURY IMPOSES SANCTIONS ON 17 VESSELS TRANSPORTING IRANIAN CRUDE OIL, PETROLEUM PRODUCTS AND PETROCHEMICALS",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Specific enforcement action against Iranian oil transport, tightening the blockade and reducing available supply.",
+            "publication_time": "2026-10-08T17:01:08Z",
+            "permalink": "https://t.me/marketfeed/1054802"
+          },
+          {
+            "source_id": "1052400",
+            "quote": "US TREASURY SECRETARY BESSENT: IRAN LOADED ZERO CRUDE OIL ONTO TANKERS LAST MONTH - POST ON X",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Repeats the zero-loading claim with a retrospective statement; same claimant, so not independent confirmation.",
+            "publication_time": "2026-10-05T18:27:22Z",
+            "permalink": "https://t.me/marketfeed/1052400"
+          },
+          {
+            "source_id": "1051483",
+            "quote": "BLOOMBERG ESTIMATES NO CRUDE WAS SHIPPED BY TANKER IN SEPTEMBER.",
+            "kind": "scenario",
+            "direction": "positive",
+            "interpretation": "Independent estimate of no September crude tanker shipments, strengthening the supply-loss picture.",
+            "publication_time": "2026-10-03T16:04:35Z",
+            "permalink": "https://t.me/marketfeed/1051483"
+          },
+          {
+            "source_id": "1051415",
+            "quote": "IRANIAN OIL EXPORTS FELL TO ABOUT 0.5 MILLION B/D IN JULY-AUGUST FROM 2.6 MILLION B/D IN JANUARY.",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "October publication retrospectively reports July-August exports at about 0.5 million b/d versus January 2.6 million b/d. This supports an earlier supply constraint, not a newly occurring October outage; no physical refinery halt is established by this excerpt.",
+            "publication_time": "2026-10-03T12:38:41Z",
+            "permalink": "https://t.me/marketfeed/1051415"
+          },
+          {
+            "source_id": "958841",
+            "quote": "THE US TREASURY WILL EXTEND THE LAPSED SANCTIONS WAIVER ON RUSSIAN SEABORNE OIL FOR ANOTHER 30 DAYS -SOURCE FAMILIAR WITH THE PLAN.",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "A source reports a planned extension of a lapsed waiver, potentially preserving Russian supply access; this is not confirmation of implementation or additional delivered barrels.",
+            "publication_time": "2026-05-18T15:22:03Z",
+            "permalink": "https://t.me/marketfeed/958841"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Observed generalization: New enforcement or restrictions materially reduce, or credibly threaten to reduce, a major supplier's accessible crude exports, with a concrete route, volume, implementation change or loading consequence.",
+            "evidence_ids": [
+              "1054802",
+              "1052400",
+              "1051483"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: Consequential relief or restored access can return material exports; keep an announced waiver plan distinct from its implementation and actual incremental deliveries.",
+            "evidence_ids": [
+              "958841"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [],
+        "keywords": [
+          "oil sanctions",
+          "waiver",
+          "Treasury",
+          "OFAC",
+          "seaborne exports",
+          "tanker loading",
+          "export licence",
+          "blockade enforcement",
+          "Iran",
+          "Russia",
+          "Venezuela"
+        ],
+        "not_sufficient_for_high": [
+          "A vessel-list update with no established material export consequence.",
+          "Inferring that a planned waiver already restored supply or that rerouting creates additional global production."
+        ],
+        "uncertainty": "Reports disagree about aggregate exports and route availability; different regions, periods and product definitions must not be summed as comparable data."
+      },
+      {
+        "id": "infrastructure_product_balance",
+        "name": "Infrastructure, refining and product-market transmission",
+        "mechanism": "Crude production/export infrastructure damage can restrict available crude. Refinery outages instead reduce crude intake and may increase crude exports while tightening products. A product export ban is a separate mechanism whose net Brent direction needs evidence.",
+        "prominence": "active",
+        "sensitivity": "uncertain",
+        "state": "contested",
+        "why_now": "October attacks include crude dispatch/export nodes and a full refinery-processing halt. Earlier reports explicitly linked refining disruption to higher Russian crude exports. October 1 reported a sharp Brent/WTI reaction to a China export headline, but its crude-versus-product scope remains unclear.",
+        "evidence": [
+          {
+            "source_id": "1055594",
+            "quote": "UKRAINIAN FORCES HAVE STRUCK A LINEAR OIL DISPATCHING STATION IN PROSVET, IN RUSSIA’S SAMARA REGION, ACCORDING TO UKRAINE’S GENERAL STAFF.",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Attack on crude dispatch infrastructure can directly inhibit crude export flows, creating upward pressure.",
+            "publication_time": "2026-10-10T11:22:04Z",
+            "permalink": "https://t.me/marketfeed/1055594"
+          },
+          {
+            "source_id": "1055556",
+            "quote": "UKRAINIAN ATTACK DRONES STRUCK THE NZNP ROSTOVSKY OIL EXPORT TERMINAL IN ROSTOV-ON-DON, RUSSIA, SETTING THE FACILITY ABLAZE",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Strike on an oil products export terminal disrupts fuel exports and adds supply risk, though refined-product disruption is not the same as crude supply loss.",
+            "publication_time": "2026-10-10T06:28:53Z",
+            "permalink": "https://t.me/marketfeed/1055556"
+          },
+          {
+            "source_id": "967686",
+            "quote": "RUSSIA'S OIL EXPORTS FROM WESTERN PORTS IN MAY WERE UP 15% M/M AFTER DRONE ATTACKS DISRUPTED REFINING - SOURCES",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Refining disruptions shifted crude into exports, adding crude supply and thus pressuring Brent.",
+            "publication_time": "2026-06-02T13:25:43Z",
+            "permalink": "https://t.me/marketfeed/967686"
+          },
+          {
+            "source_id": "1053086",
+            "quote": "RUSSIA’S VOLGOGRAD REFINERY COMPLETELY HALTED CRUDE PROCESSING ON OCTOBER 2 AFTER EQUIPMENT WAS DAMAGED IN A DRONE ATTACK, INDUSTRY SOURCES TOLD REUTERS.",
+            "kind": "fundamental_fact",
+            "direction": "mixed",
+            "interpretation": "A large refinery halt reduces Russian crude intake, so it cannot be automatically read as bullish for Brent crude.",
+            "publication_time": "2026-10-06T15:05:52Z",
+            "permalink": "https://t.me/marketfeed/1053086"
+          },
+          {
+            "source_id": "1050327",
+            "quote": "OIL FUTURES EXTEND GAINS , BRENT LAST UP 4.6%, WTI UP 2.8% AFTER CHINA SUSPENDS OIL EXPORTS",
+            "kind": "asset_attribution",
+            "direction": "positive",
+            "interpretation": "Explicitly links the sharp Brent/WTI gain to China's export suspension; product-export loss is transmitted to oil futures.",
+            "publication_time": "2026-10-01T18:06:23Z",
+            "permalink": "https://t.me/marketfeed/1050327"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Observed generalization: A consequential new attack or failure at a material crude production, dispatch or export node changes expected availability or supply risk; only claim an actual outage or volume loss when reported.",
+            "evidence_ids": [
+              "1055594",
+              "1055556"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: Material refinery disruption reduces crude intake and frees significant crude for export, easing crude availability despite tighter fuel products; establish the net channel rather than assuming all damage is bullish.",
+            "evidence_ids": [
+              "967686"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [
+          {
+            "pattern": "Observed generalization: A material Brent/WTI repricing is explicitly linked to an export restriction or product shock; retain ambiguity about the physical crude channel and keep the reaction separate.",
+            "evidence_ids": [
+              "1050327"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "keywords": [
+          "export terminal",
+          "oil dispatch",
+          "pipeline outage",
+          "refinery halt",
+          "crude intake",
+          "diesel shortage",
+          "fuel export ban",
+          "product exports",
+          "refining runs",
+          "Russian energy infrastructure"
+        ],
+        "not_sufficient_for_high": [
+          "A refinery fire automatically treated as crude-production loss.",
+          "Natural-gas or product-price stress automatically assigned a strong Brent direction."
+        ],
+        "uncertainty": "Direction can be mixed or unresolved. The China reaction is evidence of attention and reported sensitivity, not proof that China stopped exporting crude."
+      },
+      {
+        "id": "physical_production_interruptions",
+        "name": "Large production interruptions and restarts",
+        "mechanism": "A substantial unexpected loss of producing capacity tightens prompt crude supply; restoration returns barrels. Regional fractions should be interpreted with the reported barrels/day and duration when available.",
+        "prominence": "active",
+        "sensitivity": "high",
+        "state": "supported",
+        "why_now": "October 7-9 reports escalated from about a quarter of US Gulf output shut in to around 1.5 million b/d / 72%. These are the last available reports before the cutoff; persistence or subsequent recovery is not assumed.",
+        "evidence": [
+          {
+            "source_id": "1054097",
+            "quote": "US GULF SHUTS IN 511,619 B/D OR 25.08% OIL PRODUCTION - MMA",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Initial large crude production shut-in, a direct physical supply reduction.",
+            "publication_time": "2026-10-07T19:43:52Z",
+            "permalink": "https://t.me/marketfeed/1054097"
+          },
+          {
+            "source_id": "1054816",
+            "quote": "US GULF SHUTS IN 1.3 MILLION B/D OR 63% OIL PRODUCTION - MMA",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Shut-ins more than doubled within the window, materially tightening near-term US crude supply.",
+            "publication_time": "2026-10-08T17:25:09Z",
+            "permalink": "https://t.me/marketfeed/1054816"
+          },
+          {
+            "source_id": "1055385",
+            "quote": "US GULF SHUTS IN 1.5 MILLION B/D OR 72% OF OIL PRODUCTION - MMA.",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Further escalation to nearly three-quarters of Gulf output removed from the market.",
+            "publication_time": "2026-10-09T16:34:11Z",
+            "permalink": "https://t.me/marketfeed/1055385"
+          },
+          {
+            "source_id": "1055391",
+            "quote": "THE U.S. GULF OF MEXICO HAS SHUT IN 71.5% OF DAILY OIL PRODUCTION AND 58.8% OF NATURAL GAS OUTPUT, ACCORDING TO THE MARINE MINERALS ADMINISTRATION.",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "Confirms the scale of offshore production loss and evacuations, supporting supply-shock interpretation.",
+            "publication_time": "2026-10-09T16:49:57Z",
+            "permalink": "https://t.me/marketfeed/1055391"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Observed generalization: An unexpected large production interruption, or material escalation in its reported scale or duration, removes meaningful crude supply from a major producing region.",
+            "evidence_ids": [
+              "1054097",
+              "1055385"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Inferred opposite: A consequential confirmed restart or recovery restores a substantial share of the disrupted crude output, reducing the expected shortage; assess the new recovery delta.",
+            "evidence_ids": [
+              "1054816",
+              "1055385"
+            ],
+            "pattern_basis": "inferred_opposite"
+          }
+        ],
+        "high_market_reaction_patterns": [],
+        "keywords": [
+          "production shut-in",
+          "offshore platforms",
+          "hurricane",
+          "storm evacuation",
+          "output offline",
+          "barrels per day lost",
+          "production restart",
+          "force majeure",
+          "supply recovery"
+        ],
+        "not_sufficient_for_high": [
+          "A weather warning or evacuation plan with no consequential production implication.",
+          "Repeated percentages of the same outage counted as independent lost barrels."
+        ],
+        "uncertainty": "Historical percentages are examples, not fixed significance thresholds; storm and route losses may overlap in the same supply balance."
+      },
+      {
+        "id": "producer_supply_recovery",
+        "name": "Producer policy, replacement flows and accessible supply",
+        "mechanism": "Actual producer output/export recovery, functioning bypass routes and consequential production decisions can offset disruption elsewhere. Quotas, capacity and selling prices are different from delivered barrels.",
+        "prominence": "active",
+        "sensitivity": "high",
+        "state": "contested",
+        "why_now": "September reports described Gulf export recovery; October reports described Saudi pipeline recovery and an oil decline attributed to deep Saudi selling-price cuts. Earlier OPEC+ quota decisions teach the policy channel but do not establish a new October production change.",
+        "evidence": [
+          {
+            "source_id": "1050113",
+            "quote": "SAUDI EAST-WEST CRUDE PIPELINE RECOVERS TO 5.5 MLN B/D - ARGUS",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Restored high-flow pipeline capacity reduces export-route risk and increases accessible barrels.",
+            "publication_time": "2026-10-01T15:54:00Z",
+            "permalink": "https://t.me/marketfeed/1050113"
+          },
+          {
+            "source_id": "1052502",
+            "quote": "OIL FELL NEARLY 2% AFTER SAUDI ARAMCO CUT ARAB LIGHT PRICES FOR ASIAN BUYERS TO $5 A BARREL BELOW THE REGIONAL BENCHMARK, THE LOWEST LEVEL IN SIX YEARS",
+            "kind": "asset_attribution",
+            "direction": "negative",
+            "interpretation": "Reported Brent/WTI decline explicitly tied to the Saudi price cut and recovered Hormuz flows.",
+            "publication_time": "2026-10-05T22:01:48Z",
+            "permalink": "https://t.me/marketfeed/1052502"
+          },
+          {
+            "source_id": "970866",
+            "quote": "SEVEN OPEC+ NATIONS TO INCREASE OIL OUTPUT LIMITS BY 188,000 BPD FOR JULY, STATEMENT SAYS",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Confirmed OPEC+ supply increase, a direct bearish fundamental.",
+            "publication_time": "2026-06-07T12:49:56Z",
+            "permalink": "https://t.me/marketfeed/970866"
+          },
+          {
+            "source_id": "1049015",
+            "quote": "MIDDLE EAST CRUDE EXPORTS HAVE REBOUNDED TO 98% OF PREWAR LEVELS, REACHING ROUGHLY 17.5 MILLION BARRELS PER DAY, ACCORDING TO JPMORGAN.",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Near-complete recovery of Middle East crude exports is a major counterweight to earlier supply fears.",
+            "publication_time": "2026-09-30T13:23:58Z",
+            "permalink": "https://t.me/marketfeed/1049015"
+          },
+          {
+            "source_id": "980755",
+            "quote": "IRAQ RAISES SOUTHERN OILFIELD PRODUCTION BY 250,000 BPD TO AROUND 1.75 MILLION BPD – TWO OIL OFFICIALS TO REUTERS",
+            "kind": "fundamental_fact",
+            "direction": "negative",
+            "interpretation": "Iraqi production recovery is material and reinforces the trend of returning supply.",
+            "publication_time": "2026-06-19T14:58:48Z",
+            "permalink": "https://t.me/marketfeed/980755"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Inferred opposite: An unexpected material production restraint, failed recovery or loss of an expected replacement route tightens accessible supply relative to the baseline.",
+            "evidence_ids": [
+              "1050113",
+              "1049015",
+              "980755"
+            ],
+            "pattern_basis": "inferred_opposite"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: Actual sizable production/export recovery or a functioning bypass restores accessible barrels; distinguish concrete output decisions from delivery and evaluate the net offset to other losses.",
+            "evidence_ids": [
+              "1050113",
+              "1049015",
+              "980755"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [
+          {
+            "pattern": "Observed generalization: A material oil move is explicitly attributed to a major producer's selling-price change; treat it as a reported availability/demand signal, not proof of new physical barrels.",
+            "evidence_ids": [
+              "1052502"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "keywords": [
+          "OPEC+",
+          "output quotas",
+          "production decision",
+          "Saudi Arabia",
+          "Iraq",
+          "Kuwait",
+          "East-West pipeline",
+          "bypass route",
+          "exports recover",
+          "official selling price",
+          "OSP"
+        ],
+        "not_sufficient_for_high": [
+          "Unchanged quotas, routine remarks, unused capacity or a small already-expected quota increase alone.",
+          "Adding rerouted exports to production as if they were separate new supply."
+        ],
+        "uncertainty": "Bank estimates of Gulf exports have different scopes and dates. Their numerical levels are not directly comparable or independent confirmations."
+      },
+      {
+        "id": "demand_balance_inventories",
+        "name": "Demand, net supply-demand balance and inventory buffers",
+        "mechanism": "Material demand changes and inventory surprises change expected net crude availability. When supply and demand move together, judge the balance: demand destruction can coexist with a widening shortage. Thin buffers amplify new shocks without making every warning a new shock.",
+        "prominence": "active",
+        "sensitivity": "high",
+        "state": "contested",
+        "why_now": "Six-month evidence includes an August widening deficit forecast, pressure from a large inventory build, a bullish smaller-than-expected build, September demand downgrades and October warnings on thin buffers. This is a contested balance mechanism; higher price targets or CEO scenarios alone establish attention, not a new physical shortage.",
+        "evidence": [
+          {
+            "source_id": "1016942",
+            "quote": "IEA FORECASTS OIL MARKET 1.8 MILLION BPD DEFICIT IN Q3 ON RENEWED MIDDLE EAST CONFLICT, UP FROM 800,000 BPD SHORTFALL PROJECTED IN JULY ...",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "IEA's deficit upgrade provides a bullish fundamental counterweight to OPEC demand cuts and modest quota increases.",
+            "publication_time": "2026-08-12T08:01:40Z",
+            "permalink": "https://t.me/marketfeed/1016942"
+          },
+          {
+            "source_id": "1018028",
+            "quote": "A LARGE 17.4 MLN-BARREL RISE IN U.S. CRUDE INVENTORIES ADDED NEAR-TERM PRESSURE.",
+            "kind": "asset_attribution",
+            "direction": "negative",
+            "interpretation": "Explicit attribution of price pressure to the inventory build supports the transmission from data to market.",
+            "publication_time": "2026-08-13T17:09:18Z",
+            "permalink": "https://t.me/marketfeed/1018028"
+          },
+          {
+            "source_id": "1025334",
+            "quote": "THE LATEST U.S. INVENTORY DATA IS BULLISH FOR OIL PRICES. CRUDE INVENTORIES INCREASED BY JUST 95,000 BARRELS, DRAMATICALLY BELOW THE EXPECTED 1.58 MILLION-BARREL BUILD.",
+            "kind": "fundamental_fact",
+            "direction": "positive",
+            "interpretation": "A subsequent much-smaller build and sharp product draws reverse the prior bearish inventory signal, showing week-to-week volatility.",
+            "publication_time": "2026-08-26T14:32:24Z",
+            "permalink": "https://t.me/marketfeed/1025334"
+          },
+          {
+            "source_id": "1036002",
+            "quote": "IEA: 2026 WORLD OIL DEMAND TO DROP BY 2.5 MILLION BPD (PREV. FORECAST 1.6 MILLION BPD DROP), CITING IMPASSE IN US-IRAN TALKS ON RESOLVING THEIR CONFLICT.",
+            "kind": "scenario",
+            "direction": "negative",
+            "interpretation": "IEA downgrades world oil demand sharply, increasing expected surplus pressure.",
+            "publication_time": "2026-09-11T08:01:26Z",
+            "permalink": "https://t.me/marketfeed/1036002"
+          },
+          {
+            "source_id": "1052028",
+            "quote": "ARAMCO CEO: GLOBAL OIL SUPPLY CUSHIONS 'SCARILY THIN’",
+            "kind": "scenario",
+            "direction": "positive",
+            "interpretation": "A major producer CEO states low spare/buffer supply, supporting higher risk premium; opinion-based.",
+            "publication_time": "2026-10-05T08:12:35Z",
+            "permalink": "https://t.me/marketfeed/1052028"
+          }
+        ],
+        "high_positive_patterns": [
+          {
+            "pattern": "Observed generalization: A quantified, consequential revision to aggregate supply/demand materially widens an expected deficit, or an outsized/persistent inventory surprise materially tightens availability; forecasts retain forecast status and routine prints are insufficient.",
+            "evidence_ids": [
+              "1016942",
+              "1025334"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "pattern": "Observed generalization: A substantial unexpected inventory accumulation or persistent material demand deterioration eases net crude availability after supply changes are considered; weaker demand alone need not outweigh a larger supply loss.",
+            "evidence_ids": [
+              "1018028",
+              "1036002"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "high_market_reaction_patterns": [
+          {
+            "pattern": "Observed generalization: A new market report explicitly links material oil pressure or support to a significant inventory surprise; keep the reaction linked to the same data release.",
+            "evidence_ids": [
+              "1018028",
+              "1025334"
+            ],
+            "pattern_basis": "observed_generalization"
+          }
+        ],
+        "keywords": [
+          "oil demand",
+          "China crude imports",
+          "refinery runs",
+          "IEA balance",
+          "OPEC demand",
+          "EIA inventories",
+          "inventory draw",
+          "inventory build",
+          "expected deficit",
+          "supply surplus",
+          "demand destruction",
+          "supply cushion"
+        ],
+        "not_sufficient_for_high": [
+          "A bank price-target revision, dramatic conditional scenario or routine CEO warning alone.",
+          "A routine inventory print or isolated macro headline without a material net-balance transmission."
+        ],
+        "uncertainty": "No econometric causal weights or numerical high-impact thresholds were estimated. Current inventory tightness is not verified merely by a producer's opinion."
+      }
+    ],
+    "relationships": [
+      {
+        "from_driver": "emergency_reserve_supply",
+        "to_driver": "shipping_geopolitical_risk",
+        "type": "competing_explanation",
+        "evidence_ids": [
+          "1051058",
+          "1054236"
+        ],
+        "certainty": "inferred"
+      },
+      {
+        "from_driver": "producer_supply_recovery",
+        "to_driver": "shipping_geopolitical_risk",
+        "type": "competing_explanation",
+        "evidence_ids": [
+          "1049015",
+          "1054236"
+        ],
+        "certainty": "inferred"
+      },
+      {
+        "from_driver": "physical_production_interruptions",
+        "to_driver": "demand_balance_inventories",
+        "type": "reinforcing",
+        "evidence_ids": [
+          "1055385",
+          "1052028"
+        ],
+        "certainty": "inferred"
+      }
+    ],
+    "priority_changes": [],
+    "unresolved": [
+      "The relative power of drivers is not causally calibrated; a repost count is not an independent impact weight.",
+      "Shipping attacks and headline restrictions can coexist with recovered aggregate flows; risk premium and actual lost supply remain separate.",
+      "Latest weather reports are from October 9; no post-cutoff recovery or continuation is assumed.",
+      "Product-market restrictions and refinery damage need a net crude transmission; leave direction mixed/unclear when unresolved.",
+      "This opening state was reconstructed later from pre-cutoff headlines, not available as a model output during the source period."
+    ]
+  },
+  "available_at_utc": "2026-10-21T09:51:54.017006Z",
+  "source_cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "prompt_version": "oil-opening-worldview-pro-v1",
+  "source_review": {
+    "reviewed_at_utc": "2026-10-21T09:51:54.017031Z",
+    "review_version": "oil-generic-impact-source-review-v1",
+    "source_snapshot_file": "opening/main_response_for_review.json",
+    "source_snapshot_hash": "a047298cf18c882956ee51421167da29e538607c5561a4cb7920a31a9bf8c70b",
+    "monthly_maps_hash": "1c28465d5a98bc7655d52aaff4ac30d245a36fd0f476902af8d59494855d2741",
+    "extra_model_calls": 0,
+    "changes": [
+      "Generalized named incidents and historical numerical examples into conditional mechanisms without guaranteed future price responses.",
+      "Moved reaction-only evidence out of fundamental high patterns; merged ambiguous China product headlines into the refinery/product transmission card.",
+      "Removed price-target revisions and extreme scenarios as standalone high-impact fundamentals.",
+      "Restored omitted six-month demand, inventory, producer-policy and supply-recovery evidence from the same frozen evidence maps.",
+      "Marked inferred opposite patterns explicitly and preserved mixed direction, forecast status, retrospective source timing and competing balances."
+    ]
+  }
+}

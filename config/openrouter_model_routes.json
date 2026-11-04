@@ -1,0 +1,59 @@
+{
+  "schema": "openrouter-model-routes-v2",
+  "status": "runtime_integrated",
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "provider": {
+        "order": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "only": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepInfra",
+        "DeepSeek"
+      ],
+      "input_price_cap_per_million": 0.2,
+      "output_price_cap_per_million": 0.6,
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning_enabled": false
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "provider": {
+        "order": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "only": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepSeek",
+        "Baidu"
+      ],
+      "input_price_cap_per_million": 1.4,
+      "output_price_cap_per_million": 4.0,
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning_enabled": false
+    }
+  },
+  "notes": [
+    "Provider fallback is restricted to the listed endpoints of the same model.",
+    "New preparations freeze these settings. Existing runs retain their original bindings.",
+    "No global FP8 filter: DeepSeek reports unknown quantization.",
+    "Flash price caps are retained at 0.20/0.60 USD per million input/output tokens. A provider above a cap is ineligible even when listed.",
+    "Pro caps are 1.40/4.00 USD per million input/output tokens. No paid Pro call has been performed.",
+    "Reasoning is disabled; workflow reasoning=low is a compatibility field, not wire reasoning effort."
+  ],
+  "key_file": "_secrets/openrouter_api.txt"
+}

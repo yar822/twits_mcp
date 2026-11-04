@@ -1,8 +1,18 @@
 telegram:
-  channel_id: -1001203560567
-  channel_title: MarketTwits
-  channel_username: markettwits
-  history_start: "2024-01-01T00:00:00Z"
+  default_channel: markettwits
+  channels:
+    markettwits:
+      channel_id: -1001203560567
+      channel_title: MarketTwits
+      channel_username: markettwits
+      history_start: "2024-01-01T00:00:00Z"
+      matching: hashtags
+    marketfeed:
+      channel_id: -1001263412188
+      channel_title: Market News Feed
+      channel_username: marketfeed
+      history_start: "2024-01-01T00:00:00Z"
+      matching: text
 
 storage:
   database: data/market_twits.sqlite3

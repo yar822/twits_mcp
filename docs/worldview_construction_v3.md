@@ -1,0 +1,9 @@
+# Construction runner v1.2 fast recovery
+
+Use `python -m worldview_create.job prepare --instrument <asset> --cutoff-exclusive-utc <UTC> --run <new-run>` followed by construct/refine. Optional `--parent-run` is accepted only when all parent requests are positively proven unsent, exact prompts/evidence/body match and no parent draft exists. Preparation binds original audits/hashes and inherits the existing deadline; it never resends a completed/uncertain output. Frozen parent code/results remain unchanged.
+
+The finite supervisor holds an OS owner lock and persists each attempt, generation, phase, next cycle and no-progress deadline. Safe pre-delivery failures get bounded same-backend continuations; uncertain/partial delivery, schema/content failures and protected stops are terminal holds. Existing intent requires explicit resume. Successful model stages extend the one-hour native-progress deadline; health checks and imports never extend it.
+
+No redundant probe is required when the shared gate is clear: ordinary controller pacing/cooldowns still apply. A transport stop gets an immediate check after its actual cooldown, then ten-second intervals, at most three per shared cycle; failed cycles wait ten minutes. State is captured immediately before the check; observations are logged before reconciliation. Newer/auth/quota stops are protected. Probe uses the same Node executable, sanitized environment and fetch/Undici HTTP stack, without credentials or inference. Old helpers and frozen jobs retain their original versions.
+
+No model call occurs on preparation/import/verification. Prompt schema2.5.8 and Gold judging calibration are unchanged. Source review, pre-cutoff retrieval examples, refinement and final acceptance remain mandatory. Settings selection does not authorize inference/publication/services.

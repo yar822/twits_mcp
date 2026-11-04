@@ -1,0 +1,90 @@
+{
+  "version": "light-worldview-judge-v2.8-draft",
+  "status": "draft_prepared_not_model_tested",
+  "created_at_utc": "2026-10-27T22:48:54.002083+00:00",
+  "parent": "light-worldview-judge-v2.7-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_8_draft.txt",
+    "sha256": "887e95b79b986c36b40f419ada1b89ec3fd2c5723de1ee2ba91a223df9ba4633"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_7_draft.txt",
+    "sha256": "159288150bb70a0b6f76594166fb0d66358e5863e424605eafd07f4095f7e27b"
+  },
+  "change": "Use historical observed-strength evidence as conditional sensitivity context;no automatic grade/return transfer. High/Medium/Low,source independence,relevance gate and seven-field output unchanged.",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated:strength=null,direction=unclear;unrelated:topics=[];uncertain:strength=pending.",
+  "compatibility": "Same light-seven-field-contract-v2.7.0 validator and seven-field output. New frozen prefix required;old runs unchanged.",
+  "worldview_compatibility": "Accept source-grounded observed_strength semantic entries without evidence IDs;mechanism-only older references remain usable without fabricated sensitivity.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "model_quality_tested": false,
+    "same_seven_field_names_and_order": true
+  },
+  "high_definition_sha256": "6e7fa7b985bd1d84d27700e17383a56117514f0efb0dddc974e1fc00b80b9707",
+  "limitations": [
+    "Model relevance and peer independence untested.",
+    "Visible batch peers can still influence judgments despite instructions.",
+    "Historical other results retain their original semantics; do not automatically relabel as unrelated."
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [
+        "other"
+      ],
+      "added": [
+        "unrelated"
+      ]
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v27.py",
+    "version": "light-seven-field-contract-v2.7.0",
+    "sha256": "1e8b75d564bcebd3d13c0fb414f245f7fad24a6d875fa927903126faf88ea54a"
+  },
+  "pending_worldview": {
+    "status": "awaiting_user_notification",
+    "selected_version": null,
+    "selected_reference_sha256": null,
+    "cooked_prefix_prepared": false
+  },
+  "workflow": {
+    "path": "docs/light_worldview_judge_workflow_v2_7.md",
+    "sha256": "f3aa558086ef2b50bc1802a638cc74577b65cb5d5c96ddb8f499acc4125f696c"
+  }
+}

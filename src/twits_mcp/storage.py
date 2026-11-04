@@ -9,6 +9,7 @@ from threading import Lock
 
 from .hashtags import normalize_hashtag
 from .models import ChannelMessage
+from .relevance import TopicClassifier, text_hash
 
 
 AUDIT_FIELDS = (
@@ -62,6 +63,27 @@ class MessageStorage:
                 CREATE INDEX IF NOT EXISTS hashtags_lookup
                     ON message_hashtags(channel_id, hashtag, message_id);
 
+                CREATE TABLE IF NOT EXISTS message_classifications (
+                    channel_id INTEGER NOT NULL,
+                    message_id INTEGER NOT NULL,
+                    fingerprint TEXT NOT NULL,
+                    input_hash TEXT NOT NULL,
+                    classification_json TEXT NOT NULL,
+                    PRIMARY KEY(channel_id, message_id),
+                    FOREIGN KEY(channel_id, message_id)
+                        REFERENCES messages(channel_id, message_id) ON DELETE CASCADE
+                );
+                CREATE TABLE IF NOT EXISTS message_topic_tags (
+                    channel_id INTEGER NOT NULL,
+                    message_id INTEGER NOT NULL,
+                    topic TEXT NOT NULL,
+                    PRIMARY KEY(channel_id, message_id, topic),
+                    FOREIGN KEY(channel_id, message_id)
+                        REFERENCES message_classifications(channel_id, message_id) ON DELETE CASCADE
+                );
+                CREATE INDEX IF NOT EXISTS topics_lookup
+                    ON message_topic_tags(channel_id, topic, message_id);
+
                 CREATE TABLE IF NOT EXISTS sync_coverage_ranges (
                     channel_id INTEGER NOT NULL,
                     covered_from TEXT NOT NULL,
@@ -72,6 +94,10 @@ class MessageStorage:
                 """
             )
 
+            columns = {row[1] for row in connection.execute("PRAGMA table_info(messages)")}
+            if "urls_json" not in columns:
+                connection.execute("ALTER TABLE messages ADD COLUMN urls_json TEXT NOT NULL DEFAULT '[]'")
+
     def upsert_messages(self, messages: list[ChannelMessage]) -> None:
         if not messages:
             return
@@ -81,13 +107,14 @@ class MessageStorage:
                     """
                     INSERT INTO messages (
                         channel_id, message_id, message_datetime, message,
-                        views_count, hashtags_json
-                    ) VALUES (?, ?, ?, ?, ?, ?)
+                        views_count, hashtags_json, urls_json
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?)
                     ON CONFLICT(channel_id, message_id) DO UPDATE SET
                         message_datetime=excluded.message_datetime,
                         message=excluded.message,
                         views_count=excluded.views_count,
-                        hashtags_json=excluded.hashtags_json
+                        hashtags_json=excluded.hashtags_json,
+                        urls_json=excluded.urls_json
                     """,
                     (
                         item.channel_id,
@@ -96,6 +123,7 @@ class MessageStorage:
                         item.text,
                         item.views_count,
                         json.dumps(item.hashtags, ensure_ascii=False),
+                        json.dumps(item.urls, ensure_ascii=False),
                     ),
                 )
                 connection.execute(
@@ -178,6 +206,18 @@ class MessageStorage:
                 ],
             )
 
+    def message_by_id(self, channel_id: int, message_id: int) -> sqlite3.Row | None:
+        """Exact archived source/ID lookup with a read-only SQLite connection."""
+        if type(message_id) is not int or not 0 < message_id < 2**63:
+            raise ValueError("message_id must be a positive signed 64-bit integer")
+        with sqlite3.connect(self.database_path.resolve().as_uri()+"?mode=ro", uri=True) as connection:
+            connection.row_factory = sqlite3.Row
+            return connection.execute(
+                "SELECT message_id, message_datetime, message, views_count, hashtags_json, urls_json "
+                "FROM messages WHERE channel_id=? AND message_id=?",
+                (channel_id, message_id),
+            ).fetchone()
+
     def newest_message(self, channel_id: int) -> tuple[int | None, datetime | None]:
         with self._connect() as connection:
             row = connection.execute(
@@ -200,7 +240,7 @@ class MessageStorage:
         placeholders = ",".join("?" for _ in hashtags)
         parameters = [channel_id, utc_iso(start), utc_iso(end), *hashtags]
         sql = f"""
-            SELECT DISTINCT m.message_datetime, m.message, m.message_id, m.hashtags_json
+            SELECT DISTINCT m.message_datetime, m.message, m.message_id, m.hashtags_json, m.urls_json
             FROM messages AS m
             JOIN message_hashtags AS h
               ON h.channel_id=m.channel_id AND h.message_id=m.message_id
@@ -217,6 +257,71 @@ class MessageStorage:
         if limit is None:
             return rows, False
         return rows[:limit], len(rows) > limit
+
+
+    def window_messages(self, channel_id: int, start: datetime, end: datetime,
+                        query: str = "", limit: int | None = None,
+                        before: tuple[str, int] | None = None,
+                        topics: tuple[str, ...] | None = None) -> list[sqlite3.Row]:
+        sql = """SELECT m.message_datetime, m.message, m.message_id, m.hashtags_json,
+                        m.urls_json, c.classification_json
+                 FROM messages m LEFT JOIN message_classifications c
+                   ON c.channel_id=m.channel_id AND c.message_id=m.message_id
+                 WHERE m.channel_id=? AND m.message_datetime>=?
+                 AND m.message_datetime<=?"""
+        params = [channel_id, utc_iso(start), utc_iso(end)]
+        if topics is not None:
+            if not topics:
+                return []
+            sql += f""" AND EXISTS (SELECT 1 FROM message_topic_tags t
+                WHERE t.channel_id=m.channel_id AND t.message_id=m.message_id
+                AND t.topic IN ({','.join('?' for _ in topics)}))"""
+            params.extend(topics)
+        if query:
+            # Literal, Unicode-aware substring matching, without LIKE wildcards.
+            sql += " AND instr(casefold(message), ?) > 0"
+            params.append(query.casefold())
+        if before:
+            sql += " AND (m.message_datetime < ? OR (m.message_datetime = ? AND m.message_id < ?))"
+            params.extend([before[0], before[0], before[1]])
+        sql += " ORDER BY m.message_datetime DESC, m.message_id DESC"
+        if limit is not None:
+            sql += " LIMIT ?"
+            params.append(limit)
+        with self._connect() as connection:
+            connection.create_function("casefold", 1, lambda value: value.casefold())
+            return connection.execute(sql, params).fetchall()
+
+    def ensure_topics(self, channel_id: int, start: datetime, end: datetime,
+                      classifier: TopicClassifier) -> int:
+        """Classify only new/edited messages or messages using an older rule set.
+
+        Hash checks also detect edits written by an older running service.
+        A transaction keeps cached metadata and indexed tags consistent.
+        """
+        with self._connect() as connection:
+            connection.create_function("text_hash", 1, text_hash)
+            connection.execute("BEGIN IMMEDIATE")
+            rows = connection.execute("""
+                SELECT m.message_id, m.message FROM messages m
+                LEFT JOIN message_classifications c
+                  ON c.channel_id=m.channel_id AND c.message_id=m.message_id
+                WHERE m.channel_id=? AND m.message_datetime>=? AND m.message_datetime<=?
+                  AND (c.fingerprint IS NULL OR c.fingerprint<>? OR c.input_hash<>text_hash(m.message))
+                """, (channel_id, utc_iso(start), utc_iso(end), classifier.fingerprint)).fetchall()
+            for row in rows:
+                result = classifier.classify(row["message"])
+                connection.execute("""INSERT INTO message_classifications VALUES (?,?,?,?,?)
+                    ON CONFLICT(channel_id,message_id) DO UPDATE SET
+                    fingerprint=excluded.fingerprint, input_hash=excluded.input_hash,
+                    classification_json=excluded.classification_json""",
+                    (channel_id, row["message_id"], classifier.fingerprint, text_hash(row["message"]),
+                     json.dumps(result, ensure_ascii=False)))
+                connection.execute("DELETE FROM message_topic_tags WHERE channel_id=? AND message_id=?",
+                                   (channel_id, row["message_id"]))
+                connection.executemany("INSERT INTO message_topic_tags VALUES (?,?,?)",
+                                       [(channel_id, row["message_id"], tag) for tag in result["topic_tags"]])
+            return len(rows)
 
 
 class DownloadAuditLog:

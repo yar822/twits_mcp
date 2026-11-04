@@ -1,0 +1,80 @@
+{
+  "asset": "GD",
+  "name": "Gold / GD (USD gold benchmark)",
+  "aliases": [
+    "GD",
+    "Gold",
+    "XAUUSD",
+    "XAU/USD",
+    "GC1!"
+  ],
+  "profile_version": "gold-gd-marketfeed-compact-opening-v2",
+  "direction_definition": "Positive means upward pressure on gold priced in USD; negative means downward pressure. This framework does not infer GD contract currency, futures basis or roll specifications. Materiality, credibility, novelty and actionability are separate.",
+  "reference_role": "asset_reference",
+  "context_role": "gold_macro_context",
+  "channels": {
+    "-1001263412188": "marketfeed"
+  },
+  "index_pattern": "\\b(?:gold|bullion|XAU|XAUUSD)\\b|XAU/USD|(?<!\\w)GC1!(?!\\w)",
+  "region_pattern": "\\b(?:Federal Reserve|FOMC|Fed|Treasury yields?|real yields?|real rates?|DXY|dollar index|CPI|PCE|central banks?|reserve diversification|debasement|sovereign debt|precious metals?)\\b",
+  "cross_asset_pattern": "\\b(?:Brent|WTI|Hormuz|oil prices?|risk.off|risk.on|geopolitical|sovereign debt|fiscal deficit)\\b",
+  "broad_equities_pattern": "\\b(?:rate cuts?|rate hikes?|inflation|yields?|dollar|liquidity|reserve diversification|debasement|precious metals?|central banks?)\\b",
+  "causal_pattern": "\\b(?:because|amid|after|on hopes|driven|weigh\\w*|lift\\w*|due to|as|despite|following|linked|trigger\\w*|fuel\\w*|support\\w*)\\b",
+  "action_pattern": "\\b(?:agrees?|announc\\w*|approv\\w*|reject\\w*|buy\\w*|bought|purchas\\w*|sell\\w*|sold|inflows?|outflows?|cuts?|raises?|hikes?|ban\\w*|releases?|inflation|rates?|liquidat\\w*|hack\\w*|surge\\w*|plung\\w*|fall\\w*|rise\\w*|rall\\w*|drop\\w*|withdraw\\w*|default\\w*|halt\\w*|suspend\\w*|resume\\w*)\\b",
+  "publication_pattern": "Market News Digest|Digested by|\\b(?:sponsored|subscribe now|webinar registration|economic calendar|CRYPTO UPDATE)\\b|WEEKEND\\s+MARKETS|WEEKEND\\s+MARKET\\s+UPDATE|IGWEEKENDMARKETS|LOOKING AHEAD, HIGHLIGHTS INCLUDE",
+  "satire_pattern": "\\b(?:satire|parody)\\b",
+  "counterexample_pattern": "\\b(?:no reaction|did not react|despite|however|uncorrelated|decoupl\\w*|safe.haven|not a hedge)\\b",
+  "topics": [
+    {
+      "id": "official_reserve_demand",
+      "pattern": "\\b(?:central banks?|PBOC|reserves?|reserve diversification|official sector|de.dollari\\w*)\\b"
+    },
+    {
+      "id": "investment_physical_flows",
+      "pattern": "\\b(?:ETF\\w*|inflows?|outflows?|retail|jewell?ery|physical demand|premiums?|tonnes?|ounces?|bullion demand|bar and coin)\\b"
+    },
+    {
+      "id": "rates_real_yields",
+      "pattern": "\\b(?:Fed|FOMC|rates?|yields?|inflation|CPI|PCE|payrolls?|jobs|recession|buybacks?|monetary)\\b"
+    },
+    {
+      "id": "dollar_fiscal_confidence",
+      "pattern": "\\b(?:dollar|DXY|debasement|fiscal|deficits?|sovereign|debt|currency|currencies|devaluation)\\b"
+    },
+    {
+      "id": "geopolitics_safe_haven",
+      "pattern": "\\b(?:Iran|Hormuz|war|peace|ceasefire|oil|safe.haven|risk.off|risk.on|geopolitical|tariffs?)\\b"
+    },
+    {
+      "id": "liquidity_positioning_supply",
+      "pattern": "\\b(?:liquidat\\w*|margin|position\\w*|profit.taking|funding|leverage|mining|mine|supply|refiner\\w*|export|import|volatility|short squeeze)\\b"
+    }
+  ],
+  "max_evidence": 96,
+  "max_packet_chars": 52000,
+  "max_excerpt_chars": 600,
+  "index_quota": 76,
+  "context_quota": 16,
+  "exploration_quota": 4,
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": {
+    "only": [
+      "baidu/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "max_price": {
+      "prompt": 1.5,
+      "completion": 5
+    }
+  },
+  "max_tokens": 6500,
+  "reasoning": {
+    "enabled": false
+  },
+  "max_requests": 3,
+  "budget_usd": 1.0,
+  "asset_prompt": "asset_gold.txt",
+  "non_target_pattern": "virtual gold card|stolen gold bars|gold bars and cash at a house|GOLD RESERVE SUPPORTS VENEZUELA",
+  "recent_reference_quota": 8
+}

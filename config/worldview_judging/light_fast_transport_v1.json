@@ -1,0 +1,16 @@
+{
+  "version": "light-request-local-fast-transport-v1.0",
+  "connect_timeout_ms": 30000,
+  "retry_delays_ms": [
+    5000,
+    15000
+  ],
+  "max_connect_attempts": 3,
+  "transport_failures_before_cycle_wait": 3,
+  "transport_cycle_wait_seconds": 600,
+  "transport_no_progress_seconds": 3600,
+  "health_probe_required": false,
+  "failure_scope": "request",
+  "auth_quota_scope": "shared",
+  "unknown_delivery": "hold_without_replay"
+}

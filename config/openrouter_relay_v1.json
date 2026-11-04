@@ -1,0 +1,14 @@
+{
+  "schema": "openrouter-relay-binding-v1",
+  "key_file": "_secrets/openrouter_api.txt",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider_slug": "inference-net/fp8",
+  "provider_response_name": "InferenceNet",
+  "quantization": "fp8",
+  "input_price_cap_per_million": 0.2,
+  "output_price_cap_per_million": 0.6,
+  "context_window": 1040000,
+  "max_output_tokens": 65536,
+  "reasoning_enabled": false,
+  "allow_fallbacks": false
+}

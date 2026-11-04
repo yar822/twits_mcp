@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 
 from .config import Settings
 from .models import ChannelMessage
+from .relevance import TopicClassifier
 from .storage import DownloadAuditLog, MessageStorage, utc_iso
 
 
@@ -23,12 +24,18 @@ class HistorySynchronizer:
             return await self._ensure_range(start, end)
 
     async def _ensure_range(self, start: datetime, end: datetime) -> dict:
+        requested_start, requested_end = start, end
         now = datetime.now(timezone.utc)
         end = min(end, now)
         history_start = parse_datetime(self.settings.history_start)
         start = max(start, history_start)
+        bounds = {
+            "effective_start": utc_iso(start) if start <= end else None,
+            "effective_end": utc_iso(end) if start <= end else None,
+            "requested_range_covered": start <= end and start == requested_start and end == requested_end,
+        }
         if start > end:
-            return {"fetched": 0, "ranges": []}
+            return {"fetched": 0, "ranges": [], **bounds}
 
         ranges = self.storage.missing_ranges(self.settings.channel_id, start, end)
 
@@ -36,6 +43,7 @@ class HistorySynchronizer:
         for range_start, range_end in ranges:
             total += await self._fetch_range(range_start, range_end)
         return {
+            **bounds,
             "fetched": total,
             "ranges": [
                 {"from": utc_iso(value[0]), "to": utc_iso(value[1])}
@@ -61,6 +69,9 @@ class HistorySynchronizer:
             self.storage.upsert_messages(batch)
             stored_count += len(batch)
             batch.clear()
+            if self.settings.matching == "text":
+                self.storage.ensure_topics(self.settings.channel_id, start, end,
+                                           TopicClassifier(self.settings.project_root))
             self.storage.extend_coverage(self.settings.channel_id, start, end)
         except BaseException:
             # Telegram backfills can be interrupted after many batches. Preserve

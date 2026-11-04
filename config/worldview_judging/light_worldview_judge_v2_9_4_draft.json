@@ -1,0 +1,101 @@
+{
+  "version": "light-worldview-judge-v2.9.4-draft",
+  "status": "draft_prepared_not_model_tested",
+  "created_at_utc": "2026-10-29T07:23:21.028108Z",
+  "parent": "light-worldview-judge-v2.9.3-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_9_4_draft.txt",
+    "sha256": "d635ef15f530d2c92b31a32d44a3ff9f496ba6033c119b0fecc946d36b724901"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_9_3_draft.txt",
+    "sha256": "6b8d1f64ca22e1bb0b7a8b04434b982b7e6c3e0b9f3bec88d2b3298ce235ef20"
+  },
+  "change": "Broad cost/incentive/access/capacity policy changes; substantial qualitative consequences can establish High without realized flows; no automatic grade.",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain",
+    "excluded"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated/excluded:strength=null,direction=unclear;unrelated/excluded:topics=[];uncertain:strength=pending.",
+  "compatibility": "Unchanged seven-field v2.9.0 output contract and validator; prompt-only digest clarification.",
+  "worldview_compatibility": "Accept source-grounded observed_strength semantic entries without evidence IDs;mechanism-only older references remain usable without fabricated sensitivity.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "model_quality_tested": false,
+    "same_seven_field_names_and_order": true
+  },
+  "high_definition_sha256": "6e7fa7b985bd1d84d27700e17383a56117514f0efb0dddc974e1fc00b80b9707",
+  "limitations": [
+    "Model relevance and peer independence untested.",
+    "Visible batch peers can still influence judgments despite instructions.",
+    "Historical other results retain their original semantics; do not automatically relabel as unrelated."
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [],
+      "added": []
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v29.py",
+    "version": "light-seven-field-contract-v2.9.0",
+    "sha256": "895515b094c5987f154e4989a7b6c7881f668c1f838d87b0e0b7ebe9f2370c23"
+  },
+  "pending_worldview": {
+    "status": "prepared_existing_reference_unchanged",
+    "selected_version": "gold-light-worldview-v2.5.4-observed-reviewed-v1",
+    "selected_reference_path": "research/worldview_construction/gold/gold_light_worldview_v2_5_4_reviewed_20251020_v1/reference_payload.json",
+    "selected_reference_sha256": "08922e716658561b4068783e797dcd67b4adc58c335721c99c0a20023e99c465",
+    "cooked_prefix_prepared": true,
+    "actual_availability_unchanged": true
+  },
+  "workflow": {
+    "path": "docs/light_worldview_judge_workflow_v2_9.md",
+    "sha256": "d9bcafb1d25da25f40d62befc0a8114570bc1b73781b1e97a6d318a063f955be"
+  },
+  "prepared_pair": {
+    "prepared_at_utc": "2026-10-29T07:23:21.028108Z",
+    "system_prompt_path": "light_worldview_judge_v2_9_4_gold_v2_5_4_20251020_system_prompt.txt",
+    "system_prompt_sha256": "04e59f8b39b7c350b5840f57a91ec94936e38d9c69a3c64c62337aec38c014ad",
+    "worldview_version": "gold-light-worldview-v2.5.4-observed-reviewed-v1",
+    "worldview_sha256": "b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59",
+    "reference_sha256": "08922e716658561b4068783e797dcd67b4adc58c335721c99c0a20023e99c465",
+    "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+    "worldview_actual_available_at_utc": "2026-10-27T23:16:21.295723Z",
+    "reference_suffix_unchanged": true,
+    "executed": false
+  }
+}

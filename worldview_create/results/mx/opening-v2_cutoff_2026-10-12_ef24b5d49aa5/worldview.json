@@ -1,0 +1,1438 @@
+{
+  "result": {
+    "asset": "MX1!",
+    "cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+    "summary": "Dated reports describe spring/early-summer equity weakness linked to high domestic rates, ruble strength, corporate/dividend concerns and geopolitical disappointment. Diplomacy expectations remained salient into October. Sanctions and oil reactions were mixed; known ex-dividend adjustments affected the price index. These are reported drivers and conditional hypotheses, not a reconstructed return series or calibrated causal ranking.",
+    "drivers": [
+      {
+        "id": "cbr_rates_credit",
+        "name": "CBR policy rate and credit conditions",
+        "mechanism": "High key rate and hawkish CBR stance raise discount rates and debt costs, compressing equity valuations and diverting flows to OFZ deposits; rate-cut expectations can lift IMOEX.",
+        "prominence": "active",
+        "state": "contested",
+        "linkage": "reported_attribution",
+        "why_now": "April-July reports associated equity weakness with CBR policy and prolonged high rates. September sources discussed possible cuts; October commentary described lagged bond/index sensitivity. Those passages do not establish a new policy decision or its absence elsewhere before the cutoff.",
+        "evidence_ids": [
+          "markettwits:368164",
+          "markettwits:371676",
+          "markettwits:377343",
+          "markettwits:384409"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A larger-than-expected CBR rate cut or a credible shift to a dovish policy path, with falling OFZ yields and improved credit conditions, could lift IMOEX broadly.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:384409",
+              "markettwits:383515"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A surprise hawkish CBR hold or hike, or extended high-rate guidance, could deepen equity outflows and valuation compression across IMOEX.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:368164",
+              "markettwits:371676",
+              "markettwits:377343"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "The April report contrasted stalled IMOEX after a CBR meeting with strength in US futures and BTC; it indicates policy attention, not a measured isolated rate effect or confirmed index decline.",
+            "direction": "unclear",
+            "evidence_ids": [
+              "markettwits:368164"
+            ]
+          }
+        ],
+        "keywords": [
+          "ЦБ",
+          "ключевая ставка",
+          "CBR",
+          "rate cut",
+          "ОФЗ",
+          "RGBI",
+          "ястребиный"
+        ],
+        "insufficient_for_high": [
+          "Routine political remarks about rate policy",
+          "Forecasts that a cut could lift the index without an actual decision"
+        ],
+        "uncertainty": "The reports support attention to domestic financing conditions, not an isolated causal estimate or a clear current weight. Rate-cut opinions remain forecasts, and OFZ/IMOEX co-moves can diverge."
+      },
+      {
+        "id": "ruble_fx",
+        "name": "Ruble exchange rate",
+        "mechanism": "Reports associate ruble appreciation with IMOEX weakness. Exporter revenue translation is a plausible transmission; importer costs, inflation and rates can offset it. The aggregate sign is conditional.",
+        "prominence": "active",
+        "state": "supported",
+        "linkage": "reported_association",
+        "why_now": "July monitoring explicitly noted ruble strengthening coincided with IMOEX falling; May Forbes commentary cited ruble strength among factors behind index weakness. No clean one-way relationship was established.",
+        "evidence_ids": [
+          "markettwits:376677",
+          "markettwits:371676"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A material FX-driven improvement in broad exporter earnings could support IMOEX if not outweighed by inflation, financing or import-cost damage; ruble direction alone is insufficient.",
+            "basis": "inferred_opposite",
+            "evidence_ids": [
+              "markettwits:376677"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A rapid ruble appreciation, especially alongside high rates, could squeeze exporter margins and pressure IMOEX.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:376677",
+              "markettwits:371676"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "A July monitoring headline paired ruble strengthening with an IMOEX decline; preserve it as an association rather than an established recurring causal law.",
+            "direction": "negative",
+            "evidence_ids": [
+              "markettwits:376677"
+            ]
+          }
+        ],
+        "keywords": [
+          "рубль",
+          "укрепление",
+          "RUB",
+          "FX",
+          "экспортеры"
+        ],
+        "insufficient_for_high": [
+          "Small daily FX moves without index confirmation",
+          "Assumed mechanical pass-through from ruble to equities"
+        ],
+        "uncertainty": "FX direction is not deterministic; exporter vs importer and inflation/rate channels can offset each other."
+      },
+      {
+        "id": "geopolitics_diplomacy",
+        "name": "Ukraine war and peace expectations",
+        "mechanism": "Hopes for ceasefire or negotiations can lift IMOEX via risk premium compression, while escalation or stalled talks deepen the discount; repeated unfulfilled visit rumors create attention-driven volatility.",
+        "prominence": "dominant",
+        "state": "supported",
+        "linkage": "reported_attribution",
+        "why_now": "May MFA statement on Starobelsk pushed IMOEX below 2600; July Lavrov-Rubio meeting news lifted it above 2100; August-October repeated Witkoff/Kushner visit expectations caused drift and disappointment cycles.",
+        "evidence_ids": [
+          "markettwits:371503",
+          "markettwits:378427",
+          "markettwits:380443",
+          "markettwits:387503"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A substantive, unexpected agreement or negotiating breakthrough materially improving credible settlement prospects could support broad IMOEX; a routine visit rumour alone is insufficient.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:378427",
+              "markettwits:380443"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "Consequential escalation or a credible collapse of settlement prospects could pressure IMOEX by changing the conflict outlook; routine harsh rhetoric alone is insufficient.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "markettwits:371503",
+              "markettwits:381737"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "IMOEX rose on Lavrov-Rubio meeting news and on Witkoff/Kushner visit rumors, then faded when visits were denied or delayed.",
+            "direction": "mixed",
+            "evidence_ids": [
+              "markettwits:378427",
+              "markettwits:380443",
+              "markettwits:381737"
+            ]
+          }
+        ],
+        "keywords": [
+          "переговоры",
+          "мир",
+          "Уиткофф",
+          "Кушнер",
+          "Лавров",
+          "ceasefire",
+          "СВО"
+        ],
+        "insufficient_for_high": [
+          "Repeated unconfirmed visit rumors",
+          "Satirical or psychological commentary about IMOEX waiting"
+        ],
+        "uncertainty": "Attention-driven moves are frequent but often reverse; distinguishing genuine diplomatic progress from rumor cycles is difficult."
+      },
+      {
+        "id": "sanctions_access",
+        "name": "Sanctions and market access",
+        "mechanism": "Sanctions relief can improve capital access and sentiment, but enforcement risk and secondary sanctions can offset; observed reactions are non-monotonic and sometimes counterintuitive.",
+        "prominence": "active",
+        "state": "contested",
+        "linkage": "reported_association",
+        "why_now": "The July 10 source reported a fall on sanctions softening; October 7 reported little reaction to expected new sanctions. April first-use of a foreign account is access context, with no index effect established by that source.",
+        "evidence_ids": [
+          "markettwits:377281",
+          "markettwits:387809",
+          "markettwits:368765",
+          "markettwits:385154"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A concrete, unexpected removal of major sanctions or restoration of foreign capital access could lift IMOEX, but only if not accompanied by offsetting enforcement or geopolitical deterioration.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:368765"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "New large-scale sanctions or credible secondary-sanction threats, especially targeting financial access, could pressure IMOEX.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:385154",
+              "markettwits:384775"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "IMOEX fell on EU sanctions softening and barely reacted to expected new EU sanctions, showing non-monotonic response.",
+            "direction": "mixed",
+            "evidence_ids": [
+              "markettwits:377281",
+              "markettwits:387809"
+            ]
+          }
+        ],
+        "keywords": [
+          "санкции",
+          "sanctions",
+          "нерезы",
+          "адские санкции",
+          "EU",
+          "США"
+        ],
+        "insufficient_for_high": [
+          "Routine sanctions headlines without index transmission",
+          "Assumed automatic relief rally"
+        ],
+        "uncertainty": "The causes of the negative or absent reactions are not established. Expectations and competing mechanisms may offset access benefits; the supplied reports do not identify those offsets or a stable aggregate sign."
+      },
+      {
+        "id": "earnings_dividends",
+        "name": "Earnings and dividend expectations",
+        "mechanism": "Dividend cuts or cancellations reduce expected cash returns and can signal earnings stress; ex-dividend price adjustments mechanically lower a price index without destroying total-return wealth.",
+        "prominence": "active",
+        "state": "supported",
+        "linkage": "reported_attribution",
+        "why_now": "A May headline reported EPS growth at a quarter of index firms. July reporting separated past ex-dividend effects from possible further cutoff-related pressure; September dividend cancellations were an analyst forecast, not confirmed future outcomes.",
+        "evidence_ids": [
+          "markettwits:377458",
+          "markettwits:383134",
+          "markettwits:369525",
+          "markettwits:376794"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "Unexpected broad resumption of dividends by major index constituents could lift IMOEX via improved cash-return expectations.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:368479"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "Unexpected broad dividend cancellations or severe earnings deterioration across index heavyweights could pressure IMOEX beyond mechanical ex-dividend effects.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:383134",
+              "markettwits:376794"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "The July article said ex-dividend adjustments had contributed to weakness and forecast further pressure from upcoming large-constituent cutoffs; the future index level was a scenario, not an observed later result.",
+            "direction": "negative",
+            "evidence_ids": [
+              "markettwits:377458"
+            ]
+          }
+        ],
+        "keywords": [
+          "дивиденды",
+          "отсечка",
+          "earnings",
+          "прибыль",
+          "buyback",
+          "Сбер",
+          "ВТБ"
+        ],
+        "insufficient_for_high": [
+          "Routine scheduled dividend dates",
+          "Single-company dividend notices without index breadth"
+        ],
+        "uncertainty": "Mechanical ex-dividend adjustments are not fundamental losses; separating them from genuine earnings deterioration requires constituent-level data."
+      },
+      {
+        "id": "energy_exports",
+        "name": "Oil and energy export revenues",
+        "mechanism": "Oil price strength can support energy exporters, but discounts, sanctions, export volumes, taxes and FX can offset; IMOEX often failed to rally with oil.",
+        "prominence": "watch",
+        "state": "uncertain",
+        "linkage": "reported_association",
+        "why_now": "April-May and July headlines paired oil strength with IMOEX weakness or no rally. A September Urals/budget article illustrates possible offsets but does not document the index reaction. Oil transmission remains conditional.",
+        "evidence_ids": [
+          "markettwits:369041",
+          "markettwits:377178",
+          "markettwits:378887",
+          "markettwits:385146"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A sustained rise in Russian export revenues with stable or rising volumes, narrow discounts and no offsetting tax or FX drag could support IMOEX energy weight.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:385146"
+            ]
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A sharp oil price drop or export disruption, especially with volume losses, could pressure energy-heavy IMOEX.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "markettwits:378887"
+            ]
+          }
+        ],
+        "market_reaction_patterns": [
+          {
+            "text": "Oil rose while IMOEX fell on multiple occasions, showing weak or inverse short-term linkage.",
+            "direction": "mixed",
+            "evidence_ids": [
+              "markettwits:369041",
+              "markettwits:377178"
+            ]
+          }
+        ],
+        "keywords": [
+          "нефть",
+          "Urals",
+          "oil",
+          "экспорт",
+          "НПЗ",
+          "Brent"
+        ],
+        "insufficient_for_high": [
+          "Oil price moves without Russian export volume or revenue confirmation",
+          "Assumed automatic oil-to-IMOEX pass-through"
+        ],
+        "uncertainty": "Oil/index co-moves do not calibrate index sensitivity. Judge the material change in Russian export revenues, volumes, discounts, tax and FX offsets; the sampled counterexamples do not rule out future index-wide energy effects."
+      }
+    ],
+    "regime_changes": [
+      {
+        "description": "Spring and early-summer reports described weakness linked to geopolitics, financing conditions and corporate/dividend concerns. Late-July reports described a rebound and meeting-news reactions; October diplomacy headlines remained salient. This is a dated news narrative, not an independently reconstructed continuous price trend.",
+        "evidence_ids": [
+          "markettwits:368428",
+          "markettwits:377458",
+          "markettwits:378427",
+          "markettwits:379016"
+        ]
+      },
+      {
+        "description": "Sanctions sensitivity became non-monotonic: July 10 fall on EU sanctions softening and October 7 no-reaction to expected new EU sanctions challenged any simple sanctions-relief-bullish rule.",
+        "evidence_ids": [
+          "markettwits:377281",
+          "markettwits:387809"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "How a new CBR policy-path change would alter the financing burden; the sampled September opinions do not establish the next decision.",
+      "Whether diplomacy expectations are genuine or repeated rumor-driven attention cycles",
+      "How much of the July dividend-related decline was mechanical ex-dividend adjustment versus fundamental earnings deterioration",
+      "Why sanctions relief sometimes coincided with IMOEX declines rather than rallies",
+      "Under which conditions changes in net Russian energy-export earnings become index-significant; the reported weak/coincident oil moves do not establish a permanent rule."
+    ]
+  },
+  "available_at_utc": "2026-10-21T10:46:16.745914Z",
+  "source_cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "prompt_version": "compact-worldview-builder-v1",
+  "review_protocol_version": "compact-worldview-builder-v2",
+  "provider": "Baidu",
+  "model_response_available_at_utc": "2026-10-21T10:39:43.421126Z",
+  "asset_profile_version": "mx-compact-opening-v2",
+  "prompt_hash": "737e6c7929eb47958eeff8079418b7d10046736efac60930c18a2ee83c3fee97",
+  "evidence_packet_hash": "b8efb012830e8007271382515442806c03af4e38c60a22795bfc5433249fcc2b",
+  "source_attempt_hash": "bf860c779649bf4932f536797c86a59111629c355cc15934bb7738643cfb70a9",
+  "source_review": {
+    "source_attempt_hash": "bf860c779649bf4932f536797c86a59111629c355cc15934bb7738643cfb70a9",
+    "decision": "accept",
+    "reviewer": "Codex source-grounded review",
+    "review_version": "mx-source-review-v1",
+    "checks": {
+      "source_grounding": true,
+      "asset_index_linkage": true,
+      "generic_conditional_patterns": true,
+      "fundamentals_reactions_separate": true,
+      "temporal_and_claim_status": true,
+      "contradictions_and_sampling": true,
+      "no_price_confirmation_gate": true
+    },
+    "blocking_issues": [],
+    "source_corrections": [
+      {
+        "path": [
+          "summary"
+        ],
+        "before_hash": "ea72bfb0748eb8f2e88761316d2d8599b633ec226604d2b9b55f1fb230118b29",
+        "replacement": "Dated reports describe spring/early-summer equity weakness linked to high domestic rates, ruble strength, corporate/dividend concerns and geopolitical disappointment. Diplomacy expectations remained salient into October. Sanctions and oil reactions were mixed; known ex-dividend adjustments affected the price index. These are reported drivers and conditional hypotheses, not a reconstructed return series or calibrated causal ranking.",
+        "evidence_ids": [
+          "markettwits:371676",
+          "markettwits:377072",
+          "markettwits:387503",
+          "markettwits:377281",
+          "markettwits:387809",
+          "markettwits:377458"
+        ],
+        "reason": "Replace a continuous period-wide price-path assertion with explicitly dated feed evidence and preserve uncertainty about causal ranking."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "prominence"
+        ],
+        "before_hash": "00d231db1fdaf6267cdc8ccebc0bac242a514ebd871f58965653e6147abc0491",
+        "replacement": "active",
+        "evidence_ids": [
+          "markettwits:371676",
+          "markettwits:377343",
+          "markettwits:387996"
+        ],
+        "reason": "Historical high-rate pressure is supported, but the latest October evidence is a lagged bond-market warning, not proof that rates dominate the current index response."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "state"
+        ],
+        "before_hash": "b54ed9760f83ecc1e66b179535ad821d4cc4ba614075b4fa044729bc2862e83b",
+        "replacement": "contested",
+        "evidence_ids": [
+          "markettwits:371676",
+          "markettwits:377178"
+        ],
+        "reason": "High rates were named in weakness reports, while an OFZ rally without an IMOEX rally is a counterexample to a mechanical rates rule."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "why_now"
+        ],
+        "before_hash": "b0cb93c7910f992bdfc9bb01dacd74e01bbc8934a109f21afe0522900ea70bef",
+        "replacement": "April-July reports associated equity weakness with CBR policy and prolonged high rates. September sources discussed possible cuts; October commentary described lagged bond/index sensitivity. Those passages do not establish a new policy decision or its absence elsewhere before the cutoff.",
+        "evidence_ids": [
+          "markettwits:368164",
+          "markettwits:371676",
+          "markettwits:383515",
+          "markettwits:384409",
+          "markettwits:387996"
+        ],
+        "reason": "Scope the absence-of-confirmation claim to the actual sampled sources rather than claiming no easing occurred in the period."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "uncertainty"
+        ],
+        "before_hash": "48a1eee5736de1d695112d286da82f62880d7d0871598cb47cc54275af7b9962",
+        "replacement": "The reports support attention to domestic financing conditions, not an isolated causal estimate or a clear current weight. Rate-cut opinions remain forecasts, and OFZ/IMOEX co-moves can diverge.",
+        "evidence_ids": [
+          "markettwits:371676",
+          "markettwits:383515",
+          "markettwits:377178"
+        ],
+        "reason": "Remove unsupported certainty about direction and reflect the supplied rates counterexample."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "market_reaction_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "6bfd922fdc6b697f141c1ebe665511aff0c70dc4acfeb44f4055e738848b4321",
+        "replacement": "The April report contrasted stalled IMOEX after a CBR meeting with strength in US futures and BTC; it indicates policy attention, not a measured isolated rate effect or confirmed index decline.",
+        "evidence_ids": [
+          "markettwits:368164"
+        ],
+        "reason": "The Russian source says the index froze; it does not document a negative return or quantify which cause outweighed another."
+      },
+      {
+        "path": [
+          "drivers",
+          0,
+          "market_reaction_patterns",
+          0,
+          "direction"
+        ],
+        "before_hash": "b7ea6c8313b6ca7cc72fc7616d31327d24c6a7b923a052e1d80cc7f576d83abb",
+        "replacement": "unclear",
+        "evidence_ids": [
+          "markettwits:368164"
+        ],
+        "reason": "No signed IMOEX return was reported in that comparison."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "mechanism"
+        ],
+        "before_hash": "161a2a7dea0acf2dac251043258bc18612f9d2bb285cbb21a8a745889870d1d9",
+        "replacement": "Reports associate ruble appreciation with IMOEX weakness. Exporter revenue translation is a plausible transmission; importer costs, inflation and rates can offset it. The aggregate sign is conditional.",
+        "evidence_ids": [
+          "markettwits:376677",
+          "markettwits:371676"
+        ],
+        "reason": "Separate the observed association from the inferred exporter/inflation transmission instead of presenting each channel as measured."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "high_positive_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "c3985d493e7b176f3adb6df893360db60b211b46ee32db6673e560bebba6afcd",
+        "replacement": "A material FX-driven improvement in broad exporter earnings could support IMOEX if not outweighed by inflation, financing or import-cost damage; ruble direction alone is insufficient.",
+        "evidence_ids": [
+          "markettwits:376677",
+          "markettwits:371676"
+        ],
+        "reason": "Generalize the opposite of reported ruble-strength pressure without treating only an immediate emergency hike as the possible offset."
+      },
+      {
+        "path": [
+          "drivers",
+          1,
+          "market_reaction_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "8ac76023b2e386e0fcb365f5495c71903e1008896bdb5d3494e18d092e71944e",
+        "replacement": "A July monitoring headline paired ruble strengthening with an IMOEX decline; preserve it as an association rather than an established recurring causal law.",
+        "evidence_ids": [
+          "markettwits:376677"
+        ],
+        "reason": "One cited paired-move headline does not by itself establish recurrence or causality."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "high_positive_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "45e19f0fb2b784492c00a0e269012ccab296a908017c59d4a91189fed2be91c7",
+        "replacement": "A substantive, unexpected agreement or negotiating breakthrough materially improving credible settlement prospects could support broad IMOEX; a routine visit rumour alone is insufficient.",
+        "evidence_ids": [
+          "markettwits:378427",
+          "markettwits:380443",
+          "markettwits:387503"
+        ],
+        "reason": "Separate qualifying fundamental progress from the observed index reactions to meeting rumours."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "high_positive_patterns",
+          0,
+          "basis"
+        ],
+        "before_hash": "e564ce70b46a4035e7c9edc1a163bdad6a5a13a53ac1d24174ccfc24216e595e",
+        "replacement": "hypothesis",
+        "evidence_ids": [
+          "markettwits:378427",
+          "markettwits:380443"
+        ],
+        "reason": "The cited reports establish attention/reaction to visits, not a realized ceasefire framework or observed settlement breakthrough."
+      },
+      {
+        "path": [
+          "drivers",
+          2,
+          "high_negative_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "605e1301130fc90f1fb6a0e1afa9dd90dc771e7973ac9d380047e299b3288146",
+        "replacement": "Consequential escalation or a credible collapse of settlement prospects could pressure IMOEX by changing the conflict outlook; routine harsh rhetoric alone is insufficient.",
+        "evidence_ids": [
+          "markettwits:371503",
+          "markettwits:381737"
+        ],
+        "reason": "Require a material new change in the mechanism, rather than making every hard diplomatic statement a high fundamental event."
+      },
+      {
+        "path": [
+          "drivers",
+          3,
+          "why_now"
+        ],
+        "before_hash": "a1a417d56b8fa629d1b6905f592e10a402a1c5f4083b8657204dc32d853d5b79",
+        "replacement": "The July 10 source reported a fall on sanctions softening; October 7 reported little reaction to expected new sanctions. April first-use of a foreign account is access context, with no index effect established by that source.",
+        "evidence_ids": [
+          "markettwits:377281",
+          "markettwits:387809",
+          "markettwits:368765"
+        ],
+        "reason": "Remove the unsupported claim that no sustained rally followed the April access event."
+      },
+      {
+        "path": [
+          "drivers",
+          3,
+          "uncertainty"
+        ],
+        "before_hash": "dde107af3cc3f52a406b75d0105d07c1c582b70faed8a26e1903d6a53eef19c8",
+        "replacement": "The causes of the negative or absent reactions are not established. Expectations and competing mechanisms may offset access benefits; the supplied reports do not identify those offsets or a stable aggregate sign.",
+        "evidence_ids": [
+          "markettwits:377281",
+          "markettwits:387809",
+          "markettwits:368765"
+        ],
+        "reason": "Correct the unsupported statement that sanctions relief itself hurts market access; preserve unresolved causality instead of inventing an explanation."
+      },
+      {
+        "path": [
+          "drivers",
+          4,
+          "high_negative_patterns",
+          0,
+          "basis"
+        ],
+        "before_hash": "e564ce70b46a4035e7c9edc1a163bdad6a5a13a53ac1d24174ccfc24216e595e",
+        "replacement": "hypothesis",
+        "evidence_ids": [
+          "markettwits:383134",
+          "markettwits:376794"
+        ],
+        "reason": "The cited cancellation evidence is an analyst forecast and the broad market report names corporate problems; neither verifies the proposed unexpected mass-cancellation event."
+      },
+      {
+        "path": [
+          "drivers",
+          4,
+          "market_reaction_patterns",
+          0,
+          "text"
+        ],
+        "before_hash": "2d7db8e6410fc5c881e2c1877a5f06e8d80355caeb88d612b2f170b63de65d74",
+        "replacement": "The July article said ex-dividend adjustments had contributed to weakness and forecast further pressure from upcoming large-constituent cutoffs; the future index level was a scenario, not an observed later result.",
+        "evidence_ids": [
+          "markettwits:377458"
+        ],
+        "reason": "Preserve the distinction between the reported past contribution and the forecast effect of upcoming dividend dates."
+      },
+      {
+        "path": [
+          "drivers",
+          5,
+          "state"
+        ],
+        "before_hash": "d964478574f9dacaf6f440dacd259db9cf56dcf16a81e2c7c9368243fe807b8f",
+        "replacement": "uncertain",
+        "evidence_ids": [
+          "markettwits:369041",
+          "markettwits:377178",
+          "markettwits:378887"
+        ],
+        "reason": "Counterexamples weaken a simple oil-price rule, but do not establish that energy-export earnings are an invalid or permanently weak driver."
+      },
+      {
+        "path": [
+          "drivers",
+          5,
+          "why_now"
+        ],
+        "before_hash": "02a8c048b6b5df85c0392086fd56b2aab0c4890f0a8844c857d61c55ecda4741",
+        "replacement": "April-May and July headlines paired oil strength with IMOEX weakness or no rally. A September Urals/budget article illustrates possible offsets but does not document the index reaction. Oil transmission remains conditional.",
+        "evidence_ids": [
+          "markettwits:369041",
+          "markettwits:377178",
+          "markettwits:378887",
+          "markettwits:385146"
+        ],
+        "reason": "Remove the unsupported claim that the September premium failed to produce a sustained rally, and keep co-move evidence distinct from causal attribution."
+      },
+      {
+        "path": [
+          "drivers",
+          5,
+          "uncertainty"
+        ],
+        "before_hash": "135a9fe23b0d1db99e9526bb8fac8e7c42ef05eefe493b59cadeeffc2228ebc6",
+        "replacement": "Oil/index co-moves do not calibrate index sensitivity. Judge the material change in Russian export revenues, volumes, discounts, tax and FX offsets; the sampled counterexamples do not rule out future index-wide energy effects.",
+        "evidence_ids": [
+          "markettwits:385146",
+          "markettwits:369041",
+          "markettwits:377178"
+        ],
+        "reason": "Avoid extrapolating a few contradictory reactions into a permanent absence of energy relevance."
+      },
+      {
+        "path": [
+          "regime_changes",
+          0,
+          "description"
+        ],
+        "before_hash": "d3333f360b7b3704f1735db9716082d6b3766c8d1fcbc67458dafd6566e73bf7",
+        "replacement": "Spring and early-summer reports described weakness linked to geopolitics, financing conditions and corporate/dividend concerns. Late-July reports described a rebound and meeting-news reactions; October diplomacy headlines remained salient. This is a dated news narrative, not an independently reconstructed continuous price trend.",
+        "evidence_ids": [
+          "markettwits:371676",
+          "markettwits:377072",
+          "markettwits:378427",
+          "markettwits:379016",
+          "markettwits:387503"
+        ],
+        "reason": "Do not turn scattered price levels or forecasts into an exact end-to-end return series or assert trendlessness beyond supplied observations."
+      },
+      {
+        "path": [
+          "uncertainties",
+          0
+        ],
+        "before_hash": "b590b2f46e0d0a2eeb7d46244016ad338c386349ee456a76b36f2ed45ea297d7",
+        "replacement": "How a new CBR policy-path change would alter the financing burden; the sampled September opinions do not establish the next decision.",
+        "evidence_ids": [
+          "markettwits:383515",
+          "markettwits:384409"
+        ],
+        "reason": "Scope the uncertainty to the supplied forecasts and avoid asserting the actual policy history outside them."
+      },
+      {
+        "path": [
+          "uncertainties",
+          4
+        ],
+        "before_hash": "a0ba3c4ad55fe6dbd2708248704e6ce37368968b29cbdfb11855f86e39bda0b3",
+        "replacement": "Under which conditions changes in net Russian energy-export earnings become index-significant; the reported weak/coincident oil moves do not establish a permanent rule.",
+        "evidence_ids": [
+          "markettwits:385146",
+          "markettwits:369041",
+          "markettwits:377178"
+        ],
+        "reason": "Replace the ungrounded question whether oil can ever lift the index with a conditional, testable transmission question."
+      },
+      {
+        "path": [
+          "drivers",
+          4,
+          "why_now"
+        ],
+        "before_hash": "189fd7e6487e5346f1c40e1e1768db0a0a5f2834d4041b027a3b7ed31970bd24",
+        "replacement": "A May headline reported EPS growth at a quarter of index firms. July reporting separated past ex-dividend effects from possible further cutoff-related pressure; September dividend cancellations were an analyst forecast, not confirmed future outcomes.",
+        "evidence_ids": [
+          "markettwits:369525",
+          "markettwits:377458",
+          "markettwits:383134"
+        ],
+        "reason": "Avoid merging the two-year comparison of named EPS winners with an unspecified measurement period for the quarter-of-companies claim; preserve past-versus-forecast dividend timing."
+      }
+    ],
+    "notes": {
+      "source_grounding": "Reviewed full cached originals for all cited driver evidence, with particular checks of September rate scenarios, proposed dividend resumption, sanctions legislation status, FX co-moves and the ex-dividend forecast. All model references were checked against the actual 98-source packet.",
+      "asset_index_linkage": "Direct index material comes primarily from MarketTwits. Supporting Market Feed headlines are context; no exchange-company/RTS-broadcaster listing news is treated as index linkage. Rates is an active historical burden; diplomacy has recent reported index salience. Causal weights remain unresolved.",
+      "generic_conditional_patterns": "Positive/negative patterns describe material new changes, not guaranteed price responses. Hypothetical rate/dividend/access/energy effects are labelled hypotheses or inferred opposites, not observed decisions.",
+      "fundamentals_reactions_separate": "Ex-dividend price adjustments remain separate from earnings deterioration. Observed visit-rumour reactions are not evidence a fundamental ceasefire occurred. Dividend reinvestment/dip-buying is not an implemented issuer buyback.",
+      "temporal_and_claim_status": "All selected/supplemental sources precede October 12 UTC. Forecasts and unconfirmed reports retain their status; sparse reports do not prove absence of an event or later rally. Reconstruction availability is later than the source cutoff.",
+      "contradictions_and_sampling": "Inspected 21 eligible direct index references omitted by the base budget. Added two material counterexamples from the frozen audit: ex-dividend mechanics and an index fall on sanctions relief. The existing October non-reaction and oil/OFZ divergence constrain simplistic signs. Other omitted direct items were chiefly overlapping narratives, scenarios or cause-free/meme-like posts.",
+      "no_price_confirmation_gate": "Future fundamental patterns do not require an observed or subsequent return to qualify. Past reported reactions establish attention or association, not prospective causal certainty."
+    },
+    "remaining_limitations": [
+      "Six-month coverage is mechanically sampled, with sparse early direct index explanations.",
+      "No constituent return/weight attribution, realized trading impact or causal dominance was estimated.",
+      "Several useful future directional patterns remain hypotheses; the worldview is a reviewed opening framework, not a validated trading rule."
+    ]
+  },
+  "model_result_status": "corrected_after_source_review",
+  "evidence": {
+    "markettwits:368164": {
+      "id": "markettwits:368164",
+      "headline_id": "368164",
+      "channel": "markettwits",
+      "publication_time": "2026-04-27T04:31:13Z",
+      "text": "📊#акции #крипто \n\nфьючерс на SP500 обновляет рекорды \n\nBTC на максимуме с 31 января 2026г \n\nIMOEX замер в шоке от заседания ЦБР в прошлую пятницу \n\nmt в max",
+      "permalink": "https://t.me/markettwits/368164",
+      "topics": [
+        "rates_credit"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "📊#акции #крипто \n\nфьючерс на SP500 обновляет рекорды \n\nBTC на максимуме с 31 января 2026г \n\nIMOEX замер в шоке от заседания ЦБР в прошлую пятницу \n\nmt в max",
+        "start": 0,
+        "end": 156,
+        "excerpted": false
+      },
+      "score": 9.312
+    },
+    "markettwits:368428": {
+      "id": "markettwits:368428",
+      "headline_id": "368428",
+      "channel": "markettwits",
+      "publication_time": "2026-04-28T14:05:24Z",
+      "text": "⚠️🇷🇺#акции #россия \n\nIMOEX < 2700 \n\n(вот когда нефть будет выше $100... говорили они....)\n\nmt в max",
+      "permalink": "https://t.me/markettwits/368428",
+      "topics": [
+        "energy_exports"
+      ],
+      "primary_topic": "energy_exports",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \n\nIMOEX < 2700 \n\n(вот когда нефть будет выше $100... говорили они....)\n\nmt в max",
+        "start": 0,
+        "end": 99,
+        "excerpted": false
+      },
+      "score": 12.198
+    },
+    "markettwits:368479": {
+      "id": "markettwits:368479",
+      "headline_id": "368479",
+      "channel": "markettwits",
+      "publication_time": "2026-04-29T04:28:42Z",
+      "text": "🇷🇺#акции #россия \n\nДивидендная доходность индекса Мосбиржи может превзойти ставку ЦБ в 2027 году. Показатель может достичь 13,2%, если «Газпром» и сталевары возобновят выплаты — аналитики \n\nmt в max",
+      "permalink": "https://t.me/markettwits/368479",
+      "topics": [
+        "rates_credit",
+        "energy_exports",
+        "earnings_flows"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#акции #россия \n\nДивидендная доходность индекса Мосбиржи может превзойти ставку ЦБ в 2027 году. Показатель может достичь 13,2%, если «Газпром» и сталевары возобновят выплаты — аналитики \n\nmt в max",
+        "start": 0,
+        "end": 198,
+        "excerpted": false
+      },
+      "score": 14.396
+    },
+    "markettwits:368765": {
+      "id": "markettwits:368765",
+      "headline_id": "368765",
+      "channel": "markettwits",
+      "publication_time": "2026-04-30T14:41:37Z",
+      "text": "🔥🇷🇺#нерезы #акции #рынки #россия \n\nНА МОСБИРЖЕ ПРОШЛА ПЕРВАЯ СДЕЛКА С ИНОСТРАЦЕМ ЧЕРЕЗ СЧЕТА ТИПА «ИН»  \n\nИностранный инвестор впервые провел в России биржевую сделку по покупке активов на локальном рынке через специальные счета типа «Ин», узнал РБК. Речь идет об использовании нового капитала, заведенного в страну после июля 2025 года\n\nmt в max",
+      "permalink": "https://t.me/markettwits/368765",
+      "topics": [
+        "fx_fiscal"
+      ],
+      "primary_topic": "fx_fiscal",
+      "role": "broad_equity_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🔥🇷🇺#нерезы #акции #рынки #россия \n\nНА МОСБИРЖЕ ПРОШЛА ПЕРВАЯ СДЕЛКА С ИНОСТРАЦЕМ ЧЕРЕЗ СЧЕТА ТИПА «ИН»  \n\nИностранный инвестор впервые провел в России биржевую сделку по покупке активов на локальном рынке через специальные счета типа «Ин», узнал РБК. Речь идет об использовании нового капитала, заведенного в страну после июля 2025 года\n\nmt в max",
+        "start": 0,
+        "end": 346,
+        "excerpted": false
+      },
+      "score": 6.692
+    },
+    "markettwits:369041": {
+      "id": "markettwits:369041",
+      "headline_id": "369041",
+      "channel": "markettwits",
+      "publication_time": "2026-05-04T16:08:32Z",
+      "text": "⚠️🇷🇺#акции #россия \n\nНЕФТЬ вверх\nIMOEX вниз\n\nmt в max",
+      "permalink": "https://t.me/markettwits/369041",
+      "topics": [
+        "energy_exports"
+      ],
+      "primary_topic": "energy_exports",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \n\nНЕФТЬ вверх\nIMOEX вниз\n\nmt в max",
+        "start": 0,
+        "end": 53,
+        "excerpted": false
+      },
+      "score": 11.106
+    },
+    "markettwits:369525": {
+      "id": "markettwits:369525",
+      "headline_id": "369525",
+      "channel": "markettwits",
+      "publication_time": "2026-05-08T04:20:06Z",
+      "text": "🇷🇺#отчетности #россия \n\nПрибыль на акцию выросла у четверти компаний индекса Мосбиржи.  — Ведомости \n\nЗа два года больше всего показатель вырос у «Полюса», Headhunter и «Циана»\n\nmt в max",
+      "permalink": "https://t.me/markettwits/369525",
+      "topics": [
+        "earnings_flows"
+      ],
+      "primary_topic": "earnings_flows",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#отчетности #россия \n\nПрибыль на акцию выросла у четверти компаний индекса Мосбиржи.  — Ведомости \n\nЗа два года больше всего показатель вырос у «Полюса», Headhunter и «Циана»\n\nmt в max",
+        "start": 0,
+        "end": 186,
+        "excerpted": false
+      },
+      "score": 8.372
+    },
+    "markettwits:371503": {
+      "id": "markettwits:371503",
+      "headline_id": "371503",
+      "channel": "markettwits",
+      "publication_time": "2026-05-26T05:11:00Z",
+      "text": "⚠️🇷🇺#акции #россия \nЖесткое заявление Министерства иностранных дел РФ в отношении ударов ВСУ по Старобельску отбросило IMOEX ниже 2600 пунктов. Индекс опустился до минимума с ноября прошлого года. Ожидания инвесторов на завершение боевых действий на Украине оказались слишком оптимистичными. Поддержать российский рынок акций могли бы дивиденды по итогам прошлого года. Однако эксперты ожидают, что до него дойдет лишь 10% от общего объема выплат. — Ъ",
+      "permalink": "https://t.me/markettwits/371503",
+      "topics": [
+        "earnings_flows"
+      ],
+      "primary_topic": "earnings_flows",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nЖесткое заявление Министерства иностранных дел РФ в отношении ударов ВСУ по Старобельску отбросило IMOEX ниже 2600 пунктов. Индекс опустился до минимума с ноября прошлого года. Ожидания инвесторов на завершение боевых действий на Украине оказались слишком оптимистичными. Поддержать российский рынок акций могли бы дивиденды по итогам прошлого года. Однако эксперты ожидают, что до него дойдет лишь 10% от общего объема выплат. — Ъ",
+        "start": 0,
+        "end": 451,
+        "excerpted": false
+      },
+      "score": 24.902
+    },
+    "markettwits:371676": {
+      "id": "markettwits:371676",
+      "headline_id": "371676",
+      "channel": "markettwits",
+      "publication_time": "2026-05-27T05:17:07Z",
+      "text": "⚠️🇷🇺#акции #россия \nУсталость и апатия. Индекс Мосбиржи в начале недели опустился ниже отметки в 2600 пунктов. Отсутствие роста российских акций связано с «затягиванием завершения СВО» наряду с долгим периодом высоких ставок и укреплением рубля. Эксперты характеризуют настроения как \"удручающие\" — FORBES",
+      "permalink": "https://t.me/markettwits/371676",
+      "topics": [
+        "fx_fiscal"
+      ],
+      "primary_topic": "fx_fiscal",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nУсталость и апатия. Индекс Мосбиржи в начале недели опустился ниже отметки в 2600 пунктов. Отсутствие роста российских акций связано с «затягиванием завершения СВО» наряду с долгим периодом высоких ставок и укреплением рубля. Эксперты характеризуют настроения как \"удручающие\" — FORBES",
+        "start": 0,
+        "end": 305,
+        "excerpted": false
+      },
+      "score": 12.61
+    },
+    "markettwits:376677": {
+      "id": "markettwits:376677",
+      "headline_id": "376677",
+      "channel": "markettwits",
+      "publication_time": "2026-07-06T10:19:56Z",
+      "text": "⚠️🇷🇺#акции #fx #россия \nРУБЛЬ перешел к укреплению, IMOEX перешел к падению — мониторинг",
+      "permalink": "https://t.me/markettwits/376677",
+      "topics": [
+        "fx_fiscal"
+      ],
+      "primary_topic": "fx_fiscal",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #fx #россия \nРУБЛЬ перешел к укреплению, IMOEX перешел к падению — мониторинг",
+        "start": 0,
+        "end": 88,
+        "excerpted": false
+      },
+      "score": 11.176
+    },
+    "markettwits:376794": {
+      "id": "markettwits:376794",
+      "headline_id": "376794",
+      "channel": "markettwits",
+      "publication_time": "2026-07-07T05:07:23Z",
+      "text": "⚠️🇷🇺#акции #россия \nРынок не видит причин подниматься. Индекс Московской биржи (IMOEX) обновил минимум с февраля 2023 года. Негативный геополитический фон дополняется пессимистическими экономическими ожиданиями и корпоративными проблемами. При этом ожидаемые выплаты значительных дивидендов ряда эмитентов также будут играть против индекса. — Ъ",
+      "permalink": "https://t.me/markettwits/376794",
+      "topics": [
+        "earnings_flows"
+      ],
+      "primary_topic": "earnings_flows",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nРынок не видит причин подниматься. Индекс Московской биржи (IMOEX) обновил минимум с февраля 2023 года. Негативный геополитический фон дополняется пессимистическими экономическими ожиданиями и корпоративными проблемами. При этом ожидаемые выплаты значительных дивидендов ряда эмитентов также будут играть против индекса. — Ъ",
+        "start": 0,
+        "end": 344,
+        "excerpted": false
+      },
+      "score": 16.688
+    },
+    "markettwits:377072": {
+      "id": "markettwits:377072",
+      "headline_id": "377072",
+      "channel": "markettwits",
+      "publication_time": "2026-07-08T16:56:59Z",
+      "text": "🇷🇺#акции #россия #cot #обзор \nВ июне на российском рынке скорректировалось большинство акций, Индекс МосБиржи (IMOEX) снизился за месяц на 8,5%. Все отраслевые индексы снижались. \n\nКрупнейшими нетто-покупателями на вторичных биржевых торгах были розничные инвесторы. \n\nОсновными неттопродавцами были НФО в рамках доверительного управления и нерезиденты из дружественных стран, которые нарастили продажи.\n\nПри улучшении ситуации российский рынок акций имеет значительный потенциал роста — ЦБ\n\nобзор ЦБ",
+      "permalink": "https://t.me/markettwits/377072",
+      "topics": [
+        "rates_credit"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#акции #россия #cot #обзор \nВ июне на российском рынке скорректировалось большинство акций, Индекс МосБиржи (IMOEX) снизился за месяц на 8,5%. Все отраслевые индексы снижались. \n\nКрупнейшими нетто-покупателями на вторичных биржевых торгах были розничные инвесторы. \n\nОсновными неттопродавцами были НФО в рамках доверительного управления и нерезиденты из дружественных стран, которые нарастили продажи.\n\nПри улучшении ситуации российский рынок акций имеет значительный потенциал роста — ЦБ\n\nобзор ЦБ",
+        "start": 0,
+        "end": 500,
+        "excerpted": false
+      },
+      "score": 15.0
+    },
+    "markettwits:377178": {
+      "id": "markettwits:377178",
+      "headline_id": "377178",
+      "channel": "markettwits",
+      "publication_time": "2026-07-09T12:18:34Z",
+      "text": "⚠️🇷🇺#акции #россия \nОФЗ растут, IMOEX нет \nНефть растет, IMOEX нет",
+      "permalink": "https://t.me/markettwits/377178",
+      "topics": [
+        "rates_credit",
+        "energy_exports"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nОФЗ растут, IMOEX нет \nНефть растет, IMOEX нет",
+        "start": 0,
+        "end": 66,
+        "excerpted": false
+      },
+      "score": 11.132
+    },
+    "markettwits:377281": {
+      "id": "markettwits:377281",
+      "headline_id": "377281",
+      "channel": "markettwits",
+      "publication_time": "2026-07-10T09:02:26Z",
+      "text": "⚠️🇷🇺#акции #россия \nIMOEX ускорил падение на хороших новостях о смягчении нового пакета санкций ЕС против России",
+      "permalink": "https://t.me/markettwits/377281",
+      "topics": [
+        "sanctions_access"
+      ],
+      "primary_topic": "sanctions_access",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nIMOEX ускорил падение на хороших новостях о смягчении нового пакета санкций ЕС против России",
+        "start": 0,
+        "end": 112,
+        "excerpted": false
+      },
+      "score": 13.224,
+      "supplement_review_reason": "Direct pre-cutoff index evidence omitted by the initial sampling budget; necessary to review dividend mechanics or non-monotonic sanctions reactions."
+    },
+    "markettwits:377343": {
+      "id": "markettwits:377343",
+      "headline_id": "377343",
+      "channel": "markettwits",
+      "publication_time": "2026-07-11T08:56:21Z",
+      "text": "⚠️🇷🇺#акции #россия \nЕсли рынок это все еще механизм, который работает на ожиданиях, то рынок РФ сейчас видит: \n\n1) дальнейшую эскалацию РФ-Украина со всеми вытекающими \n\n2) более ястребиный ЦБ\n\n3) новые санкции не только от ЕС, но и возможно, со стороны США \n\nВозможно завтра, послезавтра, через неделю, месяц будут внезапные хорошие новости, но пока на радарах что есть, то есть..\n\nIMOEX падает уже 18 недель подряд. Растет кол-во экспертов, ожидающих повторения февральских уровней 2022г. Перерывы на отскоки возможны, но это не точно — мониторинг",
+      "permalink": "https://t.me/markettwits/377343",
+      "topics": [
+        "sanctions_access",
+        "rates_credit"
+      ],
+      "primary_topic": "sanctions_access",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия \nЕсли рынок это все еще механизм, который работает на ожиданиях, то рынок РФ сейчас видит: \n\n1) дальнейшую эскалацию РФ-Украина со всеми вытекающими \n\n2) более ястребиный ЦБ\n\n3) новые санкции не только от ЕС, но и возможно, со стороны США \n\nВозможно завтра, послезавтра, через неделю, месяц будут внезапные хорошие новости, но пока на радарах что есть, то есть..\n\nIMOEX падает уже 18 недель подряд. Растет кол-во экспертов, ожидающих повторения февральских уровней 2022г. Перерывы на отскоки возможны, но это не точно — мониторинг",
+        "start": 0,
+        "end": 549,
+        "excerpted": false
+      },
+      "score": 17.0
+    },
+    "markettwits:377458": {
+      "id": "markettwits:377458",
+      "headline_id": "377458",
+      "channel": "markettwits",
+      "publication_time": "2026-07-13T06:13:38Z",
+      "text": "⚠️🇷🇺#акции #россия #дивиденды #сезонность \nИндекс Московской биржи (IMOEX) на прошлой неделе обновил минимум с декабря 2022г. Снижению способствовали также и дивотсечки. До конца июля реестры закроют Сбербанк, ВТБ и другие крупные эмитенты с суммарной долей в индексе 30%, что может привести к его снижению до уровня 2000 пунктов. — Ъ",
+      "permalink": "https://t.me/markettwits/377458",
+      "topics": [
+        "earnings_flows"
+      ],
+      "primary_topic": "earnings_flows",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "⚠️🇷🇺#акции #россия #дивиденды #сезонность \nИндекс Московской биржи (IMOEX) на прошлой неделе обновил минимум с декабря 2022г. Снижению способствовали также и дивотсечки. До конца июля реестры закроют Сбербанк, ВТБ и другие крупные эмитенты с суммарной долей в индексе 30%, что может привести к его снижению до уровня 2000 пунктов. — Ъ",
+        "start": 0,
+        "end": 334,
+        "excerpted": false
+      },
+      "score": 14.668,
+      "supplement_review_reason": "Direct pre-cutoff index evidence omitted by the initial sampling budget; necessary to review dividend mechanics or non-monotonic sanctions reactions."
+    },
+    "markettwits:378427": {
+      "id": "markettwits:378427",
+      "headline_id": "378427",
+      "channel": "markettwits",
+      "publication_time": "2026-07-22T09:30:52Z",
+      "text": "💥🇷🇺#акции #россия \nIMOEX превысил отметку 2100 после новостей о встрече Лаврова с Рубио 23 июля после того, как превысил отметку 2000 без новостей",
+      "permalink": "https://t.me/markettwits/378427",
+      "topics": [],
+      "primary_topic": "unmatched",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "💥🇷🇺#акции #россия \nIMOEX превысил отметку 2100 после новостей о встрече Лаврова с Рубио 23 июля после того, как превысил отметку 2000 без новостей",
+        "start": 0,
+        "end": 146,
+        "excerpted": false
+      },
+      "score": 14.292
+    },
+    "markettwits:378887": {
+      "id": "markettwits:378887",
+      "headline_id": "378887",
+      "channel": "markettwits",
+      "publication_time": "2026-07-27T04:15:24Z",
+      "text": "⬇️🇷🇺#акции #россия \nIMOEX = -0.3% \nнефть = -5%",
+      "permalink": "https://t.me/markettwits/378887",
+      "topics": [
+        "energy_exports"
+      ],
+      "primary_topic": "energy_exports",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⬇️🇷🇺#акции #россия \nIMOEX = -0.3% \nнефть = -5%",
+        "start": 0,
+        "end": 46,
+        "excerpted": false
+      },
+      "score": 12.092
+    },
+    "markettwits:379016": {
+      "id": "markettwits:379016",
+      "headline_id": "379016",
+      "channel": "markettwits",
+      "publication_time": "2026-07-28T04:51:53Z",
+      "text": "🇷🇺#акции #россия \nIMOEX значительно отскочил за 2 недели. Все больше экспертов советуют хотя бы частично сократить лонги — мониторинг \n\nв Сенате США сегодня ожидается голосование по \"адским санкциям\" против России",
+      "permalink": "https://t.me/markettwits/379016",
+      "topics": [
+        "sanctions_access"
+      ],
+      "primary_topic": "sanctions_access",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#акции #россия \nIMOEX значительно отскочил за 2 недели. Все больше экспертов советуют хотя бы частично сократить лонги — мониторинг \n\nв Сенате США сегодня ожидается голосование по \"адским санкциям\" против России",
+        "start": 0,
+        "end": 213,
+        "excerpted": false
+      },
+      "score": 14.426
+    },
+    "markettwits:380443": {
+      "id": "markettwits:380443",
+      "headline_id": "380443",
+      "channel": "markettwits",
+      "publication_time": "2026-08-09T07:53:14Z",
+      "text": "🇷🇺#акции #россия \nIMOEX вчера заметно вырос узнав, что Уиткофф и Кушнер могут посетить Москву на предстоящей неделе\n\nIMOEX очень ждет Уиткоффа и Кушнера, как когда-то Ассоль ждала корабль с алыми парусами. С начала мая об их возможном приезде сообщалось уже 10 раз + еще вчера. \n—————————-\nРанее СМИ писали, что Уиткофф и Кушнер планируют посетить Киев 24 августа, после чего отправятся в Москву.",
+      "permalink": "https://t.me/markettwits/380443",
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🇷🇺#акции #россия \nIMOEX вчера заметно вырос узнав, что Уиткофф и Кушнер могут посетить Москву на предстоящей неделе\n\nIMOEX очень ждет Уиткоффа и Кушнера, как когда-то Ассоль ждала корабль с алыми парусами. С начала мая об их возможном приезде сообщалось уже 10 раз + еще вчера. \n—————————-\nРанее СМИ писали, что Уиткофф и Кушнер планируют посетить Киев 24 августа, после чего отправятся в Москву.",
+        "start": 0,
+        "end": 396,
+        "excerpted": false
+      },
+      "score": 14.792
+    },
+    "markettwits:381737": {
+      "id": "markettwits:381737",
+      "headline_id": "381737",
+      "channel": "markettwits",
+      "publication_time": "2026-08-20T10:30:47Z",
+      "text": "⚠️🇺🇦#украина #геополитика #прогноз \nВ настоящий момент предпосылок к мирному урегулированию украинского конфликта нет, заявил Песков\n\nТрамп ранее заявлял, что Уиткоффу и Кушнеру нет смысла прилетать в Москву, пока не появятся причины для визита. Но IMOEX всего этого не помнит и поэтому продолжает каждый день ждать и разочаровываться, объясняют психологи..",
+      "permalink": "https://t.me/markettwits/381737",
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇺🇦#украина #геополитика #прогноз \nВ настоящий момент предпосылок к мирному урегулированию украинского конфликта нет, заявил Песков\n\nТрамп ранее заявлял, что Уиткоффу и Кушнеру нет смысла прилетать в Москву, пока не появятся причины для визита. Но IMOEX всего этого не помнит и поэтому продолжает каждый день ждать и разочаровываться, объясняют психологи..",
+        "start": 0,
+        "end": 357,
+        "excerpted": false
+      },
+      "score": 8.714
+    },
+    "markettwits:383134": {
+      "id": "markettwits:383134",
+      "headline_id": "383134",
+      "channel": "markettwits",
+      "publication_time": "2026-09-01T10:19:37Z",
+      "text": "⚠️🇷🇺#дивиденды #россия #прогноз \nПо итогам 2026 года многие российские компании вновь откажутся от выплаты дивидендов, а в целом в ближайшие 12 месяцев можно ожидать выплат на сумму ₽3,6 трлн — Альфа-Банк спрогнозировал сокращение числа дивидендных акций в России",
+      "permalink": "https://t.me/markettwits/383134",
+      "topics": [
+        "earnings_flows"
+      ],
+      "primary_topic": "earnings_flows",
+      "role": "regional_context",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇷🇺#дивиденды #россия #прогноз \nПо итогам 2026 года многие российские компании вновь откажутся от выплаты дивидендов, а в целом в ближайшие 12 месяцев можно ожидать выплат на сумму ₽3,6 трлн — Альфа-Банк спрогнозировал сокращение числа дивидендных акций в России",
+        "start": 0,
+        "end": 263,
+        "excerpted": false
+      },
+      "score": 3.526
+    },
+    "markettwits:383515": {
+      "id": "markettwits:383515",
+      "headline_id": "383515",
+      "channel": "markettwits",
+      "publication_time": "2026-09-03T10:22:34Z",
+      "text": "❗️🇷🇺#дкп #россия #прогноз \nКостин не ждет сохранения ставки ЦБ на ближайшем заседании регулятора, несмотря на ожидания рынка — ТАСС\n\nГреф считает, что у Банка России сохраняется пространство для дальнейшего снижения ключевой ставки, несмотря на ускорение инфляции – по его оценке, оно вызвано шоком предложения (выбытием мощностей из-за атак БПЛА), а не всплеском спроса, и не требует реакции через денежно-кредитную политику. — Ведомости\n\n#вэф",
+      "permalink": "https://t.me/markettwits/383515",
+      "topics": [
+        "rates_credit"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "❗️🇷🇺#дкп #россия #прогноз \nКостин не ждет сохранения ставки ЦБ на ближайшем заседании регулятора, несмотря на ожидания рынка — ТАСС\n\nГреф считает, что у Банка России сохраняется пространство для дальнейшего снижения ключевой ставки, несмотря на ускорение инфляции – по его оценке, оно вызвано шоком предложения (выбытием мощностей из-за атак БПЛА), а не всплеском спроса, и не требует реакции через денежно-кредитную политику. — Ведомости\n\n#вэф",
+        "start": 0,
+        "end": 444,
+        "excerpted": false
+      },
+      "score": 12.888
+    },
+    "markettwits:384409": {
+      "id": "markettwits:384409",
+      "headline_id": "384409",
+      "channel": "markettwits",
+      "publication_time": "2026-09-11T04:37:06Z",
+      "text": "Доходности по коротким ОФЗ настолько нырнули ниже ключевой ставки ЦБ, что в пятницу вполне может последовать и снижение КС на 25 бп до 13.75%.\n\nЕсли будет принято такое решение, индекс Мосбиржи вполне может вырасти за день на 3-5%. @marketdumki",
+      "permalink": "https://t.me/markettwits/384409",
+      "topics": [
+        "rates_credit"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "Доходности по коротким ОФЗ настолько нырнули ниже ключевой ставки ЦБ, что в пятницу вполне может последовать и снижение КС на 25 бп до 13.75%.\n\nЕсли будет принято такое решение, индекс Мосбиржи вполне может вырасти за день на 3-5%. @marketdumki",
+        "start": 0,
+        "end": 244,
+        "excerpted": false
+      },
+      "score": 13.488
+    },
+    "markettwits:384775": {
+      "id": "markettwits:384775",
+      "headline_id": "384775",
+      "channel": "markettwits",
+      "publication_time": "2026-09-15T04:33:41Z",
+      "text": "❗️🇺🇸🇷🇺#санкции #россия \nРегламент рассмотрения законопроекта об \"адских санкциях\" против России передан на рассмотрение нижней палаты полного состава. Теперь законопроект должна будет согласовать вся нижняя палата конгресса, после чего начнется обсуждение документа по существу. \n\nПосле 17 сентября конгрессмены разъедутся в свои округа для предвыборной агитации. Поэтому последний день голосований перед перерывом назначен на 17 сентября, после чего члены палаты разъедутся по округам в преддверии промежуточных выборов 3 ноября. \n\n❗️Если билль не примут сейчас, следующая возможность появится лишь во время «сессии хромой утки» — между выборами и началом работы нового состава конгресса в январе 2027г\n\nНесмотря на широкую двухпартийную поддержку в сенате, прохождение документа через палату представителей не гарантировано т.к. демократы критикуют его за то, что он дает Трампу дополнительные тарифные полномочия и одновременно широкие возможности делать исключения из санкционного режима. — RTRS",
+      "permalink": "https://t.me/markettwits/384775",
+      "topics": [
+        "sanctions_access"
+      ],
+      "primary_topic": "sanctions_access",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "❗️🇺🇸🇷🇺#санкции #россия \nРегламент рассмотрения законопроекта об \"адских санкциях\" против России передан на рассмотрение нижней палаты полного состава. Теперь законопроект должна будет согласовать вся нижняя палата конгресса, после чего начнется обсуждение документа по существу. ",
+        "start": 0,
+        "end": 279,
+        "excerpted": true
+      },
+      "score": 14.0
+    },
+    "markettwits:385146": {
+      "id": "markettwits:385146",
+      "headline_id": "385146",
+      "channel": "markettwits",
+      "publication_time": "2026-09-17T05:47:39Z",
+      "text": "🛢🇷🇺#нефть #бюджет #россия \nСтоимость российской нефти Urals превысила котировки Brent на $8 за баррель. Такой разницы не было с весны текущего года. Основными причинами стали новое обострение на Ближнем Востоке, а также рост спроса со стороны Китая. \n\nЛогично предположить, что продажа нефти с такой наценкой обеспечит Минфину РФ масштабный профицит. Однако макроэкономическая статистика демонстрирует иную картину. Доходы растут, но государственная казна по-прежнему испытывает напряжение. Согласно плану на текущий год, бюджет должен получить от нефтегазового сектора чуть более 8,9 трлн рублей. На практике за первые восемь месяцев сборы составили немногим более 5 трлн рублей. — Известия",
+      "permalink": "https://t.me/markettwits/385146",
+      "topics": [
+        "energy_exports",
+        "fx_fiscal"
+      ],
+      "primary_topic": "energy_exports",
+      "role": "regional_context",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "🛢🇷🇺#нефть #бюджет #россия \nСтоимость российской нефти Urals превысила котировки Brent на $8 за баррель. Такой разницы не было с весны текущего года. Основными причинами стали новое обострение на Ближнем Востоке, а также рост спроса со стороны Китая. ",
+        "start": 0,
+        "end": 250,
+        "excerpted": true
+      },
+      "score": 12.0
+    },
+    "markettwits:385154": {
+      "id": "markettwits:385154",
+      "headline_id": "385154",
+      "channel": "markettwits",
+      "publication_time": "2026-09-17T06:17:26Z",
+      "text": "⬇️🇷🇺#акции #россия \nIMOEX = -1% \n\nIMOEX ждет решения Трампа по \"адским санкциям\" против России\n\n1) Трамп не подпишет законопроект, и тот не станет законом \n\n2) Трамп подпишет законопроект, но сразу приостановит ограничения заявив, что новые санкции сейчас помешают переговорам с Россией \n\n3) Трамп подпишет законопроект, закон вступит в силу, и большинство ключевых санкций и тарифов против России вступят в силу через 30 дней после вступления закона в силу",
+      "permalink": "https://t.me/markettwits/385154",
+      "topics": [
+        "diplomacy",
+        "sanctions_access"
+      ],
+      "primary_topic": "diplomacy",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⬇️🇷🇺#акции #россия \nIMOEX = -1% \n\nIMOEX ждет решения Трампа по \"адским санкциям\" против России\n\n1) Трамп не подпишет законопроект, и тот не станет законом \n\n2) Трамп подпишет законопроект, но сразу приостановит ограничения заявив, что новые санкции сейчас помешают переговорам с Россией \n\n3) Трамп подпишет законопроект, закон вступит в силу, и большинство ключевых санкций и тарифов против России вступят в силу через 30 дней после вступления закона в силу",
+        "start": 0,
+        "end": 457,
+        "excerpted": false
+      },
+      "score": 16.914
+    },
+    "markettwits:387503": {
+      "id": "markettwits:387503",
+      "headline_id": "387503",
+      "channel": "markettwits",
+      "publication_time": "2026-10-05T04:40:13Z",
+      "text": "⬆️🇷🇺#акции #россия \nIMOEX перешел в ожидания Уиткоффа и Кушнера и медленно дрифтует вверх — мониторинг  \n\nвчера Зеленский заявил, что новые переговоры с участием Украины, России и США могут состояться в конце октября",
+      "permalink": "https://t.me/markettwits/387503",
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy",
+      "role": "index_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⬆️🇷🇺#акции #россия \nIMOEX перешел в ожидания Уиткоффа и Кушнера и медленно дрифтует вверх — мониторинг  \n\nвчера Зеленский заявил, что новые переговоры с участием Украины, России и США могут состояться в конце октября",
+        "start": 0,
+        "end": 216,
+        "excerpted": false
+      },
+      "score": 15.432
+    },
+    "markettwits:387809": {
+      "id": "markettwits:387809",
+      "headline_id": "387809",
+      "channel": "markettwits",
+      "publication_time": "2026-10-07T04:22:35Z",
+      "text": "⚠️🇪🇺🇷🇺#санкции #россия \nОжидается, что сегодня ЕС объявит о новых масштабных санкциях против России. \n\nIMOEX вчера на эту новость практически не отреагировал.",
+      "permalink": "https://t.me/markettwits/387809",
+      "topics": [
+        "sanctions_access"
+      ],
+      "primary_topic": "sanctions_access",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⚠️🇪🇺🇷🇺#санкции #россия \nОжидается, что сегодня ЕС объявит о новых масштабных санкциях против России. \n\nIMOEX вчера на эту новость практически не отреагировал.",
+        "start": 0,
+        "end": 158,
+        "excerpted": false
+      },
+      "score": 18.316000000000003
+    },
+    "markettwits:387996": {
+      "id": "markettwits:387996",
+      "headline_id": "387996",
+      "channel": "markettwits",
+      "publication_time": "2026-10-08T07:42:53Z",
+      "text": "⬇️🇷🇺#облигации #россия #офз\n\nRGBI < 111\n\nисторически bearish для IMOEX, но с лагом по времени",
+      "permalink": "https://t.me/markettwits/387996",
+      "topics": [
+        "rates_credit"
+      ],
+      "primary_topic": "rates_credit",
+      "role": "index_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "⬇️🇷🇺#облигации #россия #офз\n\nRGBI < 111\n\nисторически bearish для IMOEX, но с лагом по времени",
+        "start": 0,
+        "end": 93,
+        "excerpted": false
+      },
+      "score": 17.186
+    }
+  },
+  "limitations": [
+    "Retrospectively reconstructed from pre-cutoff claims; not a proven causal model.",
+    "Mechanical sampling can miss or mis-group evidence; no inferred driver is an established index sensitivity.",
+    "Not published to MCP; headline classification has not run."
+  ]
+}

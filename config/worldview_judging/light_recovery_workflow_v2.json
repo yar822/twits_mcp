@@ -1,0 +1,32 @@
+{
+  "version": "light-recovery-workflow-v2",
+  "created_at_utc": "2026-10-28T06:55:02.768368Z",
+  "parent": "light-recovery-workflow-v1",
+  "judge_prompt_changed": false,
+  "output_contract": "light-seven-field-recovery-v1.0",
+  "scope_classifier": "light-request-failure-scope-v1.0",
+  "retry_controller": "light-post-plan-correction-v2.0",
+  "postprocessor": "light-postprocess-v2.0",
+  "max_post_plan_corrections": 3,
+  "rejected_sources": "held without replay;untouched work continues",
+  "uncertain_delivery": "held without replay",
+  "backend_wide_failures": "stop affected backend;no reset/fallback",
+  "same_backend_authorization": "bounded recovery within already authorized task",
+  "modules": {
+    "scope": {
+      "path": "worldview_judge\\light_failure_scope_v1.py",
+      "sha256": "cf9bf3bd2ff5bfc56cc9b5b634dfcc6552aedea41f72b891276627a6a2e00367"
+    },
+    "rounds": {
+      "path": "worldview_judge\\light_retry_workflow_v2.py",
+      "sha256": "dc33974588120cea9d73e9033116b5549f3732ce42022fa33bbafdbf49ba2738"
+    },
+    "postprocessor": {
+      "path": "worldview_judge\\light_postprocess_v2.py",
+      "sha256": "b4eb6a13a806d1c98753bfd48d3c79e97666b99c6992ba291c75d8d87f69694d"
+    }
+  },
+  "workflow": "docs/light_worldview_judge_workflow_recovery_v2.md",
+  "tests_passed": 74,
+  "publication_changed": false
+}

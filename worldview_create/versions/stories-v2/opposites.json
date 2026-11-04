@@ -1,0 +1,476 @@
+{
+  "version": "gold-opposite-pattern-links-v1",
+  "source_worldview_hash": "acc70064dc22e15b0429cb992cb4acf9c058f0d599bb8498731b22f9494acc20",
+  "stories": {
+    "iran_war_hormuz": {
+      "high_positive_patterns": [
+        {
+          "text": "A consequential new de-escalation or shipping normalization can support gold if it credibly eases expected energy/inflation/rate headwinds; lower rates or a gold rally need not have occurred.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:960829",
+            "marketfeed:966309",
+            "marketfeed:1005437"
+          ],
+          "pattern_id": "iran_deescalation_eases_rate_pressure",
+          "direction": "positive",
+          "mechanic_id": "oil_inflation_policy",
+          "opposite_pattern_id": "iran_disruption_raises_rate_pressure",
+          "inferred_from_pattern_id": null
+        },
+        {
+          "text": "A credible consequential increase in conflict risk can support gold through prospective protection demand; assess energy/rate and cash-funding offsets.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:963980",
+            "marketfeed:969633",
+            "marketfeed:1013632"
+          ],
+          "pattern_id": "iran_risk_increases_haven_demand",
+          "direction": "positive",
+          "mechanic_id": "haven_protection",
+          "opposite_pattern_id": "iran_relief_reduces_haven_demand",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A consequential new disruption can pressure gold if it credibly raises expected energy/inflation/rate headwinds; haven demand may offset it.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:943010",
+            "marketfeed:944992",
+            "marketfeed:1029347"
+          ],
+          "pattern_id": "iran_disruption_raises_rate_pressure",
+          "direction": "negative",
+          "mechanic_id": "oil_inflation_policy",
+          "opposite_pattern_id": "iran_deescalation_eases_rate_pressure",
+          "inferred_from_pattern_id": null
+        },
+        {
+          "text": "Credible consequential conflict relief can remove some gold haven demand if that premium was relevant and priced; rate/USD relief can simultaneously support gold.",
+          "basis": "inferred_opposite",
+          "evidence_ids": [
+            "marketfeed:963980",
+            "marketfeed:969633",
+            "marketfeed:1013632"
+          ],
+          "pattern_id": "iran_relief_reduces_haven_demand",
+          "direction": "negative",
+          "mechanic_id": "haven_protection",
+          "opposite_pattern_id": "iran_risk_increases_haven_demand",
+          "inferred_from_pattern_id": "iran_risk_increases_haven_demand"
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "iran_energy_rate_reversal",
+          "mechanic_id": "oil_inflation_policy",
+          "positive_pattern_id": "iran_deescalation_eases_rate_pressure",
+          "negative_pattern_id": "iran_disruption_raises_rate_pressure",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "The relevant change is in expected energy disruption and the resulting inflation/policy path."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "A geopolitical change has no supported energy/policy link, or haven demand/funding effects outweigh this mechanic."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "medium",
+              "reason": "Historical headlines support both de-escalation relief and escalation/rate pressure, but offsetting channels prevent a reliable net-effect or size symmetry."
+            },
+            "negative_to_positive": {
+              "level": "medium",
+              "reason": "Historical headlines support both de-escalation relief and escalation/rate pressure, but offsetting channels prevent a reliable net-effect or size symmetry."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        },
+        {
+          "pair_id": "iran_haven_premium_reversal",
+          "mechanic_id": "haven_protection",
+          "positive_pattern_id": "iran_risk_increases_haven_demand",
+          "negative_pattern_id": "iran_relief_reduces_haven_demand",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "A meaningful haven-demand/risk premium is plausibly present; relief actually reduces that same risk."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "The story is transmitted primarily through oil/rates, or no haven premium is established."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "low",
+              "reason": "Haven attributions are mixed and not isolated. The negative relief leg is the opposite of a hypothesis, not an observed quantified selloff."
+            },
+            "negative_to_positive": {
+              "level": "low",
+              "reason": "Haven attributions are mixed and not isolated. The negative relief leg is the opposite of a hypothesis, not an observed quantified selloff."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    },
+    "us_rates_treasury_yields": {
+      "high_positive_patterns": [
+        {
+          "text": "A material unexpected policy/data/debt-management change credibly easing gold's yield headwind can support gold before execution or observed repricing.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1021366",
+            "marketfeed:1050558",
+            "marketfeed:1051867"
+          ],
+          "pattern_id": "unexpected_easing_of_gold_yield_headwind",
+          "direction": "positive",
+          "mechanic_id": "yield_opportunity_cost",
+          "opposite_pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A material unexpected hawkish policy/path or data change credibly raising opportunity cost can pressure gold, subject to confidence and haven offsets.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:987308",
+            "marketfeed:1009417"
+          ],
+          "pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+          "direction": "negative",
+          "mechanic_id": "yield_opportunity_cost",
+          "opposite_pattern_id": "unexpected_easing_of_gold_yield_headwind",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "us_policy_opportunity_cost_reversal",
+          "mechanic_id": "yield_opportunity_cost",
+          "positive_pattern_id": "unexpected_easing_of_gold_yield_headwind",
+          "negative_pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "Easing/tightening refers to the expected relevant policy/yield headwind; an actual cut/hike alone is insufficient.",
+            "Distinguish nominal from real yields and account for growth, inflation expectations and recession/funding shocks."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "A cut signals severe distress/forced selling or a hike restores confidence strongly enough to offset the opportunity-cost channel."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "medium",
+              "reason": "Multiple rate-path associations exist, but the reported modest actual-hike reaction and mixed inflation examples preclude automatic strong or symmetric effects."
+            },
+            "negative_to_positive": {
+              "level": "medium",
+              "reason": "Multiple rate-path associations exist, but the reported modest actual-hike reaction and mixed inflation examples preclude automatic strong or symmetric effects."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    },
+    "us_dollar": {
+      "high_positive_patterns": [
+        {
+          "text": "A credible new material currency or policy development expected to weaken USD pricing/funding headwinds can support USD gold; no actual gold rally required.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:944471",
+            "marketfeed:1053300"
+          ],
+          "pattern_id": "usd_gold_headwind_eases",
+          "direction": "positive",
+          "mechanic_id": "usd_pricing_funding",
+          "opposite_pattern_id": "usd_gold_headwind_strengthens",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible new material currency or policy development expected to strengthen USD headwinds can pressure USD gold, with other channels assessed separately.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1009417",
+            "marketfeed:987308"
+          ],
+          "pattern_id": "usd_gold_headwind_strengthens",
+          "direction": "negative",
+          "mechanic_id": "usd_pricing_funding",
+          "opposite_pattern_id": "usd_gold_headwind_eases",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "usd_gold_headwind_reversal",
+          "mechanic_id": "usd_pricing_funding",
+          "positive_pattern_id": "usd_gold_headwind_eases",
+          "negative_pattern_id": "usd_gold_headwind_strengthens",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "The repricing concerns USD pricing/funding for USD gold, with a material new underlying cause."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "USD and gold co-move because a separate rate/confidence/funding mechanism dominates."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "medium",
+              "reason": "USD/gold links are reported, including joint rates events; a same-direction USD/gold example limits any mechanical inverse rule."
+            },
+            "negative_to_positive": {
+              "level": "medium",
+              "reason": "USD/gold links are reported, including joint rates events; a same-direction USD/gold example limits any mechanical inverse rule."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    },
+    "fiscal_currency_confidence": {
+      "high_positive_patterns": [
+        {
+          "text": "A credible consequential deterioration in sovereign financing or currency confidence can increase protection demand; assess opposing funding/rate channels and preserve claim uncertainty.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:1025604",
+            "marketfeed:1050558"
+          ],
+          "pattern_id": "sovereign_currency_confidence_deteriorates",
+          "direction": "positive",
+          "mechanic_id": "currency_sovereign_confidence",
+          "opposite_pattern_id": "sovereign_currency_confidence_restored",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material restoration of confidence can remove some protection demand, unless offset by more supportive rate/USD channels.",
+          "basis": "inferred_opposite",
+          "evidence_ids": [
+            "marketfeed:1025604"
+          ],
+          "pattern_id": "sovereign_currency_confidence_restored",
+          "direction": "negative",
+          "mechanic_id": "currency_sovereign_confidence",
+          "opposite_pattern_id": "sovereign_currency_confidence_deteriorates",
+          "inferred_from_pattern_id": "sovereign_currency_confidence_deteriorates"
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "confidence_protection_demand_reversal",
+          "mechanic_id": "currency_sovereign_confidence",
+          "positive_pattern_id": "sovereign_currency_confidence_deteriorates",
+          "negative_pattern_id": "sovereign_currency_confidence_restored",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "A credible change actually alters sovereign/currency-confidence protection demand, not just debt-management quantities."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "Only the yield/USD effect of a buyback is supported, or confidence/rate channels oppose each other."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "low",
+              "reason": "The positive confidence channel is a hypothesis with joint narratives; restoration is explicitly inferred and has no isolated historical magnitude."
+            },
+            "negative_to_positive": {
+              "level": "low",
+              "reason": "The positive confidence channel is a hypothesis with joint narratives; restoration is explicitly inferred and has no isolated historical magnitude."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    },
+    "central_bank_gold_buying": {
+      "high_positive_patterns": [
+        {
+          "text": "An unexpected material new purchase commitment or acceleration in official physical demand can support gold; preserve publication versus purchase period and scale.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:946844",
+            "marketfeed:1053412"
+          ],
+          "pattern_id": "official_gold_demand_strengthens",
+          "direction": "positive",
+          "mechanic_id": "official_physical_flow",
+          "opposite_pattern_id": "official_gold_demand_weakens",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material sale decision or deterioration in official buying capacity can remove demand support; the adverse direction is an inference here.",
+          "basis": "inferred_opposite",
+          "evidence_ids": [
+            "marketfeed:946844"
+          ],
+          "pattern_id": "official_gold_demand_weakens",
+          "direction": "negative",
+          "mechanic_id": "official_physical_flow",
+          "opposite_pattern_id": "official_gold_demand_strengthens",
+          "inferred_from_pattern_id": "official_gold_demand_strengthens"
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "official_gold_demand_reversal",
+          "mechanic_id": "official_physical_flow",
+          "positive_pattern_id": "official_gold_demand_strengthens",
+          "negative_pattern_id": "official_gold_demand_weakens",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "A new material gold allocation/physical buying-capacity or sale decision is involved, with flow period and scope preserved."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "Only USD valuation, custody location, routine continuation or a composite FX/gold amount changes."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "low",
+              "reason": "Official demand is reported as support, but no isolated purchase-response coefficient is established; reversal/sale effects remain an inferred opposite of a hypothesis."
+            },
+            "negative_to_positive": {
+              "level": "low",
+              "reason": "Official demand is reported as support, but no isolated purchase-response coefficient is established; reversal/sale effects remain an inferred opposite of a hypothesis."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    },
+    "gold_investment_demand": {
+      "high_positive_patterns": [
+        {
+          "text": "An unexpected material improvement in gold investment flows or a credible funded allocation can support gold. Local and global demand, flow periods and forecasts remain distinct.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1014103",
+            "marketfeed:1016049",
+            "marketfeed:1019709"
+          ],
+          "pattern_id": "private_gold_demand_strengthens",
+          "direction": "positive",
+          "mechanic_id": "private_investment_flow",
+          "opposite_pattern_id": "private_gold_demand_weakens",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material reversal in private gold buying or new redemption/liquidation pressure can weigh on gold; do not require subsequent price losses.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:982845",
+            "marketfeed:987912"
+          ],
+          "pattern_id": "private_gold_demand_weakens",
+          "direction": "negative",
+          "mechanic_id": "private_investment_flow",
+          "opposite_pattern_id": "private_gold_demand_strengthens",
+          "inferred_from_pattern_id": null
+        }
+      ],
+      "opposite_pattern_links": [
+        {
+          "pair_id": "private_gold_demand_reversal",
+          "mechanic_id": "private_investment_flow",
+          "positive_pattern_id": "private_gold_demand_strengthens",
+          "negative_pattern_id": "private_gold_demand_weakens",
+          "inference_scope": "conditional_mechanism_direction_only",
+          "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+          "conditions": [
+            "The new information is a meaningful surprise relative to what was already expected or priced.",
+            "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+            "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+            "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+            "An unexpected material change affects net private gold demand or a credible funded allocation, with the same vehicle/region and relevant horizon."
+          ],
+          "invalid_when": [
+            "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+            "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+            "AUM valuation/turnover changes without flow, overlapping totals are counted, or positioning/reverse causality overwhelms the demand interpretation."
+          ],
+          "confidence": {
+            "positive_to_negative": {
+              "level": "medium",
+              "reason": "Gold demand support and demand weakness are reported; isolated magnitude remains uncalibrated and opposing-leg confidence does not imply equal return size."
+            },
+            "negative_to_positive": {
+              "level": "medium",
+              "reason": "Gold demand support and demand weakness are reported; isolated magnitude remains uncalibrated and opposing-leg confidence does not imply equal return size."
+            }
+          },
+          "magnitude_symmetry": "not_assumed",
+          "expected_return_percent": null
+        }
+      ]
+    }
+  },
+  "policy": [
+    "Opposite-pattern links relate conditional effects within one mechanic. They do not automatically invert the net effect of a war, rate decision, or other whole story.",
+    "Both observed legs retain observed_generalization where already grounded. A missing/unobserved leg remains hypothesis or inferred_opposite; inferred_from_pattern_id identifies its source pattern and never creates a circular observed-history claim.",
+    "Use conditional directional inference when the opposite event lacks a historical example, provided the pair conditions hold. It is a candidate inference, not an observed event, automatic major/high judgment or confirmed forecast.",
+    "If the source leg is only a hypothesis, its opposite remains low-confidence inference; do not upgrade it through reciprocal links.",
+    "Magnitude symmetry is not assumed, expected_return_percent is null, and no historical percentage is negated, averaged, transferred or reused as the opposite expected move.",
+    "Confidence refers to conditional directional transfer, not numerical impact, source truth, occurrence probability or certainty in net gold direction.",
+    "Rate decisions must be assessed against expectations; a surprise hike and an expected cut need not have opposite net effects. Regime, growth, inflation and funding can change the sign.",
+    "Iran energy/rate and haven pairs can imply opposite signs simultaneously. Preserve both channels and an uncertain net direction; a single underlying event is counted once.",
+    "No future price confirmation, completed execution or newly invented return window is required. Historical cutoff and later artifact availability stay distinct."
+  ]
+}

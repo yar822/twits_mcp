@@ -1,0 +1,706 @@
+{
+  "instrument": "GC1!",
+  "framework_asset": "GD",
+  "version": "gold-worldview-v3-compact-pilot",
+  "state_as_of_utc": "2026-10-12T00:00:00.000000Z",
+  "summary": "Six event stories with shared conditional channels; no story vote counting.",
+  "policies": {
+    "separation": "Importance, direction, novelty, credibility and role are separate. HIGH is not a trade signal. Gold means USD Gold; no automatic RUB contract inference.",
+    "cross_asset": "Gold need not be named: keep concrete oil/shipping/conflict -> inflation/Fed/yields, USD/funding, sovereign-confidence and physical-flow mechanisms. Do not force unfamiliar material drivers into a known story.",
+    "novelty": "Use each target dedup_assessment as supplied. Only its own dated earlier records can prove a repeat/update. Peer targets and worldview examples are never its prior-event baseline. Similar words, country, speaker or story do not prove same event.",
+    "opposite": "Opposite inference is conditional within the same mechanic and the supplied pair; not automatic reversal of an entire story or equal opposite move size. Preserve low confidence for hypothetical/inferred legs. Rates, growth, funding and haven offsets may change net sign.",
+    "opposite_common_conditions": [
+      "The new information is a meaningful surprise relative to what was already expected or priced.",
+      "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+      "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+      "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required."
+    ],
+    "history": "Examples are prior reported associations, not forecasts, current evidence, baseline facts or independent event returns. No expected return percentage; no reuse of historical magnitude as a weight.",
+    "events": "Keep event identity unresolved unless externally supplied. One event can have multiple headlines/stories. Never infer independent shocks from message count.",
+    "opposite_common_invalid_when": [
+      "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+      "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence."
+    ]
+  },
+  "driver_cards": [
+    {
+      "i": 0,
+      "id": "iran_war_hormuz",
+      "name": "Iran war and Hormuz",
+      "hypothesis": "A changing Iran/Hormuz conflict can affect gold through opposing haven-demand and oil/inflation/rate channels. Keep both mechanics inside this understandable event story.",
+      "mechanic_ids": [
+        "oil_inflation_policy",
+        "haven_protection",
+        "yield_opportunity_cost"
+      ],
+      "high": "New consequential attack/disruption, shipping closure/reopening or credible concrete peace/deal development. Separate an offer from acceptance/execution; preserve both energy/rate and haven channels.",
+      "exclude_or_reduce": "Routine threats/hopes, repeated conditions, unaccepted offers described as completed reopening, or unsupported automatic war-positive/peace-negative Gold sign.",
+      "boundary": "Iran/Middle East/Hormuz episode only; unrelated sovereign or banking risks belong to their own story or the new-story review lane. Rate and dollar consequences are linked channels, not new independent events.",
+      "patterns": [
+        {
+          "j": 0,
+          "text": "A consequential new de-escalation or shipping normalization can support gold if it credibly eases expected energy/inflation/rate headwinds; lower rates or a gold rally need not have occurred.",
+          "direction": "positive",
+          "mechanic_id": "oil_inflation_policy",
+          "basis": "observed_generalization",
+          "opposite_j": 2,
+          "inferred_from_j": null
+        },
+        {
+          "j": 1,
+          "text": "A credible consequential increase in conflict risk can support gold through prospective protection demand; assess energy/rate and cash-funding offsets.",
+          "direction": "positive",
+          "mechanic_id": "haven_protection",
+          "basis": "hypothesis",
+          "opposite_j": 3,
+          "inferred_from_j": null
+        },
+        {
+          "j": 2,
+          "text": "A consequential new disruption can pressure gold if it credibly raises expected energy/inflation/rate headwinds; haven demand may offset it.",
+          "direction": "negative",
+          "mechanic_id": "oil_inflation_policy",
+          "basis": "hypothesis",
+          "opposite_j": 0,
+          "inferred_from_j": null
+        },
+        {
+          "j": 3,
+          "text": "Credible consequential conflict relief can remove some gold haven demand if that premium was relevant and priced; rate/USD relief can simultaneously support gold.",
+          "direction": "negative",
+          "mechanic_id": "haven_protection",
+          "basis": "inferred_opposite",
+          "opposite_j": 1,
+          "inferred_from_j": 1
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "iran_energy_rate_reversal",
+          "mechanic_id": "oil_inflation_policy",
+          "positive_j": 0,
+          "negative_j": 2,
+          "conditions": [
+            "The relevant change is in expected energy disruption and the resulting inflation/policy path."
+          ],
+          "invalid_when": [
+            "A geopolitical change has no supported energy/policy link, or haven demand/funding effects outweigh this mechanic."
+          ],
+          "confidence": {
+            "positive_to_negative": "medium",
+            "negative_to_positive": "medium"
+          }
+        },
+        {
+          "pair_id": "iran_haven_premium_reversal",
+          "mechanic_id": "haven_protection",
+          "positive_j": 1,
+          "negative_j": 3,
+          "conditions": [
+            "A meaningful haven-demand/risk premium is plausibly present; relief actually reduces that same risk."
+          ],
+          "invalid_when": [
+            "The story is transmitted primarily through oil/rates, or no haven premium is established."
+          ],
+          "confidence": {
+            "positive_to_negative": "low",
+            "negative_to_positive": "low"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "high_conditional",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "medium",
+          "isolated_magnitude": "low"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-04-21T19:01:46Z",
+          "lesson": "Stalled talks and renewed-strike risk were linked to a large gold decline.",
+          "limitation": "Reported as much as move; no isolated onset/baseline or complete competing-event control.",
+          "shared_observation": "gold-headline-941205",
+          "reported_move": {
+            "value": -2.6,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "as_much_as",
+            "source_phrase": "DROPPING AS MUCH AS 2.6%",
+            "event_window_return": false
+          }
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-05-18T23:43:22Z",
+          "lesson": "A strike delay also accompanied only a modest reported gold rise.",
+          "limitation": "Different surprise, scope and background conditions; this does not calibrate a ratio to the June cancellation.",
+          "shared_observation": "gold-headline-959090",
+          "reported_move": {
+            "value": 0.4,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "as_much_as",
+            "source_phrase": "GOLD ROSE AS MUCH AS 0.4%",
+            "event_window_return": false
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "id": "us_rates_treasury_yields",
+      "name": "US rates and Treasury yields",
+      "hypothesis": "New Fed-path, macro-data or Treasury debt-management developments can alter gold's financing/opportunity-cost headwinds. Iran and fiscal news can be upstream triggers.",
+      "mechanic_ids": [
+        "yield_opportunity_cost",
+        "usd_pricing_funding"
+      ],
+      "high": "Material executed Fed change, consequential first chair guidance, large national data surprise or structural funding-program change. Anticipated execution can be HIGH. Projections/dot counts alone are normally M unless own baseline establishes a substantial path change.",
+      "exclude_or_reduce": "Routine remarks, small growth revisions, unchanged odds, bare yield records, ordinary auction results or already-proved repeats. Buybacks are not QE.",
+      "boundary": "Owns monetary/debt-management decisions and yield transmission. A Treasury buyback is not automatically fiscal panic or Fed QE. Dollar transmission may be linked without adding another shock.",
+      "patterns": [
+        {
+          "j": 4,
+          "text": "Material easing of the actual policy setting or credible policy/data/funding path can ease Gold opportunity cost. Expected execution may be material; infer price direction only with supported transmission and offsets.",
+          "direction": "positive",
+          "mechanic_id": "yield_opportunity_cost",
+          "basis": "observed_generalization",
+          "opposite_j": 5,
+          "inferred_from_j": null
+        },
+        {
+          "j": 5,
+          "text": "Material tightening of the actual policy setting or credible policy/data/funding path can raise Gold opportunity cost. Expected execution may be material; infer price direction only with supported transmission and offsets.",
+          "direction": "negative",
+          "mechanic_id": "yield_opportunity_cost",
+          "basis": "observed_generalization",
+          "opposite_j": 4,
+          "inferred_from_j": null
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "us_policy_opportunity_cost_reversal",
+          "mechanic_id": "yield_opportunity_cost",
+          "positive_j": 4,
+          "negative_j": 5,
+          "conditions": [
+            "Easing/tightening refers to the expected relevant policy/yield headwind; an actual cut/hike alone is insufficient.",
+            "Distinguish nominal from real yields and account for growth, inflation expectations and recession/funding shocks."
+          ],
+          "invalid_when": [
+            "A cut signals severe distress/forced selling or a hike restores confidence strongly enough to offset the opportunity-cost channel."
+          ],
+          "confidence": {
+            "positive_to_negative": "medium",
+            "negative_to_positive": "medium"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "high_conditional",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "medium",
+          "isolated_magnitude": "low"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-06-18T00:26:41Z",
+          "lesson": "A hawkish debut and pricing of a future hike were linked to a sharp decline before an actual hike.",
+          "limitation": "Sharp is qualitative; level4265 is not a return or an event-window magnitude.",
+          "shared_observation": "gold-headline-979510",
+          "reported_move": null
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-09-16T20:11:11Z",
+          "lesson": "The reported September16 Fed-hike market-wrap episode includes only a modest gold decline, challenging a rule that an actual hike always produces a sharp fall.",
+          "limitation": "The prior contextual message describes the25bp hike; the gold fragment is a broad market wrap, not an independently measured policy-event return.",
+          "shared_observation": "gold-headline-1039681",
+          "reported_move": {
+            "value": -0.5,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SLIPPED 0.5%",
+            "event_window_return": false
+          }
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "id": "us_dollar",
+      "name": "US dollar",
+      "hypothesis": "Gold can respond to a changing USD pricing/funding backdrop; dollar strength or weakness does not fix gold direction independently of other mechanics.",
+      "mechanic_ids": [
+        "usd_pricing_funding"
+      ],
+      "high": "A material new currency/funding-policy change or systemic USD disruption. Ordinary FX ticks are transmission observations, not HIGH by level alone.",
+      "exclude_or_reduce": "Small USD ticks, forecasts and cause-free co-moves; a rates event and its FX reaction are not independent fundamental shocks.",
+      "boundary": "Owns USD movement/transmission, not every Fed, inflation or deficit headline. If caused by the same announcement as yields, link to that event rather than count a second shock.",
+      "patterns": [
+        {
+          "j": 6,
+          "text": "A credible new material currency or policy development expected to weaken USD pricing/funding headwinds can support USD gold; no actual gold rally required.",
+          "direction": "positive",
+          "mechanic_id": "usd_pricing_funding",
+          "basis": "observed_generalization",
+          "opposite_j": 7,
+          "inferred_from_j": null
+        },
+        {
+          "j": 7,
+          "text": "A credible new material currency or policy development expected to strengthen USD headwinds can pressure USD gold, with other channels assessed separately.",
+          "direction": "negative",
+          "mechanic_id": "usd_pricing_funding",
+          "basis": "observed_generalization",
+          "opposite_j": 6,
+          "inferred_from_j": null
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "usd_gold_headwind_reversal",
+          "mechanic_id": "usd_pricing_funding",
+          "positive_j": 6,
+          "negative_j": 7,
+          "conditions": [
+            "The repricing concerns USD pricing/funding for USD gold, with a material new underlying cause."
+          ],
+          "invalid_when": [
+            "USD and gold co-move because a separate rate/confidence/funding mechanism dominates."
+          ],
+          "confidence": {
+            "positive_to_negative": "medium",
+            "negative_to_positive": "medium"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "potentially_high_but_often_shared",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-08-19T19:31:36Z",
+          "lesson": "A concrete Treasury debt-management surprise coincided with substantial reported gold strength and lower nominal yields/USD.",
+          "limitation": "One coupled event, not isolated rates, dollar and fiscal effects; no return-window start is specified.",
+          "shared_observation": "gold-headline-1021366",
+          "reported_move": {
+            "value": 3.6,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SURGES 3.6%",
+            "event_window_return": false
+          }
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-07-01T19:17:37Z",
+          "lesson": "Gold and USD rose together while investors reassessed the policy outlook.",
+          "limitation": "A market-wrap association does not identify an independent dollar-to-gold effect.",
+          "shared_observation": "gold-headline-989017",
+          "reported_move": null
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "id": "fiscal_currency_confidence",
+      "name": "Fiscal stress and currency confidence",
+      "hypothesis": "New sovereign/fiscal/currency-confidence developments can change demand for protection. A funded debt-management operation belongs primarily to rates unless confidence consequences are actually supported.",
+      "mechanic_ids": [
+        "currency_sovereign_confidence",
+        "haven_protection",
+        "usd_pricing_funding"
+      ],
+      "high": "Consequential sovereign funding/default or currency-confidence change with a credible protection-demand mechanism; debt headlines alone are insufficient.",
+      "exclude_or_reduce": "Generic debt/debasement commentary, ordinary buybacks or a monthly Gold move presented as isolated fiscal impact.",
+      "boundary": "Owns confidence/protection implications, not all Treasury borrowing/buybacks and not the same central-bank purchase already recorded under official demand. Reserve diversification is a motive, not automatically a second demand flow.",
+      "patterns": [
+        {
+          "j": 8,
+          "text": "A credible consequential deterioration in sovereign financing or currency confidence can increase protection demand; assess opposing funding/rate channels and preserve claim uncertainty.",
+          "direction": "positive",
+          "mechanic_id": "currency_sovereign_confidence",
+          "basis": "hypothesis",
+          "opposite_j": 9,
+          "inferred_from_j": null
+        },
+        {
+          "j": 9,
+          "text": "A credible material restoration of confidence can remove some protection demand, unless offset by more supportive rate/USD channels.",
+          "direction": "negative",
+          "mechanic_id": "currency_sovereign_confidence",
+          "basis": "inferred_opposite",
+          "opposite_j": 8,
+          "inferred_from_j": 8
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "confidence_protection_demand_reversal",
+          "mechanic_id": "currency_sovereign_confidence",
+          "positive_j": 8,
+          "negative_j": 9,
+          "conditions": [
+            "A credible change actually alters sovereign/currency-confidence protection demand, not just debt-management quantities."
+          ],
+          "invalid_when": [
+            "Only the yield/USD effect of a buyback is supported, or confidence/rate channels oppose each other."
+          ],
+          "confidence": {
+            "positive_to_negative": "low",
+            "negative_to_positive": "low"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "potentially_high_low_isolated_evidence",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-08-26T23:57:53Z",
+          "lesson": "A large reported monthly rise is associated jointly with ETF inflows and fiscal-debasement concerns.",
+          "limitation": "Month-to-date return combines many events and cannot be assigned to either story as its expected impact.",
+          "shared_observation": "gold-headline-1025604",
+          "reported_move": {
+            "value": 14,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "approximately",
+            "source_phrase": "GOLD REMAINS UP ~14% THIS MONTH",
+            "event_window_return": false
+          }
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-09-15T23:29:15Z",
+          "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+          "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+          "shared_observation": "gold-headline-1038847",
+          "reported_move": {
+            "value": -3,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "more_than",
+            "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+            "event_window_return": false
+          }
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "id": "central_bank_gold_buying",
+      "name": "Central-bank gold buying",
+      "hypothesis": "Material new official gold purchases, sales or credible programs can change demand. Physical quantities and newly available commitments matter separately from marked-to-market reserve value.",
+      "mechanic_ids": [
+        "official_physical_flow",
+        "currency_sovereign_confidence"
+      ],
+      "high": "Material newly announced official physical purchases/sales, funded allocation or buying-capacity change. Establish quantity, period and scope.",
+      "exclude_or_reduce": "Valuation/custody changes, existing reserve balances, routine continuation or combined FX/Gold budgets treated as physical Gold purchases.",
+      "boundary": "Owns official actor plus gold allocation/flow. Fiscal distrust or diversification can explain motivation but is not a second independent event. Custody relocation and USD valuation alone do not establish purchases.",
+      "patterns": [
+        {
+          "j": 10,
+          "text": "An unexpected material new purchase commitment or acceleration in official physical demand can support gold; preserve publication versus purchase period and scale.",
+          "direction": "positive",
+          "mechanic_id": "official_physical_flow",
+          "basis": "hypothesis",
+          "opposite_j": 11,
+          "inferred_from_j": null
+        },
+        {
+          "j": 11,
+          "text": "A credible material sale decision or deterioration in official buying capacity can remove demand support; the adverse direction is an inference here.",
+          "direction": "negative",
+          "mechanic_id": "official_physical_flow",
+          "basis": "inferred_opposite",
+          "opposite_j": 10,
+          "inferred_from_j": 10
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "official_gold_demand_reversal",
+          "mechanic_id": "official_physical_flow",
+          "positive_j": 10,
+          "negative_j": 11,
+          "conditions": [
+            "A new material gold allocation/physical buying-capacity or sale decision is involved, with flow period and scope preserved."
+          ],
+          "invalid_when": [
+            "Only USD valuation, custody location, routine continuation or a composite FX/gold amount changes."
+          ],
+          "confidence": {
+            "positive_to_negative": "low",
+            "negative_to_positive": "low"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "structural_support_near_term_power_uncalibrated",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-08-11T00:06:59Z",
+          "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+          "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied.",
+          "shared_observation": "gold-headline-1016049",
+          "reported_move": null
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-09-15T23:29:15Z",
+          "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+          "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+          "shared_observation": "gold-headline-1038847",
+          "reported_move": {
+            "value": -3,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "more_than",
+            "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+            "event_window_return": false
+          }
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "id": "gold_investment_demand",
+      "name": "Gold investment demand",
+      "hypothesis": "Material changes in gold ETF/fund/bar investment demand can support or challenge gold, while crowding and funding can amplify reactions.",
+      "mechanic_ids": [
+        "private_investment_flow",
+        "positioning_amplification"
+      ],
+      "high": "Material new Gold ETF/fund/bar net-flow, funded allocation or forced-liquidation change. Establish Gold vehicle, region and measurement period.",
+      "exclude_or_reduce": "AUM/turnover/valuation instead of net flows, non-Gold ETFs, overlapping cumulative totals or crowding warnings treated as observed reversals.",
+      "boundary": "Owns private gold allocation/flow. China is a location modifier; retail, inflows or ETF alone are insufficient. Central-bank purchases belong to official demand. Jewellery, mine supply and new systemic funding stories retain a review escape route.",
+      "patterns": [
+        {
+          "j": 12,
+          "text": "An unexpected material improvement in gold investment flows or a credible funded allocation can support gold. Local and global demand, flow periods and forecasts remain distinct.",
+          "direction": "positive",
+          "mechanic_id": "private_investment_flow",
+          "basis": "observed_generalization",
+          "opposite_j": 13,
+          "inferred_from_j": null
+        },
+        {
+          "j": 13,
+          "text": "A credible material reversal in private gold buying or new redemption/liquidation pressure can weigh on gold; do not require subsequent price losses.",
+          "direction": "negative",
+          "mechanic_id": "private_investment_flow",
+          "basis": "observed_generalization",
+          "opposite_j": 12,
+          "inferred_from_j": null
+        }
+      ],
+      "opposite_links": [
+        {
+          "pair_id": "private_gold_demand_reversal",
+          "mechanic_id": "private_investment_flow",
+          "positive_j": 12,
+          "negative_j": 13,
+          "conditions": [
+            "An unexpected material change affects net private gold demand or a credible funded allocation, with the same vehicle/region and relevant horizon."
+          ],
+          "invalid_when": [
+            "AUM valuation/turnover changes without flow, overlapping totals are counted, or positioning/reverse causality overwhelms the demand interpretation."
+          ],
+          "confidence": {
+            "positive_to_negative": "medium",
+            "negative_to_positive": "medium"
+          }
+        }
+      ],
+      "influence": {
+        "potential_power": "potentially_material_isolated_power_uncalibrated",
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated"
+        },
+        "expected_return_percent": null
+      },
+      "examples": [
+        {
+          "role": "example",
+          "published_at_utc": "2026-08-11T00:06:59Z",
+          "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+          "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied.",
+          "shared_observation": "gold-headline-1016049",
+          "reported_move": null
+        },
+        {
+          "role": "counterexample_or_limit",
+          "published_at_utc": "2026-08-17T11:33:33Z",
+          "lesson": "Large gold-fund inflows were accompanied by a warning about excessively bullish investor positioning.",
+          "limitation": "No subsequent gold return is supplied and a crowding warning does not prove reversal. This is limiting evidence, not a measured opposite-price response.",
+          "shared_observation": "gold-headline-1019709",
+          "reported_move": null
+        }
+      ]
+    }
+  ],
+  "pattern_aliases": [
+    {
+      "j": 0,
+      "t": 0,
+      "pattern_id": "iran_deescalation_eases_rate_pressure"
+    },
+    {
+      "j": 1,
+      "t": 0,
+      "pattern_id": "iran_risk_increases_haven_demand"
+    },
+    {
+      "j": 2,
+      "t": 0,
+      "pattern_id": "iran_disruption_raises_rate_pressure"
+    },
+    {
+      "j": 3,
+      "t": 0,
+      "pattern_id": "iran_relief_reduces_haven_demand"
+    },
+    {
+      "j": 4,
+      "t": 1,
+      "pattern_id": "unexpected_easing_of_gold_yield_headwind"
+    },
+    {
+      "j": 5,
+      "t": 1,
+      "pattern_id": "unexpected_tightening_of_gold_yield_headwind"
+    },
+    {
+      "j": 6,
+      "t": 2,
+      "pattern_id": "usd_gold_headwind_eases"
+    },
+    {
+      "j": 7,
+      "t": 2,
+      "pattern_id": "usd_gold_headwind_strengthens"
+    },
+    {
+      "j": 8,
+      "t": 3,
+      "pattern_id": "sovereign_currency_confidence_deteriorates"
+    },
+    {
+      "j": 9,
+      "t": 3,
+      "pattern_id": "sovereign_currency_confidence_restored"
+    },
+    {
+      "j": 10,
+      "t": 4,
+      "pattern_id": "official_gold_demand_strengthens"
+    },
+    {
+      "j": 11,
+      "t": 4,
+      "pattern_id": "official_gold_demand_weakens"
+    },
+    {
+      "j": 12,
+      "t": 5,
+      "pattern_id": "private_gold_demand_strengthens"
+    },
+    {
+      "j": 13,
+      "t": 5,
+      "pattern_id": "private_gold_demand_weakens"
+    }
+  ],
+  "mechanics": [
+    {
+      "id": "oil_inflation_policy",
+      "description": "Energy-supply risk can alter expected inflation and the policy path; gold sign depends on offsets."
+    },
+    {
+      "id": "haven_protection",
+      "description": "Demand for protection against geopolitical, sovereign or monetary uncertainty; no automatic directional guarantee."
+    },
+    {
+      "id": "yield_opportunity_cost",
+      "description": "Rates/yields affect opportunity cost; nominal and real yields are distinct. Reaction is separate from the initiating news."
+    },
+    {
+      "id": "usd_pricing_funding",
+      "description": "USD pricing and funding conditions affect gold; a currency reaction can share the same event as rates."
+    },
+    {
+      "id": "currency_sovereign_confidence",
+      "description": "Confidence in currency value and sovereign financing can alter desired protection allocations."
+    },
+    {
+      "id": "official_physical_flow",
+      "description": "Material new official purchases/sales or credible commitments; distinguish valuation and custody."
+    },
+    {
+      "id": "private_investment_flow",
+      "description": "Gold fund/ETF/bar investment demand or selling; distinguish AUM, turnover, cumulative totals and scope."
+    },
+    {
+      "id": "positioning_amplification",
+      "description": "Crowding, funding and forced flow can amplify a move; retrospective tallies are not new fundamental shocks."
+    }
+  ],
+  "status": "isolated_prototype_not_published",
+  "created_at_utc": "2026-10-22T20:39:50.281341+00:00",
+  "source": {
+    "frozen_payload": "D:\\PY\\202607_algo_mcp\\twits_mcp\\data\\analysis\\zcode_gold20_20261022\\payload.json",
+    "frozen_payload_sha256": "008e33df94ea8650cc8f223aa4779db2542e635f1d9fe721014649aa4ec3aef4",
+    "historical_story_framework": "config/worldview_construction/gold_stories_v2.json",
+    "full_prior_evidence_retained_in_source": true,
+    "new_headlines_loaded": false
+  },
+  "retrieval": {
+    "inherit_from": "config/worldview_construction/gold_stories_v2.json",
+    "boolean_AND_OR_unchanged": true,
+    "no_asset_name_requirement_for_macro_bridges": true
+  },
+  "semantic_changes": [
+    "Material executed nontechnical Fed policy change can be High even when anticipated; do not assert a surprise or large price move.",
+    "Composite decision is judged on its own complete contents; peers never establish repetition.",
+    "Non-context roles require concrete scope or other; preserve unknown novelty as pending."
+  ],
+  "prompt_version": "gold-judge-v3-low-calibration-2"
+}

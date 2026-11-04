@@ -1,0 +1,102 @@
+{
+  "version": "light-worldview-v2.5.1",
+  "status": "prompt_draft_not_model_executed",
+  "created_at_utc": "2026-10-27T16:16:39+00:00",
+  "parent": "light-worldview-v2.5",
+  "previous_bundle_path": "worldview_light_v2_5.json",
+  "previous_bundle_sha256": "bd1759989d46150d1bdcf727eb8b4f57674471c8b472c208efffcc0f36ae99fb",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_5_1.txt",
+      "sha256": "dd7d5ffab2754b56baac65610f257a04835eb83f84ee83b4555909600c2bad07"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_5_1.txt",
+      "sha256": "3d37b9c810e708afa3e99443ac04777af47d8f0c66322c1c7f654f65edc06873"
+    }
+  },
+  "change": "Preserve explanatory causal chains, signed intermediate links, asymmetries and reversals when compressing. Deduplicate first; topic word target is not a reason to delete necessary mechanisms. Judge retains all importance calibration.",
+  "schema_change": false,
+  "removed_topic_fields": [],
+  "added_topic_fields": [],
+  "topic_fields": [
+    "id",
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "evidence_limits_schema": "Qualitative string, at most40words; no historical reaction-size catalogue or grade prerequisites.",
+  "input_contract": "Numeric source_id and original text only; evidence cutoff and provenance stay local.",
+  "judge_reference_fields": [
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits"
+  ],
+  "local_only_topic_fields": [
+    "id",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_limits_words": 40,
+    "priority": "Causal completeness and honest limitations before compression;180 is a target,not a hard content cap."
+  },
+  "companion_judge": {
+    "version": "light-worldview-judge-v2.5-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_5_draft.json",
+    "sha256": "cdbee278979f028617240f3e83c5f8c87f1c964bb2fffb7e8a373d6f0d81a16c"
+  },
+  "execution_note": "Prompt-only refinement. Schema/reference layout unchanged from v2.5; no model construction or judging. Existing restored Gold mechanisms-v2/judge v2.5 pair remains unchanged. Future model use still requires schema-aware construction runner support and explicit authorization.",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "published": false,
+  "schema_version": "light-worldview-v2.5",
+  "existing_editorial_reference": {
+    "version": "gold-worldview-v2.4.1-mechanisms-v2",
+    "path": "../../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/manifest.json",
+    "sha256": "af109ce330189d9bc3df10b8ab13491062d0eb95f8459505a1e4d0762e488edc",
+    "relationship": "Already restored editorial reference reviewed for alignment; unchanged,not a result built under this new prompt."
+  },
+  "offline_checks": {
+    "model_quality_tested": false,
+    "schema_unchanged": true,
+    "asset_neutral_instructions": true,
+    "protected_files_before": {
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\artifact_hashes.json": "a511eb126695e935fc40cd0161b8bba3030376eb5bae802f4f4eecce54c335c3",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\changes.json": "17c6089625620abc44f9d2bd4f682291e7499afeebbaddd1b611878a0ff4f8d0",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\CHANGES.md": "30be0f26c028d63bd0930184dee0e115ea11cfddb8ba0dd9d0834613baedc0ad",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\frozen_projection.py": "a8b29009b6af61bd8c63ce0cffffeeb811245e696f15aa13c6ac876897ee983e",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\judge_prompt.txt": "d7d0a817f5ed15cf07bc51714677192b10d2a5fc3a767311c7079ab8755dbe4b",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\manifest.json": "af109ce330189d9bc3df10b8ab13491062d0eb95f8459505a1e4d0762e488edc",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\reference_payload.json": "16f0547ed9d129e3f78e7a6a6020eb14ee2af323123ba576f265e7741b154d60",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\REPORT.md": "bedfa40f03d50c58840247b40b3653f2a0b201a435e17f1a966e6a18d5d8a8c5",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\retrieval_rules.json": "e829a668835f9c7e5df22ee0a3522c95639f0bed5c2680d1759ce1223148b928",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\system_prompt.txt": "b63d8815b86149a0401a5df796763f32418d15305932f308a6506bbfae72d2e7",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\validation.json": "a514ea24ee1e42eabaacb4460ff1b05baf8ce7fe731cf3a7ec847263752ceb51",
+      "research\\worldview_construction\\gold\\gold_light_worldview_v2_4_1_mechanisms_v2_20251020\\worldview.json": "067cf0ddadac498612d522acbb3c765a5dd7ace133ab288f479339afe47e36c3",
+      "config\\worldview_construction\\worldview_light_construct_v2_5.txt": "86616ad25a4e3f2fa2b40f1553718580f60892f0e26a97d7b015c73ff8cc6d71",
+      "config\\worldview_construction\\worldview_light_refine_v2_5.txt": "a9bd1d0c019818ca802982e0e358df48df71c170c241b30a7696ebfe7e0a045f",
+      "config\\worldview_construction\\worldview_light_v2_5.json": "bd1759989d46150d1bdcf727eb8b4f57674471c8b472c208efffcc0f36ae99fb",
+      "config\\worldview_judging\\light_worldview_judge_v2_5_draft.txt": "d7d0a817f5ed15cf07bc51714677192b10d2a5fc3a767311c7079ab8755dbe4b",
+      "config\\worldview_judging\\light_worldview_judge_v2_5_draft.json": "cdbee278979f028617240f3e83c5f8c87f1c964bb2fffb7e8a373d6f0d81a16c"
+    },
+    "protected_files_changed": 0,
+    "no_llm_calls": true
+  }
+}

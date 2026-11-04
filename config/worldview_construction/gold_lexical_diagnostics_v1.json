@@ -1,0 +1,203 @@
+{
+  "version": "gold-lexical-diagnostics-v1",
+  "scope": "Synthetic global candidate-retrieval diagnostics for Gold;not importance labels,historical evidence or semantic accuracy. Event-class labels support human scope review;global matches alone do not prove correct topic assignment.",
+  "source_policy": "No real evaluation message IDs,dates or copied600-source texts. Confirmation sentences withheld from model feedback.",
+  "panels": {
+    "refinement": [
+      {
+        "case_id": "refinement_1",
+        "event_class": "monetary_action",
+        "text": "FED UNEXPECTEDLY CUTS RATES",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_2",
+        "event_class": "monetary_guidance",
+        "text": "FED EXPECTS RATES TO REMAIN HIGH",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_3",
+        "event_class": "monetary_action",
+        "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_4",
+        "event_class": "monetary_guidance",
+        "text": "FOMC LEAVES POLICY UNCHANGED AND SIGNALS FEWER RATE CUTS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_5",
+        "event_class": "us_data",
+        "text": "US INITIAL JOBLESS CLAIMS RISE ABOVE FORECAST",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_6",
+        "event_class": "us_data",
+        "text": "U.S. SEP CPI COMES IN BELOW EXPECTATIONS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_7",
+        "event_class": "us_data",
+        "text": "US SEPT. CONSUMER PRICES RISE LESS THAN FORECAST",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_8",
+        "event_class": "monetary_guidance",
+        "text": "FED CHAIR SAYS INFLATION RISKS REMAIN",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_9",
+        "event_class": "trade_announcement",
+        "text": "US PRESIDENT THREATENS NEW IMPORT TARIFFS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_10",
+        "event_class": "trade_terms",
+        "text": "UNITED STATES AND BRAZIL ANNOUNCE NEW TRADE TERMS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_11",
+        "event_class": "conflict_action",
+        "text": "ISRAEL STRIKES IRAN",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_12",
+        "event_class": "conflict_consequence",
+        "text": "RUSSIA STRIKES UKRAINIAN ENERGY INFRASTRUCTURE",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_13",
+        "event_class": "conflict_consequence",
+        "text": "UKRAINE REPORTS DAMAGED ENERGY GRID AFTER ATTACKS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_14",
+        "event_class": "conflict_diplomacy",
+        "text": "RUSSIA AND UKRAINE REPORT PROGRESS IN CEASEFIRE NEGOTIATIONS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_15",
+        "event_class": "global_gold_flows",
+        "text": "GOLD FUNDS REPORT INFLOWS OVER THE PAST QUARTER",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_16",
+        "event_class": "global_gold_flows",
+        "text": "GOLD RECEIVED INVESTMENT INFLOWS DURING THE LAST MONTH",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_17",
+        "event_class": "official_gold_demand",
+        "text": "PBOC INCREASES GOLD RESERVES",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_18",
+        "event_class": "fiscal_data_consequence",
+        "text": "US GOVERNMENT SHUTDOWN DELAYS OFFICIAL EMPLOYMENT DATA",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_19",
+        "event_class": "us_funding",
+        "text": "US TREASURY AUCTION FACES WEAK DEMAND",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_20",
+        "event_class": "bank_funding",
+        "text": "REGIONAL BANK REPORTS FUNDING STRESS AND DEPOSIT WITHDRAWALS",
+        "expected_match": true
+      },
+      {
+        "case_id": "refinement_21",
+        "event_class": "wrong_instrument",
+        "text": "BITCOIN ETF INFLOWS SURGE",
+        "expected_match": false
+      },
+      {
+        "case_id": "refinement_22",
+        "event_class": "non_market_gold",
+        "text": "SPORTS FEDERATION AWARDS GOLD MEDALS",
+        "expected_match": false
+      },
+      {
+        "case_id": "refinement_23",
+        "event_class": "actor_without_driver",
+        "text": "RUSSIA PUBLISHES A MUSEUM OPENING SCHEDULE",
+        "expected_match": false
+      },
+      {
+        "case_id": "refinement_24",
+        "event_class": "actor_without_driver",
+        "text": "CHINA ANNOUNCES A CULTURAL EXHIBITION",
+        "expected_match": false
+      }
+    ],
+    "confirmation": [
+      {
+        "case_id": "confirmation_1",
+        "event_class": "monetary_action",
+        "text": "FEDERAL RESERVE REDUCES ITS BENCHMARK INTEREST RATE",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_2",
+        "event_class": "monetary_guidance",
+        "text": "POWELL WARNS THAT INTEREST RATES MAY STAY ELEVATED",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_3",
+        "event_class": "us_data",
+        "text": "AMERICAN CONSUMER PRICE DATA EXCEEDS ANALYST ESTIMATES",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_4",
+        "event_class": "conflict_consequence",
+        "text": "RUSSIAN MISSILE ATTACKS DISRUPT UKRAINES ELECTRICITY SUPPLY",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_5",
+        "event_class": "global_gold_flows",
+        "text": "INVESTORS ADDED MONEY TO GOLD FUNDS IN THE RECENT REPORTING PERIOD",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_6",
+        "event_class": "bullion_rules",
+        "text": "CUSTOMS CHANGES THE TARIFF TREATMENT OF GOLD BARS",
+        "expected_match": true
+      },
+      {
+        "case_id": "confirmation_7",
+        "event_class": "wrong_instrument",
+        "text": "ETHER FUNDS REPORT SUBSCRIPTIONS OVER THE PAST QUARTER",
+        "expected_match": false
+      },
+      {
+        "case_id": "confirmation_8",
+        "event_class": "non_market_gold",
+        "text": "GOLD MEDAL CEREMONY OPENS THE SPORTS SEASON",
+        "expected_match": false
+      }
+    ]
+  }
+}

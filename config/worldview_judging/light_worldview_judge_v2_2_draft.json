@@ -1,0 +1,66 @@
+{
+  "version": "light-worldview-judge-v2.2-draft",
+  "status": "draft_saved_not_activated",
+  "created_at_utc": "2026-10-27T13:45:35.562878Z",
+  "parent": "light-worldview-judge-v2.1-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_2_draft.txt",
+    "sha256": "1d42e0d75becd788b8689e2b06488e96aa67f471ca59959a3d367bb83e2e688f"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_1_draft.txt",
+    "sha256": "8fcf7aa04fa118db4cb0e8ed8f56dbf7829080f63b97d916c02c59f064347e6d"
+  },
+  "change": "Short worldview-governed judge,full original text,topic names,reason before direction/kind/strength. No source-stated Gold connection required.",
+  "output_schema_change": true,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "other",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/other:strength=null,direction=unclear;uncertain:strength=pending.",
+  "compatibility": "Existing runners/validators/reference topic-name mapping need a separately versioned adaptation before execution;no defaults or frozen runs changed.",
+  "worldview_compatibility": "Use explicit card High/Medium/Low guidance when present,otherwise its strong/weak conditions. Prompt does not replace economic mechanisms or add fixed importance thresholds.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "example_json_parses": true,
+    "requested_field_order": true,
+    "topic_names_array": true,
+    "protected_files_unchanged": {
+      "config/worldview_judging/light_worldview_judge_v1.txt": "6f0739c5a87c910177df89af66d2f365c2f9ba59d5996335874535a59e90f5d1",
+      "config/worldview_judging/light_worldview_judge_v2_1_draft.txt": "8fcf7aa04fa118db4cb0e8ed8f56dbf7829080f63b97d916c02c59f064347e6d",
+      "config/worldview_judging/light_worldview_judge_v2_proposal.md": "2c7930d1815b387891dea4c784d950e225fb968931717e951bad663064a49eef",
+      "config/worldview_construction/worldview_light_v2_4_1.json": "28ae1f388dd5883ea4522537c8c391c864c362f20ac4c1eae484ff2358d49e95"
+    },
+    "model_quality_tested": false
+  }
+}

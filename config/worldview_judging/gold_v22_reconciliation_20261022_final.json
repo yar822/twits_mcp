@@ -1,0 +1,1680 @@
+{
+  "version": "gold-v22-cached-event-review-v1",
+  "source_snapshot_id": "71346a9cfe196e8c2c497a82ee388d3a2511e7973985d818108252fd782eb0d9",
+  "review_available_at_utc": "2026-10-22T14:21:09.119945Z",
+  "method": "Targeted cached source comparison; no LLM, returns, adapter changes or historical rejudging.",
+  "reviews": [
+    {
+      "unit_id": "gold-event:us-employment-20260807-123032",
+      "source_unit_hash": "337f8e4130e8ab6169a38366c30094c4fce0c3a9c79cd0498283c3be99757b2c",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-employment-20260807-123032",
+      "missing_baseline_review": true,
+      "reason": "Same July jobs release as the 12:31:39 singleton. Packet adds wage misses and -103K revisions, not a second -23K payroll shock. Full judgment remains available only at 12:36:01.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1014405",
+          "publication_time": "2026-08-07T12:30:32Z",
+          "text": "*US JULY NONFARM PAYROLLS FALL 23K M/M; EST. +80K ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1014405"
+        },
+        {
+          "source_id": "marketfeed:1014445",
+          "publication_time": "2026-08-07T12:36:01Z",
+          "text": "US CHANGE IN NONFARM PAYROLLS JUL: -23K (EST 80K; PREV 57K, PREV R 20K)\n- UNEMPLOYMENT RATE: 4.1% (EST 4.2%; PREV 4.2%)\n- AVG HOURLY EARNINGS (M/M): 0.1% (EST 0.3%; PREV 0.3%)\n- AVG HOURLY EARNINGS (Y/Y): 3.2% (EST 3.5%; PREV 3.5%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1014445"
+        }
+      ],
+      "event_anchor_unit_id": "marketfeed:1014430"
+    },
+    {
+      "unit_id": "gold-event:us-retail-sales-20260814-123017",
+      "source_unit_hash": "0777f1e67f0ad7b7640e20dd313ce60b30b52a997d646b0e7f1e685c779d66c5",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-retail-sales-20260814-123017",
+      "missing_baseline_review": true,
+      "reason": "July retail/control-group actuals miss reported forecasts: fresh dated release. Earlier overlapping singletons remain the same release, not independent shock votes.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1018520",
+          "publication_time": "2026-08-14T12:30:17Z",
+          "text": "*US JULY RETAIL SALES FALL 0.6% M/M; EST. +0.1% ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1018520"
+        },
+        {
+          "source_id": "marketfeed:1018529",
+          "publication_time": "2026-08-14T12:32:47Z",
+          "text": "US RETAIL SALES ADVANCE (M/M): JULY: -0.6% (EST 0.1%; PREV 0.2%)\n- RETAIL SALES EX AUTO (M/M): -0.3% (EST 0.2%; PREV -0.2%)\n- RETAIL SALES EX AUTO AND GAS: -0.2% (EST 0.3%; PREV 0.4%)\n- RETAIL SALES CONTROL GROUP (M/M): -0.4% (EST 0.3%; PREV 0.5%; PREV R 0.4%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1018529"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:us-employment-20260904-123021",
+      "source_unit_hash": "216588cce87da8495c751f023c5578f44f2e84aee02d0df197c0b5fd1c56ca92",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-employment-20260904-123021",
+      "missing_baseline_review": true,
+      "reason": "August payrolls +162K with reported forecasts around +53-56K: fresh release; preserve forecast discrepancies. Earlier overlapping singletons remain the same release, not independent shock votes.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1031675",
+          "publication_time": "2026-09-04T12:30:21Z",
+          "text": "*US AUG. NONFARM PAYROLLS RISE 162,000 M/M; EST. +55K ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1031675"
+        },
+        {
+          "source_id": "marketfeed:1031698",
+          "publication_time": "2026-09-04T12:32:05Z",
+          "text": "US CHANGE IN NONFARM PAYROLLS AUG: 162K (EST 55K; PREV -23K, PREVR 21K)\n- UNEMPLOYMENT RATE: 4.1% (EST 4.1%; PREV 4.1%)\n- AVG HOURLY EARNINGS (M/M): 0.3% (EST 0.3%; PREV 0.1%)\n- AVG HOURLY EARNINGS (Y/Y): 3.1% (EST 3.1%; PREV 3.2%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1031698"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:us-cpi-20260911-123020",
+      "source_unit_hash": "e774a6c31254db5dfd17b66a69e2773ec7c1b7c9b4c4354a11699cb1bdb3b225",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-cpi-20260911-123020",
+      "missing_baseline_review": true,
+      "reason": "August core monthly CPI +0.3% versus reported +0.2%; other components in line: fresh release, not every component a surprise. Earlier overlapping singletons remain the same release, not independent shock votes.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1036129",
+          "publication_time": "2026-09-11T12:30:20Z",
+          "text": "*US AUG. CORE CPI RISES 0.3% M/M; EST. +0.2% ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1036129"
+        },
+        {
+          "source_id": "marketfeed:1036140",
+          "publication_time": "2026-09-11T12:30:52Z",
+          "text": "US CPI (AUG.)\n\nCORE\nM/M: 0.3% (EXP. 0.2%, PREV. 0.2%)\nY/Y: 2.4% (EXP. 2.4%, PREV. 2.5%)\n\nHEADLINE\nM/M: 0.4% (EXP. 0.4%, PREV. 0.1%)\nY/Y: 3.4% (EXP. 3.4%, PREV. 3.4%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1036140"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:us-pce-20260930-123103",
+      "source_unit_hash": "438d95d0608248a0df0a44fc40ce87965ee5e2f8d2bb501c876839552f951b94",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-pce-20260930-123103",
+      "missing_baseline_review": true,
+      "reason": "Same PCE release as the 12:37:26 singleton. Later packet adds July revision 3.34% to 2.98% and 3/6-month momentum, not a second annual-PCE shock. Full packet remains available only at 13:08:13.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1048964",
+          "publication_time": "2026-09-30T12:33:56Z",
+          "text": "US CORE PCE PRICE INDEX (M/M) AUG: 0.2% (EST 0.3%; PREV 0.2%; PREV R 0.1)\n- CORE PCE PRICE INDEX (Y/Y): 3.0% (EST 3.3%; PREV 3.3%)\n- PCE PRICE INDEX (M/M): 0.3% (EST 0.3%; PREV 0.2%; PREV R 0.1%)\n- PCE PRICE INDEX (Y/Y): 3.4% (EST 3.7%; PREV 3.7%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1048964"
+        },
+        {
+          "source_id": "marketfeed:1049003",
+          "publication_time": "2026-09-30T13:08:13Z",
+          "text": "U.S. CORE PCE REVISIONS REVEAL SHARPER DISINFLATION\n\nDOWNWARD REVISIONS CONCENTRATED IN 2026 HAVE PUSHED ANNUAL CORE PCE TO 3.0%, WITH JULY REVISED FROM 3.34% TO 2.98%.\n\nMORE IMPORTANTLY, UNDERLYING INFLATION MOMENTUM HAS WEAKENED SIGNIFICANTLY:\n\n3-MONTH ANNUALIZED: 2.05%\n6-MONTH ANNUALIZED: 2.74%\n\nTHE REVISIONS SUGGEST U.S. INFLATION WAS COOLING FASTER THAN PREVIOUSLY REPORTED, BEYOND AUGUST’S SOFTER READING ALONE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049003"
+        }
+      ],
+      "event_anchor_unit_id": "marketfeed:1048971"
+    },
+    {
+      "unit_id": "gold-event:us-employment-20261002-123028",
+      "source_unit_hash": "4d99abf69b7b726dc61d2e272a12f664ccd6caf03c3f60fc1edc48a4c93a42c0",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-employment-20261002-123028",
+      "missing_baseline_review": true,
+      "reason": "September payrolls +29K, higher unemployment and cooler wages: fresh release; preserve +84K versus +90K forecast differences. Earlier overlapping singletons remain the same release, not independent shock votes.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1050858",
+          "publication_time": "2026-10-02T12:30:28Z",
+          "text": "🇺🇸US JOBS REPORT (SEPT.)🇺🇸\n\nNFP: 29K (EXP. 90K, PREV. 162K, REV. 133K)  \n\nUNEMPLOYMENT RATE: 4.2% (EXP. 4.1%, PREV. 4.1%)      \n\nEARNINGS M/M: 0.1% (EXP. 0.3%, PREV. 0.3%)\n\nEARNINGS Y/Y: 3.0% (EXP. 3.2%, PREV. 3.1%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050858"
+        },
+        {
+          "source_id": "marketfeed:1050876",
+          "publication_time": "2026-10-02T12:32:42Z",
+          "text": "US CHANGE IN NONFARM PAYROLLS SEP: 29K (EST 90K; PREV 162K; PREV R 133K)\n- UNEMPLOYMENT RATE: 4.2% (EST 4.1%; PREV 4.1%)\n- AVG HOURLY EARNINGS (M/M): 0.1% (EST 0.3%; PREV 0.3%)\n- AVG HOURLY EARNINGS (Y/Y): 3.0% (EST 3.1%; PREV 3.1%) ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050876"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:treasury-program-expansion-20260819",
+      "source_unit_hash": "73526d979cd37332cc7bc9cdc82283212d21bd770a362025da9b75a132d5c302",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "issuer_reported_change_not_external_baseline",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:treasury-program-expansion-20260819",
+      "missing_baseline_review": true,
+      "reason": "Statement explicitly increases long-end buyback capacity; later specifies at least doubling from September 9. Fresh program change, not a routine operation. No validated priced-path or proportional Gold-move claim.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1021144",
+          "publication_time": "2026-08-19T12:33:05Z",
+          "text": "US TREASURY INCREASING SIZE OF LIQUIDITY SUPPORT BUYBACK OPERATIONS FOR LONGER-DATED NOMINAL COUPON SECURITIES - STATEMENT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1021144"
+        },
+        {
+          "source_id": "marketfeed:1021276",
+          "publication_time": "2026-08-19T17:34:01Z",
+          "text": "US TREASURY TO AT LEAST DOUBLE BUYBACKS OF 10- TO 30-YEAR DEBT FROM SEPTEMBER 9, SENDING 30-YEAR YIELD DOWN AS MUCH AS 10 BPS TO 5.18%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1021276"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-cook-20260805-200552",
+      "source_unit_hash": "cc7e732514e23ad7da73f20046ac15f01efa7aaf34b965ef0cb5f552eafdb10a",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "cached_prior_statement_comparison",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:fed-cook-20260805-200552",
+      "missing_baseline_review": true,
+      "reason": "July 15 says mildly restrictive and can take time; August 5 says running out of room to wait, ready to hike, inflation risks outweigh jobs. A change in own guidance, not proof of a market surprise.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:998033",
+          "publication_time": "2026-07-15T17:35:07Z",
+          "text": "FED'S COOK: POLICY RIGHT NOW IS MILDLY RESTRICTIVE; THE FOMC CAN TAKE SOME TIME TO OBSERVE MORE DATA TO CONFIRM THAT. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/998033"
+        },
+        {
+          "source_id": "marketfeed:1013126",
+          "publication_time": "2026-08-05T20:12:36Z",
+          "text": "FED'S COOK SAYS SHE SUPPORTED HOLDING RATES STEADY AT THE RECENT FOMC WHILE WAITING FOR MORE DATA, BUT IS READY TO RAISE RATES IF THE DISINFLATION TREND DOES NOT RETURN, WARNING THE FED IS RUNNING OUT OF ROOM TO WAIT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013126"
+        },
+        {
+          "source_id": "marketfeed:1013127",
+          "publication_time": "2026-08-05T20:12:37Z",
+          "text": "FED'S COOK SAYS THE RISK IS RISING THAT TOO-HIGH INFLATION WILL BECOME EMBEDDED IN THE ECONOMY AND THAT INFLATION RISKS OUTWEIGH JOB MARKET RISKS, ADDING THAT SHE IS FIRMLY COMMITTED TO RESTORING PRICE STABILITY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013127"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-collins-20260922-133332",
+      "source_unit_hash": "6ab3e68835a7a285bad1c9935ba21dcfce16f28b6d87379a67f91e26cc696dd2",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "cached_prior_statement_comparison",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:fed-collins-20260922-133332",
+      "missing_baseline_review": true,
+      "reason": "August 27 expects gradual disinflation without a hike; September 22 now sees increased persistence risk and advocates somewhat more restrictive rates. Incremental own assessment; last week's hike alone is old news.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1026391",
+          "publication_time": "2026-08-27T18:19:51Z",
+          "text": "FED'S COLLINS SAYS SHE IS OPEN TO SUPPORTING A RATE INCREASE IF INCOMING DATA FAIL TO SHOW CONTINUED DISINFLATION, ADDING THAT POLICY TIGHTENING COULD BE APPROPRIATE WITHIN THE NEXT ONE OR TWO MEETINGS WITHOUT EVIDENCE OF SUSTAINED INFLATION PROGRESS, THOUGH SHE STILL EXPECTS INFLATION TO GRADUALLY DECLINE WITHOUT THE NEED FOR A RATE INCREASE. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026391"
+        },
+        {
+          "source_id": "marketfeed:1026392",
+          "publication_time": "2026-08-27T18:19:52Z",
+          "text": "FED'S COLLINS SAYS THE RECENT INFLATION DATA WAS MIXED — WITH THE HEADLINE FIGURE STRONGER THAN EXPECTED BUT PROMISING SIGNS IN THE DETAILS — AND THAT THE RECENT PCE REPORT DID NOT CHANGE THE OVERALL OUTLOOK THAT CURRENT MONETARY POLICY IS RESTRICTIVE AND WILL LEAD TO GRADUAL DISINFLATION, DESCRIBING THE CURRENT POLICY RATE OF AROUND 3.6% AS 'MILDLY RESTRICTIVE'. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026392"
+        },
+        {
+          "source_id": "marketfeed:1043194",
+          "publication_time": "2026-09-22T13:34:49Z",
+          "text": "🔴 FED'S COLLINS: I NOW SEE AN INCREASED LIKELIHOOD OF FUTURE SCENARIOS IN WHICH INFLATION REMAINS NOTABLY ABOVE 2%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043194"
+        },
+        {
+          "source_id": "marketfeed:1043198",
+          "publication_time": "2026-09-22T13:36:02Z",
+          "text": "FED'S COLLINS: SOMEWHAT MORE RESTRICTIVE FEDERAL FUNDS RATE WILL HELP ENSURE THAT INFLATION DURABLY RETURNS TO TARGET ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043198"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-barr-20260923-140539",
+      "source_unit_hash": "6b09ff5f30c52531b8bcd0de4c039f7621c09843b3918e0361f98159bdcb3a33",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "cached_prior_statement_comparison",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:fed-barr-20260923-140539",
+      "missing_baseline_review": true,
+      "reason": "September 1 conditional hold/hike if inflation fails to cool becomes further hikes likely with explicitly increased inflation and receded labor risks. Own assessment update, not a verified change to priced policy.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1029155",
+          "publication_time": "2026-09-01T13:11:32Z",
+          "text": "FED'S BARR: INFLATION REMAINS TOO HIGH\n\nFED'S BARR: FAVORS STEADY RATES IF CONFIDENT INFLATION IS MODERATING\n\nFED'S BARR: IF INFLATION DOESN'T MODERATE SOON, IT WILL BE TIME FOR AN INTEREST RATE HIKE\n\nFED’S BARR WARNS RATE HIKE MAY BE NEEDED\n\nFED GOVERNOR MICHAEL BARR SAYS INFLATION REMAINS TOO HIGH, DESPITE SOLID ECONOMIC GROWTH AND A STABLE LABOR MARKET.\n\nBARR FAVORS HOLDING RATES STEADY IF INFLATION CONTINUES MODERATING.\n\nHOWEVER, HE WARNED THAT IF INFLATION FAILS TO COOL SOON, AN INTEREST-RATE HIKE WILL BE NECESSARY.\n\nHE ADDED THAT AI INVESTMENT IS SUPPORTING ECONOMIC GROWTH, WHILE PERSISTENT ABOVE-TARGET INFLATION REMAINS A KEY RISK. - *WALTER BLOOMBERG ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1029155"
+        },
+        {
+          "source_id": "marketfeed:1044062",
+          "publication_time": "2026-09-23T14:05:54Z",
+          "text": "🔴 FED'S BARR: FURTHER RATE HIKES ARE LIKELY NEEDED TO ENSURE TIMELY RETURN TO 2% INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044062"
+        },
+        {
+          "source_id": "marketfeed:1044063",
+          "publication_time": "2026-09-23T14:05:55Z",
+          "text": "FED'S BARR: RISKS TO ACHIEVING 2% INFLATION HAVE INCREASED, RISKS TO THE LABOR MARKET HAVE RECEDED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044063"
+        },
+        {
+          "source_id": "marketfeed:1044068",
+          "publication_time": "2026-09-23T14:06:54Z",
+          "text": "FED'S BARR: INFLATION IS NOT CLEARLY TRENDING TOWARD OUR TARGET IN A TIMELY WAY; ECONOMIC GROWTH IS STRONG, THE LABOR MARKET IS SOLID. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044068"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-schmid-20260805-001553",
+      "source_unit_hash": "379f35bd21c57a494fb1569b87d7b221340af6ae7f3e76df923c35b1619481df",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-schmid-20260805-001553",
+      "missing_baseline_review": true,
+      "reason": "Earlier Schmid already emphasizes hot inflation, stable labor and late-tightening risk. Current explicit tighter-policy call may add detail but degree of new stance is unproven.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:998882",
+          "publication_time": "2026-07-16T17:27:34Z",
+          "text": "FED'S SCHMID: INFLATION IS HIS FOCUS IN SETTING POLICY\n- JUNE CPI ENCOURAGING, BUT ONLY A SINGLE DATA POINT\n- INFLATION TOO HOT, ABOVE TARGET TOO LONG\n- MAY TIGHTEN TOO LATE IF LOOKING THROUGH SUPPLY SIE\n- LABOR MARKET IS IN BALANCE, GROWTH REMAINS RESILIENT ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/998882"
+        },
+        {
+          "source_id": "marketfeed:1012368",
+          "publication_time": "2026-08-05T00:15:53Z",
+          "text": "FED’S SCHMID: CURRENT FED POLICY STANCE IS NOT TIGHT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012368"
+        },
+        {
+          "source_id": "marketfeed:1012369",
+          "publication_time": "2026-08-05T00:15:54Z",
+          "text": "FED'S SCHMID: ECONOMY DOING WELL OVERALL, GROWTH REMAINS RESILIENT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012369"
+        },
+        {
+          "source_id": "marketfeed:1012371",
+          "publication_time": "2026-08-05T00:15:54Z",
+          "text": "FED’S SCHMID: WELCOMES RECENT INFLATION FIGURES, TOO SOON TO CONFIRM EASING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012371"
+        },
+        {
+          "source_id": "marketfeed:1012372",
+          "publication_time": "2026-08-05T00:15:55Z",
+          "text": "FED'S SCHMID: AI INVESTMENT IS FUELING INFLATION AND FED SHOULDN'T OVERLOOK IT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012372"
+        },
+        {
+          "source_id": "marketfeed:1012373",
+          "publication_time": "2026-08-05T00:15:58Z",
+          "text": "FED'S SCHMID: INFLATION REMAINS 'TOO HIGH' AND 'WORRISOME' ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012373"
+        },
+        {
+          "source_id": "marketfeed:1012374",
+          "publication_time": "2026-08-05T00:15:59Z",
+          "text": "FED'S SCHMID: LABOR MARKET SEEMS ROUGHLY BALANCED ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012374"
+        },
+        {
+          "source_id": "marketfeed:1012375",
+          "publication_time": "2026-08-05T00:15:59Z",
+          "text": "FED’S SCHMID: TIGHTER MONETARY POLICY REQUIRED TO BRING INFLATION BACK TO 2% TARGET ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012375"
+        },
+        {
+          "source_id": "marketfeed:1012376",
+          "publication_time": "2026-08-05T00:16:25Z",
+          "text": "FED'S SCHMID: CENTRAL BANK SHOULD NOT OVERLOOK INFLATION EVEN IF CAUSED BY SUPPLY SHOCK ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012376"
+        },
+        {
+          "source_id": "marketfeed:1012377",
+          "publication_time": "2026-08-05T00:16:26Z",
+          "text": "FED’S SCHMID: PCE PRICE GAUGE IS BEST METHOD TO ASSESS INFLATION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012377"
+        },
+        {
+          "source_id": "marketfeed:1012378",
+          "publication_time": "2026-08-05T00:16:54Z",
+          "text": "FED'S SCHMID SAYS TIGHTER MONETARY POLICY IS NEEDED TO GET INFLATION BACK TO THE 2% TARGET, DESCRIBING INFLATION AS 'TOO HIGH' AND 'WORRISOME' AND SAYING THE CURRENT STANCE OF FED POLICY IS NOT RESTRICTIVE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012378"
+        },
+        {
+          "source_id": "marketfeed:1012379",
+          "publication_time": "2026-08-05T00:17:08Z",
+          "text": "FED'S SCHMID SAYS RECENT RELIEF ON ENERGY PRICES MAY PROVE TEMPORARY, AND THAT WHILE HE WELCOMES RECENT INFLATION DATA, IT IS TOO SOON TO SAY IF IT'S EASING, ADDING THAT THE PCE PRICE INDEX IS THE BEST WAY TO MEASURE INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012379"
+        },
+        {
+          "source_id": "marketfeed:1012380",
+          "publication_time": "2026-08-05T00:17:08Z",
+          "text": "FED'S SCHMID SAYS THE ECONOMY IS PERFORMING WELL OVERALL WITH RESILIENT GROWTH AND THE JOB MARKET ROUGHLY IN BALANCE, WHILE THE FED SHOULD NOT IGNORE INFLATION EVEN IF DRIVEN BY A SUPPLY SHOCK. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1012380"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-musalem-20260806-214432",
+      "source_unit_hash": "ec2de9242cea8faa2514b9e5577b6cb7acf241fbba0b618f85eb9c9667dd79cb",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-musalem-20260806-214432",
+      "missing_baseline_review": true,
+      "reason": "Meaningful restraint and preferred July hike are concrete views, but no comparable prior own stance was found in the bounded cached search; absence is not novelty.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1013975",
+          "publication_time": "2026-08-06T21:44:32Z",
+          "text": "FED'S MUSALEM SAYS INFLATION IS TOO HIGH AND THE BALANCE OF RISKS IS TILTED TOWARDS HIGHER PRICE PRESSURES, ADDING THAT IT IS CRUCIAL MONETARY POLICY PLACES 'MEANINGFUL RESTRAINT' ON INFLATION AND THAT IT WOULD BE WRONG TO KEEP RATE POLICY EASY IN THE HOPE OF FOSTERING HIGHER PRODUCTIVITY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013975"
+        },
+        {
+          "source_id": "marketfeed:1013977",
+          "publication_time": "2026-08-06T21:47:18Z",
+          "text": "FED'S MUSALEM: PREFERRED INCREASING RATES AT RECENT FOMC MEETING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013977"
+        },
+        {
+          "source_id": "marketfeed:1013978",
+          "publication_time": "2026-08-06T21:47:48Z",
+          "text": "FED'S MUSALEM: FORESEES GREATER LIKELIHOOD INFLATION WILL STAY ABOVE TARGET ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013978"
+        },
+        {
+          "source_id": "marketfeed:1013979",
+          "publication_time": "2026-08-06T21:48:18Z",
+          "text": "FED'S MUSALEM: INCREMENTAL RATE HIKES LESS COSTLY THAN SUDDEN CHANGES ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013979"
+        },
+        {
+          "source_id": "marketfeed:1013980",
+          "publication_time": "2026-08-06T21:49:18Z",
+          "text": "FED'S MUSALEM: CORE INFLATION PROBABLY BETWEEN 2.5% AND 3% ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013980"
+        },
+        {
+          "source_id": "marketfeed:1013981",
+          "publication_time": "2026-08-06T21:49:18Z",
+          "text": "FED'S MUSALEM: LABOR MARKET IS NOT AN INFLATION DRIVER ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013981"
+        },
+        {
+          "source_id": "marketfeed:1013982",
+          "publication_time": "2026-08-06T21:49:19Z",
+          "text": "FED'S MUSALEM SAYS HE FAVORED RAISING RATES AT THE RECENT FOMC MEETING, SEEING A HIGHER PROBABILITY THAT INFLATION WILL REMAIN ABOVE TARGET, AND THAT GRADUAL RATE INCREASES ARE LESS COSTLY THAN MORE 'ABRUPT' RATE CHANGES. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013982"
+        },
+        {
+          "source_id": "marketfeed:1013983",
+          "publication_time": "2026-08-06T21:49:19Z",
+          "text": "FED'S MUSALEM SAYS UNDERLYING INFLATION IS LIKELY BETWEEN 2.5% AND 3%, ADDING THAT THE JOB MARKET IS NOT A SOURCE OF INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013983"
+        },
+        {
+          "source_id": "marketfeed:1013984",
+          "publication_time": "2026-08-06T21:49:48Z",
+          "text": "FED'S MUSALEM: WANTS TO SEE MONTHLY INFLATION RATES UNDER 0.2% READINGS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013984"
+        },
+        {
+          "source_id": "marketfeed:1013988",
+          "publication_time": "2026-08-06T21:53:34Z",
+          "text": "FED'S MUSALEM SAYS HE WANTS TO SEE MONTHLY INFLATION RATES BELOW 0.2% READINGS, ADDING THAT HE IS VERY OPEN-MINDED ABOUT FED TASK FORCES AND THAT THE EL NIÑO WEATHER EVENT MIGHT BE A FRESH SUPPLY SHOCK ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013988"
+        },
+        {
+          "source_id": "marketfeed:1013989",
+          "publication_time": "2026-08-06T21:58:18Z",
+          "text": "FED'S MUSALEM: LABOR MARKET APPEARS TO BE IN STRONG SHAPE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013989"
+        },
+        {
+          "source_id": "marketfeed:1013998",
+          "publication_time": "2026-08-06T22:08:19Z",
+          "text": "FED’S MUSALEM CALLS FOR MEANINGFUL RESTRAINT ON INFLATION - BBG\n\n ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1013998"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-hammack-20260810-184519",
+      "source_unit_hash": "f2b0d344d5c31796f7606aecb4a274723e99fbeb54c7a433a49e5e6b95dcdc04",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-hammack-20260810-184519",
+      "missing_baseline_review": true,
+      "reason": "July 31 already says act now and policy not restrictive. Some-number-of-hikes language may add detail; no demonstrated persistent-driver escalation.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1009707",
+          "publication_time": "2026-07-31T12:05:27Z",
+          "text": "FED’S HAMMACK: NOW IS TIME FOR FOMC TO ACT TO SPEED INFLATION TO 2%\n- NOT CONFIDENT INFLATION WILL HIT 2% ON ITS OWN\n- SEE INFLATION PRESSURES BEYOND SUPPLY-SIDE FACTORS\n- LONGER INFLATION STAYS HIGH, MORE COSTLY TO LOWER IT\n- INFLATION IS MORE PRESSING PROBLEM THAN LABOR MARKET\n- CURRENT POLICY STANCE ISN'T APPROPRIATELY RESTRICTIVE ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1009707"
+        },
+        {
+          "source_id": "marketfeed:1015928",
+          "publication_time": "2026-08-10T18:45:19Z",
+          "text": "FED'S HAMMACK: WOULD PROBABLY NEED SOME NUMBER OF RATE HIKES. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015928"
+        },
+        {
+          "source_id": "marketfeed:1015930",
+          "publication_time": "2026-08-10T18:46:32Z",
+          "text": "FED'S HAMMACK: CURRENT RATE NOT MEANINGFULLY RESTRICTING THE ECONOMY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015930"
+        },
+        {
+          "source_id": "marketfeed:1015934",
+          "publication_time": "2026-08-10T18:49:47Z",
+          "text": "FED'S HAMMACK: DON'T SEE INFLATION COMING BACK DOWN ON ITS OWN. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015934"
+        },
+        {
+          "source_id": "marketfeed:1015940",
+          "publication_time": "2026-08-10T18:55:03Z",
+          "text": "FED'S HAMMACK SAYS SHE WOULD PROBABLY NEED \"SOME NUMBER\" OF RATE HIKES, THOUGH SHE DOESN'T WANT TO PREJUDGE HOW MANY OR WHERE RATES END UP. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015940"
+        },
+        {
+          "source_id": "marketfeed:1015941",
+          "publication_time": "2026-08-10T18:55:33Z",
+          "text": "FED'S HAMMACK SAYS THE CURRENT RATE ISN'T MEANINGFULLY RESTRICTING THE ECONOMY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015941"
+        },
+        {
+          "source_id": "marketfeed:1015942",
+          "publication_time": "2026-08-10T18:55:33Z",
+          "text": "FED'S HAMMACK SAYS SHE DOESN'T SEE INFLATION COMING BACK DOWN ON ITS OWN AND ISN'T SEEING A PROBLEM WITH THE JOB MARKET. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1015942"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-barr-20260901-130532",
+      "source_unit_hash": "02f4350e6ab87e3f4add9d24b867d1d04ad7d28f99da47a14b8cfbed1fc0d037",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-barr-20260901-130532",
+      "missing_baseline_review": true,
+      "reason": "Conditional hike threat is consequential context, but available earlier Barr AI commentary supplies no comparable policy baseline.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1029142",
+          "publication_time": "2026-09-01T13:05:32Z",
+          "text": "FED’S BARR WARNS RATE HIKE MAY BE NEEDED\n\nFED GOVERNOR MICHAEL BARR SAYS INFLATION REMAINS TOO HIGH, DESPITE SOLID ECONOMIC GROWTH AND A STABLE LABOR MARKET.\n\nBARR FAVORS HOLDING RATES STEADY IF INFLATION CONTINUES MODERATING.\n\nHOWEVER, HE WARNED THAT IF INFLATION FAILS TO COOL SOON, AN INTEREST-RATE HIKE WILL BE NECESSARY.\n\nHE ADDED THAT AI INVESTMENT IS SUPPORTING ECONOMIC GROWTH, WHILE PERSISTENT ABOVE-TARGET INFLATION REMAINS A KEY RISK. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029142"
+        },
+        {
+          "source_id": "marketfeed:1029143",
+          "publication_time": "2026-09-01T13:05:33Z",
+          "text": "FED'S BARR: INFLATION REMAINS TOO HIGH. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029143"
+        },
+        {
+          "source_id": "marketfeed:1029144",
+          "publication_time": "2026-09-01T13:06:02Z",
+          "text": "FED'S BARR: I FAVOUR STEADY RATES IF CONFIDENT INFLATION IS MODERATING. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029144"
+        },
+        {
+          "source_id": "marketfeed:1029145",
+          "publication_time": "2026-09-01T13:06:17Z",
+          "text": "FED'S BARR: THE LABOR MARKET IS STABLE WITH LOW UNEMPLOYMENT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029145"
+        },
+        {
+          "source_id": "marketfeed:1029146",
+          "publication_time": "2026-09-01T13:06:18Z",
+          "text": "FED'S BARR: INFLATION REMAINS TOO HIGH ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029146"
+        },
+        {
+          "source_id": "marketfeed:1029147",
+          "publication_time": "2026-09-01T13:06:18Z",
+          "text": "FED'S BARR: THE ECONOMY IS GROWING SOLIDLY, BOOSTED BY ARTIFICIAL INTELLIGENCE INVESTMENT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029147"
+        },
+        {
+          "source_id": "marketfeed:1029148",
+          "publication_time": "2026-09-01T13:06:34Z",
+          "text": "FED'S BARR: IF INFLATION DOESN'T MODERATE SOON, IT WILL BE TIME FOR AN INTEREST RATE HIKE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029148"
+        },
+        {
+          "source_id": "marketfeed:1029149",
+          "publication_time": "2026-09-01T13:06:47Z",
+          "text": "FED'S BARR: THE PERSISTENCE OF INFLATION ABOVE TARGET CREATES RISKS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029149"
+        },
+        {
+          "source_id": "marketfeed:1029150",
+          "publication_time": "2026-09-01T13:06:47Z",
+          "text": "FED'S BARR: FAVORS STEADY RATES IF CONFIDENT INFLATION IS MODERATING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029150"
+        },
+        {
+          "source_id": "marketfeed:1029151",
+          "publication_time": "2026-09-01T13:06:48Z",
+          "text": "FED'S BARR: LABOR MARKET IS STABLE WITH LOW UNEMPLOYMENT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029151"
+        },
+        {
+          "source_id": "marketfeed:1029152",
+          "publication_time": "2026-09-01T13:07:02Z",
+          "text": "FED'S BARR: ECONOMY IS GROWING 'SOLIDLY,' BOOSTED BY ARTIFICIAL INTELLIGENCE INVESTMENT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029152"
+        },
+        {
+          "source_id": "marketfeed:1029153",
+          "publication_time": "2026-09-01T13:07:02Z",
+          "text": "FED'S BARR: PERSISTENCE OF INFLATION ABOVE TARGET CREATES RISKS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1029153"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-hammack-20260904-163125",
+      "source_unit_hash": "b282c2498a61e2c4b4ec752451d7b096f644e2cb46c491d4c565f39a75e33c8d",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-hammack-20260904-163125",
+      "missing_baseline_review": true,
+      "reason": "August 28 already warns rates may need to rise and conditions not restrictive. September 4 local-contact reaffirmation does not establish a new policy stance.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1026944",
+          "publication_time": "2026-08-28T13:34:15Z",
+          "text": "FED’S HAMMACK: LOW-RATE ERA WAS THE EXCEPTION\n\nCLEVELAND FED PRESIDENT BETH HAMMACK SAYS THE ULTRA-LOW RATES OF 2008–2020 MAY HAVE BEEN THE ABNORMAL PERIOD—NOT TODAY’S HIGHER-RATE ENVIRONMENT.\n\nSHE EXPECTS INFLATION TO FINISH THE YEAR AROUND 3%, ABOVE THE FED’S TARGET.\n\nHAMMACK SAYS FINANCIAL CONDITIONS AREN’T PARTICULARLY RESTRICTIVE AND WARNS THE FED MAY NEED TO RAISE RATES, ARGUING THAT DELAYING ACTION COULD BRING GREATER PAIN LATER. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026944"
+        },
+        {
+          "source_id": "marketfeed:1031826",
+          "publication_time": "2026-09-04T16:31:25Z",
+          "text": "FED'S HAMMACK: LOCAL CONTACTS INDICATE TIME TO RAISE RATES TO CURB INFLATION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1031826"
+        },
+        {
+          "source_id": "marketfeed:1031829",
+          "publication_time": "2026-09-04T16:32:10Z",
+          "text": "FED'S HAMMACK: FED POLICY NOT RESTRICTIVE AND INFLATION IS TOO HIGH - LINKEDIN ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1031829"
+        },
+        {
+          "source_id": "marketfeed:1031832",
+          "publication_time": "2026-09-04T16:35:27Z",
+          "text": "FED'S HAMMACK: FED POLICY NOT RESTRICTIVE AND INFLATION IS TOO HIGH - LINKEDIN \n- LOCAL CONTACT VIEWS INDICATE NOW IS TIME FOR FED TO HIKE TO CONTROL INFLATION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1031832"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-schmid-20260918-153301",
+      "source_unit_hash": "2a0339e3602242b1bb5d2cc52adcd337c391c5d22ea54f5880a6d4814c616b60",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-schmid-20260918-153301",
+      "missing_baseline_review": true,
+      "reason": "Support for the known September hike and persistent broad inflation is reaffirmation. New yield-explanation commentary is not proof of further policy escalation.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1026466",
+          "publication_time": "2026-08-27T20:24:10Z",
+          "text": "FED'S SCHMID SAYS THE CENTRAL BANK'S RATE-SETTING ISN'T RESTRAINING THE ECONOMY WITH INFLATION ABOVE TARGET, WHILE FED'S COLLINS SAYS THEY CONTINUE TO SEE RATES AS MILDLY RESTRICTIVE AND FED'S HAMMACK TOLD CNBC NOW IS THE TIME FOR OFFICIALS TO ACT TO CONTAIN PRICE PRESSURES. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026466"
+        },
+        {
+          "source_id": "marketfeed:1041143",
+          "publication_time": "2026-09-18T15:33:01Z",
+          "text": "FED'S SCHMID: I SUPPORTED RATE HIKE, RECENT DATA SUGGEST INFLATION TRENDING ABOVE 3%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041143"
+        },
+        {
+          "source_id": "marketfeed:1041144",
+          "publication_time": "2026-09-18T15:33:17Z",
+          "text": "FED'S SCHMID: RATE HIKE WAS A STEP TOWARDS RETURNING TO THE 2% TARGET. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041144"
+        },
+        {
+          "source_id": "marketfeed:1041145",
+          "publication_time": "2026-09-18T15:33:17Z",
+          "text": "🔴 FED'S SCHMID: CURRENT INFLATION PROBLEM NOT JUST ABOUT ENERGY. PRICE GROWTH HAS BEEN 'HOT' ACROSS A BROAD SET OF GOODS AND SERVICES. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041145"
+        },
+        {
+          "source_id": "marketfeed:1041146",
+          "publication_time": "2026-09-18T15:33:47Z",
+          "text": "FED'S SCHMID: HIGH INFLATION A SIGN SUPPLY AND DEMAND ARE OUT OF BALANCE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041146"
+        },
+        {
+          "source_id": "marketfeed:1041147",
+          "publication_time": "2026-09-18T15:33:48Z",
+          "text": "FED'S SCHMID: OUTSIDE OF INFLATION, THE ECONOMY IS PERFORMING WELL. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041147"
+        },
+        {
+          "source_id": "marketfeed:1041148",
+          "publication_time": "2026-09-18T15:34:02Z",
+          "text": "FED'S SCHMID: LABOR MARKET APPEARS IN BALANCE AND ECONOMIC GROWTH SOLID. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041148"
+        },
+        {
+          "source_id": "marketfeed:1041149",
+          "publication_time": "2026-09-18T15:37:04Z",
+          "text": "FED'S SCHMID SUPPORTED HIKE; SAYS RECENT DATA SUGGEST INFLATION TRENDING ABOVE 3%\n- HIKE WAS A STEP TOWARDS RETURNING TO INFLATION TARGET\n- CURRENT INFLATION PROBLEM 'NOT JUST ABOUT ENERGY,'\n- PRICE GROWTH HAS BEEN 'HOT' ACROSS A BROAD SET OF GOODS & SERVICES\n- HIGH INFLATION SUGGESTS SUPPLY & DEMAND ARE OUT OF BALANCE\n- ECONOMY IS PERFORMING WELL OUTSIDE OF INFLATION\n- LABOUR MARKET APPEARS TO BE IN BALANCE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041149"
+        },
+        {
+          "source_id": "marketfeed:1041150",
+          "publication_time": "2026-09-18T15:40:17Z",
+          "text": "FED'S SCHMID SUPPORTED HIKE; SAYS RECENT DATA SUGGEST INFLATION TRENDING ABOVE 3% ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041150"
+        },
+        {
+          "source_id": "marketfeed:1041151",
+          "publication_time": "2026-09-18T15:40:17Z",
+          "text": "FED’S SCHMID: LABOUR MARKET APPEARS TO BE IN BALANCE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041151"
+        },
+        {
+          "source_id": "marketfeed:1041157",
+          "publication_time": "2026-09-18T15:52:38Z",
+          "text": "FED'S SCHMID: I AGREE WITH CHAIRMAN WARSH'S FRAMEWORK ON WHY BOND YIELDS HAVE GONE UP. ECONOMIC GROWTH, DEMAND FOR CAPITAL FROM AL INVESTMENT, GEOPOLITICAL CHALLENGES. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041157"
+        },
+        {
+          "source_id": "marketfeed:1041164",
+          "publication_time": "2026-09-18T16:09:08Z",
+          "text": "FED'S SCHMID: AGREES WITH WARSH ON ECONOMIC GROWTH, DEMAND FOR CAPITAL FROM AI INVESTMENT, GEOPOLITICAL CHALLENGES CAUSING BOND YIELDS TO RISE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041164"
+        },
+        {
+          "source_id": "marketfeed:1041178",
+          "publication_time": "2026-09-18T16:40:09Z",
+          "text": "FED'S SCHMID: ECONOMY STRONG, GROWING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1041178"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-musalem-20260921-182103",
+      "source_unit_hash": "053400d20c4e5bf1df4eb5b010e8880aaa10bf4217dc3ab4a97a49c62d6c8dbb",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-musalem-20260921-182103",
+      "missing_baseline_review": true,
+      "reason": "Earlier conditional September stance differs after an actual September hike. Current preference for earlier incremental future hikes is useful but a complete comparable forward-path baseline is missing.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1022050",
+          "publication_time": "2026-08-20T15:38:40Z",
+          "text": "FED'S MUSALEM: I RECOMMENDED RAISING RATES IN JULY, BUT I WON'T OFFER A FIRM VIEW ON WHAT I WANT THE FED TO DO AT THE SEPTEMBER FOMC. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1022050"
+        },
+        {
+          "source_id": "marketfeed:1042672",
+          "publication_time": "2026-09-21T18:21:03Z",
+          "text": "FED'S MUSALEM: BETTER FOR RATE HIKES TO BE 'EARLIER AND INCREMENTAL RATHER THAN LATER AND LARGER. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1042672"
+        },
+        {
+          "source_id": "marketfeed:1042673",
+          "publication_time": "2026-09-21T18:21:04Z",
+          "text": "FED'S MUSALEM: EVEN WHEN STRIPPING OUT SUPPLY-RELATED FACTORS, INFLATION IS STILL 'TOO HIGH' AT UP TO 3%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1042673"
+        },
+        {
+          "source_id": "marketfeed:1042688",
+          "publication_time": "2026-09-21T18:44:35Z",
+          "text": "FED'S MUSALEM SAYS THAT WITHOUT FURTHER POLICY RESTRAINT, IT IS MORE LIKELY INFLATION WILL REMAIN SUBSTANTIALLY ABOVE THE 2% TARGET 18 MONTHS FROM NOW, ADDING THAT FURTHER HIKES ARE LIKELY NEEDED TO TAME INFLATION THAT IS BOTH DEMAND- AND SUPPLY-DRIVEN, AND THAT HE PREFERS 'EARLIER AND INCREMENTAL' RATE HIKES RATHER THAN 'LATER AND LARGER'. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1042688"
+        },
+        {
+          "source_id": "marketfeed:1042689",
+          "publication_time": "2026-09-21T18:44:35Z",
+          "text": "FED'S MUSALEM SAYS THE COMMODITY SHOCK IS MORE THAN JUST OIL AND INCLUDES BASE METALS LIKE COPPER, AND THAT EVEN WHEN STRIPPING OUT SUPPLY-RELATED FACTORS, INFLATION REMAINS 'TOO HIGH', WITH BUSINESS CONTACTS PLANNING ON PRICE INCREASES 'CLOSER TO 3%'. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1042689"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-barkin-20260922-165138",
+      "source_unit_hash": "df5f5bca7031f512983aabe1b583a5567c0edea72ebcb8e1076979196441045b",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-barkin-20260922-165138",
+      "missing_baseline_review": true,
+      "reason": "Earlier hold/conditional-hike view predates the known September decision. Explaining that decision and saying we will see if more hikes are needed is not a validated new future-path escalation.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1024854",
+          "publication_time": "2026-08-25T22:36:56Z",
+          "text": "FED'S BARKIN — ASKED ABOUT TOTAL U.S. PUBLIC DEBT SURPASSING $40 TRLN — SAID 'AT SOME POINT, PEOPLE STOP BUYING YOUR DEBT AND THAT'S THE RISK OUT THERE', WHILE REPEATING HIS ARGUMENT FOR HOLDING RATES STEADY GIVEN EVIDENCE INFLATION IS DECLINING AND ACKNOWLEDGING OFFICIALS MAY HAVE TO HIKE IF PRICE PRESSURES BECOME EMBEDDED. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1024854"
+        },
+        {
+          "source_id": "marketfeed:1043379",
+          "publication_time": "2026-09-22T16:51:38Z",
+          "text": "FED'S BARKIN: WE RAISED RATES LAST WEEK BECAUSE RISKS TO INFLATION OUTWEIGH RISKS TO MAXIMUM EMPLOYMENT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043379"
+        },
+        {
+          "source_id": "marketfeed:1043380",
+          "publication_time": "2026-09-22T16:51:39Z",
+          "text": "FED'S BARKIN: LAST WEEK'S RATE HIKE WILL HELP RESTORE PRICE STABILITY, WE'LL SEE IF MORE HIKES ARE NEEDED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043380"
+        },
+        {
+          "source_id": "marketfeed:1043381",
+          "publication_time": "2026-09-22T16:51:53Z",
+          "text": "FED'S BARKIN: IT IS TEMPTING TO BLAME HIGH INFLATION ON A HANDFUL OF CATEGORIES EXPOSED TO ENERGY COSTS OR TARIFFS, BUT MUCH OF THE PERSONAL CONSUMPTION EXPENDITURES INDEX IS RISING BY MORE THAN 3%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043381"
+        },
+        {
+          "source_id": "marketfeed:1043382",
+          "publication_time": "2026-09-22T16:52:08Z",
+          "text": "FED'S BARKIN: ECONOMIC CONDITIONS ARE, IF ANYTHING, FIRMING. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043382"
+        },
+        {
+          "source_id": "marketfeed:1043384",
+          "publication_time": "2026-09-22T16:52:53Z",
+          "text": "FED'S BARKIN: PASSING SHOCKS LIKE TARIFFS AND ENERGY ARE NOT FADING, THERE IS A RISK THAT HIGH INFLATION TODAY WILL IMPACT FUTURE INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043384"
+        },
+        {
+          "source_id": "marketfeed:1043386",
+          "publication_time": "2026-09-22T16:55:41Z",
+          "text": "FED'S BARKIN: HIKED LAST WEEK AS RISKS TO INFLATION OUTWEIGH RISKS TO MAXIMUM EMPLOYMENT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043386"
+        },
+        {
+          "source_id": "marketfeed:1043398",
+          "publication_time": "2026-09-22T17:08:08Z",
+          "text": "FED'S BARKIN: THE LABOR MARKET IS NOT OVERHEATED OR EVEN PARTICULARLY TIGHT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043398"
+        },
+        {
+          "source_id": "marketfeed:1043417",
+          "publication_time": "2026-09-22T17:38:12Z",
+          "text": "FED'S BARKIN: FED IS HIGHLY ATTENTIVE TO FINANCIAL CONDITIONS, BUT CAN'T ASSUME MARKETS WILL KEEP RATES AT A LEVEL NEEDED TO COOL INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043417"
+        },
+        {
+          "source_id": "marketfeed:1043418",
+          "publication_time": "2026-09-22T17:40:27Z",
+          "text": "FED’S BARKIN: FED IS HIGHLY ATTENTIVE TO FINANCIAL CONDITIONS BUT CANNOT ASSUME MARKETS WILL KEEP RATES HIGH ENOUGH TO COOL INFLATION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043418"
+        },
+        {
+          "source_id": "marketfeed:1043466",
+          "publication_time": "2026-09-22T18:15:28Z",
+          "text": "*FED'S BARKIN SAYS WITH EXCEPTION OF AI, ECONOMY NOT OVERHEATING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043466"
+        },
+        {
+          "source_id": "marketfeed:1043469",
+          "publication_time": "2026-09-22T18:16:58Z",
+          "text": "FED'S BARKIN: WOULD NOT YET MAKE AN OVERHEATING CASE, BUT ECONOMY IS FIRMING AND NOT WEAKENING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043469"
+        },
+        {
+          "source_id": "marketfeed:1043470",
+          "publication_time": "2026-09-22T18:16:59Z",
+          "text": "FED'S BARKIN: TEMPERING BUSINESS EXPECTATIONS ABOUT INFLATION MAY HELP COOL PRICE PRESSURES VERSUS NEEDING TO RELY ON DEMAND DESTRUCTION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1043470"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-paulson-20260924-140612",
+      "source_unit_hash": "397b8c4696602cd71198fd220ccc70850f52c6a6897d3b9f22a3cc227a31b1a0",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-paulson-20260924-140612",
+      "missing_baseline_review": true,
+      "reason": "August open-mind/no-guidance remark is remote and predates the September hike. Current may-need-another-hike statement lacks a sufficiently comparable recent stance baseline.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1011913",
+          "publication_time": "2026-08-04T12:44:08Z",
+          "text": "FED'S PAULSON: CAN'T PROVIDE RATE GUIDANCE NOW WHEN KEEPING AN OPEN MIND. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1011913"
+        },
+        {
+          "source_id": "marketfeed:1044963",
+          "publication_time": "2026-09-24T14:06:12Z",
+          "text": "FED'S PAULSON SAYS SEPTEMBER'S INFLATION REPORTS DROVE RATE HIKE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044963"
+        },
+        {
+          "source_id": "marketfeed:1044966",
+          "publication_time": "2026-09-24T14:10:44Z",
+          "text": "🔴 FED'S PAULSON: THE US CENTRAL BANK MAY NEED TO RAISE INTEREST RATES AGAIN TO LOWER INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044966"
+        },
+        {
+          "source_id": "marketfeed:1044967",
+          "publication_time": "2026-09-24T14:10:59Z",
+          "text": "FED'S PAULSON: SEPTEMBER RATE HIKE HELPED MOVE POLICY TO BETTER INFLATION-FIGHTING POSTURE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044967"
+        },
+        {
+          "source_id": "marketfeed:1044968",
+          "publication_time": "2026-09-24T14:11:00Z",
+          "text": "FED'S PAULSON: I WILL SUPPORT DOING WHAT'S NEEDED TO GET INFLATION BACK TO 2%. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044968"
+        },
+        {
+          "source_id": "marketfeed:1044969",
+          "publication_time": "2026-09-24T14:11:00Z",
+          "text": "FED’S PAULSON SIGNALS ANOTHER RATE HIKE\n\nFED’S PAULSON SAYS THE CENTRAL BANK MAY NEED TO RAISE RATES AGAIN AS UNDERLYING INFLATION REMAINS “STUBBORNLY HIGH.”\n\nSHE SAID SEPTEMBER’S HIKE PUT POLICY IN A BETTER INFLATION-FIGHTING POSITION AND PLEDGED TO SUPPORT WHATEVER IS NEEDED TO RETURN INFLATION TO 2%.\n\nPAULSON ALSO POINTED TO AI INVESTMENT AS AN INFLATIONARY PRESSURE, WHILE DESCRIBING THE ECONOMY AS RESILIENT AND THE LABOR MARKET AS STABLE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044969"
+        },
+        {
+          "source_id": "marketfeed:1044970",
+          "publication_time": "2026-09-24T14:11:01Z",
+          "text": "FED'S PAULSON: THE BEST YOU CAN SAY ABOUT INFLATION IS THAT IT HAS NOT GOTTEN WORSE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044970"
+        },
+        {
+          "source_id": "marketfeed:1044971",
+          "publication_time": "2026-09-24T14:11:14Z",
+          "text": "FED'S PAULSON: US CENTRAL BANK MAY NEED TO RAISE INTEREST RATES AGAIN TO LOWER INFLATION || SEPTEMBER RATE HIKE HELPED MOVE POLICY TO BETTER INFLATION-FIGHTING POSTURE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044971"
+        },
+        {
+          "source_id": "marketfeed:1044972",
+          "publication_time": "2026-09-24T14:11:29Z",
+          "text": "FED'S PAULSON: THE INFLATION BALANCE OF RISKS SHIFTED AHEAD OF THE SEPTEMBER POLICY MEETING. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044972"
+        },
+        {
+          "source_id": "marketfeed:1044973",
+          "publication_time": "2026-09-24T14:11:30Z",
+          "text": "FED'S PAULSON: THE AI BUILDOUT IS HELPING DRIVE INFLATION PRESSURES. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044973"
+        },
+        {
+          "source_id": "marketfeed:1044974",
+          "publication_time": "2026-09-24T14:11:44Z",
+          "text": "FED'S PAULSON: UNDERLYING INFLATION REMAINS STUBBORNLY HIGH. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044974"
+        },
+        {
+          "source_id": "marketfeed:1044975",
+          "publication_time": "2026-09-24T14:11:45Z",
+          "text": "FED'S PAULSON: INFLATION BALANCE OF RISKS SHIFTED AHEAD OF SEPTEMBER POLICY MEETING || AI BUILDOUT HELPING DRIVE INFLATION PRESSURES ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044975"
+        },
+        {
+          "source_id": "marketfeed:1044976",
+          "publication_time": "2026-09-24T14:11:59Z",
+          "text": "FED'S PAULSON SAYS SHE WILL SUPPORT DOING WHAT'S NEEDED TO GET INFLATION BACK TO 2% || BEST YOU CAN SAY ABOUT INFLATION IS THAT IT HAS NOT GOTTEN WORSE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1044976"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-kashkari-20260930-220212",
+      "source_unit_hash": "08a161c16b72689cafed7dfbcc39707624bfadc99438b8e31c0d93d438238d14",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-kashkari-20260930-220212",
+      "missing_baseline_review": true,
+      "reason": "Earlier already calls for gradual hikes; current one-more-this-year and another-2027 detail could matter, but earlier comparable horizon is missing and source says new data does not alter outlook.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1012931",
+          "publication_time": "2026-08-05T14:54:52Z",
+          "text": "FED'S KASHKARI SAYS IT'S TIME TO GRADUALLY RAISE INTEREST RATES. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1012931"
+        },
+        {
+          "source_id": "marketfeed:1049360",
+          "publication_time": "2026-09-30T22:02:12Z",
+          "text": "FED'S KASHKARI: INFLATION STILL TOO HIGH, ABOUT 3%, NEW DATA DOESN'T ALTER OUTLOOK ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049360"
+        },
+        {
+          "source_id": "marketfeed:1049361",
+          "publication_time": "2026-09-30T22:02:29Z",
+          "text": "FED'S KASHKARI: ECONOMY REMAINS ROBUST DESPITE SHOCKS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049361"
+        },
+        {
+          "source_id": "marketfeed:1049363",
+          "publication_time": "2026-09-30T22:03:57Z",
+          "text": "FED'S KASHKARI: THE LONGER ECONOMY STAYS STRONG, THE MORE I QUESTION MONETARY POLICY TIGHTNESS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049363"
+        },
+        {
+          "source_id": "marketfeed:1049364",
+          "publication_time": "2026-09-30T22:04:26Z",
+          "text": "FED'S KASHKARI: NEUTRAL RATE COULD BE HIGHER THAN EXPECTED ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049364"
+        },
+        {
+          "source_id": "marketfeed:1049365",
+          "publication_time": "2026-09-30T22:04:56Z",
+          "text": "FED'S KASHKARI: UNCERTAIN ABOUT CURRENT NEUTRAL RATE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049365"
+        },
+        {
+          "source_id": "marketfeed:1049366",
+          "publication_time": "2026-09-30T22:05:27Z",
+          "text": "FED'S KASHKARI: NEUTRAL RATE PROBABLY HIGHER FOR THE TIME BEING ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049366"
+        },
+        {
+          "source_id": "marketfeed:1049373",
+          "publication_time": "2026-09-30T22:08:42Z",
+          "text": "FED'S KASHKARI: EXPECTS ONE MORE RATE INCREASE THIS YEAR AND ANOTHER IN 2027 ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049373"
+        },
+        {
+          "source_id": "marketfeed:1049374",
+          "publication_time": "2026-09-30T22:09:27Z",
+          "text": "FED'S KASHKARI: DOUBTFUL ECONOMY STRUGGLING BEYOND AI SECTOR ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049374"
+        },
+        {
+          "source_id": "marketfeed:1049375",
+          "publication_time": "2026-09-30T22:10:57Z",
+          "text": "FED'S KASHKARI: HOPES CENTRAL BANK CAN REDUCE INFLATION WITH RESTRAINED MEASURES ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049375"
+        },
+        {
+          "source_id": "marketfeed:1049378",
+          "publication_time": "2026-09-30T22:14:58Z",
+          "text": "FED'S KASHKARI: CENTRAL BANK MUST RETURN INFLATION TO 2% CONSIDERING EXTENDED PERIOD ABOVE TARGET ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049378"
+        },
+        {
+          "source_id": "marketfeed:1049382",
+          "publication_time": "2026-09-30T22:15:57Z",
+          "text": "FED'S KASHKARI WARNS ROLLING SUPPLY SHOCKS MAY BOOST INFLATION EXPECTATIONS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049382"
+        },
+        {
+          "source_id": "marketfeed:1049389",
+          "publication_time": "2026-09-30T22:28:59Z",
+          "text": "FED'S KASHKARI: CENTRAL BANK BALANCE SHEET WORKS BEST IN NEAR-ZERO RATE ENVIRONMENT ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1049389"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-logan-20261001-232104",
+      "source_unit_hash": "37b4565a453f84f50d9a72eed9883b285ddf4df7530feb6446699849ecc75a26",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-logan-20261001-232104",
+      "missing_baseline_review": true,
+      "reason": "Explicit additional 50bp-plus call is potentially important. Immediately preceding same-speech fragments are not a pre-event baseline; no comparable earlier quantified path validated.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1050512",
+          "publication_time": "2026-10-01T23:21:04Z",
+          "text": "FED'S LOGAN: POLICY RATE MUST INCREASE BY ADDITIONAL 50 BPS OR MORE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050512"
+        },
+        {
+          "source_id": "marketfeed:1050534",
+          "publication_time": "2026-10-01T23:48:52Z",
+          "text": "FED'S LOGAN SAYS THE FOMC SHOULD RAISE RATES AS THE POLICY STANCE HAS BEEN 'OFFSIDE', CALLING FOR THE POLICY RATE TO RISE BY AN ADDITIONAL 50 BASIS POINTS OR MORE TO RETURN INFLATION TO 2%, SAYING CURRENT POLICY IS NOT RESTRICTIVE AND NEEDS TO BECOME MODESTLY RESTRICTIVE. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050534"
+        },
+        {
+          "source_id": "marketfeed:1050535",
+          "publication_time": "2026-10-01T23:49:07Z",
+          "text": "FED'S LOGAN SAYS INFLATION IS FALLING BUT NOT ON TRACK TO REACH 2%, WITH ECONOMIC GROWTH STRENGTHENING AND THE LABOUR MARKET 'WELL BALANCED', ADDING THAT A FEW MORE HIKES WOULD AT MINIMUM REVERSE LAST AUTUMN'S CUTS THOUGH THE ULTIMATE RATE NEEDED IS UNCERTAIN. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050535"
+        },
+        {
+          "source_id": "marketfeed:1050537",
+          "publication_time": "2026-10-01T23:51:08Z",
+          "text": "FED'S LOGAN SAYS HIGHER LONG-TERM YIELDS SIGNAL EXPECTATIONS OF HIGHER RATES BUT MAY ALSO REFLECT TERM PREMIUMS THAT REDUCE THE NEED FOR FED TIGHTENING, ADDING THAT SHE WILL MONITOR BOND YIELDS AND ASSESS THEIR POLICY IMPLICATIONS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1050537"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-musalem-20261008-174554",
+      "source_unit_hash": "b12709a94f56d4d97ff8f3cc3af0d24fa601e47166c27902684dffffffdd180e",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "missing_or_inconclusive",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-musalem-20261008-174554",
+      "missing_baseline_review": true,
+      "reason": "Prior already describes policy as accommodative after the hike. Six-to-nine-month hike horizon is retained, but without a comparable earlier horizon a new persistent-driver escalation is unresolved.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1048277",
+          "publication_time": "2026-09-29T18:27:55Z",
+          "text": "FED'S MUSALEM: MONETARY POLICY REMAINS SOMEWHAT ACCOMMODATIVE EVEN AFTER THE LAST RATE HIKE. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1048277"
+        },
+        {
+          "source_id": "marketfeed:1054827",
+          "publication_time": "2026-10-08T17:45:54Z",
+          "text": "FED'S MUSALEM: INFLATION IS ELEVATED AND BEING DRIVEN BY PERSISTENT DEMAND PRESSURES AND SUPPLY SHOCKS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054827"
+        },
+        {
+          "source_id": "marketfeed:1054829",
+          "publication_time": "2026-10-08T17:46:38Z",
+          "text": "FED'S MUSALEM: KEY TO BRING INFLATION BACK TO 2% IN TIMELY MANNER AND LIMIT SECOND-ROUND EFFECTS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054829"
+        },
+        {
+          "source_id": "marketfeed:1054830",
+          "publication_time": "2026-10-08T17:46:53Z",
+          "text": "FED'S MUSALEM: TO BRING INFLATION BACK TO TARGET, MORE MONETARY POLICY FIRMING WILL BE REQUIRED ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054830"
+        },
+        {
+          "source_id": "marketfeed:1054832",
+          "publication_time": "2026-10-08T17:47:39Z",
+          "text": "FED'S MUSALEM SAYS INFLATION IS ELEVATED AND BEING DRIVEN BY PERSISTENT DEMAND PRESSURES AND SUPPLY SHOCKS, ADDING THAT IT IS KEY TO BRING INFLATION BACK TO 2% IN A TIMELY MANNER AND LIMIT SECOND-ROUND EFFECTS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054832"
+        },
+        {
+          "source_id": "marketfeed:1054833",
+          "publication_time": "2026-10-08T17:47:53Z",
+          "text": "FED'S MUSALEM SAYS THAT TO BRING INFLATION BACK TO TARGET 'MORE MONETARY POLICY FIRMING WILL BE REQUIRED' AND THAT THE CURRENT LEVEL OF INFLATION REQUIRES THE FED TO THINK ABOUT RATE INCREASES, WHILE ADDING THAT HE GOES INTO ALL MEETINGS WITH AN OPEN MIND. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054833"
+        },
+        {
+          "source_id": "marketfeed:1054834",
+          "publication_time": "2026-10-08T17:47:54Z",
+          "text": "FED'S MUSALEM: RATES OUGHT TO BE GOING UP IN THE NEXT 6 TO 9 MONTHS ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054834"
+        },
+        {
+          "source_id": "marketfeed:1054835",
+          "publication_time": "2026-10-08T17:48:38Z",
+          "text": "FED'S MUSALEM: CONTACTS MOSTLY WORRIED ABOUT INFLATION AND DOES NOT SEE JOB MARKET WORRIES ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054835"
+        },
+        {
+          "source_id": "marketfeed:1054837",
+          "publication_time": "2026-10-08T17:49:53Z",
+          "text": "FED'S MUSALEM: THE ECONOMY IS PRETTY STRONG RIGHT NOW, BEST THING FED CAN DO IS LOWER INFLATION ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054837"
+        },
+        {
+          "source_id": "marketfeed:1054841",
+          "publication_time": "2026-10-08T17:51:23Z",
+          "text": "FED'S MUSALEM: INFLATION IS ELEVATED, BEING DRIVEN BY PERSISTENT DEMAND PRESSURES AND SUPPLY SHOCKS\n- RETURNING INFLATION TO TARGET IN TIMELY MANNER, LIMITING SECOND ROUND EFFECTS IS ‘KEY’\n- MORE MONETARY POLICY FIRMING WILL BE REQUIRED TO BRING INFLATION BACK TO TARGET ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054841"
+        },
+        {
+          "source_id": "marketfeed:1054844",
+          "publication_time": "2026-10-08T17:52:39Z",
+          "text": "FED'S MUSALEM: JOB MARKET IS OVERALL BALANCED AND STABLE; THERE IS NO NEED TO COOL THE JOB MARKET TO GET INFLATION DOWN ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054844"
+        },
+        {
+          "source_id": "marketfeed:1054851",
+          "publication_time": "2026-10-08T17:55:09Z",
+          "text": "FED'S MUSALEM: NOMINAL YIELDS RISING BECAUSE REAL YIELDS RISING IN PART DUE TO RATE EXPECTATIONS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054851"
+        },
+        {
+          "source_id": "marketfeed:1054852",
+          "publication_time": "2026-10-08T17:55:24Z",
+          "text": "FED'S MUSALEM: MARKET INFLATION EXPECTATIONS REMAIN ANCHORED, DOESN'T SEE FED CREDIBILITY QUESTIONED ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054852"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-chair-speech-20260828",
+      "source_unit_hash": "64b317432d9963dc271466e0c4a403c63f70a5835a14823b69cac94b6a241077",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "cached_pre_event_packet",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:fed-chair-speech-20260828",
+      "missing_baseline_review": false,
+      "reason": "First completed August 28 chair speech packet establishes the combined guidance against supplied pre-event context. Full packet only available at 14:01:31 UTC; no inferred numeric hike promise.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1026918",
+          "publication_time": "2026-08-28T13:06:43Z",
+          "text": "WARSH TAKES CENTER STAGE AT JACKSON HOLE\n\nFED CHAIR KEVIN WARSH DELIVERS HIS FIRST JACKSON HOLE KEYNOTE TODAY, WITH MARKETS LOOKING FOR CLARITY AFTER JULY’S CONFUSING PRESS CONFERENCE.\n\nWITH SEPTEMBER POLICY EXPECTATIONS STILL FINELY BALANCED, INVESTORS WILL WATCH FOR ANY RATE SIGNAL.\n\nANALYSTS EXPECT WARSH MAY INSTEAD FOCUS ON THE FED’S TASK FORCES, AI’S ECONOMIC IMPACT AND ITS COMMUNICATIONS STRATEGY.\n\nMARKETS ALSO WANT REASSURANCE THAT THE FED REMAINS COMMITTED TO ITS 2% INFLATION TARGET. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026918"
+        },
+        {
+          "source_id": "marketfeed:1026937",
+          "publication_time": "2026-08-28T13:21:28Z",
+          "text": "📊MARKETS BET ON A FED HOLD AHEAD OF WARSH\n\nAHEAD OF KEVIN WARSH’S JACKSON HOLE SPEECH, MARKETS ARE LEANING HEAVILY TOWARD NO CHANGE IN SEPTEMBER.\n\nKALSHI PRICING SHOWS A 71% CHANCE OF A HOLD, COMPARED WITH 30% FOR A 25BP HIKE AND JUST 1% FOR A CUT.\n\nNOW THE FOCUS SHIFTS TO WARSH: WILL HIS SPEECH REINFORCE THE HOLD NARRATIVE—OR PUT A HIKE BACK IN PLAY?\n ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026937"
+        },
+        {
+          "source_id": "marketfeed:1026962",
+          "publication_time": "2026-08-28T13:49:46Z",
+          "text": "MARKETS AWAIT WARSH’S RATE SIGNAL\n\nTREASURY YIELDS AND THE DOLLAR ARE LITTLE CHANGED AHEAD OF FED CHAIR KEVIN WARSH’S JACKSON HOLE SPEECH.\n\nINVESTORS ARE WATCHING FOR CLUES ON RATES AND INFLATION.\n\nUBS EXPECTS THE FED TO HOLD RATES THROUGH 2026, WITH EASING INFLATION POTENTIALLY OPENING THE DOOR TO CUTS IN THE FIRST HALF OF 2027.\n\nTHE 10-YEAR TREASURY YIELD STANDS NEAR 4.68%.\n\n📊MARKETS BET ON A FED HOLD AHEAD OF WARSH\n\nAHEAD OF KEVIN WARSH’S JACKSON HOLE SPEECH, MARKETS ARE LEANING HEAVILY TOWARD NO CHANGE IN SEPTEMBER.\n\nKALSHI PRICING SHOWS A 71% CHANCE OF A HOLD, COMPARED WITH 30% FOR A 25BP HIKE AND JUST 1% FOR A CUT.\n\nNOW THE FOCUS SHIFTS TO WARSH: WILL HIS SPEECH REINFORCE THE HOLD NARRATIVE—OR PUT A HIKE BACK IN PLAY?\n - *WALTER BLOOMBERG ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1026962"
+        },
+        {
+          "source_id": "marketfeed:1026966",
+          "publication_time": "2026-08-28T14:00:00Z",
+          "text": "*WARSH: 'HARD-PRESSED' TO DESCRIBE FINANCIAL CONDITIONS AS RESTRICTIVE ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1026966"
+        },
+        {
+          "source_id": "marketfeed:1026970",
+          "publication_time": "2026-08-28T14:00:18Z",
+          "text": "*WARSH: INFLATION DATA DON’T SUGGEST TREND MEANINGFULLY IMPROVED ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1026970"
+        },
+        {
+          "source_id": "marketfeed:1026988",
+          "publication_time": "2026-08-28T14:01:31Z",
+          "text": "WARSH: NUMBERS 'MORE CONCERNING' ON PRICE STABILITY || THIS SUMMER'S INFLATION DATA BETTER THAN EXPECTED, BUT DO NOT TELL ME UNDERLYING TRENDS HAVE MEANINGFULLY CHANGED || FED'S PREDOMINANT FOCUS RIGHT NOW SHOULD BE ON PRICES ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1026988"
+        }
+      ]
+    },
+    {
+      "unit_id": "marketfeed:1027910",
+      "source_unit_hash": "04a8b91a62953d406d4f34db42d195b1cc9dfe8e6fb469d0960fce1d427dc4e9",
+      "novelty": "repeat",
+      "novelty_status": "validated",
+      "baseline_status": "prior_completed_event",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-chair-speech-20260828",
+      "missing_baseline_review": false,
+      "reason": "Explicit Jackson Hole speech recap repeats August 28 inflation/work-to-do guidance. Its hike-odds and stock/yield reactions remain in raw text as reactions with unclear original timing, not new policy facts.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1027910",
+          "publication_time": "2026-08-31T00:29:20Z",
+          "text": "WARSH VOWED TO BRING INFLATION BACK TO TARGET IN HIS JACKSON HOLE SPEECH, WARNING IT ISN'T MEANINGFULLY SLOWING AND THE FED HAS 'WORK TO DO', LIFTING THE ODDS OF A QUARTER-POINT SEPTEMBER HIKE TO 60% AS SEMICONDUCTOR STOCKS SOLD OFF AND TWO-YEAR YIELDS ROSE SHARPLY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1027910"
+        }
+      ],
+      "repeat_of_unit_id": "gold-event:fed-chair-speech-20260828"
+    },
+    {
+      "unit_id": "marketfeed:1054018",
+      "source_unit_hash": "6ed43d911debfab4583665043c61caf5225ec6662f9ce96db0bb1f6fc4b3f46e",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "release_identity_known_driver_increment_unvalidated",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-minutes-september-20261007",
+      "missing_baseline_review": false,
+      "reason": "First of the two reviewed October 7 minutes summaries anchors this release. September hike and further-year-end-hike guidance were already public; a fresh document alone does not validate a new driver escalation.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1054018",
+          "publication_time": "2026-10-07T18:00:35Z",
+          "text": "FED MINUTES: MOST OFFICIALS SEE ANOTHER RATE HIKE BY YEAR-END\n\nALL FED PARTICIPANTS BACKED SEPTEMBER’S 25BP RATE HIKE, WHILE MOST JUDGED ANOTHER INCREASE WOULD LIKELY BE APPROPRIATE BY YEAR-END, MINUTES SHOW.\n\nALMOST ALL SAW INFLATION RISKS TILTED TO THE UPSIDE, WITH SOME WARNING THE AI INVESTMENT BOOM COULD PUSH DEMAND BEYOND SUPPLY AND ADD INFLATION PRESSURE.\n\nOFFICIALS GENERALLY VIEWED THE LABOR MARKET AS NEAR FULL EMPLOYMENT, WHILE FINANCIAL CONDITIONS REMAINED SUPPORTIVE DESPITE HIGHER TREASURY YIELDS. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054018"
+        }
+      ]
+    },
+    {
+      "unit_id": "marketfeed:1054022",
+      "source_unit_hash": "7aa82eebfc37c9fff6ee254cc7a3b4c6767ffd1e769ce49adfecc3ac94e857e9",
+      "novelty": "repeat",
+      "novelty_status": "validated",
+      "baseline_status": "prior_completed_event",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-minutes-september-20261007",
+      "missing_baseline_review": false,
+      "reason": "Same September 15-16 minutes, unanimous 25bp hike, likely further year-end increase and labor/inflation assessment already in 18:00:35 summary. No evident additional policy fact at 18:01:35.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1054022",
+          "publication_time": "2026-10-07T18:01:35Z",
+          "text": "ALL PARTICIPANTS AT THE FED'S SEPTEMBER 15-16 MEETING SUPPORTED THE 25 BASIS POINT RATE HIKE AND MOST ASSESSED THAT ANOTHER INCREASE WOULD LIKELY BE APPROPRIATE BY THE END OF THE YEAR, THE MINUTES SHOW, WITH PARTICIPANTS GENERALLY EMPHASIZING THAT INFLATION REMAINED ELEVATED AND THE JOB MARKET APPEARED NEAR FULL EMPLOYMENT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1054022"
+        }
+      ],
+      "repeat_of_unit_id": "marketfeed:1054018"
+    },
+    {
+      "unit_id": "gold-event:fed-warsh-20260916-183101",
+      "source_unit_hash": "80c9dc9ce803139f833c9bbfc6d4f511b8c4e9eb5735bb33495ada24fb8110c9",
+      "novelty": "update",
+      "novelty_status": "validated",
+      "baseline_status": "cached_pre_event_packet",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:fed-warsh-20260916-183101",
+      "missing_baseline_review": false,
+      "reason": "First complete reviewed press-conference packet adds chair assessment of restraint and underlying inflation to the separately known rate decision. Keep its own 18:37:01 packet-complete time.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1036113",
+          "publication_time": "2026-09-11T11:24:03Z",
+          "text": "FED’S WARSH FACES INDEPENDENCE TEST\n\nFED CHAIR KEVIN WARSH FACES A CREDIBILITY TEST AS MARKETS WEIGH WHETHER HE WILL HIKE RATES DESPITE PRESIDENT TRUMP’S PUSH FOR LOWER BORROWING COSTS.\n\nMACQUARIE SAYS WARSH COULD POSITION HIMSELF AS A “RELUCTANT HAWK”, BUT INTENSIFYING WHITE HOUSE PRESSURE ON FED OFFICIALS COULD ULTIMATELY FORCE HIM TO CHOOSE BETWEEN POLITICAL ALIGNMENT AND CENTRAL-BANK INDEPENDENCE. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1036113"
+        },
+        {
+          "source_id": "marketfeed:1037149",
+          "publication_time": "2026-09-13T20:08:20Z",
+          "text": "FED CHAIR KEVIN WARSH FACES A COLLISION COURSE WITH TRUMP AS HOTTER-THAN-EXPECTED AUGUST INFLATION PUSHES MARKETS TO PRICE ABOVE 85% ODDS OF A SEPTEMBER RATE HIKE. ...",
+          "role": "baseline",
+          "permalink": "https://t.me/marketfeed/1037149"
+        },
+        {
+          "source_id": "marketfeed:1039533",
+          "publication_time": "2026-09-16T18:33:01Z",
+          "text": "*FED'S WARSH: VIEW THAT CONDITIONS ARE NOT RESTRICTIVE WAS WIDELY SHARED BY FOMC ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039533"
+        },
+        {
+          "source_id": "marketfeed:1039544",
+          "publication_time": "2026-09-16T18:34:46Z",
+          "text": "FED CHAIR WARSH: THIS SUMMER'S INFLATION READINGS DO NOT TELL ME THAT UNDERLYING TRENDS HAVE MEANINGFULLY IMPROVED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039544"
+        },
+        {
+          "source_id": "marketfeed:1039554",
+          "publication_time": "2026-09-16T18:36:32Z",
+          "text": "FED CHAIR WARSH: VIEW THAT CONDITIONS ARE NOT RESTRICTIVE WAS WIDELY SHARED BY FOMC\nECONOMY IS RESILIENT\n- LABOUR SIDE OF REMIT IN GOOD SHAPE \n- PORDENONE FOCUS ON PRICE STABILITY SIDE OF MANDATE \n- INFLATION IS TOO HIGH HAND HAS BEEN FOR TOO LONG ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039554"
+        }
+      ]
+    },
+    {
+      "unit_id": "gold-event:fed-chair-20260916-183331",
+      "source_unit_hash": "430bafdcf4eaaaa2ca5771f61733d43e527e5500bdd1c0d74dc916e817cb5521",
+      "novelty": "repeat",
+      "novelty_status": "validated",
+      "baseline_status": "prior_completed_event",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-warsh-20260916-183101",
+      "missing_baseline_review": true,
+      "reason": "Overlapping same-chair same-press-conference packet repeats nonrestrictive conditions, poor inflation progress and the known hike. Academic neutral-rate aside does not establish a further high policy change.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1039535",
+          "publication_time": "2026-09-16T18:33:31Z",
+          "text": "🔴 FED'S CHAIR WARSH: I AM HARD-PRESSED TO CALL FINANCIAL CONDITIONS RESTRICTIVE. THE VIEW THAT CONDITIONS ARE NOT RESTRICTIVE WAS WIDELY SHARED BY THE FOMC. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039535"
+        },
+        {
+          "source_id": "marketfeed:1039541",
+          "publication_time": "2026-09-16T18:34:16Z",
+          "text": "🔴 FED'S CHAIR WARSH: THE FOMC REMOVED A DOSE OF ACCOMODATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039541"
+        },
+        {
+          "source_id": "marketfeed:1039545",
+          "publication_time": "2026-09-16T18:35:01Z",
+          "text": "FED'S CHAIR WARSH: INFLATION IS TOO HIGH, AND HAS BEEN FOR TOO LONG. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039545"
+        },
+        {
+          "source_id": "marketfeed:1039547",
+          "publication_time": "2026-09-16T18:35:15Z",
+          "text": "🔴 FED'S CHAIR WARSH: THE SUMMER DATA DOES NOT TELL ME THAT THE INFLATION SITUATION HAS IMPROVED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039547"
+        },
+        {
+          "source_id": "marketfeed:1039553",
+          "publication_time": "2026-09-16T18:36:31Z",
+          "text": "🔴 FED'S CHAIR WARSH: WE MUST BE CONFIDENT THAT UNDERLYING INFLATION MUST BE MOVING TO 2% ON A TIMELY BASIS, AND THE FOMC DECIDED THIS HAS NOT BEEN MET. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039553"
+        },
+        {
+          "source_id": "marketfeed:1039559",
+          "publication_time": "2026-09-16T18:37:46Z",
+          "text": "FED'S CHAIR WARSH: INFLATION RISKS ARE TO THE UPSIDE, LABOR RISKS ARE BALANCED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039559"
+        },
+        {
+          "source_id": "marketfeed:1039564",
+          "publication_time": "2026-09-16T18:39:30Z",
+          "text": "FED'S CHAIR WARSH: WE WILL ENSURE ANY CHANGES IN PRICES WON'T BROADEN OUT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039564"
+        },
+        {
+          "source_id": "marketfeed:1039581",
+          "publication_time": "2026-09-16T18:42:45Z",
+          "text": "FED'S CHAIR WARSH: BECAUSE OF THE UNDERLYING STRENGTH OF THE ECONOMY, WE CAN AFFORD TO FOCUS ON PRICE STABILITY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039581"
+        },
+        {
+          "source_id": "marketfeed:1039586",
+          "publication_time": "2026-09-16T18:44:15Z",
+          "text": "FED'S CHAIR WARSH: WHAT HAPPENED IN 7 WEEKS SINCE WE LAST MET, DATA HAS SHOWN THAT THE ECONOMY HAS STRENGHTENED. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039586"
+        },
+        {
+          "source_id": "marketfeed:1039587",
+          "publication_time": "2026-09-16T18:44:47Z",
+          "text": "FED'S CHAIR WARSH: INFLATION TRENDS WERE NOT PASSING THE TEST, AND I HAVE SEEN LITTLE TO CHANGE THAT. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039587"
+        },
+        {
+          "source_id": "marketfeed:1039589",
+          "publication_time": "2026-09-16T18:45:46Z",
+          "text": "FED'S CHAIR WARSH: MY COLLEAGUES ARE HARD-PRESSED TO DESCRIBE FINANCIAL CONDITIONS AS RESTRICTIVE, SO WE DECIDED TO REMOVE A DOSE OF ACCOMMODATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039589"
+        },
+        {
+          "source_id": "marketfeed:1039592",
+          "publication_time": "2026-09-16T18:46:45Z",
+          "text": "FED'S CHAIR WARSH: I HAVE ALWAYS BEEN INTERESTED IN A NEUTRAL RATE ACADEMICALLY, BUT I DON'T SEE IT HAVING AN OPERATIONAL EFFECT ON DECISIONS TODAY. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039592"
+        }
+      ],
+      "repeat_of_unit_id": "gold-event:fed-warsh-20260916-183101"
+    },
+    {
+      "unit_id": "marketfeed:1039680",
+      "source_unit_hash": "35d4cc7881fa1354ba7372b4384793997b41b2f2f1065f0c2fdc602427e32a0d",
+      "novelty": "repeat",
+      "novelty_status": "validated",
+      "baseline_status": "prior_completed_event",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:fed-warsh-20260916-183101",
+      "missing_baseline_review": false,
+      "reason": "20:11 summary repeats the completed chair guidance and previously released dot plot. Preserve as recap of known conference/decision facts, without a new policy-pressure clock.",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1039680",
+          "publication_time": "2026-09-16T20:11:11Z",
+          "text": "FED CHAIR KEVIN WARSH EMPHASIZED THAT INFLATION REMAINS TOO HIGH, WITH MULTIPLE CATEGORIES OF GOODS AND SERVICES RECORDING PRICE INCREASES ABOVE 3% OVER SIX- AND 12-MONTH PERIODS. THE DOT PLOT POINTED TO ONE MORE HIKE THIS YEAR, WHILE STRONGER LABOR-MARKET CONDITIONS GIVE POLICYMAKERS ROOM TO MAINTAIN THEIR FOCUS ON INFLATION. ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1039680"
+        }
+      ],
+      "repeat_of_unit_id": "gold-event:fed-warsh-20260916-183101"
+    },
+    {
+      "unit_id": "marketfeed:1014430",
+      "source_unit_hash": "efc3cb6bb5e3f449b683b5bffd91549042d0ff2945750e35284050b44d0e14c5",
+      "novelty": "new",
+      "novelty_status": "validated",
+      "baseline_status": "reported_comparison_not_prevalidated",
+      "refreshes_driver_state": true,
+      "canonical_event_id": "gold-event:us-employment-20260807-123032",
+      "missing_baseline_review": false,
+      "reason": "Earlier July jobs singleton anchors the same release as the later packet. Reported forecast differs across sources; no second payroll shock from the packet.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1014430",
+          "publication_time": "2026-08-07T12:31:39Z",
+          "text": "BIG PAYROLLS MISS, UNEMPLOYMENT RATE FALLS\n \nUS NON FARM PAYROLLS (JUL) -23K VS. EXP. 91.0K (PREV. 57K)\n\nUS UNEMPLOYMENT RATE (JUL) 4.1% VS. EXP. 4.3% (PREV. 4.2%)\n\nSEE THE REST ON THE NEWSQUAWK WEBSITE! ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1014430"
+        }
+      ]
+    },
+    {
+      "unit_id": "marketfeed:1048971",
+      "source_unit_hash": "74a82a14ab5486489b04f21832d086db0a8a5bb14780fe406c9b24ef83d757d3",
+      "novelty": "uncertain",
+      "novelty_status": "unvalidated",
+      "baseline_status": "reaction_and_release_facts_mixed",
+      "refreshes_driver_state": false,
+      "canonical_event_id": "gold-event:us-pce-20260930-123103",
+      "missing_baseline_review": false,
+      "reason": "Same September 30 PCE release plus hike-odds reaction. Core PCE actual was already released at 12:31; reaction timing/baseline is not validated as a fresh independent driver.",
+      "confidence": "moderate",
+      "evidence": [
+        {
+          "source_id": "marketfeed:1048971",
+          "publication_time": "2026-09-30T12:37:26Z",
+          "text": "SOFTER U.S. INFLATION CUTS FED HIKE ODDS\n\nAUGUST CORE PCE FELL TO 3.0% YOY VS. 3.3% EXPECTED, WHILE HEADLINE PCE CAME IN AT 3.4% VS. 3.7% FORECAST.\n\nQ2 GDP WAS REVISED HIGHER TO 2.2% FROM 1.5%.\n\nKALSHI NOW PRICES A 65% CHANCE OF NO OCTOBER FED HIKE, VERSUS 31% FOR A 25BP INCREASE.\n ...",
+          "role": "fact",
+          "permalink": "https://t.me/marketfeed/1048971"
+        }
+      ]
+    }
+  ]
+}

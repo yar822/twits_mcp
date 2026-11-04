@@ -1,0 +1,95 @@
+{
+  "version": "light-worldview-judge-v2.7-draft",
+  "status": "draft_prepared_waiting_for_user_worldview_not_model_tested",
+  "created_at_utc": "2026-10-27T21:54:58+00:00",
+  "parent": "light-worldview-judge-v2.6-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_7_draft.txt",
+    "sha256": "159288150bb70a0b6f76594166fb0d66358e5863e424605eafd07f4095f7e27b"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_6_draft.txt",
+    "sha256": "2317cb1a7f98abc29865ab0ee16a8f129a1af68a8f2504e51abacbf3c66eb04a"
+  },
+  "change": "Explicit unrelated rejection gate replacing other enum prospectively; preserve High calibration, meaningful Medium protection and source independence.",
+  "output_schema_change": true,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated:strength=null,direction=unclear;unrelated:topics=[];uncertain:strength=pending.",
+  "compatibility": "Requires new light-seven-field-contract-v2.7.0 validator. Earlier runners and cooked prefixes retain other and are unchanged. No automatic historical migration. No execution runner or new-worldview bundle prepared.",
+  "worldview_compatibility": "Mechanism-only reference. Wait for user notification that updated worldview is ready; then pin exact reference/cutoff/availability and create new combined prefix. Do not assume latest existing build is selected.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "example_json_parses": true,
+    "same_seven_field_names_and_order": true,
+    "high_definition_exactly_unchanged": true,
+    "medium_and_source_independence_blocks_unchanged": true,
+    "model_quality_tested": false,
+    "focused_tests_passed": 37,
+    "previous_files_verified_unchanged_at_creation": 111
+  },
+  "high_definition_sha256": "6e7fa7b985bd1d84d27700e17383a56117514f0efb0dddc974e1fc00b80b9707",
+  "limitations": [
+    "Model relevance and peer independence untested.",
+    "Visible batch peers can still influence judgments despite instructions.",
+    "Historical other results retain their original semantics; do not automatically relabel as unrelated."
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [
+        "other"
+      ],
+      "added": [
+        "unrelated"
+      ]
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v27.py",
+    "version": "light-seven-field-contract-v2.7.0",
+    "sha256": "1e8b75d564bcebd3d13c0fb414f245f7fad24a6d875fa927903126faf88ea54a"
+  },
+  "pending_worldview": {
+    "status": "awaiting_user_notification",
+    "selected_version": null,
+    "selected_reference_sha256": null,
+    "cooked_prefix_prepared": false
+  },
+  "workflow": {
+    "path": "docs/light_worldview_judge_workflow_v2_7.md",
+    "sha256": "f3aa558086ef2b50bc1802a638cc74577b65cb5d5c96ddb8f499acc4125f696c"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "gold-evidence-candidates-v1",
+  "asset": "gold",
+  "instrument": "GC1!",
+  "channel_id": -1001263412188,
+  "channel": "marketfeed",
+  "asset_pattern": "\\b(?:gold|bullion|XAU(?:USD)?)\\b|XAU/USD|GC1!|золот\\w*",
+  "movement_pattern": "\\b(?:falls?|fell|falling|drops?|dropped|dropping|declin\\w*|slid\\w*|slip\\w*|loss(?:es)?|sell[- ]?off|retreat\\w*|lower|down|up|rises?|risen|rose|rising|gains?|gained|rall\\w*|surge\\w*|jump\\w*|higher|rebound\\w*|recover\\w*|stead\\w*|unchanged|climb\\w*|advance\\w*|slump\\w*|weaken\\w*|strengthen\\w*|bounce\\w*|holds?|holding|held|trades?|traded|trading|muted|pressure\\w*|capped|tops?|topp\\w*|hits?|fluctuat\\w*|surpass\\w*|edg\\w*|elevated|record highs?|remain\\w*|support\\w*|benefit\\w*|no reaction|did not react)\\b|пада\\w*|упал\\w*|сни[жз]\\w*|обвал\\w*|раст[её]\\w*|вырос\\w*|рост\\w*|подорож\\w*|подешев\\w*",
+  "non_price_subject_pattern": "^(?:\\*\\s*)?(?:GOLD FIELDS\\b|HARMONY GOLD\\b|(?:CHINA[’']S\\s+)?LAOPU GOLD\\b|STAR ENTERTAINMENT\\b)|\\b(?:gold medals?|gold credit cards?|virtual gold cards?)\\b",
+  "note": "Broad source-level candidate retrieval, not an attribution or concrete-catalyst judgment. Movement anywhere in a Gold-mention source is sufficient; unrelated co-moves, forecasts and price-only reports deliberately survive for LLM review. Named-company headline exclusions do not apply to multiline sources/digests. No causal-word requirement or semantic deduplication."
+}

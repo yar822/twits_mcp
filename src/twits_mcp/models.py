@@ -12,3 +12,4 @@ class ChannelMessage:
     text: str
     views_count: int
     hashtags: tuple[str, ...]
+    urls: tuple[str, ...] = ()

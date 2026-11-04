@@ -1,0 +1,18 @@
+{
+  "version": "shared-task-scheduler-v1.0",
+  "startConcurrency": 8,
+  "maxConcurrency": 10,
+  "normalIntervalMs": 1000,
+  "rateBackoffMs": 10000,
+  "capacityWindowMs": 300000,
+  "leaseTtlMs": 60000,
+  "jobTtlMs": 60000,
+  "connectTimeoutMs": 30000,
+  "networkRetryDelaysMs": [
+    5000,
+    15000
+  ],
+  "maxConnectionAttempts": 3,
+  "failedTaskCycleWaitMs": 600000,
+  "nativeProgressTimeoutMs": 3600000
+}

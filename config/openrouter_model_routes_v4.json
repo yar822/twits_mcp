@@ -1,0 +1,53 @@
+{
+  "schema": "openrouter-model-routes-v4",
+  "status": "runtime_integrated",
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "provider": {
+        "order": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "only": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepInfra",
+        "DeepSeek"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "provider": {
+        "order": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "only": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepSeek",
+        "Baidu"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    }
+  },
+  "notes": [
+    "Provider fallback stays restricted to the listed endpoints of the same model.",
+    "No price caps. Explicit OpenRouter reasoning.effort=low for both models.",
+    "New preparations freeze these settings; existing runs retain their original policy.",
+    "No global FP8 filter excludes the DeepSeek endpoint."
+  ],
+  "key_file": "_secrets/openrouter_api.txt"
+}

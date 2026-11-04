@@ -1,0 +1,75 @@
+{
+  "version": "light-worldview-v2.5",
+  "status": "prompt_draft_not_model_executed",
+  "created_at_utc": "2026-10-27T15:52:26+00:00",
+  "parent": "light-worldview-v2.4.1",
+  "previous_bundle_path": "worldview_light_v2_4_1.json",
+  "previous_bundle_sha256": "28ae1f388dd5883ea4522537c8c391c864c362f20ac4c1eae484ff2358d49e95",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_5.txt",
+      "sha256": "86616ad25a4e3f2fa2b40f1553718580f60892f0e26a97d7b015c73ff8cc6d71"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_5.txt",
+      "sha256": "a9bd1d0c019818ca802982e0e358df48df71c170c241b30a7696ebfe7e0a045f"
+    }
+  },
+  "change": "Mechanism-only worldview; all importance calibration owned by the judge. Neutral scenarios/continuation and qualitative evidence limits.",
+  "schema_change": true,
+  "removed_topic_fields": [
+    "high_importance_when",
+    "medium_importance_when",
+    "low_importance_when",
+    "importance_evidence"
+  ],
+  "added_topic_fields": [
+    "evidence_limits"
+  ],
+  "topic_fields": [
+    "id",
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "evidence_limits_schema": "Qualitative string, at most40words; no historical reaction-size catalogue or grade prerequisites.",
+  "input_contract": "Numeric source_id and original text only; evidence cutoff and provenance stay local.",
+  "judge_reference_fields": [
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits"
+  ],
+  "local_only_topic_fields": [
+    "id",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_limits_words": 40
+  },
+  "companion_judge": {
+    "version": "light-worldview-judge-v2.4-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_4_draft.json",
+    "sha256": "146ca0def53b75902d90d21b8fd0be15485b92480a1740a0bd597a1fc2f5e088"
+  },
+  "execution_note": "No v2.5 construction run. Future construction validator/renderer must support this schema. Existing v2.4.1 was editorially projected separately, not relabelled as a v2.5 model result.",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "published": false
+}

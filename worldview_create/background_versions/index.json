@@ -1,0 +1,31 @@
+{
+  "v1": {
+    "method": "patterns",
+    "default": false,
+    "active_revision": "v1-patterns-r4",
+    "historical_revision": "v1-patterns-r1",
+    "rule_version": "asset-background-patterns-v1.2",
+    "historical_revisions": [
+      "v1-patterns-r1",
+      "v1-patterns-r2",
+      "v1-patterns-r3"
+    ],
+    "default_for": "all instrument/channel pairs except GC1!/marketfeed"
+  },
+  "v2": {
+    "method": "updated_judge_cache",
+    "default": false,
+    "active_revision": "v2-judge-r1",
+    "status": "partial_stopped_on_failure",
+    "inference_on_query": false
+  },
+  "v3": {
+    "method": "cached_llm_evidence_selection_with_manual_digest_exclusion",
+    "default_for": "GC1!/marketfeed",
+    "active_revision": "v3-evidence-v621-r2",
+    "inference_on_query": false,
+    "historical_revisions": [
+      "v3-evidence-v621-r1"
+    ]
+  }
+}

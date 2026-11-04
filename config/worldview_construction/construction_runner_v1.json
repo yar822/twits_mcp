@@ -1,0 +1,14 @@
+{
+  "version": "worldview-construction-runner-v1.0",
+  "parent": "worldview-snapshot-construction-v1.1",
+  "status": "offline_tested_not_model_executed",
+  "runner_path": "worldview_create/construction_v1.py",
+  "launcher": "python -m worldview_create.job",
+  "schema_versions": ["light-worldview-v2.5.4"],
+  "supported_backends": ["zcode_cli"],
+  "input_layout": "numeric_message_id_text_only_v1",
+  "stages": ["prepare", "construct", "refine", "finalize"],
+  "scope": "Instrument, UTC cutoff, calendar lookback, prompt version, evidence resources and operational values come from the selected frozen configuration. Capabilities are not defaults.",
+  "resume": "Explicit resume uses the existing copied runtime and frozen settings, without active configuration lookup or blind uncertain-delivery replay.",
+  "publication": false
+}

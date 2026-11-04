@@ -1,0 +1,14 @@
+{
+  "backend": "claude_cli",
+  "prompt_layout": "fixed_system_v1",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "low",
+  "workers": 8,
+  "batch_size": 20,
+  "judge_wave_size": 80,
+  "max_transport_attempts": 1,
+  "timeout_seconds": 600,
+  "providers": [
+    {"slug": "claude-cli", "response_name": "Anthropic Claude subscription", "concurrency": 8, "quantization": null}
+  ]
+}

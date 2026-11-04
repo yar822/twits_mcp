@@ -1,0 +1,81 @@
+{
+  "asset": "USDRUB",
+  "name": "SI / USD-RUB (rubles per US dollar)",
+  "aliases": [
+    "SI",
+    "Si futures",
+    "USDRUB",
+    "USD/RUB",
+    "USD-RUB"
+  ],
+  "profile_version": "si-usdrub-compact-opening-v4",
+  "direction_definition": "Positive means USD/RUB or SI upward pressure (ruble weaker); negative means USD/RUB downward pressure (ruble stronger). Materiality, credibility and actionability are separate. Futures basis and other RUB crosses are not automatically the same exposure.",
+  "reference_role": "asset_reference",
+  "context_role": "fx_market_context",
+  "channels": {
+    "-1001203560567": "markettwits",
+    "-1001263412188": "marketfeed"
+  },
+  "index_pattern": "\\b(?:USD/?RUB|USD-RUB|USDRUB_TOM|ruble|rouble|CNYRUB)\\b|(?<!\\w)SI1!(?!\\w)|#rub\\b|курс\\w*.{0,20}(?:доллар|юан|рубл)|(?:укреп|ослаб|дешеве|дорожа|сильн|слаб|крепк)\\w*.{0,25}рубл|рубл\\w*.{0,35}(?:укреп|ослаб|дешеве|дорожа)|рубл[ьяюе]\\s*(?:/|за)\\s*(?:доллар|\\$|юан)|#fx[^\\n]*#россия",
+  "region_pattern": "#россия|российск|России|Путин|Набиуллин|Банк России|Минфин|\\b(?:Russia|Russian|Putin|ruble|rouble|Bank of Russia|CBR)\\b",
+  "cross_asset_pattern": "\\b(?:Brent|WTI|OPEC|Hormuz|DXY)\\b|Ормуз|миров\\w* цен\\w* на нефть",
+  "broad_equities_pattern": "#fx[^\\n]*#россия|#валют|валютн\\w*.{0,20}рын|рын\\w*.{0,20}валют|валютн\\w*.{0,20}выручк|покупк\\w*.{0,20}валют|продаж\\w*.{0,20}валют|курс\\w*.{0,20}рубл|валютн\\w*.{0,20}операц",
+  "causal_pattern": "на фоне|из-за|благодаря|на новост|ожидани|потому|после|давит|поддерж|реакци|связан|причин|\\b(?:because|amid|after|on hopes|driven|weigh|lift|as)\\b",
+  "action_pattern": "решени|сниз|повыс|сократ|увелич|ввел|введ|отмен|подпис|соглас|запрет|санкци|переговор|ставк|инфляц|прода|покуп|выручк|репатриац|импорт|экспорт|\\b(?:agrees|announces|sanctions|cuts|raises|ban|waiver|ceasefire|inflation|rate|exports|imports|FX sales|FX purchases)\\b",
+  "publication_pattern": "#реклама|рекламодател|erid|промокод|набирает.{0,30}новичк|торговое реалити|КАЛЕНДАРЬ НА СЕГОДНЯ|Market News Digest|Digested by|доступны в приложении|готовом портфеле|готовый портфель|присматриваюсь.{0,50}канале|полную презентацию|посмотреть запись|участников вебинара|\\b(?:sponsored|subscribe now|webinar registration)\\b|КАЛЕНДАРЬ\\s+НА\\s+(?:НЕДЕЛЮ|ЗАВТРА)|КАЛЕНДАРЬ.{0,12}\\d{1,2}[.\\-/]\\d{1,2}",
+  "satire_pattern": "Канье|глава МИД IMOEX|стратегия индекса|как ты решился закрыть|чтобы страдали все|Твой шорт|все станут сказочно",
+  "counterexample_pattern": "не отреагир|нет реакц|практически не|несмотря|однако|вопреки|\\b(?:no reaction|did not react|despite|however)\\b",
+  "topics": [
+    {
+      "id": "official_fx_flows",
+      "pattern": "Минфин|бюджетн\\w* правил|валютн\\w*.{0,20}операц|продаж\\w*.{0,25}валют|покупк\\w*.{0,25}валют|репатриац|выручк|\\b(?:finance ministry|fiscal rule|FX sales|FX purchases|currency sales|currency purchases|repatriation)\\b"
+    },
+    {
+      "id": "rates_inflation",
+      "pattern": "ставк|инфляц|Набиуллин|ОФЗ|RGBI|кредит|денежн|ЦБ|\\b(?:rates?|inflation|Bank of Russia|CBR|credit|bond yields)\\b"
+    },
+    {
+      "id": "sanctions_settlement",
+      "pattern": "санкци|платеж|платёж|расчет|расчёт|перевод|валютн\\w*.{0,20}огранич|капитал|\\b(?:sanctions?|waiver|settlement|payments?|capital controls|frozen assets)\\b"
+    },
+    {
+      "id": "energy_trade",
+      "pattern": "нефт|газ\\w*|НПЗ|дизел|экспорт|Urals|Brent|Ормуз|\\b(?:oil|refiner|gas|energy|export|Hormuz)"
+    },
+    {
+      "id": "diplomacy_risk",
+      "pattern": "переговор|мирн|Уиткофф|Кушнер|Зеленск|прекращени.{0,15}огня|\\b(?:peace|talks|negotiations|ceasefire|Witkoff|Kushner|Zelensk)"
+    },
+    {
+      "id": "private_fx_demand",
+      "pattern": "импорт|налог|сезон|турист|спрос|отток|дивиденд|ликвидност|\\b(?:imports?|tax|seasonal|tourism|demand|outflows?|liquidity|dividends?)\\b"
+    }
+  ],
+  "max_evidence": 96,
+  "max_packet_chars": 52000,
+  "max_excerpt_chars": 600,
+  "index_quota": 56,
+  "context_quota": 32,
+  "exploration_quota": 8,
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": {
+    "only": [
+      "baidu/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "max_price": {
+      "prompt": 1.5,
+      "completion": 5
+    }
+  },
+  "max_tokens": 6500,
+  "reasoning": {
+    "enabled": false
+  },
+  "max_requests": 3,
+  "budget_usd": 1.0,
+  "asset_prompt": "asset_si.txt",
+  "non_target_pattern": "цифров\\w*\\s+рубл|digital ruble|digital rouble|ЦБ установил официальные курсы валют|SETS OFFICIAL ROUBLE RATE",
+  "recent_reference_quota": 10
+}

@@ -14,18 +14,35 @@ dependencies = [
 twits-mcp = "twits_mcp.server:main"
 twits-sync = "twits_mcp.cli:main"
 twits-tags = "twits_mcp.tags_export:main"
+twits-worldview = "twits_mcp.worldview_harness:main"
+twits-worldview-files = "twits_mcp.worldview_workspace:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+packages = ["twits_mcp", "llm_backend", "llm_backend.adapters", "worldview_judge", "worldview_create"]
+
+[tool.setuptools.package-dir]
+twits_mcp = "src/twits_mcp"
+llm_backend = "llm_backend"
+worldview_judge = "worldview_judge"
+worldview_create = "worldview_create"
+
+[tool.setuptools.package-data]
+twits_mcp = ["*.cjs"]
+llm_backend = ["config/*.json"]
+"llm_backend.adapters" = ["*.cjs"]
+
+[tool.setuptools.exclude-package-data]
+llm_backend = ["runtime/*", "runtime/**/*"]
 
 [dependency-groups]
 dev = ["pytest>=9.0", "pytest-asyncio>=1.0"]
 
 [tool.uv]
 package = true
+cache-dir = "D:/PY/202607_algo_mcp/twits_mcp/.uv-cache"
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 asyncio_mode = "auto"
 
 [build-system]

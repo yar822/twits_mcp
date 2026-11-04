@@ -1,0 +1,18 @@
+{
+  "prompt_layout": "fixed_system_v1",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "workers": 20,
+  "batch_size": 20,
+  "judge_wave_size": 80,
+  "max_transport_attempts": 2,
+  "timeout_seconds": 60,
+  "max_cost_usd": 10.0,
+  "input_price_cap_per_million": 0.20,
+  "output_price_cap_per_million": 0.60,
+  "unknown_charge_reserve_usd": 0.02,
+  "providers": [
+    {"slug": "inference-net/fp8", "response_name": "InferenceNet", "concurrency": 8, "quantization": "fp8"},
+    {"slug": "relace", "response_name": "Relace", "concurrency": 6, "quantization": null},
+    {"slug": "wafer/mxfp4", "response_name": "Wafer", "concurrency": 6, "quantization": "mxfp4"}
+  ]
+}

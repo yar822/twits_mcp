@@ -1,0 +1,67 @@
+{
+  "version": "light-digest-workflow-v1.2",
+  "created_at_utc": "2026-10-28T09:49:29.266840+00:00",
+  "status": "prepared_offline_not_executed",
+  "parent_initial_harness": "light-gold-date-window-v1.2",
+  "judge_version": "light-worldview-judge-v2.9-draft",
+  "digest_policy": "news-digest-exclusion-v2",
+  "digest_filter_path": "worldview_create/digest_filter.py",
+  "digest_filter_sha256": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c",
+  "pipeline_path": "worldview_judge/light_digest_pipeline_v1.py",
+  "pipeline_sha256": "eb69b65b227c7acb4d1c6b2844967dba523ad1a8611b2748c8532737ad2811a1",
+  "validator": {
+    "path": "worldview_judge/light_contract_v29.py",
+    "version": "light-seven-field-contract-v2.9.0",
+    "sha256": "895515b094c5987f154e4989a7b6c7881f668c1f838d87b0e0b7ebe9f2370c23"
+  },
+  "output_recovery": "light-seven-field-recovery-v1.1",
+  "syntax_recovery_parent": "light-seven-field-recovery-v1.0",
+  "post_plan_round_controller": "light-post-plan-correction-v2.0",
+  "failure_scope": "request-failure-scope-v1.0",
+  "selection_order": [
+    "digest_gate",
+    "worldview_rules",
+    "gold_fallback",
+    "unmatched_1pct_control",
+    "48h_fullwording_dedup",
+    "guarded_reuse",
+    "guarded_batching"
+  ],
+  "interfaces": [
+    "select_sources",
+    "batch_sources",
+    "partition",
+    "recover",
+    "eligible_corrections"
+  ],
+  "requires_completed_initial_pass_before_corrections": true,
+  "legacy_reuse": "Preserve non-digest original judgments and judge-version provenance;do not claim v2.9 inference for reused v2.8 rows.",
+  "source_payload": "numeric source_id and full text only",
+  "new_llm_calls": 0,
+  "saved_runs_modified": false,
+  "services_managed": false,
+  "activated": false,
+  "judge_bundle_path": "config/worldview_judging/light_worldview_judge_v2_9_draft.json",
+  "judge_bundle_sha256": "2cd54acb0462b4b1f33722d655bd85fbfee9ac3dcfccf90c6df548df411d30e1",
+  "prepared_pair": {
+    "prepared_at_utc": "2026-10-28T09:53:03.139525+00:00",
+    "system_prompt_path": "light_worldview_judge_v2_9_gold_v2_5_4_20251020_system_prompt.txt",
+    "system_prompt_sha256": "87df620cec33f7cafa6fca10f372012dedc1778d521ceb25f6c431efea8da6ca",
+    "worldview_version": "gold-light-worldview-v2.5.4-observed-reviewed-v1",
+    "worldview_sha256": "b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59",
+    "reference_sha256": "08922e716658561b4068783e797dcd67b4adc58c335721c99c0a20023e99c465",
+    "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+    "worldview_actual_available_at_utc": "2026-10-27T23:16:21.295723Z",
+    "reference_suffix_unchanged": true,
+    "executed": false
+  },
+  "dependencies": {
+    "worldview_create/digest_filter.py": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c",
+    "research/llm_benchmarks/worldview_inflections_v1.py": "c23cc66b24d1e249371ab7af5d6087dca8b68a610de4187183ff79adfeb9dd0b",
+    "src/twits_mcp/text_dedup.py": "05207b2d5384378047cfefb1f0505fbd7ca300ecef41eb625d740376baaefbb3",
+    "worldview_judge/light_output_recovery_v1.py": "ca3cb5c63d247dcf5843fa286ef161b82496c4ea306e6132495b81081a5873c4",
+    "worldview_judge/light_retry_workflow_v2.py": "dc33974588120cea9d73e9033116b5549f3732ce42022fa33bbafdbf49ba2738",
+    "worldview_judge/light_failure_scope_v1.py": "cf9bf3bd2ff5bfc56cc9b5b634dfcc6552aedea41f72b891276627a6a2e00367"
+  },
+  "processing_revision": "Require three separate topic-specific blocks as well as long compilation structure; short real news preserved."
+}

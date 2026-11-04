@@ -1,0 +1,501 @@
+{
+  "version": 4,
+  "signals": {
+    "iran": "\\b(?:Iran|Iranian|Tehran|IRGC)\\b",
+    "middle_east": "\\b(?:Iran|Iranian|Israel|Israeli|Saudi Arabia|Saudi|UAE|Qatar|Gulf|Middle East|Yemen|Houthi)\\b",
+    "conflict": "\\b(?:war|struck|retaliat\\w*|ultimatum|surrender|combat|attack\\w*|strikes?|missiles?|projectiles?|drones?|bomb\\w*|military|conflict|escalat\\w*|ceasefire|truce|peace|nuclear|weapons?|troops?|naval|navy|air force|air defenses?|blockad\\w*|tensions?|hostil\\w*|regime change|dialogue|mediat\\w*|negotiat\\w*)\\b",
+    "hormuz": "\\bHormuz\\b",
+    "shipping": "\\b(?:ship\\w*|tankers?|vessels?|transit|passage|blockad\\w*|clos\\w*|open\\w*|disrupt\\w*|attack\\w*|mines?|target\\w*|explosions?|sank|sunk)\\b",
+    "oil": "\\b(?:(?<!sunflower )(?<!palm )(?<!olive )(?<!vegetable )(?<!soybean )(?<!cooking )(?<!canola )(?<!rapeseed )(?<!coconut )(?<!corn )(?<!fish )oil(?!\\s+paint\\w*)|crude(?!\\s+(?:palm|soybean|vegetable)\\b)|Brent|WTI|petroleum|gasoline|diesel|jet fuel|USOIL|UKOIL|XTI/?USD|XBR/?USD)\\b",
+    "supply": "\\b(?:supply|supplies|production|output|inventor\\w*|stockpiles?|exports?|barrels?|bpd|cuts?|releas\\w*)\\b",
+    "opec": "\\b(?:OPEC|OPEC\\+)\\b",
+    "strategic_reserve": "\\b(?:SPR|SPOR|strategic (?:(?:petroleum|oil) )?reserves?|IEA)\\b",
+    "release": "\\b(?:releas\\w*|drawdown|draw down|emergency stocks?|offers?|offering|solicit\\w*|exchange)\\b",
+    "energy_infrastructure": "\\b(?:refiner\\w*|oilfields?|oil fields?|oil terminals?|tankers?|LNG facilities|(?:oil|crude|fuel|diesel|petroleum|Druzhba)\\s+(?:\\w+\\s+){0,2}pipelines?|CPC\\s+(?:pipeline|terminal)|(?:Saudi|Aramco).{0,60}pipelines?|pipelines?.{0,60}(?:Saudi|Aramco))\\b",
+    "disruption": "\\b(?:attack\\w*|strikes?|outage\\w*|shut\\w*|disrupt\\w*|damag\\w*|explosion\\w*|halt\\w*)\\b",
+    "russia_ukraine": "\\b(?:Russia|Russian|Ukraine|Ukrainian|Kremlin|Putin|Zelensk\\w*)\\b",
+    "russia": "\\b(?:Russia|Russian|Kremlin|Putin|Moscow|CBR|Nabiullina|Zabotkin)\\b",
+    "peace": "\\b(?:peace|ceasefire|truce|talks|negotiat\\w*|settlement|diplomac\\w*|agree\\w*.{0,30}not to (?:hit|strike|attack))\\b",
+    "sanctions": "\\b(?:sanction\\w*|un.?sanction\\w*|de.?sanction\\w*|embargo\\w*|blacklist\\w*|asset freez\\w*|frozen assets?|trade restrictions?)\\b",
+    "russian_market": "\\b(?:MOEX|IMOEX|RTS index|Russian (?:stocks|equities|stock market)|Sber(?:bank)?|Gazprom|Rosneft|Lukoil|Norilsk|Nornickel|Novatek|VTB|Yandex|Severstal|Alrosa|Tatneft|Surgutneftegas)\\b",
+    "ruble": "\\b(?:Bank of Russia|Central Bank of (?:the )?Russia(?:n Federation)?|Russia(?:n|['’]s)? central bank|CBR)\\b|\\b(?:Nabiullina|Zabotkin)\\b[\\s\\S]{0,140}\\b(?:rates?|inflation|monetary|liquidity|capital controls?|currency|FX|rubles?|roubles?|payments?|settlements?|repatriat\\w*)\\b|\\b(?:rates?|inflation|monetary|liquidity|capital controls?|currency|FX|rubles?|roubles?|payments?|settlements?|repatriat\\w*)\\b[\\s\\S]{0,140}\\b(?:Nabiullina|Zabotkin)\\b|\\b(?:Sber(?:bank)?|VTB)\\b[^\\n.!?]{0,65}\\b(?:sees|expects?|forecasts?|predicts?)\\s+(?:the\\s+)?(?:domestic\\s+)?central bank\\b(?!\\s+of\\b)",
+    "currency_controls": "\\b(?:capital controls?|currency controls?|export payments?|gas payments?|trade payments?|trade settlements?|ruble payments?|rouble payments?|mandatory (?:conversion|sales?)|repatriat\\w*|payment restrictions?|cross.border payments?)\\b",
+    "nasdaq": "\\b(?:Nasdaq|NDX|QQQ|NQ1|NQ)\\b",
+    "us_tech": "\\b(?:Nvidia|NVDA|AMD|Broadcom|AVGO|Microsoft|MSFT|Apple|AAPL|Amazon|AMZN|Alphabet|GOOGL?|Google|Meta|Tesla|TSLA|Netflix|NFLX|Micron|Intel|INTC|Palantir|PLTR|Dell|DELL|Supermicro|Super Micro|SMCI|CoreWeave|CRWV|Oracle|ORCL)\\b",
+    "ai_cloud_company": "\\b(?:CoreWeave|CRWV|Oracle|ORCL|Nebius|NBIS|OpenAI|Anthropic|Nvidia|NVDA|Microsoft|MSFT|Amazon|AMZN|Alphabet|Google|Meta|Dell|Supermicro|Super Micro|SMCI)\\b",
+    "credit": "\\b(?:debt|CDS|default\\w*|bonds?|refinanc\\w*|borrow\\w*|backstop|rescue|cost of capital|financing|loans?|credit\\s+(?:risk|ratings?|spreads?|concerns?|markets?|default|facilit\\w*|lines?))\\b",
+    "ai": "\\b(?:AI|artificial intelligence|cloud|data[ -]?cent(?:er|re)s?|semiconductors?|chips?|OpenAI|Anthropic)\\b",
+    "commercial": "\\b(?:tax credits?|(?:API|credit|subscription|token|model)\\s+pricing|(?:cut|reduc|drop)\\w*.{0,20}(?:prices|pricing)|shortages?|supply|sales|revenue|earnings|demand|capex|spending|funding|investment|valuation|IPO|export|restrictions?|ban|(?:raises?|cuts?|updates?|financial|sales|profit|full.year|quarterly)\\s+guidance)\\b",
+    "fed": "\\b(?:Fed(?:['’]s)?(?!\\s+up\\b)|FOMC|Federal Reserve)\\b",
+    "us_macro": "\\b(?:US|U\\.S\\.|United States)[\\s:—–-]+(?:(?:[A-Za-z]+|\\d+)[ -]+){0,4}(?:CPI|PPI|inflation|payrolls?|jobs|employment|GDP|PMI|ISM|PCE|industrial production|capacity utilization|import prices|export prices|retail sales|jobless claims)\\b",
+    "treasuries": "\\b(?:USTs|US Treasury|U\\.S\\. Treasury|US Treasuries|U\\.S\\. Treasuries|Treasury (?:yields?|bonds?|bills?|notes?)|US\\s+\\d+[ -]?(?:year|yr|Y)\\s+(?:Treasur\\w*|yields?)|\\d+[ -]?(?:year|yr|Y)\\s+Treasury|US T.bill\\w*)\\b",
+    "crypto": "\\b(?:Bitcoin|BTC(?:USD)?|cryptocurrenc\\w*|crypto|stablecoins?|Ethereum|ETH(?:USD)?|Coinbase|Binance|IBIT|FBTC|GBTC|ARKB|BITB|digital assets?|SEC.{0,30}(?:ETF|crypto))\\b",
+    "gold": "\\b(?:gold(?!\\s+(?:cards?|medals?|visa|toilet)\\b)|XAU(?:/?USD)?|bullion|precious metals?)\\b",
+    "central_bank": "\\b(?:central banks?|PBOC|People's Bank of China)\\b",
+    "gold_flow": "\\b(?:gold|bullion)\\b[\\s\\S]{0,80}\\b(?:buy\\w*|purchas\\w*|reserves?|holdings|flows?)\\b|\\b(?:buy\\w*|purchas\\w*|reserves?|holdings)\\b[\\s\\S]{0,80}\\b(?:gold|bullion)\\b",
+    "ukraine_peace_context": "\\b(?:Ukraine|Ukrainian|Zelensk\\w*|peace|ceasefire|truce)\\b",
+    "ruble_reference": "\\b(?:USD/?RUB|RUB/?USD|roubles?|rubles?|RUB)\\b",
+    "fx_movement": "\\b(?:USD/?RUB|RUB/?USD|exchange rate|currency|currencies|dollar|strong\\w*|weak\\w*|appreciat\\w*|depreciat\\w*|rall\\w*|gain\\w*|fall\\w*|slid\\w*|slip\\w*|trades?|trading|per dollar|FX)\\b",
+    "russia_fiscal": "\\b(?:budget|fiscal|deficit|surplus|oil and gas (?:sales|revenues?)|export revenues?)\\b",
+    "fx_flows": "\\b(?:forex|foreign (?:exchange|currency)|FX (?:purchases?|sales?|intervention)|currency intervention|(?:buy|sell|purchase|selling|buying)\\w*\\s+(?:\\w+\\s+){0,5}(?:dollars?|euros?|yuan|currenc\\w*))\\b",
+    "russia_macro": "\\b(?:inflation|interest rates?|key rate|GDP|economic growth|economy.{0,35}grow\\w*|monetary policy)\\b",
+    "ukraine": "\\b(?:Ukraine|Ukrainian|Kyiv|Kiev|Zelensk\\w*)\\b",
+    "diplomatic_meeting": "\\b(?:phone call|call with|speak with|conversation|meet(?:ing|s)?|summit|visits?|envoys?|negotiators?|diplomac\\w*|discussions?)\\b",
+    "western_counterpart": "\\b(?:US|U\\.S\\.|United States|Trump|Witkoff|Kushner|Rubio|Macron|Merz|Europe|European|EU|France|Germany)\\b",
+    "iran_deal": "\\b(?:talks|deal|agreement|negotiat\\w*|ceasefire|truce|peace|resolve)\\b",
+    "iran_negotiation_context": "\\b(?:US|U\\.S\\.|United States|Trump|Witkoff|Rubio|nuclear|ceasefire|peace|war|Hormuz|Oman|Doha|Islamabad|foreign minister|foreign ministry)\\b",
+    "semiconductor_company": "\\b(?:TSMC|TSM|Taiwan Semiconductor|ASML|Qualcomm|QCOM|Marvell|MRVL|Applied Materials|AMAT|KLA|Lam Research|SK Hynix|Hynix|Samsung|ARM Holdings)\\b|\\$ARM\\b",
+    "semiconductor_event": "\\b(?:chips?|semiconductors?|AI|memory|wafers?|fabs?|earnings|guidance|revenue|exports?|shares?|stocks?|dividends?|demand|supply|investment|production|orders?)\\b",
+    "us_trade_actor": "\\b(?:US|U\\.S\\.|United States|Trump|USTR|White House|Bessent|Greer)\\b",
+    "trade_policy": "\\b(?:tariffs?|trade (?:talks|deals?|truce|war|agreements?)|export controls?)\\b",
+    "china": "\\b(?:China|Chinese|Beijing)\\b",
+    "tech_controls": "\\b(?:export controls?|export restrictions?|export bans?|chip bans?|chip restrictions?|licen[cs]\\w*)\\b",
+    "tech_goods": "\\b(?:chips?|semiconductors?|AI|technology|tech|rare.earth\\w*|H200|H20|GPUs?)\\b",
+    "oil_report_publisher": "\\b(?:EIA|API|Energy Information Administration|American Petroleum Institute)\\b",
+    "petroleum_inventory": "\\b(?:crude|gasoline|distillate|Cushing)\\b",
+    "inventory_report": "\\b(?:stocks?|inventor\\w*|change|build|draw|rose|fell)\\b",
+    "baker_hughes": "\\bBaker Hughes\\b",
+    "rig_count": "\\brig counts?\\b",
+    "opec_policy": "\\bOPEC\\b",
+    "us_labor_report": "\\b(?:NFP|non.?farm payrolls?|JOLTS|ISM (?:manufacturing|services)|ADP.{0,50}(?:private (?:jobs|payrolls|employers)|employment (?:report|change)))\\b",
+    "fed_speaker": "\\b(?:Powell|Warsh)\\b",
+    "monetary_context": "\\b(?:rates?|inflation|monetary|policy|easing|tighten\\w*|employment|balance sheet|liquidity|rate cuts?|rate hikes?)\\b",
+    "fed_leadership_event": "\\b(?:nominat\\w*|appoint\\w*|confirm\\w*|approv\\w*|lawsuit|suit against|fir(?:e|ing|ed)|dismiss\\w*|Fed chair|central bank independence)\\b",
+    "dollar_index": "\\b(?:DXY|dollar index|US dollar index|U\\.S\\. dollar index)\\b",
+    "fed_leadership_context": "\\b(?:Jerome Powell|Kevin Warsh|Fed|FOMC|Trump|Bessent|Hassett|central bank|Senate)\\b|^[^\\w]*(?:Powell|Warsh)\\b",
+    "us_rate_expectations": "\\b(?:US (?:interest )?rate futures|Fed.?funds futures|FedWatch|SOFR)\\b",
+    "energy_trade": "\\b(?:exports?|imports?|buy\\w*|purchas\\w*|sales?|sell\\w*|payments?|revenues?|embargo\\w*|sanction\\w*)\\b",
+    "nato_context": "\\b(?:NATO|Poland|Polish|Romania|Romanian|Estonia|Latvia|Lithuania|Baltic|Article [45])\\b",
+    "nato_incident": "\\b(?:airspace|intercept\\w*|shoot down|shot down|Article [45]|incursion\\w*|nuclear (?:weapons?|threat\\w*)|missile attack)\\b",
+    "ukraine_energy_infrastructure": "\\b(?:power grids?|electricity transmission|nuclear (?:power )?(?:plants?|stations?)|hydroelectric|dams?|power stations?)\\b",
+    "critical_minerals": "\\brare.earth\\w*\\b",
+    "minerals_supply": "\\b(?:supply|supplies|shortages?|production|output|exports?|funding|investment|mining|refining|licen[cs]\\w*)\\b"
+  },
+  "topics": [
+    {
+      "tag": "#iran_conflict",
+      "requires": [
+        "iran",
+        "conflict"
+      ],
+      "reason": "Iran conflict, escalation, or de-escalation"
+    },
+    {
+      "tag": "#middle_east_conflict",
+      "requires": [
+        "middle_east",
+        "conflict"
+      ],
+      "reason": "Middle East conflict developments"
+    },
+    {
+      "tag": "#hormuz_shipping",
+      "requires": [
+        "hormuz",
+        "shipping"
+      ],
+      "reason": "Strait of Hormuz shipping access"
+    },
+    {
+      "tag": "#oil_market",
+      "requires": [
+        "oil"
+      ],
+      "reason": "Explicit oil market reference"
+    },
+    {
+      "tag": "#oil_supply",
+      "requires": [
+        "oil",
+        "supply"
+      ],
+      "reason": "Oil supply, production, or inventories"
+    },
+    {
+      "tag": "#opec_supply",
+      "requires": [
+        "opec",
+        "supply"
+      ],
+      "reason": "OPEC supply decisions"
+    },
+    {
+      "tag": "#strategic_reserve_release",
+      "requires": [
+        "strategic_reserve",
+        "release"
+      ],
+      "reason": "Strategic oil reserve release"
+    },
+    {
+      "tag": "#energy_disruption",
+      "requires": [
+        "energy_infrastructure",
+        "disruption"
+      ],
+      "reason": "Energy infrastructure or transport disruption"
+    },
+    {
+      "tag": "#russia_ukraine_peace",
+      "requires": [
+        "russia_ukraine",
+        "peace",
+        "ukraine_peace_context"
+      ],
+      "reason": "Russia/Ukraine peace talks or ceasefire"
+    },
+    {
+      "tag": "#russia_sanctions",
+      "requires": [
+        "russia",
+        "sanctions"
+      ],
+      "reason": "Russian sanctions or restrictions"
+    },
+    {
+      "tag": "#russian_equities",
+      "requires": [
+        "russian_market"
+      ],
+      "reason": "Russian equities or company reference"
+    },
+    {
+      "tag": "#ruble_policy",
+      "requires": [
+        "ruble"
+      ],
+      "reason": "Ruble or Russian central-bank policy"
+    },
+    {
+      "tag": "#russia_currency_controls",
+      "requires": [
+        "russia",
+        "currency_controls"
+      ],
+      "reason": "Russian currency or payment restrictions"
+    },
+    {
+      "tag": "#nasdaq",
+      "requires": [
+        "nasdaq"
+      ],
+      "reason": "Explicit Nasdaq reference"
+    },
+    {
+      "tag": "#us_technology",
+      "requires": [
+        "us_tech"
+      ],
+      "reason": "US technology or AI infrastructure company"
+    },
+    {
+      "tag": "#ai_credit",
+      "requires": [
+        "ai_cloud_company",
+        "credit"
+      ],
+      "reason": "AI/cloud credit or financing developments"
+    },
+    {
+      "tag": "#ai_commercial",
+      "requires": [
+        "ai",
+        "commercial"
+      ],
+      "reason": "AI or semiconductor commercial developments"
+    },
+    {
+      "tag": "#fed_policy",
+      "requires": [
+        "fed"
+      ],
+      "reason": "Federal Reserve policy or commentary"
+    },
+    {
+      "tag": "#us_macro",
+      "requires": [
+        "us_macro"
+      ],
+      "reason": "US economic data"
+    },
+    {
+      "tag": "#us_treasuries",
+      "requires": [
+        "treasuries"
+      ],
+      "reason": "US Treasury market developments"
+    },
+    {
+      "tag": "#crypto",
+      "requires": [
+        "crypto"
+      ],
+      "reason": "Cryptocurrency or infrastructure reference"
+    },
+    {
+      "tag": "#gold",
+      "requires": [
+        "gold"
+      ],
+      "reason": "Gold market reference"
+    },
+    {
+      "tag": "#central_bank_gold",
+      "requires": [
+        "central_bank",
+        "gold_flow"
+      ],
+      "reason": "Central-bank gold holdings or purchases"
+    },
+    {
+      "tag": "#iran_reference",
+      "requires": [
+        "iran"
+      ],
+      "reason": "Iran reference (weak candidate)"
+    },
+    {
+      "tag": "#russia_reference",
+      "requires": [
+        "russia"
+      ],
+      "reason": "Russia reference (weak candidate)"
+    },
+    {
+      "tag": "#ai_reference",
+      "requires": [
+        "ai"
+      ],
+      "reason": "AI reference (weak candidate)"
+    },
+    {
+      "tag": "#iran_diplomacy",
+      "requires": [
+        "iran",
+        "iran_deal",
+        "iran_negotiation_context"
+      ],
+      "reason": "Iran conflict-related talks, agreements, or ceasefire diplomacy",
+      "max_span": 180
+    },
+    {
+      "tag": "#iran_sanctions",
+      "requires": [
+        "iran",
+        "sanctions"
+      ],
+      "reason": "Iran sanctions or restrictions",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_diplomacy",
+      "requires": [
+        "russia_ukraine",
+        "diplomatic_meeting",
+        "western_counterpart"
+      ],
+      "reason": "Russia/Ukraine diplomatic meetings with Western counterparts",
+      "max_span": 180
+    },
+    {
+      "tag": "#ukraine_war",
+      "requires": [
+        "ukraine",
+        "conflict"
+      ],
+      "reason": "Ukraine conflict escalation or de-escalation",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_fiscal",
+      "requires": [
+        "russia",
+        "russia_fiscal"
+      ],
+      "reason": "Russian budget, fiscal policy, or export revenues",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_macro",
+      "requires": [
+        "russia",
+        "russia_macro"
+      ],
+      "reason": "Russian inflation, interest rates, or economic activity",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_fx_flows",
+      "requires": [
+        "russia",
+        "fx_flows"
+      ],
+      "reason": "Russian foreign-exchange transactions or intervention",
+      "max_span": 180
+    },
+    {
+      "tag": "#ruble_market",
+      "requires": [
+        "ruble_reference",
+        "fx_movement"
+      ],
+      "reason": "Ruble exchange-rate developments",
+      "max_span": 180
+    },
+    {
+      "tag": "#ruble_reference",
+      "requires": [
+        "ruble_reference"
+      ],
+      "reason": "Ruble mention or amount (weak candidate)",
+      "max_span": 180
+    },
+    {
+      "tag": "#semiconductor_supply_chain",
+      "requires": [
+        "semiconductor_company",
+        "semiconductor_event"
+      ],
+      "reason": "Semiconductor supplier commercial developments",
+      "max_span": 180
+    },
+    {
+      "tag": "#us_trade_policy",
+      "requires": [
+        "us_trade_actor",
+        "trade_policy"
+      ],
+      "reason": "US tariffs, trade agreements, or export policy",
+      "max_span": 180
+    },
+    {
+      "tag": "#china_tech_controls",
+      "requires": [
+        "china",
+        "tech_controls",
+        "tech_goods"
+      ],
+      "reason": "China-linked technology export controls or restrictions",
+      "max_span": 180
+    },
+    {
+      "tag": "#oil_inventory_report",
+      "requires": [
+        "oil_report_publisher",
+        "petroleum_inventory",
+        "inventory_report"
+      ],
+      "reason": "EIA/API petroleum inventory report",
+      "max_span": 180
+    },
+    {
+      "tag": "#oil_drilling",
+      "requires": [
+        "baker_hughes",
+        "rig_count"
+      ],
+      "reason": "Baker Hughes drilling-rig count",
+      "max_span": 180
+    },
+    {
+      "tag": "#opec_policy",
+      "requires": [
+        "opec_policy"
+      ],
+      "reason": "OPEC policy, membership, or supply coordination",
+      "max_span": 180
+    },
+    {
+      "tag": "#us_labor_activity",
+      "requires": [
+        "us_labor_report"
+      ],
+      "reason": "US labor-market or ISM activity report",
+      "max_span": 180
+    },
+    {
+      "tag": "#fed_speakers",
+      "requires": [
+        "fed_speaker",
+        "monetary_context"
+      ],
+      "reason": "Named Fed leadership discussing monetary conditions",
+      "max_span": 180
+    },
+    {
+      "tag": "#fed_leadership",
+      "requires": [
+        "fed_speaker",
+        "fed_leadership_event",
+        "fed_leadership_context"
+      ],
+      "reason": "Federal Reserve leadership or independence developments",
+      "max_span": 180
+    },
+    {
+      "tag": "#us_dollar",
+      "requires": [
+        "dollar_index"
+      ],
+      "reason": "US dollar index reference",
+      "max_span": 180
+    },
+    {
+      "tag": "#us_rate_expectations",
+      "requires": [
+        "us_rate_expectations"
+      ],
+      "reason": "US interest-rate futures or Fed rate expectations"
+    },
+    {
+      "tag": "#russia_energy_trade",
+      "requires": [
+        "russia",
+        "oil",
+        "energy_trade"
+      ],
+      "reason": "Russian petroleum trade, payments, or export revenues",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_nato_risk",
+      "requires": [
+        "russia",
+        "nato_context",
+        "nato_incident"
+      ],
+      "reason": "Russian/NATO airspace, border, or nuclear escalation risk",
+      "max_span": 180
+    },
+    {
+      "tag": "#russia_energy_disruption",
+      "requires": [
+        "russia",
+        "energy_infrastructure",
+        "disruption"
+      ],
+      "reason": "Russian energy infrastructure disruption",
+      "max_span": 180
+    },
+    {
+      "tag": "#ukraine_infrastructure_risk",
+      "requires": [
+        "russia",
+        "ukraine",
+        "ukraine_energy_infrastructure",
+        "disruption"
+      ],
+      "reason": "Russian strikes or disruption affecting Ukrainian critical energy infrastructure",
+      "max_span": 220
+    },
+    {
+      "tag": "#critical_minerals_supply",
+      "requires": [
+        "critical_minerals",
+        "minerals_supply"
+      ],
+      "reason": "Rare-earth supply chain or financing developments",
+      "max_span": 180
+    }
+  ]
+}

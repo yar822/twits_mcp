@@ -1,0 +1,11 @@
+{
+  "version": "gold-evidence-candidates-v2",
+  "asset": "gold",
+  "instrument": "GC1!",
+  "channel_id": -1001263412188,
+  "channel": "marketfeed",
+  "asset_pattern": "\\b(?:gold|bullion|XAU(?:USD)?)\\b|XAU/USD|GC1!|золот\\w*|\\bprecious[ -]metals?\\b|\\byellow[ -]metals?\\b|\\b(?:GLD|GLDM|IAU|SGOL)\\b",
+  "movement_pattern": "\\b(?:falls?|fell|falling|drops?|dropped|dropping|declin\\w*|slid\\w*|slip\\w*|loss(?:es)?|sell[- ]?off|retreat\\w*|lower|down|up|rises?|risen|rose|rising|gains?|gained|rall\\w*|surge\\w*|jump\\w*|higher|rebound\\w*|recover\\w*|stead\\w*|unchanged|climb\\w*|advance\\w*|slump\\w*|weaken\\w*|strengthen\\w*|bounce\\w*|holds?|holding|held|trades?|traded|trading|muted|pressure\\w*|capped|tops?|topp\\w*|hits?|fluctuat\\w*|surpass\\w*|edg\\w*|elevated|record highs?|remain\\w*|support\\w*|benefit\\w*|no reaction|did not react)\\b|пада\\w*|упал\\w*|сни[жз]\\w*|обвал\\w*|раст[её]\\w*|вырос\\w*|рост\\w*|подорож\\w*|подешев\\w*|\\b(?:push\\w*|blast\\w*|soar\\w*|dump\\w*|tumbl\\w*|plummet\\w*|crash\\w*|sank|sinks?|sinking|consolidat\\w*|hover\\w*|flat|settl\\w*|reach\\w*|swings?|swung|volatile|volatility|stabili[sz]\\w*|stable|eas(?:e[sd]?|ing)|soften\\w*|softer|firm(?:er|ed|ing)?|heads? for|head(?:ed|ing) for|fallen|los(?:t|es?|ing)|moves?|moved|moving)\\b",
+  "non_price_subject_pattern": "^(?:\\*\\s*)?(?:GOLD FIELDS\\b|HARMONY GOLD\\b|(?:CHINA[’']S\\s+)?LAOPU GOLD\\b|STAR ENTERTAINMENT\\b)|\\b(?:gold medals?|gold credit cards?|virtual gold cards?)\\b",
+  "note": "Broad source-level candidate retrieval, not an attribution or concrete-catalyst judgment. Movement anywhere in a Gold-mention source is sufficient; unrelated co-moves, forecasts and price-only reports deliberately survive for LLM review. Named-company headline exclusions do not apply to multiline sources/digests. No causal-word requirement or semantic deduplication. V2 expands missing observed-move vocabulary and admits precious-metal group/Gold-ETF references as candidates only. A group or ETF reference does not prove a Gold benchmark movement; the subsequent selector must retain source scope and reject unsupported Gold attribution."
+}

@@ -1,0 +1,63 @@
+{
+  "version": "light-worldview-v2.4",
+  "status": "draft_prompts_saved_not_built",
+  "created_at_utc": "2026-10-27T13:28:23+00:00",
+  "parent": "light-worldview-v2.3",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_4.txt",
+      "sha256": "f34f388b64839d543e702cbe9af1036223df032612ff32d5756752c22fcfb548"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_4.txt",
+      "sha256": "98cab9cbb5e1b45417e46ae10ae69b34c94091a699ef55ad8b4d129c236eeb10"
+    }
+  },
+  "previous_bundle_path": "worldview_light_v2_3.json",
+  "previous_bundle_sha256": "1cd3e351adbd2a9e7440f332f372cace1d11d09fb36f785b5e9134ac1b0c906c",
+  "change": "Separate new driver importance from historical reaction magnitude; preserve Medium; portable incremental-consequence guidance; flow measurement and ongoing-event checks.",
+  "schema_change": true,
+  "replaced_topic_fields": {
+    "potentially_strong_when": "high_importance_when",
+    "usually_weak_when": "low_importance_when",
+    "strength_evidence": "importance_evidence"
+  },
+  "added_topic_fields": [
+    "medium_importance_when"
+  ],
+  "importance_condition_schema": "Three short strings; qualify inferred or insufficient conditions inline. No historical prices or universal return thresholds.",
+  "importance_evidence_schema": {
+    "summary": "At most 40 words on support and limitations; observed versus inferred/insufficient explicitly distinguished in prose.",
+    "evidence_ids": "Up to three supplied numeric IDs; empty only if guidance unsupported. Topic-level evidence IDs remain required."
+  },
+  "removed_nested_fields": [
+    "strength_evidence.strong_basis",
+    "strength_evidence.weak_basis"
+  ],
+  "topic_id_schema": "Stable strings, distinct from numeric source evidence IDs.",
+  "input_contract": "Numeric source ID and full original text only. Dates, cutoff, selection metadata and provenance stay local; same pre-cutoff sources for construct and refine.",
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_summary_words": 40,
+    "excludes": [
+      "keyword_rules",
+      "source IDs"
+    ],
+    "includes": [
+      "all narrative field values",
+      "subtopic labels"
+    ]
+  },
+  "companion_judging_change": {
+    "path": "../worldview_judging/light_worldview_judge_v2_proposal.md",
+    "sha256": "2c7930d1815b387891dea4c784d950e225fb968931717e951bad663064a49eef",
+    "status": "proposal_only_not_activated",
+    "output_schema_change": false
+  },
+  "execution_note": "Prompt-only revision. Existing validators/renderers and semantic-reference allowlists do not support the new schema automatically. Adapt and version them before an authorized build/comparison. Do not relabel old artifacts or reuse old judgments under this version.",
+  "intended_construction_backend": "ZCode CLI / GLM-5.3 Max for user-authorized construction only",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "activation": "None; existing prompt defaults, filters, runners, services and published results unchanged."
+}

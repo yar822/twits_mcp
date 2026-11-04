@@ -1,0 +1,2758 @@
+{
+  "schema_version": "story-worldview-v2",
+  "artifact_version": "gold-story-worldview-v2",
+  "available_at_utc": "2026-10-22T07:11:12.450138Z",
+  "source_cutoff_exclusive_utc": "2026-10-12T00:00:00Z",
+  "construction_method": "source-grounded editorial restructuring; no new LLM inference",
+  "provenance": {
+    "parent_path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\data\\analysis\\gold_worldview_opening_20261012_marketfeed_v2\\worldview.json",
+    "parent_worldview_hash": "362d94723a11cb254b5a2ad748bcc0ed239cf4a79fb6c4b0ce7b4e2c5211e646",
+    "spec_hash": "58687784f05f8426ad386a2eb45c29f36e4f07b0caa0bf6b63387b61b2ba0000",
+    "original_model": "deepseek/deepseek-v4-pro-0813",
+    "new_model_calls": 0,
+    "original_available_at_utc": "2026-10-21T12:56:05.114897Z"
+  },
+  "result": {
+    "asset": "GD",
+    "direction_definition": "Positive means USD gold up; negative means down. GD contract currency, multiplier, expiry and basis remain unspecified.",
+    "summary": "Six understandable stories describe gold: Iran/Hormuz, US rates/yields, USD, fiscal/currency confidence, official gold buying, and private investment demand. Stories share explicit mechanics; matches nominate candidates, not independent shocks or high-impact judgments.",
+    "mechanics": [
+      {
+        "id": "oil_inflation_policy",
+        "description": "Energy-supply risk can alter expected inflation and the policy path; gold sign depends on offsets."
+      },
+      {
+        "id": "haven_protection",
+        "description": "Demand for protection against geopolitical, sovereign or monetary uncertainty; no automatic directional guarantee."
+      },
+      {
+        "id": "yield_opportunity_cost",
+        "description": "Rates/yields affect opportunity cost; nominal and real yields are distinct. Reaction is separate from the initiating news."
+      },
+      {
+        "id": "usd_pricing_funding",
+        "description": "USD pricing and funding conditions affect gold; a currency reaction can share the same event as rates."
+      },
+      {
+        "id": "currency_sovereign_confidence",
+        "description": "Confidence in currency value and sovereign financing can alter desired protection allocations."
+      },
+      {
+        "id": "official_physical_flow",
+        "description": "Material new official purchases/sales or credible commitments; distinguish valuation and custody."
+      },
+      {
+        "id": "private_investment_flow",
+        "description": "Gold fund/ETF/bar investment demand or selling; distinguish AUM, turnover, cumulative totals and scope."
+      },
+      {
+        "id": "positioning_amplification",
+        "description": "Crowding, funding and forced flow can amplify a move; retrospective tallies are not new fundamental shocks."
+      }
+    ],
+    "stories": [
+      {
+        "id": "iran_war_hormuz",
+        "name": "Iran war and Hormuz",
+        "derived_from": [
+          "iran_conflict_inflation_rates",
+          "safe_haven_geopolitics"
+        ],
+        "hypothesis": "A changing Iran/Hormuz conflict can affect gold through opposing haven-demand and oil/inflation/rate channels. Keep both mechanics inside this understandable event story.",
+        "boundary": "Iran/Middle East/Hormuz episode only; unrelated sovereign or banking risks belong to their own story or the new-story review lane. Rate and dollar consequences are linked channels, not new independent events.",
+        "mechanic_ids": [
+          "oil_inflation_policy",
+          "haven_protection",
+          "yield_opportunity_cost"
+        ],
+        "evidence_ids": [
+          "marketfeed:943010",
+          "marketfeed:960829",
+          "marketfeed:963980",
+          "marketfeed:991777"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A consequential new de-escalation or shipping normalization can support gold if it credibly eases expected energy/inflation/rate headwinds; lower rates or a gold rally need not have occurred.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:960829",
+              "marketfeed:966309",
+              "marketfeed:1005437"
+            ],
+            "pattern_id": "iran_deescalation_eases_rate_pressure",
+            "direction": "positive",
+            "mechanic_id": "oil_inflation_policy",
+            "opposite_pattern_id": "iran_disruption_raises_rate_pressure",
+            "inferred_from_pattern_id": null
+          },
+          {
+            "text": "A credible consequential increase in conflict risk can support gold through prospective protection demand; assess energy/rate and cash-funding offsets.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "marketfeed:963980",
+              "marketfeed:969633",
+              "marketfeed:1013632"
+            ],
+            "pattern_id": "iran_risk_increases_haven_demand",
+            "direction": "positive",
+            "mechanic_id": "haven_protection",
+            "opposite_pattern_id": "iran_relief_reduces_haven_demand",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A consequential new disruption can pressure gold if it credibly raises expected energy/inflation/rate headwinds; haven demand may offset it.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "marketfeed:943010",
+              "marketfeed:944992",
+              "marketfeed:1029347"
+            ],
+            "pattern_id": "iran_disruption_raises_rate_pressure",
+            "direction": "negative",
+            "mechanic_id": "oil_inflation_policy",
+            "opposite_pattern_id": "iran_deescalation_eases_rate_pressure",
+            "inferred_from_pattern_id": null
+          },
+          {
+            "text": "Credible consequential conflict relief can remove some gold haven demand if that premium was relevant and priced; rate/USD relief can simultaneously support gold.",
+            "basis": "inferred_opposite",
+            "evidence_ids": [
+              "marketfeed:963980",
+              "marketfeed:969633",
+              "marketfeed:1013632"
+            ],
+            "pattern_id": "iran_relief_reduces_haven_demand",
+            "direction": "negative",
+            "mechanic_id": "haven_protection",
+            "opposite_pattern_id": "iran_risk_increases_haven_demand",
+            "inferred_from_pattern_id": "iran_risk_increases_haven_demand"
+          }
+        ],
+        "reaction_examples": [
+          {
+            "text": "July7 report says gold fell after Hormuz attacks; it does not establish which mechanism explained the move.",
+            "basis": "reported_reaction",
+            "evidence_ids": [
+              "marketfeed:991777"
+            ]
+          }
+        ],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "iran_concrete_event",
+              "route": "macro_bridge",
+              "all_of": [
+                "iran_scope",
+                "conflict_development"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "gold_iran_channel",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "iran_scope",
+                "gold_conflict_channel"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "New consequential action/report versus routine rhetoric or recap",
+          "Credibility separate from importance",
+          "Do not require oil, yields or gold to have moved",
+          "No inference of channel dominance from a bare after headline"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-941205",
+            "headline_id": "marketfeed:941205",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "explicit_reported_link",
+            "reported_move": {
+              "value": -2.6,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "as_much_as",
+              "source_phrase": "DROPPING AS MUCH AS 2.6%",
+              "event_window_return": false
+            },
+            "lesson": "Stalled talks and renewed-strike risk were linked to a large gold decline.",
+            "limitation": "Reported as much as move; no isolated onset/baseline or complete competing-event control.",
+            "publication_time_utc": "2026-04-21T19:01:46Z",
+            "permalink": "https://t.me/marketfeed/941205",
+            "headline_text": "GOLD FELL THE MOST IN OVER TWO WEEKS, DROPPING AS MUCH AS 2.6%, AS UNCERTAINTY OVER U.S.–IRAN TALKS AND A LACK OF PROGRESS AHEAD OF THE CEASEFIRE DEADLINE WEIGHED ON SENTIMENT, WITH DONALD TRUMP WARNING OF POTENTIAL RENEWED MILITARY ACTION IF NEGOTIATIONS FAIL. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-974789",
+            "headline_id": "marketfeed:974789",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "explicit_reported_link",
+            "reported_move": {
+              "value": 3.4,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD SURGED 3.4%",
+              "event_window_return": false
+            },
+            "lesson": "Cancellation of planned Iran strikes and deal prospects were linked to a large gold gain.",
+            "limitation": "This is a reported episode attribution, not a guaranteed response to all de-escalation.",
+            "publication_time_utc": "2026-06-11T21:56:09Z",
+            "permalink": "https://t.me/marketfeed/974789",
+            "headline_text": "GOLD SURGED 3.4%, ITS BIGGEST GAIN IN MORE THAN TWO MONTHS, AFTER TRUMP SAID HE CANCELED PLANNED STRIKES ON IRAN AND SIGNALLED A POTENTIAL DIPLOMATIC AGREEMENT COULD BE NEAR. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-959090",
+            "headline_id": "marketfeed:959090",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "explicit_reported_link",
+            "reported_move": {
+              "value": 0.4,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "as_much_as",
+              "source_phrase": "GOLD ROSE AS MUCH AS 0.4%",
+              "event_window_return": false
+            },
+            "lesson": "A strike delay also accompanied only a modest reported gold rise.",
+            "limitation": "Different surprise, scope and background conditions; this does not calibrate a ratio to the June cancellation.",
+            "counterexample_type": "same_broad_channel_modest_response",
+            "publication_time_utc": "2026-05-18T23:43:22Z",
+            "permalink": "https://t.me/marketfeed/959090",
+            "headline_text": "GOLD ROSE AS MUCH AS 0.4% TO AROUND $4,585 AN OUNCE AFTER TRUMP HELD OFF ON FRESH IRAN STRIKES FOLLOWING REQUESTS FROM QATAR, SAUDI ARABIA, AND THE UAE FOR MORE TIME TO NEGOTIATE A NUCLEAR DEAL. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-980388",
+            "headline_id": "marketfeed:980388",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "explicit_reported_link",
+            "reported_move": null,
+            "lesson": "Hawkish Fed concerns were reported to outweigh Iran-deal relief.",
+            "limitation": "No magnitude or isolated contribution is supplied.",
+            "counterexample_type": "competing_driver_overrides_relief",
+            "publication_time_utc": "2026-06-19T01:00:33Z",
+            "permalink": "https://t.me/marketfeed/980388",
+            "headline_text": "GOLD FALLS AS HAWKISH FED OUTWEIGHS U.S.-IRAN DEAL RELIEF-WSJ ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "high_conditional",
+          "guideline": "Consequential conflict/deal changes have accompanied large positive and negative reported moves. Judge what changes versus expectations and the competing oil/rate and haven channels, not the presence of Iran or war alone.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "medium",
+            "isolated_magnitude": "low",
+            "reason": "Several explicit episode attributions and magnitudes exist, but they mix monetary, oil and sentiment effects and lack standardized event windows.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "A credible new action materially changes shipping/energy supply or conflict prospects",
+            "A substantial surprise changes expected inflation/rates or protection demand"
+          ],
+          "reduce_power_when": [
+            "Routine threats, repeated negotiation hopes or no change in consequence",
+            "Haven and rate channels oppose each other",
+            "The headline recaps a prior session or reports a price move without a new cause"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "iran_energy_rate_reversal",
+            "mechanic_id": "oil_inflation_policy",
+            "positive_pattern_id": "iran_deescalation_eases_rate_pressure",
+            "negative_pattern_id": "iran_disruption_raises_rate_pressure",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "The relevant change is in expected energy disruption and the resulting inflation/policy path."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "A geopolitical change has no supported energy/policy link, or haven demand/funding effects outweigh this mechanic."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "medium",
+                "reason": "Historical headlines support both de-escalation relief and escalation/rate pressure, but offsetting channels prevent a reliable net-effect or size symmetry."
+              },
+              "negative_to_positive": {
+                "level": "medium",
+                "reason": "Historical headlines support both de-escalation relief and escalation/rate pressure, but offsetting channels prevent a reliable net-effect or size symmetry."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          },
+          {
+            "pair_id": "iran_haven_premium_reversal",
+            "mechanic_id": "haven_protection",
+            "positive_pattern_id": "iran_risk_increases_haven_demand",
+            "negative_pattern_id": "iran_relief_reduces_haven_demand",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "A meaningful haven-demand/risk premium is plausibly present; relief actually reduces that same risk."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "The story is transmitted primarily through oil/rates, or no haven premium is established."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "low",
+                "reason": "Haven attributions are mixed and not isolated. The negative relief leg is the opposite of a hypothesis, not an observed quantified selloff."
+              },
+              "negative_to_positive": {
+                "level": "low",
+                "reason": "Haven attributions are mixed and not isolated. The negative relief leg is the opposite of a hypothesis, not an observed quantified selloff."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      },
+      {
+        "id": "us_rates_treasury_yields",
+        "name": "US rates and Treasury yields",
+        "derived_from": [
+          "dollar_and_yields",
+          "iran_conflict_inflation_rates"
+        ],
+        "hypothesis": "New Fed-path, macro-data or Treasury debt-management developments can alter gold's financing/opportunity-cost headwinds. Iran and fiscal news can be upstream triggers.",
+        "boundary": "Owns monetary/debt-management decisions and yield transmission. A Treasury buyback is not automatically fiscal panic or Fed QE. Dollar transmission may be linked without adding another shock.",
+        "mechanic_ids": [
+          "yield_opportunity_cost",
+          "usd_pricing_funding"
+        ],
+        "evidence_ids": [
+          "marketfeed:1021366",
+          "marketfeed:1050558",
+          "marketfeed:1051867",
+          "marketfeed:987308"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A material unexpected policy/data/debt-management change credibly easing gold's yield headwind can support gold before execution or observed repricing.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:1021366",
+              "marketfeed:1050558",
+              "marketfeed:1051867"
+            ],
+            "pattern_id": "unexpected_easing_of_gold_yield_headwind",
+            "direction": "positive",
+            "mechanic_id": "yield_opportunity_cost",
+            "opposite_pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A material unexpected hawkish policy/path or data change credibly raising opportunity cost can pressure gold, subject to confidence and haven offsets.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:987308",
+              "marketfeed:1009417"
+            ],
+            "pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+            "direction": "negative",
+            "mechanic_id": "yield_opportunity_cost",
+            "opposite_pattern_id": "unexpected_easing_of_gold_yield_headwind",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "reaction_examples": [
+          {
+            "text": "August19 report links a gold surge with expanded Treasury buybacks and lower nominal yields/USD; all describe one event.",
+            "basis": "reported_reaction",
+            "evidence_ids": [
+              "marketfeed:1021366"
+            ]
+          }
+        ],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "gold_rates_change",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "rate_context",
+                "rate_development"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "us_policy_decision",
+              "route": "macro_bridge",
+              "all_of": [
+                "us_policy_actor",
+                "policy_action"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "gold_debt_management",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "gold_debt_channel"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "Decision, credible new guidance, data surprise or commentary?",
+          "Nominal versus real yields",
+          "Buyback versus Fed QE; quantities and implementation",
+          "Keep reaction and fundamental trigger separate"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-979510",
+            "headline_id": "marketfeed:979510",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "explicit_reported_link",
+            "reported_move": null,
+            "lesson": "A hawkish debut and pricing of a future hike were linked to a sharp decline before an actual hike.",
+            "limitation": "Sharp is qualitative; level4265 is not a return or an event-window magnitude.",
+            "publication_time_utc": "2026-06-18T00:26:41Z",
+            "permalink": "https://t.me/marketfeed/979510",
+            "headline_text": "GOLD HELD NEAR $4,265/OZ AFTER A SHARP DECLINE AS TRADERS FULLY PRICED IN A FED RATE HIKE BY OCTOBER FOLLOWING CHAIR KEVIN WARSH’S HAWKISH DEBUT AND THE FED’S STRONG FOCUS ON PRICE STABILITY. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-997201",
+            "headline_id": "marketfeed:997201",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "explicit_reported_link",
+            "reported_move": {
+              "value": 1.3,
+              "unit": "percent",
+              "period": "session_settlement",
+              "qualifier": "reported",
+              "source_phrase": "SPOT GOLD SETTLING 1.3% HIGHER",
+              "event_window_return": false
+            },
+            "lesson": "Softer-than-expected inflation reduced near-term hike expectations and gold settled higher.",
+            "limitation": "Reported session settlement, not an isolated CPI-event return; preserve the Fed warning against extrapolating one print.",
+            "publication_time_utc": "2026-07-14T22:28:14Z",
+            "permalink": "https://t.me/marketfeed/997201",
+            "headline_text": "GOLD ROSE AFTER SOFTER-THAN-EXPECTED U.S. INFLATION DATA REDUCED EXPECTATIONS OF A NEAR-TERM FED RATE HIKE, WITH SPOT GOLD SETTLING 1.3% HIGHER AT $4,054.88 PER OUNCE.\n\nFED CHAIR KEVIN WARSH SAID THE CENTRAL BANK REMAINS COMMITTED TO RESTORING PRICE STABILITY AND WARNED AGAINST READING TOO MUCH INTO A SINGLE CPI REPORT, AS INVESTORS SHIFT FOCUS TO UPCOMING PPI AND PCE INFLATION DATA. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1021366",
+            "headline_id": "marketfeed:1021366",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": {
+              "value": 3.6,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD SURGES 3.6%",
+              "event_window_return": false
+            },
+            "lesson": "A concrete Treasury debt-management surprise coincided with substantial reported gold strength and lower nominal yields/USD.",
+            "limitation": "One coupled event, not isolated rates, dollar and fiscal effects; no return-window start is specified.",
+            "publication_time_utc": "2026-08-19T19:31:36Z",
+            "permalink": "https://t.me/marketfeed/1021366",
+            "headline_text": "GOLD SURGES 3.6% TOWARD $4,500 AS US TREASURY DOUBLES LONG-DATED BOND BUYBACKS TO AT LEAST $4 BILLION PER OPERATION, SENDING 30-YEAR YIELDS DOWN NEAR 9 BASIS POINTS AND THE DOLLAR LOWER — A MAJOR BOOST FOR GOLD, SILVER AND PRECIOUS-METAL MINERS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-1039681",
+            "headline_id": "marketfeed:1039681",
+            "context_headline_ids": [
+              "marketfeed:1039679"
+            ],
+            "direction": "negative",
+            "attribution": "contextual_pair",
+            "reported_move": {
+              "value": -0.5,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD SLIPPED 0.5%",
+              "event_window_return": false
+            },
+            "lesson": "The reported September16 Fed-hike market-wrap episode includes only a modest gold decline, challenging a rule that an actual hike always produces a sharp fall.",
+            "limitation": "The prior contextual message describes the25bp hike; the gold fragment is a broad market wrap, not an independently measured policy-event return.",
+            "counterexample_type": "modest_response_to_material_event",
+            "publication_time_utc": "2026-09-16T20:11:11Z",
+            "permalink": "https://t.me/marketfeed/1039681",
+            "headline_text": "MARKETS REACTED WITH HIGHER SHORT-TERM TREASURY YIELDS AND A STRONGER DOLLAR. THE 2-YEAR TREASURY YIELD ROSE 7 BASIS POINTS TO 4.74%, WHILE THE DOLLAR INDEX GAINED 0.5%. OIL FELL 3.6% TO $102.05, GOLD SLIPPED 0.5% TO $4,269.95, WHILE BITCOIN GAINED 0.4% TO AROUND $76,174. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1051867",
+            "headline_id": "marketfeed:1051867",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "explicit_reported_link",
+            "reported_move": {
+              "value": 0.3,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD ROSE 0.3%",
+              "event_window_return": false
+            },
+            "lesson": "Weak jobs data and lower hike expectations accompanied only a0.3% reported rise.",
+            "limitation": "Report timeframe and competing drivers are not isolated; this is not a universal weak-payroll multiplier.",
+            "counterexample_type": "same_broad_channel_modest_response",
+            "publication_time_utc": "2026-10-05T01:03:39Z",
+            "permalink": "https://t.me/marketfeed/1051867",
+            "headline_text": "GOLD ROSE 0.3% TO $4,153.66 AN OUNCE AS WEAK US JOBS DATA REDUCED EXPECTATIONS FOR A FED RATE HIKE IN OCTOBER, WITH SEPTEMBER PAYROLLS RISING JUST 29,000, BELOW ALL ECONOMIST ESTIMATES. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-955440",
+            "headline_id": "marketfeed:955440",
+            "context_headline_ids": [],
+            "direction": "steady",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "Gold was described as steady despite hot inflation, firmer yields and USD.",
+            "limitation": "Steady is qualitative, not exactly0%; no isolated event return is given.",
+            "counterexample_type": "anticipated_direction_not_clear_in_net_move",
+            "publication_time_utc": "2026-05-13T00:22:28Z",
+            "permalink": "https://t.me/marketfeed/955440",
+            "headline_text": "GOLD REMAINED STEADY NEAR $4,718 PER OUNCE AFTER HOTTER-THAN-EXPECTED US INFLATION DATA WEAKENED EXPECTATIONS FOR FEDERAL RESERVE RATE CUTS. RISING TREASURY YIELDS AND A STRONGER US DOLLAR PRESSURED BULLION, AS HIGHER INTEREST RATES REDUCE THE APPEAL OF NON-YIELDING ASSETS LIKE GOLD. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "high_conditional",
+          "guideline": "Gold has substantial reported sensitivity to changes in the expected policy/yield path, including communication and debt management. Actual hikes are not automatically more influential than expectation surprises.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "medium",
+            "isolated_magnitude": "low",
+            "reason": "Multiple explicit gold/rate links exist, but direct macro episodes are confounded and daily/session/intraday horizons differ.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "Material unexpected policy-path, credible guidance, data or funding/debt-management change",
+            "Meaningful change relative to what was already priced"
+          ],
+          "reduce_power_when": [
+            "Expected decision with little change in guidance",
+            "Small data surprise or opposing growth/confidence effects",
+            "Treating an entire reported session move as the isolated announcement effect"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "us_policy_opportunity_cost_reversal",
+            "mechanic_id": "yield_opportunity_cost",
+            "positive_pattern_id": "unexpected_easing_of_gold_yield_headwind",
+            "negative_pattern_id": "unexpected_tightening_of_gold_yield_headwind",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "Easing/tightening refers to the expected relevant policy/yield headwind; an actual cut/hike alone is insufficient.",
+              "Distinguish nominal from real yields and account for growth, inflation expectations and recession/funding shocks."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "A cut signals severe distress/forced selling or a hike restores confidence strongly enough to offset the opportunity-cost channel."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "medium",
+                "reason": "Multiple rate-path associations exist, but the reported modest actual-hike reaction and mixed inflation examples preclude automatic strong or symmetric effects."
+              },
+              "negative_to_positive": {
+                "level": "medium",
+                "reason": "Multiple rate-path associations exist, but the reported modest actual-hike reaction and mixed inflation examples preclude automatic strong or symmetric effects."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      },
+      {
+        "id": "us_dollar",
+        "name": "US dollar",
+        "derived_from": [
+          "dollar_and_yields"
+        ],
+        "hypothesis": "Gold can respond to a changing USD pricing/funding backdrop; dollar strength or weakness does not fix gold direction independently of other mechanics.",
+        "boundary": "Owns USD movement/transmission, not every Fed, inflation or deficit headline. If caused by the same announcement as yields, link to that event rather than count a second shock.",
+        "mechanic_ids": [
+          "usd_pricing_funding"
+        ],
+        "evidence_ids": [
+          "marketfeed:944471",
+          "marketfeed:1009417",
+          "marketfeed:1053300"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A credible new material currency or policy development expected to weaken USD pricing/funding headwinds can support USD gold; no actual gold rally required.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:944471",
+              "marketfeed:1053300"
+            ],
+            "pattern_id": "usd_gold_headwind_eases",
+            "direction": "positive",
+            "mechanic_id": "usd_pricing_funding",
+            "opposite_pattern_id": "usd_gold_headwind_strengthens",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible new material currency or policy development expected to strengthen USD headwinds can pressure USD gold, with other channels assessed separately.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:1009417",
+              "marketfeed:987308"
+            ],
+            "pattern_id": "usd_gold_headwind_strengthens",
+            "direction": "negative",
+            "mechanic_id": "usd_pricing_funding",
+            "opposite_pattern_id": "usd_gold_headwind_eases",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "reaction_examples": [],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "gold_dollar_change",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "dollar_context",
+                "dollar_development"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "material_usd_event",
+              "route": "macro_bridge",
+              "all_of": [
+                "us_dollar_anchor",
+                "material_currency_event"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "USD versus other currencies",
+          "Material new fact versus price tick",
+          "Explicit attribution versus co-movement",
+          "Shared origin with rates/fiscal/Iran event?"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-1021366",
+            "headline_id": "marketfeed:1021366",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": {
+              "value": 3.6,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD SURGES 3.6%",
+              "event_window_return": false
+            },
+            "lesson": "A concrete Treasury debt-management surprise coincided with substantial reported gold strength and lower nominal yields/USD.",
+            "limitation": "One coupled event, not isolated rates, dollar and fiscal effects; no return-window start is specified.",
+            "publication_time_utc": "2026-08-19T19:31:36Z",
+            "permalink": "https://t.me/marketfeed/1021366",
+            "headline_text": "GOLD SURGES 3.6% TOWARD $4,500 AS US TREASURY DOUBLES LONG-DATED BOND BUYBACKS TO AT LEAST $4 BILLION PER OPERATION, SENDING 30-YEAR YIELDS DOWN NEAR 9 BASIS POINTS AND THE DOLLAR LOWER — A MAJOR BOOST FOR GOLD, SILVER AND PRECIOUS-METAL MINERS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-951678",
+            "headline_id": "marketfeed:951678",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "A surge was attributed jointly to Iran-deal hopes and lower dollar/yields.",
+            "limitation": "Surge is unquantified; the dollar component cannot be separated from rates or conflict news.",
+            "publication_time_utc": "2026-05-06T22:24:02Z",
+            "permalink": "https://t.me/marketfeed/951678",
+            "headline_text": "GOLD SURGES AS IRAN DEAL HOPES CRUSH THE US DOLLAR, YIELDS-FX ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-989017",
+            "headline_id": "marketfeed:989017",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "Gold and USD rose together while investors reassessed the policy outlook.",
+            "limitation": "A market-wrap association does not identify an independent dollar-to-gold effect.",
+            "counterexample_type": "opposite_to_simple_inverse_usd_rule",
+            "publication_time_utc": "2026-07-01T19:17:37Z",
+            "permalink": "https://t.me/marketfeed/989017",
+            "headline_text": "WARSH BOOSTS CONFIDENCE ON EASING INFLATION\n\n• FED CHAIR KEVIN WARSH SAID INFLATION RISKS HAVE EASED IN RECENT WEEKS, STRENGTHENING CONFIDENCE IN A RETURN TO THE 2% TARGET\n\n• SHORT-TERM TREASURY YIELDS FELL AS WARSH DESCRIBED THE U.S. ECONOMY AS RESILIENT\n\n• MARKETS TRIMMED BOND GAINS AHEAD OF THURSDAY'S U.S. NONFARM PAYROLLS REPORT\n\n• STOCKS WERE MIXED AS WEAKNESS IN CHIPMAKERS OFFSET BROADER MARKET STRENGTH\n\n• OIL PRICES DECLINED, WITH OPTIONS MARKETS SIGNALING A RETURN TO PRE-WAR TRADING RANGES\n\n• GOLD ROSE ALONGSIDE THE U.S. DOLLAR AS INVESTORS REASSESSED THE FED'S RATE OUTLOOK\n\n• ADP DATA SHOWED U.S. PRIVATE EMPLOYERS ADDED 98,000 JOBS IN JUNE\n\n• BANK OF ENGLAND GOVERNOR ANDREW BAILEY STRUCK A CAUTIOUS TONE ON THE UK ECONOMY WITHOUT SIGNALING FURTHER RATE HIKES ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-947947",
+            "headline_id": "marketfeed:947947",
+            "context_headline_ids": [],
+            "direction": "steady",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "A weaker USD linked to yen intervention supported gold, but gold was described as steady.",
+            "limitation": "No exact gold return or isolated FX effect; supportive context need not produce a large net move.",
+            "counterexample_type": "support_without_large_net_response",
+            "publication_time_utc": "2026-04-30T23:54:36Z",
+            "permalink": "https://t.me/marketfeed/947947",
+            "headline_text": "GOLD STEADIED NEAR $4,630 AS A WEAKER US DOLLAR—DRIVEN BY JAPAN’S YEN INTERVENTION—SUPPORTED BULLION PRICES DESPITE ONGOING INFLATION RISKS FROM THE IRAN CONFLICT. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "potentially_high_but_often_shared",
+          "guideline": "Material dollar repricing can matter strongly for USD gold, but most clear examples also involve rates or geopolitical news. Do not add a separate dollar impact to an already counted macro event.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "low",
+            "isolated_magnitude": "not_estimated",
+            "reason": "USD transmission is repeatedly reported, but the sample does not isolate a dollar-only response coefficient.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "Unexpected material currency/funding or policy development with a credible gold channel",
+            "New USD shock rather than a small cause-free tick"
+          ],
+          "reduce_power_when": [
+            "USD and yields react to the same event",
+            "Other channels dominate",
+            "Inferring a fixed inverse relation from sparse co-moves"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "usd_gold_headwind_reversal",
+            "mechanic_id": "usd_pricing_funding",
+            "positive_pattern_id": "usd_gold_headwind_eases",
+            "negative_pattern_id": "usd_gold_headwind_strengthens",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "The repricing concerns USD pricing/funding for USD gold, with a material new underlying cause."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "USD and gold co-move because a separate rate/confidence/funding mechanism dominates."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "medium",
+                "reason": "USD/gold links are reported, including joint rates events; a same-direction USD/gold example limits any mechanical inverse rule."
+              },
+              "negative_to_positive": {
+                "level": "medium",
+                "reason": "USD/gold links are reported, including joint rates events; a same-direction USD/gold example limits any mechanical inverse rule."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      },
+      {
+        "id": "fiscal_currency_confidence",
+        "name": "Fiscal stress and currency confidence",
+        "derived_from": [
+          "fiscal_debasement",
+          "safe_haven_geopolitics"
+        ],
+        "hypothesis": "New sovereign/fiscal/currency-confidence developments can change demand for protection. A funded debt-management operation belongs primarily to rates unless confidence consequences are actually supported.",
+        "boundary": "Owns confidence/protection implications, not all Treasury borrowing/buybacks and not the same central-bank purchase already recorded under official demand. Reserve diversification is a motive, not automatically a second demand flow.",
+        "mechanic_ids": [
+          "currency_sovereign_confidence",
+          "haven_protection",
+          "usd_pricing_funding"
+        ],
+        "evidence_ids": [
+          "marketfeed:1025604",
+          "marketfeed:1027055",
+          "marketfeed:1028476",
+          "marketfeed:1050558"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "A credible consequential deterioration in sovereign financing or currency confidence can increase protection demand; assess opposing funding/rate channels and preserve claim uncertainty.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "marketfeed:1025604",
+              "marketfeed:1050558"
+            ],
+            "pattern_id": "sovereign_currency_confidence_deteriorates",
+            "direction": "positive",
+            "mechanic_id": "currency_sovereign_confidence",
+            "opposite_pattern_id": "sovereign_currency_confidence_restored",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible material restoration of confidence can remove some protection demand, unless offset by more supportive rate/USD channels.",
+            "basis": "inferred_opposite",
+            "evidence_ids": [
+              "marketfeed:1025604"
+            ],
+            "pattern_id": "sovereign_currency_confidence_restored",
+            "direction": "negative",
+            "mechanic_id": "currency_sovereign_confidence",
+            "opposite_pattern_id": "sovereign_currency_confidence_deteriorates",
+            "inferred_from_pattern_id": "sovereign_currency_confidence_deteriorates"
+          }
+        ],
+        "reaction_examples": [],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "gold_confidence_story",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "confidence_channel"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "concrete_sovereign_event",
+              "route": "macro_bridge",
+              "all_of": [
+                "sovereign_actor",
+                "sovereign_event"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "Concrete event or attributed confidence narrative versus generic debt opinion",
+          "US versus foreign sovereign exposure",
+          "No automatic debt-management sign",
+          "Motivation versus an already counted actual purchase"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-1025604",
+            "headline_id": "marketfeed:1025604",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": {
+              "value": 14,
+              "unit": "percent",
+              "period": "month_to_date",
+              "qualifier": "approximately",
+              "source_phrase": "GOLD REMAINS UP ~14% THIS MONTH",
+              "event_window_return": false
+            },
+            "lesson": "A large reported monthly rise is associated jointly with ETF inflows and fiscal-debasement concerns.",
+            "limitation": "Month-to-date return combines many events and cannot be assigned to either story as its expected impact.",
+            "publication_time_utc": "2026-08-26T23:57:53Z",
+            "permalink": "https://t.me/marketfeed/1025604",
+            "headline_text": "GOLD REMAINS UP ~14% THIS MONTH, WITH ETF INFLOWS AND FISCAL-DEBASEMENT CONCERNS SUPPORTING DEMAND; TRADERS NOW AWAIT WARSH’S JACKSON HOLE SPEECH FOR RATE SIGNALS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1050558",
+            "headline_id": "marketfeed:1050558",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": {
+              "value": 0.5,
+              "unit": "percent",
+              "period": "unspecified_reported_move",
+              "qualifier": "reported",
+              "source_phrase": "GOLD ROSE 0.5%",
+              "event_window_return": false
+            },
+            "lesson": "French fiscal concerns were reported as haven support together with lower US yields and easing hike expectations.",
+            "limitation": "French fiscal risk is not a US fiscal action, and the0.5% reported move is not isolated confidence impact.",
+            "publication_time_utc": "2026-10-02T00:47:24Z",
+            "permalink": "https://t.me/marketfeed/1050558",
+            "headline_text": "GOLD ROSE 0.5% TO $4,178.10 AN OUNCE AS US TREASURY YIELDS RETREATED FROM 2002-LEVEL HIGHS, WHILE HAVEN DEMAND INCREASED AMID CONCERNS OVER FRANCE’S FISCAL OUTLOOK.\n\nLOWER YIELDS AND COMMENTS FROM FED VICE CHAIR PHILIP JEFFERSON REDUCED EXPECTATIONS OF AN IMMINENT OCTOBER RATE HIKE, SUPPORTING BULLION AFTER ITS SEPTEMBER DROP, WHILE OIL ABOVE $100 A BARREL KEPT INFLATION RISKS IN FOCUS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-1038847",
+            "headline_id": "marketfeed:1038847",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "reported_support_without_magnitude",
+            "reported_move": {
+              "value": -3,
+              "unit": "percent",
+              "period": "month_to_date",
+              "qualifier": "more_than",
+              "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+              "event_window_return": false
+            },
+            "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+            "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+            "counterexample_type": "support_does_not_determine_net_return",
+            "publication_time_utc": "2026-09-15T23:29:15Z",
+            "permalink": "https://t.me/marketfeed/1038847",
+            "headline_text": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER, THOUGH CENTRAL-BANK BUYING AND CURRENCY-DEBASEMENT CONCERNS CONTINUE TO SUPPORT ITS LONGER-TERM APPEAL AS A PORTFOLIO HEDGE, WHILE SILVER ROSE 0.3% TO $63.38 AN OUNCE. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-984005",
+            "headline_id": "marketfeed:984005",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "explicit_reported_link",
+            "reported_move": null,
+            "lesson": "The debasement trade was reported unwinding as tighter Fed expectations pressured gold.",
+            "limitation": "No percentage is supplied for gold; the Bitcoin forecast in this message is not a gold reaction.",
+            "counterexample_type": "monetary_channel_overrides_debasement_narrative",
+            "publication_time_utc": "2026-06-24T15:09:33Z",
+            "permalink": "https://t.me/marketfeed/984005",
+            "headline_text": "DEBASEMENT TRADE UNRAVELS\n\nPREDICTION MARKETS NOW SEE BITCOIN POTENTIALLY FALLING TOWARD $48K THIS YEAR AS INVESTORS ABANDON THE DEBASEMENT TRADE.\n\nGOLD, SILVER AND BITCOIN HAVE ALL SOLD OFF AMID EXPECTATIONS OF TIGHTER FED POLICY UNDER KEVIN WARSH.\n\nMEANWHILE, CAPITAL CONTINUES FLOWING INTO EQUITIES, PARTICULARLY AI AND SEMICONDUCTOR STOCKS.\n ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "potentially_high_low_isolated_evidence",
+          "guideline": "A consequential sovereign/currency-confidence shock may materially change protection demand. The cached fiscal narrative is plausible, but large reported gains here also involve ETF demand or debt-management/yield changes.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "low",
+            "isolated_magnitude": "not_estimated",
+            "reason": "Reported fiscal/debasement narratives exist; neither the monthly rally nor the buyback episode identifies a stand-alone confidence shock return.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "A concrete unexpected credibility or sovereign-financing development changes protection demand",
+            "Material new policy/funding facts, with credibility and implementation status preserved"
+          ],
+          "reduce_power_when": [
+            "Generic debt opinions or unchanged forecasts",
+            "A buyback has only a yield-management channel with no supported confidence interpretation",
+            "Using a month-to-date rally as a one-headline fiscal return"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "confidence_protection_demand_reversal",
+            "mechanic_id": "currency_sovereign_confidence",
+            "positive_pattern_id": "sovereign_currency_confidence_deteriorates",
+            "negative_pattern_id": "sovereign_currency_confidence_restored",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "A credible change actually alters sovereign/currency-confidence protection demand, not just debt-management quantities."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "Only the yield/USD effect of a buyback is supported, or confidence/rate channels oppose each other."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "low",
+                "reason": "The positive confidence channel is a hypothesis with joint narratives; restoration is explicitly inferred and has no isolated historical magnitude."
+              },
+              "negative_to_positive": {
+                "level": "low",
+                "reason": "The positive confidence channel is a hypothesis with joint narratives; restoration is explicitly inferred and has no isolated historical magnitude."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      },
+      {
+        "id": "central_bank_gold_buying",
+        "name": "Central-bank gold buying",
+        "derived_from": [
+          "central_bank_demand"
+        ],
+        "hypothesis": "Material new official gold purchases, sales or credible programs can change demand. Physical quantities and newly available commitments matter separately from marked-to-market reserve value.",
+        "boundary": "Owns official actor plus gold allocation/flow. Fiscal distrust or diversification can explain motivation but is not a second independent event. Custody relocation and USD valuation alone do not establish purchases.",
+        "mechanic_ids": [
+          "official_physical_flow",
+          "currency_sovereign_confidence"
+        ],
+        "evidence_ids": [
+          "marketfeed:946844",
+          "marketfeed:1053412",
+          "marketfeed:1053410",
+          "marketfeed:1030076"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "An unexpected material new purchase commitment or acceleration in official physical demand can support gold; preserve publication versus purchase period and scale.",
+            "basis": "hypothesis",
+            "evidence_ids": [
+              "marketfeed:946844",
+              "marketfeed:1053412"
+            ],
+            "pattern_id": "official_gold_demand_strengthens",
+            "direction": "positive",
+            "mechanic_id": "official_physical_flow",
+            "opposite_pattern_id": "official_gold_demand_weakens",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible material sale decision or deterioration in official buying capacity can remove demand support; the adverse direction is an inference here.",
+            "basis": "inferred_opposite",
+            "evidence_ids": [
+              "marketfeed:946844"
+            ],
+            "pattern_id": "official_gold_demand_weakens",
+            "direction": "negative",
+            "mechanic_id": "official_physical_flow",
+            "opposite_pattern_id": "official_gold_demand_strengthens",
+            "inferred_from_pattern_id": "official_gold_demand_strengthens"
+          }
+        ],
+        "reaction_examples": [
+          {
+            "text": "October7 reports show higher September ounces but lower USD reserve value; quantity and valuation must remain distinct.",
+            "basis": "reported_context",
+            "evidence_ids": [
+              "marketfeed:1053412",
+              "marketfeed:1053410"
+            ]
+          }
+        ],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "official_gold_action",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "official_actor",
+                "official_action"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "official_physical_reserve_report",
+              "route": "direct_asset",
+              "all_of": [
+                "gold_reserve_phrase",
+                "official_actor",
+                "physical_quantity"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "Physical units versus USD valuation",
+          "Buying versus relocation/reclassification",
+          "New surprise versus routine monthly continuation",
+          "Composite FX/gold amount is not a gold-only flow"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-1016049",
+            "headline_id": "marketfeed:1016049",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+            "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied.",
+            "publication_time_utc": "2026-08-11T00:06:59Z",
+            "permalink": "https://t.me/marketfeed/1016049",
+            "headline_text": "GOLD GAINS AS ETF INFLOWS AND CENTRAL-BANK BUYING SUPPORT BULLION, WHILE HIGH OIL PRICES RAISE RATE-HIKE RISKS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1053412",
+            "headline_id": "marketfeed:1053412",
+            "context_headline_ids": [
+              "marketfeed:1053410"
+            ],
+            "direction": "not_reported",
+            "attribution": "flow_context_no_price_reaction",
+            "reported_move": null,
+            "lesson": "China reported September physical reserves77.47m versus76.73m ounces.",
+            "limitation": "This is quantity context, not a measured gold-price reaction; no influence magnitude can be extracted.",
+            "publication_time_utc": "2026-10-07T02:02:44Z",
+            "permalink": "https://t.me/marketfeed/1053412",
+            "headline_text": "CHINA'S GOLD RESERVES 77.47 MLN FINE TROY OZ AT END-SEPT VS 76.73 MLN TROY OZ AT END-AUG: CENTRAL BANK ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-1038847",
+            "headline_id": "marketfeed:1038847",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "reported_support_without_magnitude",
+            "reported_move": {
+              "value": -3,
+              "unit": "percent",
+              "period": "month_to_date",
+              "qualifier": "more_than",
+              "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+              "event_window_return": false
+            },
+            "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+            "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+            "counterexample_type": "support_does_not_determine_net_return",
+            "publication_time_utc": "2026-09-15T23:29:15Z",
+            "permalink": "https://t.me/marketfeed/1038847",
+            "headline_text": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER, THOUGH CENTRAL-BANK BUYING AND CURRENCY-DEBASEMENT CONCERNS CONTINUE TO SUPPORT ITS LONGER-TERM APPEAL AS A PORTFOLIO HEDGE, WHILE SILVER ROSE 0.3% TO $63.38 AN OUNCE. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1053410",
+            "headline_id": "marketfeed:1053410",
+            "context_headline_ids": [
+              "marketfeed:1053412"
+            ],
+            "direction": "not_reported",
+            "attribution": "flow_context_no_price_reaction",
+            "reported_move": null,
+            "lesson": "USD reserve value fell while physical ounces increased.",
+            "limitation": "Valuation is not purchases, sales or a gold-price return measured around this release.",
+            "counterexample_type": "valuation_is_not_flow_or_price_impact",
+            "publication_time_utc": "2026-10-07T02:02:28Z",
+            "permalink": "https://t.me/marketfeed/1053410",
+            "headline_text": "CHINA GOLD HOLDINGS $323.52 BILLION AT END-SEPT VS $350.08 BILLION AT END-AUG: CENTRAL BANK ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "structural_support_near_term_power_uncalibrated",
+          "guideline": "Official demand can be meaningful support, especially a new material program or change in buying capacity. This cache does not support a percentage response or automatic high impact for routine reserve releases.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "low",
+            "isolated_magnitude": "not_estimated",
+            "reason": "Gold-support language exists, but the reaction examples combine official and ETF flows; physical reserve data has no measured price response.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "Unexpected material purchase/sale decision, funded program or buying-capacity change",
+            "Physical quantity and relevant flow period are established"
+          ],
+          "reduce_power_when": [
+            "Routine continuation or widely expected data",
+            "USD valuation/custody change mistaken for purchases",
+            "A combined FX-and-gold budget is treated as physical gold demand"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "official_gold_demand_reversal",
+            "mechanic_id": "official_physical_flow",
+            "positive_pattern_id": "official_gold_demand_strengthens",
+            "negative_pattern_id": "official_gold_demand_weakens",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "A new material gold allocation/physical buying-capacity or sale decision is involved, with flow period and scope preserved."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "Only USD valuation, custody location, routine continuation or a composite FX/gold amount changes."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "low",
+                "reason": "Official demand is reported as support, but no isolated purchase-response coefficient is established; reversal/sale effects remain an inferred opposite of a hypothesis."
+              },
+              "negative_to_positive": {
+                "level": "low",
+                "reason": "Official demand is reported as support, but no isolated purchase-response coefficient is established; reversal/sale effects remain an inferred opposite of a hypothesis."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      },
+      {
+        "id": "gold_investment_demand",
+        "name": "Gold investment demand",
+        "derived_from": [
+          "etf_retail_flows"
+        ],
+        "hypothesis": "Material changes in gold ETF/fund/bar investment demand can support or challenge gold, while crowding and funding can amplify reactions.",
+        "boundary": "Owns private gold allocation/flow. China is a location modifier; retail, inflows or ETF alone are insufficient. Central-bank purchases belong to official demand. Jewellery, mine supply and new systemic funding stories retain a review escape route.",
+        "mechanic_ids": [
+          "private_investment_flow",
+          "positioning_amplification"
+        ],
+        "evidence_ids": [
+          "marketfeed:1014103",
+          "marketfeed:1016049",
+          "marketfeed:1019709",
+          "marketfeed:982845",
+          "marketfeed:987912"
+        ],
+        "high_positive_patterns": [
+          {
+            "text": "An unexpected material improvement in gold investment flows or a credible funded allocation can support gold. Local and global demand, flow periods and forecasts remain distinct.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:1014103",
+              "marketfeed:1016049",
+              "marketfeed:1019709"
+            ],
+            "pattern_id": "private_gold_demand_strengthens",
+            "direction": "positive",
+            "mechanic_id": "private_investment_flow",
+            "opposite_pattern_id": "private_gold_demand_weakens",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "high_negative_patterns": [
+          {
+            "text": "A credible material reversal in private gold buying or new redemption/liquidation pressure can weigh on gold; do not require subsequent price losses.",
+            "basis": "observed_generalization",
+            "evidence_ids": [
+              "marketfeed:982845",
+              "marketfeed:987912"
+            ],
+            "pattern_id": "private_gold_demand_weakens",
+            "direction": "negative",
+            "mechanic_id": "private_investment_flow",
+            "opposite_pattern_id": "private_gold_demand_strengthens",
+            "inferred_from_pattern_id": null
+          }
+        ],
+        "reaction_examples": [
+          {
+            "text": "August11 report attributes gold gains jointly to ETF and official buying while noting oil/rate headwinds; do not count the price reaction as another shock.",
+            "basis": "reported_reaction",
+            "evidence_ids": [
+              "marketfeed:1016049"
+            ]
+          }
+        ],
+        "retrieval": {
+          "any_of": [
+            {
+              "id": "gold_fund_flow",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "investment_vehicle",
+                "flow_action"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "identified_gold_fund_flow",
+              "route": "direct_asset",
+              "all_of": [
+                "gold_fund_id",
+                "flow_action"
+              ],
+              "max_span_words": 40
+            },
+            {
+              "id": "private_gold_demand",
+              "route": "direct_asset",
+              "all_of": [
+                "gold",
+                "private_buyer",
+                "private_demand_action"
+              ],
+              "max_span_words": 40
+            }
+          ]
+        },
+        "semantic_checks": [
+          "Gold vehicle versus equity/BTC ETF",
+          "Actual flow or commitment versus AUM/turnover/valuation",
+          "China/local scope versus global flows",
+          "Overlapping cumulative totals and reverse causality",
+          "Novelty and scale separate from direction"
+        ],
+        "historical_reactions": [
+          {
+            "observation_id": "gold-headline-1016049",
+            "headline_id": "marketfeed:1016049",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": null,
+            "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+            "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied.",
+            "publication_time_utc": "2026-08-11T00:06:59Z",
+            "permalink": "https://t.me/marketfeed/1016049",
+            "headline_text": "GOLD GAINS AS ETF INFLOWS AND CENTRAL-BANK BUYING SUPPORT BULLION, WHILE HIGH OIL PRICES RAISE RATE-HIKE RISKS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-1025604",
+            "headline_id": "marketfeed:1025604",
+            "context_headline_ids": [],
+            "direction": "positive",
+            "attribution": "joint_reported_link",
+            "reported_move": {
+              "value": 14,
+              "unit": "percent",
+              "period": "month_to_date",
+              "qualifier": "approximately",
+              "source_phrase": "GOLD REMAINS UP ~14% THIS MONTH",
+              "event_window_return": false
+            },
+            "lesson": "A large reported monthly rise is associated jointly with ETF inflows and fiscal-debasement concerns.",
+            "limitation": "Month-to-date return combines many events and cannot be assigned to either story as its expected impact.",
+            "publication_time_utc": "2026-08-26T23:57:53Z",
+            "permalink": "https://t.me/marketfeed/1025604",
+            "headline_text": "GOLD REMAINS UP ~14% THIS MONTH, WITH ETF INFLOWS AND FISCAL-DEBASEMENT CONCERNS SUPPORTING DEMAND; TRADERS NOW AWAIT WARSH’S JACKSON HOLE SPEECH FOR RATE SIGNALS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "counterexamples": [
+          {
+            "observation_id": "gold-headline-1019709",
+            "headline_id": "marketfeed:1019709",
+            "context_headline_ids": [],
+            "direction": "not_reported",
+            "attribution": "flow_context_no_price_reaction",
+            "reported_move": null,
+            "lesson": "Large gold-fund inflows were accompanied by a warning about excessively bullish investor positioning.",
+            "limitation": "No subsequent gold return is supplied and a crowding warning does not prove reversal. This is limiting evidence, not a measured opposite-price response.",
+            "counterexample_type": "competing_signal_no_isolated_reaction",
+            "publication_time_utc": "2026-08-17T11:33:33Z",
+            "permalink": "https://t.me/marketfeed/1019709",
+            "headline_text": "BOFA: THE TRADE IS LONG GOLD\n\nBANK OF AMERICA STRATEGIST MICHAEL HARTNETT SAYS GOLD REMAINS THE BEST HEDGE AGAINST DOLLAR WEAKNESS, BOND LOSSES AND ASSET INFLATION.\n\nGOLD FUNDS ATTRACTED $6.3B LAST WEEK, THE LARGEST INFLOW SINCE JANUARY 2026.\n\nHARTNETT’S “ANYTHING BUT DOLLAR” STRATEGY ALSO FAVORS EMERGING MARKETS.\n\nHOWEVER, BOFA WARNS INVESTOR POSITIONING REMAINS “EXCESSIVELY BULLISH,” WITH ITS BULL & BEAR INDICATOR AT 9.3, AS TECHNOLOGY FUNDS RECORDED OUTFLOWS. ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          },
+          {
+            "observation_id": "gold-headline-987912",
+            "headline_id": "marketfeed:987912",
+            "context_headline_ids": [],
+            "direction": "negative",
+            "attribution": "explicit_reported_link",
+            "reported_move": null,
+            "lesson": "Fading retail enthusiasm was linked to gold heading for a very weak quarter.",
+            "limitation": "Heads for is prospective quarter-ranking language, not a finalized return or evidence that the August ETF flows caused weakness. This limits extrapolation across regimes.",
+            "counterexample_type": "horizon_and_regime_limit",
+            "publication_time_utc": "2026-06-30T14:18:20Z",
+            "permalink": "https://t.me/marketfeed/987912",
+            "headline_text": "GOLD HEADS FOR WORST QUARTER IN MORE THAN A DECADE AS RETAIL FRENZY FADES – FT ...",
+            "event_time_utc": null,
+            "canonical_event_id": null,
+            "event_time_note": "Use the stated historical period; publication is not necessarily event onset or return-window start."
+          }
+        ],
+        "influence_guidance": {
+          "potential_power": "potentially_material_isolated_power_uncalibrated",
+          "guideline": "A new material change in private gold buying or redemption pressure can matter. The cache links flows to support, but does not provide a clean one-flow-event price-response estimate.",
+          "expected_return_percent": null,
+          "confidence": {
+            "mechanism": "medium",
+            "relative_power": "low",
+            "isolated_magnitude": "not_estimated",
+            "reason": "Clear support attributions and flow data exist, but combined official demand, fiscal narratives, crowding and reverse causality limit impact calibration.",
+            "assessment_type": "qualitative_editorial_not_statistical"
+          },
+          "high_power_conditions": [
+            "Unexpected material net-flow/commitment change relative to recent context",
+            "Identify the gold vehicle, region and measurement period"
+          ],
+          "reduce_power_when": [
+            "AUM valuation/turnover substituted for net flows",
+            "Overlapping local/global or cumulative amounts are added",
+            "Large flow amount or long streak is assumed to guarantee a large future return"
+          ]
+        },
+        "opposite_pattern_links": [
+          {
+            "pair_id": "private_gold_demand_reversal",
+            "mechanic_id": "private_investment_flow",
+            "positive_pattern_id": "private_gold_demand_strengthens",
+            "negative_pattern_id": "private_gold_demand_weakens",
+            "inference_scope": "conditional_mechanism_direction_only",
+            "fallback_when_opposite_history_missing": "Infer a candidate opposite effect from this same mechanic; retain inference status and confidence, not an observed fact or automatic high label.",
+            "conditions": [
+              "The new information is a meaningful surprise relative to what was already expected or priced.",
+              "The opposite development changes the same specified transmission mechanism, not merely an opposite event label.",
+              "The regime, exposure, timing and financing context are sufficiently comparable; material offsets are evaluated.",
+              "The claim is concrete and credible enough to matter; credibility and materiality remain separate. Execution and later price confirmation are not required.",
+              "An unexpected material change affects net private gold demand or a credible funded allocation, with the same vehicle/region and relevant horizon."
+            ],
+            "invalid_when": [
+              "Other mechanics dominate or the regime/exposure has changed: keep net gold direction uncertain rather than forcing an inversion.",
+              "The information is a repeat, already priced, only a cause-free price tick or lacks material consequence.",
+              "AUM valuation/turnover changes without flow, overlapping totals are counted, or positioning/reverse causality overwhelms the demand interpretation."
+            ],
+            "confidence": {
+              "positive_to_negative": {
+                "level": "medium",
+                "reason": "Gold demand support and demand weakness are reported; isolated magnitude remains uncalibrated and opposing-leg confidence does not imply equal return size."
+              },
+              "negative_to_positive": {
+                "level": "medium",
+                "reason": "Gold demand support and demand weakness are reported; isolated magnitude remains uncalibrated and opposing-leg confidence does not imply equal return size."
+              }
+            },
+            "magnitude_symmetry": "not_assumed",
+            "expected_return_percent": null
+          }
+        ]
+      }
+    ],
+    "story_links": [
+      {
+        "stories": [
+          "iran_war_hormuz",
+          "us_rates_treasury_yields",
+          "us_dollar"
+        ],
+        "relationship": "One conflict event can transmit through oil, inflation, rates and USD; preserve opposing haven effect."
+      },
+      {
+        "stories": [
+          "us_rates_treasury_yields",
+          "us_dollar",
+          "fiscal_currency_confidence"
+        ],
+        "relationship": "A Treasury buyback can link these stories; require confidence evidence before adding a fiscal interpretation."
+      },
+      {
+        "stories": [
+          "fiscal_currency_confidence",
+          "central_bank_gold_buying"
+        ],
+        "relationship": "Confidence/diversification can motivate a reserve purchase; actual purchase is one official-flow event."
+      },
+      {
+        "stories": [
+          "central_bank_gold_buying",
+          "gold_investment_demand"
+        ],
+        "relationship": "Different actors/flows may coexist; distinguish quantities and do not duplicate a shared report or overlapping totals."
+      }
+    ],
+    "event_policy": [
+      "Story membership is many-to-many; count one event once even when several stories/mechanics match.",
+      "Use a supplied validated event ID when available; otherwise keep event_id null/pending. Never generate an event ID from story labels or identical wording alone.",
+      "Store primary_story_id only if the new fact clearly supports it; otherwise null. Preserve related_story_ids and channel-specific directions.",
+      "New/update/repeat requires earlier-event evidence and changed-fact comparison; Boolean matching cannot decide it.",
+      "A fundamental decision/report and subsequent prices/liquidations can belong to the same episode; preserve publication/event times, pending and claim status."
+    ],
+    "selection_policy": [
+      "OR across alternative clauses, AND across concept groups in each clause, OR across literal terms in a group. Standalone China/retail/inflows/Fed/Iran does not qualify.",
+      "Require a complete clause inside a 40-word window; annotate matched terms and route. Apply to each headline/atomic item; split digests before matching rather than combining unrelated paragraphs.",
+      "direct_asset and macro_bridge are candidate routes, not proven gold relevance, novelty, materiality or direction. A semantic selector reviews concrete consequence, scale and uncertainty.",
+      "Do not require gold to be named for narrowly anchored consequential macro/sovereign/conflict routes. Do not require completed execution or subsequent price confirmation.",
+      "Unmatched direct-gold headlines and sampled unmatched macro headlines enter an auditable new-story/paraphrase review lane; unmatched is not irrelevant.",
+      "Term dictionaries are case-insensitive literal phrases with word boundaries, not flat OR keyword bags. No regex wildcards or implicit AND/OR ambiguity.",
+      "This version defines stories/rules and offline retrieval preview only. No live consumer or MCP integration is implied."
+    ],
+    "influence_guidance_policy": [
+      "Historical percentages and sharp/surge wording describe reported observations, not expected future returns or universal thresholds.",
+      "Confidence is qualitative source review, not a probability, regression or statistical interval. Numerical isolated impact remains low confidence or not estimated.",
+      "Reported publication UTC, event onset and return measurement period differ. No unknown event-window start is invented; a session/month-to-date/multi-day move is not a one-headline return.",
+      "Use surprise, consequence, scale, funding/transmission and competing channels to judge new headlines. A later price move is never required for new-event relevance or high significance.",
+      "Shared observation IDs identify reused historical evidence across stories; do not add percentages or count them as independent shocks. Canonical event identity remains pending.",
+      "Counterexamples include explicit contrary/modest reactions and labelled evidence gaps; a missing magnitude or caution is not fabricated as an observed reversal.",
+      "Physical ounces/flow amounts, bond-yield basis points, Bitcoin returns and gold-price returns are distinct. No magnitude is inferred for a story from another asset or a valuation change.",
+      "Evidence cutoff remains October12,2026 exclusive. This enrichment was created later and was not available at historical decision time."
+    ],
+    "opposite_inference_policy": [
+      "Opposite-pattern links relate conditional effects within one mechanic. They do not automatically invert the net effect of a war, rate decision, or other whole story.",
+      "Both observed legs retain observed_generalization where already grounded. A missing/unobserved leg remains hypothesis or inferred_opposite; inferred_from_pattern_id identifies its source pattern and never creates a circular observed-history claim.",
+      "Use conditional directional inference when the opposite event lacks a historical example, provided the pair conditions hold. It is a candidate inference, not an observed event, automatic major/high judgment or confirmed forecast.",
+      "If the source leg is only a hypothesis, its opposite remains low-confidence inference; do not upgrade it through reciprocal links.",
+      "Magnitude symmetry is not assumed, expected_return_percent is null, and no historical percentage is negated, averaged, transferred or reused as the opposite expected move.",
+      "Confidence refers to conditional directional transfer, not numerical impact, source truth, occurrence probability or certainty in net gold direction.",
+      "Rate decisions must be assessed against expectations; a surprise hike and an expected cut need not have opposite net effects. Regime, growth, inflation and funding can change the sign.",
+      "Iran energy/rate and haven pairs can imply opposite signs simultaneously. Preserve both channels and an uncertain net direction; a single underlying event is counted once.",
+      "No future price confirmation, completed execution or newly invented return window is required. Historical cutoff and later artifact availability stay distinct."
+    ]
+  },
+  "historical_context": [
+    {
+      "description": "April to early May: Iran conflict and oil-driven inflation dominated, with gold often pressured by higher expected rates and a stronger dollar despite haven demand.",
+      "evidence_ids": [
+        "marketfeed:943010",
+        "marketfeed:944992",
+        "marketfeed:945740"
+      ]
+    },
+    {
+      "description": "Late May to June: De-escalation hopes and ceasefire progress supported gold by easing inflation and rate-hike fears, but hawkish Fed repricing and a stronger dollar later pressured it.",
+      "evidence_ids": [
+        "marketfeed:960829",
+        "marketfeed:966309",
+        "marketfeed:987308"
+      ]
+    },
+    {
+      "description": "August: The Treasury buyback announcement and strong ETF/fund inflows supported a gold surge, with fiscal-debasement concerns cited as a driver.",
+      "evidence_ids": [
+        "marketfeed:1021366",
+        "marketfeed:1014103",
+        "marketfeed:1019709"
+      ]
+    },
+    {
+      "description": "September to early October: Oil above $100 and hawkish Fed expectations pressured gold, but weak jobs data and retreating yields supported a partial recovery.",
+      "evidence_ids": [
+        "marketfeed:1029347",
+        "marketfeed:1050558",
+        "marketfeed:1051867"
+      ]
+    }
+  ],
+  "evidence": {
+    "marketfeed:1005437": {
+      "id": "marketfeed:1005437",
+      "headline_id": "1005437",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-27T00:34:14Z",
+      "text": "GOLD ROSE TOWARD $4,100/OZ AS THE U.S. AND IRAN PAUSED MILITARY ACTION, EASING OIL SUPPLY DISRUPTION AND INFLATION CONCERNS. || INVESTORS ARE FOCUSED ON THIS WEEK'S FED DECISION, AS LOWER OIL PRICES REDUCE RATE-HIKE PRESSURE DESPITE RECENT GEOPOLITICAL TENSIONS. ...",
+      "permalink": "https://t.me/marketfeed/1005437",
+      "topics": [
+        "rates_real_yields",
+        "geopolitics_safe_haven",
+        "liquidity_positioning_supply"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD ROSE TOWARD $4,100/OZ AS THE U.S. AND IRAN PAUSED MILITARY ACTION, EASING OIL SUPPLY DISRUPTION AND INFLATION CONCERNS. || INVESTORS ARE FOCUSED ON THIS WEEK'S FED DECISION, AS LOWER OIL PRICES REDUCE RATE-HIKE PRESSURE DESPITE RECENT GEOPOLITICAL TENSIONS. ...",
+        "start": 0,
+        "end": 266,
+        "excerpted": false
+      },
+      "score": 24.532
+    },
+    "marketfeed:1009417": {
+      "id": "marketfeed:1009417",
+      "headline_id": "1009417",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-31T05:23:55Z",
+      "text": "GOLD STICKS TO INTRADAY LOSSES AS FED HIKE BETS AND IRAN RISKS REVIVE USD DEMAND - FX ...",
+      "permalink": "https://t.me/marketfeed/1009417",
+      "topics": [
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD STICKS TO INTRADAY LOSSES AS FED HIKE BETS AND IRAN RISKS REVIVE USD DEMAND - FX ...",
+        "start": 0,
+        "end": 89,
+        "excerpted": false
+      },
+      "score": 12.178
+    },
+    "marketfeed:1013632": {
+      "id": "marketfeed:1013632",
+      "headline_id": "1013632",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-06T12:57:29Z",
+      "text": "MARKETS PAUSE AHEAD OF US JOBS REPORT AND IRAN DEAL DEVELOPMENTS\n\nGLOBAL MARKETS TRADED CAUTIOUSLY AS INVESTORS AWAITED FRIDAY'S U.S. NONFARM PAYROLLS REPORT AND MONITORED PROGRESS IN U.S.-IRAN NEGOTIATIONS. S&P 500 FUTURES EDGED SLIGHTLY HIGHER WHILE NASDAQ 100 FUTURES DECLINED, WEIGHED DOWN BY WEAKNESS IN TECHNOLOGY STOCKS. AI-RELATED SHARES ALSO REMAINED UNDER PRESSURE AS INVESTORS REASSESSED THE SECTOR FOLLOWING ALPHABET'S BOND SALE ANNOUNCEMENT AND DISAPPOINTING EARNINGS FROM MEMORY CHIP MAKERS SANDISK AND WESTERN DIGITAL.\n\nOIL PRICES HELD NEAR $80 A BARREL AFTER IRAN ANNOUNCED AN AGREEMENT WITH OMAN ON A PROPOSED SHIPPING ROUTE THROUGH THE STRAIT OF HORMUZ, ALTHOUGH UNCERTAINTY OVER A BROADER U.S.-IRAN DEAL KEPT INVESTORS CAUTIOUS. MEANWHILE, TREASURY YIELDS ROSE, GOLD GAINED ON SAFE-HAVEN DEMAND, AND MARKETS REMAINED FOCUSED ON FRIDAY'S JOBS REPORT, WHICH IS EXPECTED TO INFLUENCE EXPECTATIONS FOR THE FEDERAL RESERVE'S NEXT INTEREST RATE DECISION. ...",
+      "permalink": "https://t.me/marketfeed/1013632",
+      "topics": [
+        "official_reserve_demand",
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "OIL PRICES HELD NEAR $80 A BARREL AFTER IRAN ANNOUNCED AN AGREEMENT WITH OMAN ON A PROPOSED SHIPPING ROUTE THROUGH THE STRAIT OF HORMUZ, ALTHOUGH UNCERTAINTY OVER A BROADER U.S.-IRAN DEAL KEPT INVESTORS CAUTIOUS. MEANWHILE, TREASURY YIELDS ROSE, GOLD GAINED ON SAFE-HAVEN DEMAND, AND MARKETS REMAINED FOCUSED ON FRIDAY'S JOBS REPORT, WHICH IS EXPECTED TO INFLUENCE EXPECTATIONS FOR THE FEDERAL RESERVE'S NEXT INTEREST RATE DECISION. ...",
+        "start": 535,
+        "end": 971,
+        "excerpted": true
+      },
+      "score": 25.0
+    },
+    "marketfeed:1014103": {
+      "id": "marketfeed:1014103",
+      "headline_id": "1014103",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-07T01:27:43Z",
+      "text": "CHINESE INVESTORS POUR OVER $1 BILLION INTO GOLD ETFS AS SAFE-HAVEN DEMAND SURGES\n\nCHINA’S GOLD BUYING STREAK HITS 14 DAYS; ETF INFLOWS TOP $1 BILLION ...",
+      "permalink": "https://t.me/marketfeed/1014103",
+      "topics": [
+        "investment_physical_flows",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "CHINESE INVESTORS POUR OVER $1 BILLION INTO GOLD ETFS AS SAFE-HAVEN DEMAND SURGES\n\nCHINA’S GOLD BUYING STREAK HITS 14 DAYS; ETF INFLOWS TOP $1 BILLION ...",
+        "start": 0,
+        "end": 154,
+        "excerpted": false
+      },
+      "score": 21.308,
+      "supplement_review_reason": "August Chinese gold ETF demand, distinguishes local flows from global-fund statistic."
+    },
+    "marketfeed:1016049": {
+      "id": "marketfeed:1016049",
+      "headline_id": "1016049",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-11T00:06:59Z",
+      "text": "GOLD GAINS AS ETF INFLOWS AND CENTRAL-BANK BUYING SUPPORT BULLION, WHILE HIGH OIL PRICES RAISE RATE-HIKE RISKS. ...",
+      "permalink": "https://t.me/marketfeed/1016049",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD GAINS AS ETF INFLOWS AND CENTRAL-BANK BUYING SUPPORT BULLION, WHILE HIGH OIL PRICES RAISE RATE-HIKE RISKS. ...",
+        "start": 0,
+        "end": 115,
+        "excerpted": false
+      },
+      "score": 12.23
+    },
+    "marketfeed:1019709": {
+      "id": "marketfeed:1019709",
+      "headline_id": "1019709",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-17T11:33:33Z",
+      "text": "BOFA: THE TRADE IS LONG GOLD\n\nBANK OF AMERICA STRATEGIST MICHAEL HARTNETT SAYS GOLD REMAINS THE BEST HEDGE AGAINST DOLLAR WEAKNESS, BOND LOSSES AND ASSET INFLATION.\n\nGOLD FUNDS ATTRACTED $6.3B LAST WEEK, THE LARGEST INFLOW SINCE JANUARY 2026.\n\nHARTNETT’S “ANYTHING BUT DOLLAR” STRATEGY ALSO FAVORS EMERGING MARKETS.\n\nHOWEVER, BOFA WARNS INVESTOR POSITIONING REMAINS “EXCESSIVELY BULLISH,” WITH ITS BULL & BEAR INDICATOR AT 9.3, AS TECHNOLOGY FUNDS RECORDED OUTFLOWS. ...",
+      "permalink": "https://t.me/marketfeed/1019709",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "liquidity_positioning_supply"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "BOFA: THE TRADE IS LONG GOLD\n\nBANK OF AMERICA STRATEGIST MICHAEL HARTNETT SAYS GOLD REMAINS THE BEST HEDGE AGAINST DOLLAR WEAKNESS, BOND LOSSES AND ASSET INFLATION.\n\nGOLD FUNDS ATTRACTED $6.3B LAST WEEK, THE LARGEST INFLOW SINCE JANUARY 2026.\n\nHARTNETT’S “ANYTHING BUT DOLLAR” STRATEGY ALSO FAVORS EMERGING MARKETS.\n\nHOWEVER, BOFA WARNS INVESTOR POSITIONING REMAINS “EXCESSIVELY BULLISH,” WITH ITS BULL & BEAR INDICATOR AT 9.3, AS TECHNOLOGY FUNDS RECORDED OUTFLOWS. ...",
+        "start": 0,
+        "end": 470,
+        "excerpted": false
+      },
+      "score": 21.939999999999998
+    },
+    "marketfeed:1021366": {
+      "id": "marketfeed:1021366",
+      "headline_id": "1021366",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-19T19:31:36Z",
+      "text": "GOLD SURGES 3.6% TOWARD $4,500 AS US TREASURY DOUBLES LONG-DATED BOND BUYBACKS TO AT LEAST $4 BILLION PER OPERATION, SENDING 30-YEAR YIELDS DOWN NEAR 9 BASIS POINTS AND THE DOLLAR LOWER — A MAJOR BOOST FOR GOLD, SILVER AND PRECIOUS-METAL MINERS. ...",
+      "permalink": "https://t.me/marketfeed/1021366",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD SURGES 3.6% TOWARD $4,500 AS US TREASURY DOUBLES LONG-DATED BOND BUYBACKS TO AT LEAST $4 BILLION PER OPERATION, SENDING 30-YEAR YIELDS DOWN NEAR 9 BASIS POINTS AND THE DOLLAR LOWER — A MAJOR BOOST FOR GOLD, SILVER AND PRECIOUS-METAL MINERS. ...",
+        "start": 0,
+        "end": 249,
+        "excerpted": false
+      },
+      "score": 13.498
+    },
+    "marketfeed:1025604": {
+      "id": "marketfeed:1025604",
+      "headline_id": "1025604",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-26T23:57:53Z",
+      "text": "GOLD REMAINS UP ~14% THIS MONTH, WITH ETF INFLOWS AND FISCAL-DEBASEMENT CONCERNS SUPPORTING DEMAND; TRADERS NOW AWAIT WARSH’S JACKSON HOLE SPEECH FOR RATE SIGNALS. ...",
+      "permalink": "https://t.me/marketfeed/1025604",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD REMAINS UP ~14% THIS MONTH, WITH ETF INFLOWS AND FISCAL-DEBASEMENT CONCERNS SUPPORTING DEMAND; TRADERS NOW AWAIT WARSH’S JACKSON HOLE SPEECH FOR RATE SIGNALS. ...",
+        "start": 0,
+        "end": 167,
+        "excerpted": false
+      },
+      "score": 16.334
+    },
+    "marketfeed:1027055": {
+      "id": "marketfeed:1027055",
+      "headline_id": "1027055",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-28T15:16:48Z",
+      "text": "CITI GLOBAL HEAD OF MACRO ASSET ALLOCATION WILLER: WE TOOK OUR UNDERWEIGHT EXPOSURE OFF IN TREASURIES AFTER THE BESSENT ANNOUNCEMENT, BOUGHT SOME GOLD, ALREADY SHORT DOLLARS\nASSET-SWAP SPREADS WERE QUITE WELL BEHAVED, BUT THAT'S WHERE FISCAL PROBLEMS SHOULD SHOW UP MOST CLEARLY $C\n\nCITI GLOBAL HEAD OF MACRO ASSET ALLOCATION WILLER: 30-YEAR TREASURY CAPPED BELOW 5.30% COULD CREATE NEGATIVE DOLLAR IMPETUS. $C - FINANCIALJUICE ...",
+      "permalink": "https://t.me/marketfeed/1027055",
+      "topics": [
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "dollar_fiscal_confidence",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "CITI GLOBAL HEAD OF MACRO ASSET ALLOCATION WILLER: WE TOOK OUR UNDERWEIGHT EXPOSURE OFF IN TREASURIES AFTER THE BESSENT ANNOUNCEMENT, BOUGHT SOME GOLD, ALREADY SHORT DOLLARS\nASSET-SWAP SPREADS WERE QUITE WELL BEHAVED, BUT THAT'S WHERE FISCAL PROBLEMS SHOULD SHOW UP MOST CLEARLY $C\n\nCITI GLOBAL HEAD OF MACRO ASSET ALLOCATION WILLER: 30-YEAR TREASURY CAPPED BELOW 5.30% COULD CREATE NEGATIVE DOLLAR IMPETUS. $C - FINANCIALJUICE ...",
+        "start": 0,
+        "end": 431,
+        "excerpted": false
+      },
+      "score": 13.862
+    },
+    "marketfeed:1028476": {
+      "id": "marketfeed:1028476",
+      "headline_id": "1028476",
+      "channel": "marketfeed",
+      "publication_time": "2026-08-31T17:52:00Z",
+      "text": "FORMER CREDIT SUISSE RISK HEAD SEES BITCOIN AT $150,000\n\nCK ZHENG, FORMER CREDIT SUISSE GLOBAL HEAD OF VALUATION RISK, SAYS BITCOIN’S WORST MAY BE OVER AND EXPECTS IT TO REACH $150,000 BY LATE 2027.\n\nZHENG SEES REGULATORY CLARITY, INSTITUTIONAL ADOPTION AND POTENTIAL PASSAGE OF THE CLARITY ACT DRIVING THE NEXT BULL CYCLE.\n\nHE ALSO EXPECTS RISING U.S. DEBT TO INCREASE DEMAND FOR BITCOIN AND GOLD AS DOLLAR-DEBASEMENT HEDGES.\n\nBITCOIN CURRENTLY TRADES NEAR $78,535. ...",
+      "permalink": "https://t.me/marketfeed/1028476",
+      "topics": [
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "dollar_fiscal_confidence",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "FORMER CREDIT SUISSE RISK HEAD SEES BITCOIN AT $150,000\n\nCK ZHENG, FORMER CREDIT SUISSE GLOBAL HEAD OF VALUATION RISK, SAYS BITCOIN’S WORST MAY BE OVER AND EXPECTS IT TO REACH $150,000 BY LATE 2027.\n\nZHENG SEES REGULATORY CLARITY, INSTITUTIONAL ADOPTION AND POTENTIAL PASSAGE OF THE CLARITY ACT DRIVING THE NEXT BULL CYCLE.\n\nHE ALSO EXPECTS RISING U.S. DEBT TO INCREASE DEMAND FOR BITCOIN AND GOLD AS DOLLAR-DEBASEMENT HEDGES.\n\nBITCOIN CURRENTLY TRADES NEAR $78,535. ...",
+        "start": 0,
+        "end": 470,
+        "excerpted": false
+      },
+      "score": 14.94
+    },
+    "marketfeed:1029347": {
+      "id": "marketfeed:1029347",
+      "headline_id": "1029347",
+      "channel": "marketfeed",
+      "publication_time": "2026-09-01T16:00:52Z",
+      "text": "GOLD SLIDES AS OIL FUELS RATE-HIKE BETS\n\nGOLD FUTURES FELL FOR A THIRD STRAIGHT SESSION AS RISING OIL PRICES INCREASED INFLATION CONCERNS.\n\nHIGHER OIL PRICES RAISE ENERGY COSTS AND INFLATION, INCREASING THE LIKELIHOOD THAT THE FED KEEPS RATES HIGHER OR RAISES THEM FURTHER. THAT PUSHES BOND YIELDS HIGHER AND MAKES NON-YIELDING GOLD LESS ATTRACTIVE.\n\nMARKETS NOW AWAIT U.S. ECONOMIC DATA AND FRIDAY’S JOBS REPORT.\n\nGOLD FELL 1.4% TO $4,418.50 AN OUNCE. ...",
+      "permalink": "https://t.me/marketfeed/1029347",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD SLIDES AS OIL FUELS RATE-HIKE BETS\n\nGOLD FUTURES FELL FOR A THIRD STRAIGHT SESSION AS RISING OIL PRICES INCREASED INFLATION CONCERNS.\n\nHIGHER OIL PRICES RAISE ENERGY COSTS AND INFLATION, INCREASING THE LIKELIHOOD THAT THE FED KEEPS RATES HIGHER OR RAISES THEM FURTHER. THAT PUSHES BOND YIELDS HIGHER AND MAKES NON-YIELDING GOLD LESS ATTRACTIVE.\n\nMARKETS NOW AWAIT U.S. ECONOMIC DATA AND FRIDAY’S JOBS REPORT.\n\nGOLD FELL 1.4% TO $4,418.50 AN OUNCE. ...",
+        "start": 0,
+        "end": 456,
+        "excerpted": false
+      },
+      "score": 16.912
+    },
+    "marketfeed:1030076": {
+      "id": "marketfeed:1030076",
+      "headline_id": "1030076",
+      "channel": "marketfeed",
+      "publication_time": "2026-09-02T12:05:29Z",
+      "text": "DUTCH CENTRAL BANK SHIFTS GOLD TO LONDON\n\nTHE DUTCH CENTRAL BANK MOVED 86 TONS OF GOLD FROM NORTH AMERICA TO LONDON TO IMPROVE LIQUIDITY AND CRISIS PREPAREDNESS.\n\nLONDON NOW HOLDS 32% OF DUTCH GOLD RESERVES, AS BANK OF ENGLAND-STANDARD BULLION IS CONSIDERED EASIER TO TRADE DURING MARKET STRESS.\n\nTHE MOVE DID NOT CHANGE THE NETHERLANDS’ TOTAL RESERVES OF 612.4 TONS.\n\nABOUT 31% REMAINS STORED DOMESTICALLY, WITH THE REMAINING 37% SPLIT BETWEEN NEW YORK AND OTTAWA. ...",
+      "permalink": "https://t.me/marketfeed/1030076",
+      "topics": [
+        "official_reserve_demand"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "DUTCH CENTRAL BANK SHIFTS GOLD TO LONDON\n\nTHE DUTCH CENTRAL BANK MOVED 86 TONS OF GOLD FROM NORTH AMERICA TO LONDON TO IMPROVE LIQUIDITY AND CRISIS PREPAREDNESS.\n\nLONDON NOW HOLDS 32% OF DUTCH GOLD RESERVES, AS BANK OF ENGLAND-STANDARD BULLION IS CONSIDERED EASIER TO TRADE DURING MARKET STRESS.\n\nTHE MOVE DID NOT CHANGE THE NETHERLANDS’ TOTAL RESERVES OF 612.4 TONS.\n\nABOUT 31% REMAINS STORED DOMESTICALLY, WITH THE REMAINING 37% SPLIT BETWEEN NEW YORK AND OTTAWA. ...",
+        "start": 0,
+        "end": 469,
+        "excerpted": false
+      },
+      "score": 16.938
+    },
+    "marketfeed:1050558": {
+      "id": "marketfeed:1050558",
+      "headline_id": "1050558",
+      "channel": "marketfeed",
+      "publication_time": "2026-10-02T00:47:24Z",
+      "text": "GOLD ROSE 0.5% TO $4,178.10 AN OUNCE AS US TREASURY YIELDS RETREATED FROM 2002-LEVEL HIGHS, WHILE HAVEN DEMAND INCREASED AMID CONCERNS OVER FRANCE’S FISCAL OUTLOOK.\n\nLOWER YIELDS AND COMMENTS FROM FED VICE CHAIR PHILIP JEFFERSON REDUCED EXPECTATIONS OF AN IMMINENT OCTOBER RATE HIKE, SUPPORTING BULLION AFTER ITS SEPTEMBER DROP, WHILE OIL ABOVE $100 A BARREL KEPT INFLATION RISKS IN FOCUS. ...",
+      "permalink": "https://t.me/marketfeed/1050558",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD ROSE 0.5% TO $4,178.10 AN OUNCE AS US TREASURY YIELDS RETREATED FROM 2002-LEVEL HIGHS, WHILE HAVEN DEMAND INCREASED AMID CONCERNS OVER FRANCE’S FISCAL OUTLOOK.\n\nLOWER YIELDS AND COMMENTS FROM FED VICE CHAIR PHILIP JEFFERSON REDUCED EXPECTATIONS OF AN IMMINENT OCTOBER RATE HIKE, SUPPORTING BULLION AFTER ITS SEPTEMBER DROP, WHILE OIL ABOVE $100 A BARREL KEPT INFLATION RISKS IN FOCUS. ...",
+        "start": 0,
+        "end": 393,
+        "excerpted": false
+      },
+      "score": 16.786
+    },
+    "marketfeed:1051867": {
+      "id": "marketfeed:1051867",
+      "headline_id": "1051867",
+      "channel": "marketfeed",
+      "publication_time": "2026-10-05T01:03:39Z",
+      "text": "GOLD ROSE 0.3% TO $4,153.66 AN OUNCE AS WEAK US JOBS DATA REDUCED EXPECTATIONS FOR A FED RATE HIKE IN OCTOBER, WITH SEPTEMBER PAYROLLS RISING JUST 29,000, BELOW ALL ECONOMIST ESTIMATES. ...",
+      "permalink": "https://t.me/marketfeed/1051867",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD ROSE 0.3% TO $4,153.66 AN OUNCE AS WEAK US JOBS DATA REDUCED EXPECTATIONS FOR A FED RATE HIKE IN OCTOBER, WITH SEPTEMBER PAYROLLS RISING JUST 29,000, BELOW ALL ECONOMIST ESTIMATES. ...",
+        "start": 0,
+        "end": 189,
+        "excerpted": false
+      },
+      "score": 16.378
+    },
+    "marketfeed:1053300": {
+      "id": "marketfeed:1053300",
+      "headline_id": "1053300",
+      "channel": "marketfeed",
+      "publication_time": "2026-10-06T20:30:32Z",
+      "text": "THE NASDAQ 100 GAINED 0.5% AND THE DOW JONES ROSE 0.5%, WHILE THE DOLLAR FELL 0.2% AND BITCOIN SLIPPED 0.2% TO $85,615, AS WTI ROSE 0.4% TO $89.79, GOLD GAINED 0.7% TO $4,170/OZ AND 10-YEAR TREASURY YIELDS FELL 3 BASIS POINTS TO 5.28%. ...",
+      "permalink": "https://t.me/marketfeed/1053300",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "THE NASDAQ 100 GAINED 0.5% AND THE DOW JONES ROSE 0.5%, WHILE THE DOLLAR FELL 0.2% AND BITCOIN SLIPPED 0.2% TO $85,615, AS WTI ROSE 0.4% TO $89.79, GOLD GAINED 0.7% TO $4,170/OZ AND 10-YEAR TREASURY YIELDS FELL 3 BASIS POINTS TO 5.28%. ...",
+        "start": 0,
+        "end": 239,
+        "excerpted": false
+      },
+      "score": 14.478
+    },
+    "marketfeed:1053410": {
+      "id": "marketfeed:1053410",
+      "headline_id": "1053410",
+      "channel": "marketfeed",
+      "publication_time": "2026-10-07T02:02:28Z",
+      "text": "CHINA GOLD HOLDINGS $323.52 BILLION AT END-SEPT VS $350.08 BILLION AT END-AUG: CENTRAL BANK ...",
+      "permalink": "https://t.me/marketfeed/1053410",
+      "topics": [
+        "official_reserve_demand"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "CHINA GOLD HOLDINGS $323.52 BILLION AT END-SEPT VS $350.08 BILLION AT END-AUG: CENTRAL BANK ...",
+        "start": 0,
+        "end": 95,
+        "excerpted": false
+      },
+      "score": 14.19
+    },
+    "marketfeed:1053412": {
+      "id": "marketfeed:1053412",
+      "headline_id": "1053412",
+      "channel": "marketfeed",
+      "publication_time": "2026-10-07T02:02:44Z",
+      "text": "CHINA'S GOLD RESERVES 77.47 MLN FINE TROY OZ AT END-SEPT VS 76.73 MLN TROY OZ AT END-AUG: CENTRAL BANK ...",
+      "permalink": "https://t.me/marketfeed/1053412",
+      "topics": [
+        "official_reserve_demand"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "CHINA'S GOLD RESERVES 77.47 MLN FINE TROY OZ AT END-SEPT VS 76.73 MLN TROY OZ AT END-AUG: CENTRAL BANK ...",
+        "start": 0,
+        "end": 106,
+        "excerpted": false
+      },
+      "score": 14.212
+    },
+    "marketfeed:935861": {
+      "id": "marketfeed:935861",
+      "headline_id": "935861",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-14T23:30:12Z",
+      "text": "GOLD HELD ONTO RECENT GAINS AS OPTIMISM OVER U.S.–IRAN NEGOTIATIONS EASED OIL-DRIVEN INFLATION FEARS, WITH LOWER CRUDE PRICES REDUCING PRESSURE ON CENTRAL BANKS AND SUPPORTING THE METAL ALONGSIDE A SOFTER DOLLAR. ...",
+      "permalink": "https://t.me/marketfeed/935861",
+      "topics": [
+        "official_reserve_demand",
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD HELD ONTO RECENT GAINS AS OPTIMISM OVER U.S.–IRAN NEGOTIATIONS EASED OIL-DRIVEN INFLATION FEARS, WITH LOWER CRUDE PRICES REDUCING PRESSURE ON CENTRAL BANKS AND SUPPORTING THE METAL ALONGSIDE A SOFTER DOLLAR. ...",
+        "start": 0,
+        "end": 216,
+        "excerpted": false
+      },
+      "score": 15.432
+    },
+    "marketfeed:943010": {
+      "id": "marketfeed:943010",
+      "headline_id": "943010",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-23T23:52:16Z",
+      "text": "GOLD HEADS FOR A WEEKLY LOSS AS RISING TENSIONS BETWEEN UNITED STATES AND IRAN DRIVE INFLATION CONCERNS THROUGH DISRUPTIONS IN THE STRAIT OF HORMUZ\n\nHIGHER OIL-DRIVEN INFLATION EXPECTATIONS REDUCE APPEAL OF BULLION DESPITE DONALD TRUMP’S CEASEFIRE EXTENSION, PRESSURING PRICES AS RATE OUTLOOK STAYS ELEVATED ...",
+      "permalink": "https://t.me/marketfeed/943010",
+      "topics": [
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD HEADS FOR A WEEKLY LOSS AS RISING TENSIONS BETWEEN UNITED STATES AND IRAN DRIVE INFLATION CONCERNS THROUGH DISRUPTIONS IN THE STRAIT OF HORMUZ\n\nHIGHER OIL-DRIVEN INFLATION EXPECTATIONS REDUCE APPEAL OF BULLION DESPITE DONALD TRUMP’S CEASEFIRE EXTENSION, PRESSURING PRICES AS RATE OUTLOOK STAYS ELEVATED ...",
+        "start": 0,
+        "end": 311,
+        "excerpted": false
+      },
+      "score": 20.622
+    },
+    "marketfeed:944471": {
+      "id": "marketfeed:944471",
+      "headline_id": "944471",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-27T03:16:20Z",
+      "text": "GOLD RECOUPS EARLY LOSSES ON SOFTER DOLLAR AFTER IRAN PEACE PROPOSAL REPORT – RTRS ...",
+      "permalink": "https://t.me/marketfeed/944471",
+      "topics": [
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "dollar_fiscal_confidence",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD RECOUPS EARLY LOSSES ON SOFTER DOLLAR AFTER IRAN PEACE PROPOSAL REPORT – RTRS ...",
+        "start": 0,
+        "end": 86,
+        "excerpted": false
+      },
+      "score": 10.172
+    },
+    "marketfeed:944992": {
+      "id": "marketfeed:944992",
+      "headline_id": "944992",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-27T23:49:16Z",
+      "text": "GOLD HELD STEADY NEAR $4,700 AN OUNCE AS TRADERS MONITORED UNCERTAIN US-IRAN PEACE EFFORTS AND THE CONTINUED DISRUPTION OF ENERGY FLOWS THROUGH THE STRAIT OF HORMUZ.\n\nRISING OIL PRICES AND INFLATION RISKS BOOST EXPECTATIONS OF HIGHER INTEREST RATES FOR LONGER, LIMITING UPSIDE FOR NON-YIELDING ASSETS LIKE GOLD. ...",
+      "permalink": "https://t.me/marketfeed/944992",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD HELD STEADY NEAR $4,700 AN OUNCE AS TRADERS MONITORED UNCERTAIN US-IRAN PEACE EFFORTS AND THE CONTINUED DISRUPTION OF ENERGY FLOWS THROUGH THE STRAIT OF HORMUZ.\n\nRISING OIL PRICES AND INFLATION RISKS BOOST EXPECTATIONS OF HIGHER INTEREST RATES FOR LONGER, LIMITING UPSIDE FOR NON-YIELDING ASSETS LIKE GOLD. ...",
+        "start": 0,
+        "end": 315,
+        "excerpted": false
+      },
+      "score": 13.63
+    },
+    "marketfeed:945740": {
+      "id": "marketfeed:945740",
+      "headline_id": "945740",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-28T19:58:44Z",
+      "text": "GOLD FELL SHARPLY TOWARD $4,595 AN OUNCE AS THE US-IRAN DEADLOCK OVER THE STRAIT OF HORMUZ KEPT ENERGY SUPPLY RISKS HIGH AND PRESSURED BULLION. ...",
+      "permalink": "https://t.me/marketfeed/945740",
+      "topics": [
+        "investment_physical_flows",
+        "geopolitics_safe_haven",
+        "liquidity_positioning_supply"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD FELL SHARPLY TOWARD $4,595 AN OUNCE AS THE US-IRAN DEADLOCK OVER THE STRAIT OF HORMUZ KEPT ENERGY SUPPLY RISKS HIGH AND PRESSURED BULLION. ...",
+        "start": 0,
+        "end": 147,
+        "excerpted": false
+      },
+      "score": 11.294
+    },
+    "marketfeed:946844": {
+      "id": "marketfeed:946844",
+      "headline_id": "946844",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-29T22:31:07Z",
+      "text": "CENTRAL BANKS ADDED GOLD HOLDINGS AT THE FASTEST PACE IN MORE THAN A YEAR IN THE FIRST QUARTER, PER BLOOMBERG. ...",
+      "permalink": "https://t.me/marketfeed/946844",
+      "topics": [
+        "official_reserve_demand"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "CENTRAL BANKS ADDED GOLD HOLDINGS AT THE FASTEST PACE IN MORE THAN A YEAR IN THE FIRST QUARTER, PER BLOOMBERG. ...",
+        "start": 0,
+        "end": 114,
+        "excerpted": false
+      },
+      "score": 13.228
+    },
+    "marketfeed:960829": {
+      "id": "marketfeed:960829",
+      "headline_id": "960829",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-20T23:59:18Z",
+      "text": "GOLD HELD NEAR $4,540/OUNCE AS OPTIMISM OVER A POSSIBLE UNITED STATES-IRAN TRUCE EASED INFLATION AND RATE-HIKE FEARS, WITH LOWER TREASURY YIELDS AND A WEAKER DOLLAR SUPPORTING NON-YIELDING BULLION. ...",
+      "permalink": "https://t.me/marketfeed/960829",
+      "topics": [
+        "investment_physical_flows",
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD HELD NEAR $4,540/OUNCE AS OPTIMISM OVER A POSSIBLE UNITED STATES-IRAN TRUCE EASED INFLATION AND RATE-HIKE FEARS, WITH LOWER TREASURY YIELDS AND A WEAKER DOLLAR SUPPORTING NON-YIELDING BULLION. ...",
+        "start": 0,
+        "end": 201,
+        "excerpted": false
+      },
+      "score": 16.402
+    },
+    "marketfeed:963980": {
+      "id": "marketfeed:963980",
+      "headline_id": "963980",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-27T00:35:44Z",
+      "text": "GOLD RISES AS MIDEAST TENSIONS SPUR SAFE-HAVEN FLOWS-WSJ ...",
+      "permalink": "https://t.me/marketfeed/963980",
+      "topics": [
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "geopolitics_safe_haven",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD RISES AS MIDEAST TENSIONS SPUR SAFE-HAVEN FLOWS-WSJ ...",
+        "start": 0,
+        "end": 60,
+        "excerpted": false
+      },
+      "score": 20.119999999999997
+    },
+    "marketfeed:966309": {
+      "id": "marketfeed:966309",
+      "headline_id": "966309",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-31T00:59:37Z",
+      "text": "GOLD CLIMBS ON US‑IRAN CEASEFIRE PROGRESS AS FED RATE HIKE BETS FADE-FX ...",
+      "permalink": "https://t.me/marketfeed/966309",
+      "topics": [
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD CLIMBS ON US‑IRAN CEASEFIRE PROGRESS AS FED RATE HIKE BETS FADE-FX ...",
+        "start": 0,
+        "end": 75,
+        "excerpted": false
+      },
+      "score": 15.15
+    },
+    "marketfeed:969633": {
+      "id": "marketfeed:969633",
+      "headline_id": "969633",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-04T22:29:42Z",
+      "text": "GOLD ROSE AFTER ISRAEL AND LEBANON AGREED TO A CONDITIONAL CEASEFIRE, BOOSTING SAFE-HAVEN DEMAND AS INVESTORS ASSESSED THE FRAGILE TRUCE AND ITS IMPLICATIONS FOR BROADER MIDDLE EAST PEACE EFFORTS. ...",
+      "permalink": "https://t.me/marketfeed/969633",
+      "topics": [
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "geopolitics_safe_haven",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD ROSE AFTER ISRAEL AND LEBANON AGREED TO A CONDITIONAL CEASEFIRE, BOOSTING SAFE-HAVEN DEMAND AS INVESTORS ASSESSED THE FRAGILE TRUCE AND ITS IMPLICATIONS FOR BROADER MIDDLE EAST PEACE EFFORTS. ...",
+        "start": 0,
+        "end": 200,
+        "excerpted": false
+      },
+      "score": 18.4
+    },
+    "marketfeed:982807": {
+      "id": "marketfeed:982807",
+      "headline_id": "982807",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-23T09:43:17Z",
+      "text": "DOLLAR SURGES TO ONE-YEAR HIGH ON RATE BETS\n\nTHE U.S. DOLLAR HIT A ONE-YEAR HIGH TUESDAY AS SAFE-HAVEN DEMAND GREW AMID UNCERTAINTY OVER U.S.-IRAN TALKS AND RISING EXPECTATIONS OF FEDERAL RESERVE RATE HIKES. THE DXY INDEX REACHED 101.186, WHILE THE EURO FELL TO A 10-MONTH LOW. STRONG U.S. GROWTH SIGNALS AND HIGHER BOND YIELDS ARE SUPPORTING THE DOLLAR, THOUGH ANALYSTS WARN FURTHER GAINS MAY SLOW AS SOME POSITIVE FACTORS FADE. ...",
+      "permalink": "https://t.me/marketfeed/982807",
+      "topics": [
+        "official_reserve_demand",
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "gold_macro_context",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "DOLLAR SURGES TO ONE-YEAR HIGH ON RATE BETS\n\nTHE U.S. DOLLAR HIT A ONE-YEAR HIGH TUESDAY AS SAFE-HAVEN DEMAND GREW AMID UNCERTAINTY OVER U.S.-IRAN TALKS AND RISING EXPECTATIONS OF FEDERAL RESERVE RATE HIKES. THE DXY INDEX REACHED 101.186, WHILE THE EURO FELL TO A 10-MONTH LOW. STRONG U.S. GROWTH SIGNALS AND HIGHER BOND YIELDS ARE SUPPORTING THE DOLLAR, THOUGH ANALYSTS WARN FURTHER GAINS MAY SLOW AS SOME POSITIVE FACTORS FADE. ...",
+        "start": 0,
+        "end": 433,
+        "excerpted": false
+      },
+      "score": 16.866
+    },
+    "marketfeed:982845": {
+      "id": "marketfeed:982845",
+      "headline_id": "982845",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-23T10:47:54Z",
+      "text": "DEUTSCHE BANK CUTS GOLD OUTLOOK\n\nDEUTSCHE BANK LOWERED ITS GOLD FORECAST, CITING A HAWKISH FED, RESILIENT U.S. DATA AND WEAK INVESTMENT DEMAND.\n\nTHE BANK NOW SEES GOLD AT $4,800/OZ IN Q4 BUT WARNS PRICES COULD FALL TO $3,800/OZ IF THE FED DELIVERS MULTIPLE RATE HIKES.\n\nETF OUTFLOWS, WEAK FUTURES POSITIONING AND SOFTER DEMAND FROM CHINA AND INDIA ARE WEIGHING ON PRICES, WHILE CENTRAL BANK BUYING REMAINS THE MAIN SUPPORT. ...",
+      "permalink": "https://t.me/marketfeed/982845",
+      "topics": [
+        "official_reserve_demand",
+        "investment_physical_flows",
+        "rates_real_yields",
+        "liquidity_positioning_supply"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "DEUTSCHE BANK CUTS GOLD OUTLOOK\n\nDEUTSCHE BANK LOWERED ITS GOLD FORECAST, CITING A HAWKISH FED, RESILIENT U.S. DATA AND WEAK INVESTMENT DEMAND.\n\nTHE BANK NOW SEES GOLD AT $4,800/OZ IN Q4 BUT WARNS PRICES COULD FALL TO $3,800/OZ IF THE FED DELIVERS MULTIPLE RATE HIKES.\n\nETF OUTFLOWS, WEAK FUTURES POSITIONING AND SOFTER DEMAND FROM CHINA AND INDIA ARE WEIGHING ON PRICES, WHILE CENTRAL BANK BUYING REMAINS THE MAIN SUPPORT. ...",
+        "start": 0,
+        "end": 427,
+        "excerpted": false
+      },
+      "score": 16.854,
+      "supplement_review_reason": "June analyst attribution of weak investment demand/ETF outflows and ChinaIndia softness; avoid reading target forecast as price outcome."
+    },
+    "marketfeed:987308": {
+      "id": "marketfeed:987308",
+      "headline_id": "987308",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-30T00:59:59Z",
+      "text": "GOLD DECLINES, LIKELY WEIGHED BY HAWKISH DOLLAR REPRICING-WSJ ...",
+      "permalink": "https://t.me/marketfeed/987308",
+      "topics": [
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "dollar_fiscal_confidence",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD DECLINES, LIKELY WEIGHED BY HAWKISH DOLLAR REPRICING-WSJ ...",
+        "start": 0,
+        "end": 65,
+        "excerpted": false
+      },
+      "score": 10.13
+    },
+    "marketfeed:987912": {
+      "id": "marketfeed:987912",
+      "headline_id": "987912",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-30T14:18:20Z",
+      "text": "GOLD HEADS FOR WORST QUARTER IN MORE THAN A DECADE AS RETAIL FRENZY FADES – FT ...",
+      "permalink": "https://t.me/marketfeed/987912",
+      "topics": [
+        "investment_physical_flows"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD HEADS FOR WORST QUARTER IN MORE THAN A DECADE AS RETAIL FRENZY FADES – FT ...",
+        "start": 0,
+        "end": 82,
+        "excerpted": false
+      },
+      "score": 10.164
+    },
+    "marketfeed:990105": {
+      "id": "marketfeed:990105",
+      "headline_id": "990105",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-03T09:06:07Z",
+      "text": "RUSSIA TO PURCHASE RUB5.4 BILLION DAILY OF FOREIGN CURRENCY, GOLD FROM JULY 7 TO AUGUST 6 ...",
+      "permalink": "https://t.me/marketfeed/990105",
+      "topics": [
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "dollar_fiscal_confidence",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "RUSSIA TO PURCHASE RUB5.4 BILLION DAILY OF FOREIGN CURRENCY, GOLD FROM JULY 7 TO AUGUST 6 ...",
+        "start": 0,
+        "end": 93,
+        "excerpted": false
+      },
+      "score": 11.186
+    },
+    "marketfeed:991777": {
+      "id": "marketfeed:991777",
+      "headline_id": "991777",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-07T08:55:56Z",
+      "text": "GOLD FALLS AFTER IRAN’S ATTACKS NEAR HORMUZ - WSJ ...",
+      "permalink": "https://t.me/marketfeed/991777",
+      "topics": [
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "geopolitics_safe_haven",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD FALLS AFTER IRAN’S ATTACKS NEAR HORMUZ - WSJ ...",
+        "start": 0,
+        "end": 53,
+        "excerpted": false
+      },
+      "score": 12.106
+    },
+    "marketfeed:941205": {
+      "id": "marketfeed:941205",
+      "headline_id": "941205",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-21T19:01:46Z",
+      "text": "GOLD FELL THE MOST IN OVER TWO WEEKS, DROPPING AS MUCH AS 2.6%, AS UNCERTAINTY OVER U.S.–IRAN TALKS AND A LACK OF PROGRESS AHEAD OF THE CEASEFIRE DEADLINE WEIGHED ON SENTIMENT, WITH DONALD TRUMP WARNING OF POTENTIAL RENEWED MILITARY ACTION IF NEGOTIATIONS FAIL. ...",
+      "permalink": "https://t.me/marketfeed/941205",
+      "topics": [
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "geopolitics_safe_haven",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD FELL THE MOST IN OVER TWO WEEKS, DROPPING AS MUCH AS 2.6%, AS UNCERTAINTY OVER U.S.–IRAN TALKS AND A LACK OF PROGRESS AHEAD OF THE CEASEFIRE DEADLINE WEIGHED ON SENTIMENT, WITH DONALD TRUMP WARNING OF POTENTIAL RENEWED MILITARY ACTION IF NEGOTIATIONS FAIL. ...",
+        "start": 0,
+        "end": 265,
+        "excerpted": false
+      },
+      "score": 13.53
+    },
+    "marketfeed:947947": {
+      "id": "marketfeed:947947",
+      "headline_id": "947947",
+      "channel": "marketfeed",
+      "publication_time": "2026-04-30T23:54:36Z",
+      "text": "GOLD STEADIED NEAR $4,630 AS A WEAKER US DOLLAR—DRIVEN BY JAPAN’S YEN INTERVENTION—SUPPORTED BULLION PRICES DESPITE ONGOING INFLATION RISKS FROM THE IRAN CONFLICT. ...",
+      "permalink": "https://t.me/marketfeed/947947",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "GOLD STEADIED NEAR $4,630 AS A WEAKER US DOLLAR—DRIVEN BY JAPAN’S YEN INTERVENTION—SUPPORTED BULLION PRICES DESPITE ONGOING INFLATION RISKS FROM THE IRAN CONFLICT. ...",
+        "start": 0,
+        "end": 167,
+        "excerpted": false
+      },
+      "score": 21.334
+    },
+    "marketfeed:979510": {
+      "id": "marketfeed:979510",
+      "headline_id": "979510",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-18T00:26:41Z",
+      "text": "GOLD HELD NEAR $4,265/OZ AFTER A SHARP DECLINE AS TRADERS FULLY PRICED IN A FED RATE HIKE BY OCTOBER FOLLOWING CHAIR KEVIN WARSH’S HAWKISH DEBUT AND THE FED’S STRONG FOCUS ON PRICE STABILITY. ...",
+      "permalink": "https://t.me/marketfeed/979510",
+      "topics": [
+        "rates_real_yields"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD HELD NEAR $4,265/OZ AFTER A SHARP DECLINE AS TRADERS FULLY PRICED IN A FED RATE HIKE BY OCTOBER FOLLOWING CHAIR KEVIN WARSH’S HAWKISH DEBUT AND THE FED’S STRONG FOCUS ON PRICE STABILITY. ...",
+        "start": 0,
+        "end": 195,
+        "excerpted": false
+      },
+      "score": 16.39
+    },
+    "marketfeed:989017": {
+      "id": "marketfeed:989017",
+      "headline_id": "989017",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-01T19:17:37Z",
+      "text": "WARSH BOOSTS CONFIDENCE ON EASING INFLATION\n\n• FED CHAIR KEVIN WARSH SAID INFLATION RISKS HAVE EASED IN RECENT WEEKS, STRENGTHENING CONFIDENCE IN A RETURN TO THE 2% TARGET\n\n• SHORT-TERM TREASURY YIELDS FELL AS WARSH DESCRIBED THE U.S. ECONOMY AS RESILIENT\n\n• MARKETS TRIMMED BOND GAINS AHEAD OF THURSDAY'S U.S. NONFARM PAYROLLS REPORT\n\n• STOCKS WERE MIXED AS WEAKNESS IN CHIPMAKERS OFFSET BROADER MARKET STRENGTH\n\n• OIL PRICES DECLINED, WITH OPTIONS MARKETS SIGNALING A RETURN TO PRE-WAR TRADING RANGES\n\n• GOLD ROSE ALONGSIDE THE U.S. DOLLAR AS INVESTORS REASSESSED THE FED'S RATE OUTLOOK\n\n• ADP DATA SHOWED U.S. PRIVATE EMPLOYERS ADDED 98,000 JOBS IN JUNE\n\n• BANK OF ENGLAND GOVERNOR ANDREW BAILEY STRUCK A CAUTIOUS TONE ON THE UK ECONOMY WITHOUT SIGNALING FURTHER RATE HIKES ...",
+      "permalink": "https://t.me/marketfeed/989017",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "• GOLD ROSE ALONGSIDE THE U.S. DOLLAR AS INVESTORS REASSESSED THE FED'S RATE OUTLOOK",
+        "start": 504,
+        "end": 588,
+        "excerpted": true
+      },
+      "score": 17.0
+    },
+    "marketfeed:997201": {
+      "id": "marketfeed:997201",
+      "headline_id": "997201",
+      "channel": "marketfeed",
+      "publication_time": "2026-07-14T22:28:14Z",
+      "text": "GOLD ROSE AFTER SOFTER-THAN-EXPECTED U.S. INFLATION DATA REDUCED EXPECTATIONS OF A NEAR-TERM FED RATE HIKE, WITH SPOT GOLD SETTLING 1.3% HIGHER AT $4,054.88 PER OUNCE.\n\nFED CHAIR KEVIN WARSH SAID THE CENTRAL BANK REMAINS COMMITTED TO RESTORING PRICE STABILITY AND WARNED AGAINST READING TOO MUCH INTO A SINGLE CPI REPORT, AS INVESTORS SHIFT FOCUS TO UPCOMING PPI AND PCE INFLATION DATA. ...",
+      "permalink": "https://t.me/marketfeed/997201",
+      "topics": [
+        "official_reserve_demand",
+        "investment_physical_flows",
+        "rates_real_yields"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD ROSE AFTER SOFTER-THAN-EXPECTED U.S. INFLATION DATA REDUCED EXPECTATIONS OF A NEAR-TERM FED RATE HIKE, WITH SPOT GOLD SETTLING 1.3% HIGHER AT $4,054.88 PER OUNCE.\n\nFED CHAIR KEVIN WARSH SAID THE CENTRAL BANK REMAINS COMMITTED TO RESTORING PRICE STABILITY AND WARNED AGAINST READING TOO MUCH INTO A SINGLE CPI REPORT, AS INVESTORS SHIFT FOCUS TO UPCOMING PPI AND PCE INFLATION DATA. ...",
+        "start": 0,
+        "end": 390,
+        "excerpted": false
+      },
+      "score": 16.78
+    },
+    "marketfeed:984005": {
+      "id": "marketfeed:984005",
+      "headline_id": "984005",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-24T15:09:33Z",
+      "text": "DEBASEMENT TRADE UNRAVELS\n\nPREDICTION MARKETS NOW SEE BITCOIN POTENTIALLY FALLING TOWARD $48K THIS YEAR AS INVESTORS ABANDON THE DEBASEMENT TRADE.\n\nGOLD, SILVER AND BITCOIN HAVE ALL SOLD OFF AMID EXPECTATIONS OF TIGHTER FED POLICY UNDER KEVIN WARSH.\n\nMEANWHILE, CAPITAL CONTINUES FLOWING INTO EQUITIES, PARTICULARLY AI AND SEMICONDUCTOR STOCKS.\n ...",
+      "permalink": "https://t.me/marketfeed/984005",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "selected",
+      "excerpt": {
+        "text": "DEBASEMENT TRADE UNRAVELS\n\nPREDICTION MARKETS NOW SEE BITCOIN POTENTIALLY FALLING TOWARD $48K THIS YEAR AS INVESTORS ABANDON THE DEBASEMENT TRADE.\n\nGOLD, SILVER AND BITCOIN HAVE ALL SOLD OFF AMID EXPECTATIONS OF TIGHTER FED POLICY UNDER KEVIN WARSH.\n\nMEANWHILE, CAPITAL CONTINUES FLOWING INTO EQUITIES, PARTICULARLY AI AND SEMICONDUCTOR STOCKS.\n ...",
+        "start": 0,
+        "end": 349,
+        "excerpted": false
+      },
+      "score": 16.698
+    },
+    "marketfeed:955440": {
+      "id": "marketfeed:955440",
+      "headline_id": "955440",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-13T00:22:28Z",
+      "text": "GOLD REMAINED STEADY NEAR $4,718 PER OUNCE AFTER HOTTER-THAN-EXPECTED US INFLATION DATA WEAKENED EXPECTATIONS FOR FEDERAL RESERVE RATE CUTS. RISING TREASURY YIELDS AND A STRONGER US DOLLAR PRESSURED BULLION, AS HIGHER INTEREST RATES REDUCE THE APPEAL OF NON-YIELDING ASSETS LIKE GOLD. ...",
+      "permalink": "https://t.me/marketfeed/955440",
+      "topics": [
+        "official_reserve_demand",
+        "investment_physical_flows",
+        "rates_real_yields",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD REMAINED STEADY NEAR $4,718 PER OUNCE AFTER HOTTER-THAN-EXPECTED US INFLATION DATA WEAKENED EXPECTATIONS FOR FEDERAL RESERVE RATE CUTS. RISING TREASURY YIELDS AND A STRONGER US DOLLAR PRESSURED BULLION, AS HIGHER INTEREST RATES REDUCE THE APPEAL OF NON-YIELDING ASSETS LIKE GOLD. ...",
+        "start": 0,
+        "end": 288,
+        "excerpted": false
+      },
+      "score": 16.576
+    },
+    "marketfeed:1039681": {
+      "id": "marketfeed:1039681",
+      "headline_id": "1039681",
+      "channel": "marketfeed",
+      "publication_time": "2026-09-16T20:11:11Z",
+      "text": "MARKETS REACTED WITH HIGHER SHORT-TERM TREASURY YIELDS AND A STRONGER DOLLAR. THE 2-YEAR TREASURY YIELD ROSE 7 BASIS POINTS TO 4.74%, WHILE THE DOLLAR INDEX GAINED 0.5%. OIL FELL 3.6% TO $102.05, GOLD SLIPPED 0.5% TO $4,269.95, WHILE BITCOIN GAINED 0.4% TO AROUND $76,174. ...",
+      "permalink": "https://t.me/marketfeed/1039681",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": false,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "MARKETS REACTED WITH HIGHER SHORT-TERM TREASURY YIELDS AND A STRONGER DOLLAR. THE 2-YEAR TREASURY YIELD ROSE 7 BASIS POINTS TO 4.74%, WHILE THE DOLLAR INDEX GAINED 0.5%. OIL FELL 3.6% TO $102.05, GOLD SLIPPED 0.5% TO $4,269.95, WHILE BITCOIN GAINED 0.4% TO AROUND $76,174. ...",
+        "start": 0,
+        "end": 276,
+        "excerpted": false
+      },
+      "score": 12.552
+    },
+    "marketfeed:974789": {
+      "id": "marketfeed:974789",
+      "headline_id": "974789",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-11T21:56:09Z",
+      "text": "GOLD SURGED 3.4%, ITS BIGGEST GAIN IN MORE THAN TWO MONTHS, AFTER TRUMP SAID HE CANCELED PLANNED STRIKES ON IRAN AND SIGNALLED A POTENTIAL DIPLOMATIC AGREEMENT COULD BE NEAR. ...",
+      "permalink": "https://t.me/marketfeed/974789",
+      "topics": [
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "geopolitics_safe_haven",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD SURGED 3.4%, ITS BIGGEST GAIN IN MORE THAN TWO MONTHS, AFTER TRUMP SAID HE CANCELED PLANNED STRIKES ON IRAN AND SIGNALLED A POTENTIAL DIPLOMATIC AGREEMENT COULD BE NEAR. ...",
+        "start": 0,
+        "end": 178,
+        "excerpted": false
+      },
+      "score": 13.356
+    },
+    "marketfeed:1039679": {
+      "id": "marketfeed:1039679",
+      "headline_id": "1039679",
+      "channel": "marketfeed",
+      "publication_time": "2026-09-16T20:10:56Z",
+      "text": "WALL STREET STOCKS FELL AFTER THE FEDERAL RESERVE RAISED ITS BENCHMARK RATE BY 25 BASIS POINTS TO 3.75%–4%, MARKING ITS FIRST HIKE IN THREE YEARS. THE S&P 500 DROPPED 0.45%, WHILE THE DOW FELL 1.2%, AS TRADERS INCREASED BETS THAT THE FED COULD DELIVER ANOTHER HIKE, WITH MONEY MARKETS PRICING ROUGHLY A 50% CHANCE OF AN OCTOBER MOVE. ...",
+      "permalink": "https://t.me/marketfeed/1039679",
+      "topics": [
+        "official_reserve_demand",
+        "rates_real_yields"
+      ],
+      "primary_topic": "official_reserve_demand",
+      "role": "regional_context",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "WALL STREET STOCKS FELL AFTER THE FEDERAL RESERVE RAISED ITS BENCHMARK RATE BY 25 BASIS POINTS TO 3.75%–4%, MARKING ITS FIRST HIKE IN THREE YEARS. THE S&P 500 DROPPED 0.45%, WHILE THE DOW FELL 1.2%, AS TRADERS INCREASED BETS THAT THE FED COULD DELIVER ANOTHER HIKE, WITH MONEY MARKETS PRICING ROUGHLY A 50% CHANCE OF AN OCTOBER MOVE. ...",
+        "start": 0,
+        "end": 337,
+        "excerpted": false
+      },
+      "score": 5.674
+    },
+    "marketfeed:951678": {
+      "id": "marketfeed:951678",
+      "headline_id": "951678",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-06T22:24:02Z",
+      "text": "GOLD SURGES AS IRAN DEAL HOPES CRUSH THE US DOLLAR, YIELDS-FX ...",
+      "permalink": "https://t.me/marketfeed/951678",
+      "topics": [
+        "rates_real_yields",
+        "dollar_fiscal_confidence",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD SURGES AS IRAN DEAL HOPES CRUSH THE US DOLLAR, YIELDS-FX ...",
+        "start": 0,
+        "end": 65,
+        "excerpted": false
+      },
+      "score": 12.13
+    },
+    "marketfeed:959090": {
+      "id": "marketfeed:959090",
+      "headline_id": "959090",
+      "channel": "marketfeed",
+      "publication_time": "2026-05-18T23:43:22Z",
+      "text": "GOLD ROSE AS MUCH AS 0.4% TO AROUND $4,585 AN OUNCE AFTER TRUMP HELD OFF ON FRESH IRAN STRIKES FOLLOWING REQUESTS FROM QATAR, SAUDI ARABIA, AND THE UAE FOR MORE TIME TO NEGOTIATE A NUCLEAR DEAL. ...",
+      "permalink": "https://t.me/marketfeed/959090",
+      "topics": [
+        "investment_physical_flows",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD ROSE AS MUCH AS 0.4% TO AROUND $4,585 AN OUNCE AFTER TRUMP HELD OFF ON FRESH IRAN STRIKES FOLLOWING REQUESTS FROM QATAR, SAUDI ARABIA, AND THE UAE FOR MORE TIME TO NEGOTIATE A NUCLEAR DEAL. ...",
+        "start": 0,
+        "end": 198,
+        "excerpted": false
+      },
+      "score": 11.396
+    },
+    "marketfeed:1038847": {
+      "id": "marketfeed:1038847",
+      "headline_id": "1038847",
+      "channel": "marketfeed",
+      "publication_time": "2026-09-15T23:29:15Z",
+      "text": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER, THOUGH CENTRAL-BANK BUYING AND CURRENCY-DEBASEMENT CONCERNS CONTINUE TO SUPPORT ITS LONGER-TERM APPEAL AS A PORTFOLIO HEDGE, WHILE SILVER ROSE 0.3% TO $63.38 AN OUNCE. ...",
+      "permalink": "https://t.me/marketfeed/1038847",
+      "topics": [
+        "investment_physical_flows",
+        "dollar_fiscal_confidence"
+      ],
+      "primary_topic": "investment_physical_flows",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER, THOUGH CENTRAL-BANK BUYING AND CURRENCY-DEBASEMENT CONCERNS CONTINUE TO SUPPORT ITS LONGER-TERM APPEAL AS A PORTFOLIO HEDGE, WHILE SILVER ROSE 0.3% TO $63.38 AN OUNCE. ...",
+        "start": 0,
+        "end": 211,
+        "excerpted": false
+      },
+      "score": 16.422
+    },
+    "marketfeed:980388": {
+      "id": "marketfeed:980388",
+      "headline_id": "980388",
+      "channel": "marketfeed",
+      "publication_time": "2026-06-19T01:00:33Z",
+      "text": "GOLD FALLS AS HAWKISH FED OUTWEIGHS U.S.-IRAN DEAL RELIEF-WSJ ...",
+      "permalink": "https://t.me/marketfeed/980388",
+      "topics": [
+        "rates_real_yields",
+        "geopolitics_safe_haven"
+      ],
+      "primary_topic": "rates_real_yields",
+      "role": "asset_reference",
+      "causal_word_match": true,
+      "selection_status": "not_selected_by_evidence_budget",
+      "excerpt": {
+        "text": "GOLD FALLS AS HAWKISH FED OUTWEIGHS U.S.-IRAN DEAL RELIEF-WSJ ...",
+        "start": 0,
+        "end": 65,
+        "excerpted": false
+      },
+      "score": 12.13
+    }
+  },
+  "limitations": [
+    "Retrospectively reconstructed from pre-cutoff claims; not a proven causal model.",
+    "Mechanical sampling can miss or mis-group evidence; an inferred transmission is not an established asset sensitivity.",
+    "Not published to MCP; headline classification has not run.",
+    "New schema needs an explicit consumer adapter; legacy flat keyword readers cannot implement these rules.",
+    "Boolean matches only propose candidates, not semantic relevance, novelty, impact or direction.",
+    "A no-match is not an irrelevant judgment; new drivers and paraphrases need semantic review."
+  ],
+  "influence_enrichment": {
+    "version": "gold-story-influence-v1",
+    "available_at_utc": "2026-10-22T07:00:39.481687Z",
+    "previous_worldview_hash": "30dc565f36041abd6796faa6fe179fd7fe0fd6024c5544fb3136cf2b984bc14d",
+    "spec_hash": "2c35cc328f1a9cbae62c0037515b390401b25c4b65223e165de8fb5c493071c6",
+    "cache_audit_sha256": "61d4649b3acbf19ef3936ecb0a21f3d31c62ae89a94c5a81478035e413f428d5",
+    "cache_path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\data\\analysis\\gold_worldview_opening_20261012_marketfeed_v2\\candidate_audit.jsonl",
+    "new_model_calls": 0,
+    "new_cost_usd": 0,
+    "unique_observations": 22,
+    "referenced_cached_headlines": 23
+  },
+  "opposite_pattern_enrichment": {
+    "version": "gold-opposite-pattern-links-v1",
+    "available_at_utc": "2026-10-22T07:11:12.450138Z",
+    "previous_available_at_utc": "2026-10-22T07:00:39.481687Z",
+    "previous_worldview_hash": "acc70064dc22e15b0429cb992cb4acf9c058f0d599bb8498731b22f9494acc20",
+    "spec_hash": "0488da18e8ef198db384f8d0efe147e37acb049d1037cbb51c70529e8c8e7d3b",
+    "new_model_calls": 0,
+    "new_cost_usd": 0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": "light-worldview-v2.5.4",
+  "status": "draft_pending_authorized_build",
+  "created_at_utc": "2026-10-27T22:48:53.980452+00:00",
+  "parent": "light-worldview-v2.5.3",
+  "previous_bundle_path": "worldview_light_v2_5_3.json",
+  "previous_bundle_sha256": "64ecfb8d941af9c6e18fa26ae91809a1725a241134d7940a413a28926b042e8e",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_5_4.txt",
+      "sha256": "2f982c616f9c6cf23a31eabd656b1d6b398bcb3d8e20ed4220962614da90f9fe"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_5_4.txt",
+      "sha256": "3d3daa52d2f2ca2f1deaa383602b888386ba928096b73441c44f14b2f08bcec0"
+    }
+  },
+  "change": "Restore source-grounded observed reaction strength to construction,refinement and judge projection; historical evidence not automatic future importance grades.",
+  "schema_change": true,
+  "removed_topic_fields": [],
+  "added_topic_fields": [
+    "observed_strength"
+  ],
+  "topic_fields": [
+    "id",
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "evidence_limits_schema": "Qualitative string, at most40words; no historical reaction-size catalogue or grade prerequisites.",
+  "input_contract": "Construction: numeric source_id/text only. Refinement reviewed examples add matched_topics/finding only for rule repair; local dates/provenance and fixed causal citation set.",
+  "judge_reference_fields": [
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength"
+  ],
+  "local_only_topic_fields": [
+    "id",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_limits_words": 40,
+    "priority": "Causal completeness and honest limitations before compression;180 is a target,not a hard content cap."
+  },
+  "companion_judge": {
+    "version": "light-worldview-judge-v2.8-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_8_draft.json",
+    "sha256": "70b4f96e33ebe473dd8c0bd8344bbf61c39e135dfc9887f1c33ed90ddb365a60"
+  },
+  "execution_note": "Authorized Gold cutoff2025-10-20 six-month GLM5.3 Max two-stage rebuild,65536output per call. Original266causal sources;extra real-headline feedback not causal evidence. No headline judging or activation.",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "published": false,
+  "schema_version": "light-worldview-v2.5.4",
+  "existing_editorial_reference": {
+    "version": "gold-worldview-v2.4.1-mechanisms-v2",
+    "path": "../../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/manifest.json",
+    "sha256": "af109ce330189d9bc3df10b8ab13491062d0eb95f8459505a1e4d0762e488edc",
+    "relationship": "Already restored editorial reference reviewed for alignment; unchanged,not a result built under this new prompt."
+  },
+  "diagnostic_suite": {
+    "path": "gold_lexical_regression_v3.json",
+    "sha256": "970d0580175b7205cde57cb10f112a04183516621ee29a0ff5cbf343e020cc64",
+    "version": "gold-lexical-regression-v3",
+    "refinement_cases": 24,
+    "confirmation_cases": 8,
+    "confirmation_withheld_from_model": true,
+    "meaning": "Exposed regression cases,not fresh confirmation or semantic accuracy."
+  },
+  "observed_strength_schema": {
+    "fields": [
+      "event",
+      "reported_response",
+      "limits",
+      "evidence_ids"
+    ],
+    "judge_fields": [
+      "event",
+      "reported_response",
+      "limits"
+    ],
+    "no_usable_observation": "empty list plus gap;no fabricated magnitude",
+    "budget": "brief representative observations,separately counted from180word mechanism target"
+  }
+}

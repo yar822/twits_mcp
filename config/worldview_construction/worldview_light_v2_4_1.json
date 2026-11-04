@@ -1,0 +1,62 @@
+{
+  "version": "light-worldview-v2.4.1",
+  "status": "draft_prompts_saved_not_built",
+  "created_at_utc": "2026-10-27T13:37:20+00:00",
+  "parent": "light-worldview-v2.4",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_4_1.txt",
+      "sha256": "211c352ac7874b0a6e384becb0c21b53a684fe244c8ca0186707d26319653389"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_4_1.txt",
+      "sha256": "b23a766f7428be52cd311afd9a9c420e7005786c539a0b51cf49332c9b041ba1"
+    }
+  },
+  "previous_bundle_path": "worldview_light_v2_4.json",
+  "previous_bundle_sha256": "f927c8f25b0cb92d0b0d62c5bb7964e16f727484427d834de47c6fd26ab4229b",
+  "change": "Explicit event facts -> supplied worldview mechanism -> conditional asset effect; no asset mention, source-stated asset connection or observed response required.",
+  "schema_change": false,
+  "replaced_topic_fields": {},
+  "added_topic_fields": [],
+  "importance_condition_schema": "Three short strings; qualify inferred or insufficient conditions inline. No historical prices or universal return thresholds.",
+  "importance_evidence_schema": {
+    "summary": "At most 40 words on support and limitations; observed versus inferred/insufficient explicitly distinguished in prose.",
+    "evidence_ids": "Up to three supplied numeric IDs; empty only if guidance unsupported. Topic-level evidence IDs remain required."
+  },
+  "removed_nested_fields": [],
+  "topic_id_schema": "Stable strings, distinct from numeric source evidence IDs.",
+  "input_contract": "Numeric source ID and full original text only. Dates, cutoff, selection metadata and provenance stay local; same pre-cutoff sources for construct and refine.",
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_summary_words": 40,
+    "excludes": [
+      "keyword_rules",
+      "source IDs"
+    ],
+    "includes": [
+      "all narrative field values",
+      "subtopic labels"
+    ]
+  },
+  "execution_note": "Prompt-only clarification, schema inherited from v2.4. Future runner must support the v2.4 schema/reference fields and freeze this new prompt version. Neither draft judge nor construction is activated; no build or comparison requested.",
+  "intended_construction_backend": "ZCode CLI / GLM-5.3 Max for user-authorized construction only",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "activation": "None; existing prompt defaults, filters, runners, services and published results unchanged.",
+  "inherited_schema_version": "light-worldview-v2.4",
+  "companion_judging_prompt": {
+    "version": "light-worldview-judge-v2.1-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_1_draft.txt",
+    "sha256": "8fcf7aa04fa118db4cb0e8ed8f56dbf7829080f63b97d916c02c59f064347e6d",
+    "status": "draft_saved_not_activated",
+    "output_schema_change": false,
+    "parent_proposal": "../worldview_judging/light_worldview_judge_v2_proposal.md"
+  },
+  "offline_validation": {
+    "protected_parent_files": 5,
+    "parent_files_unchanged": true,
+    "model_quality_tested": false
+  }
+}

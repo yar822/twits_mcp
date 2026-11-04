@@ -1,0 +1,37 @@
+{
+  "version": "light-worldview-v2.2",
+  "status": "draft_not_activated_or_llm_tested",
+  "created_at_utc": "2026-10-27T09:58:44Z",
+  "parent": "light-worldview-v2.1",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_2.txt",
+      "sha256": "c9db30a39e9fe8646c7b82da16e4c71986333f229c80062b23e4cf71d32e1932"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_2.txt",
+      "sha256": "8017189d5bd62c25825ab6f5b2c5e3d41c4a1b94aeb9e79848576e9386031425"
+    }
+  },
+  "added_topic_fields": [
+    "subtopics"
+  ],
+  "strength_evidence_fields": {
+    "summary": "short text",
+    "strong_basis": "observed|inferred|insufficient",
+    "weak_basis": "observed|inferred|insufficient",
+    "evidence_ids": "up to3 supplied numeric IDs; empty only if strength evidence insufficient"
+  },
+  "input_contract": "Numeric source ID and full original text only; cutoff and dates validated locally; no later evidence.",
+  "execution_note": "Before a future authorized run, adapt validator/report renderer to these new fields and freeze new prompt/harness provenance. Existing runners/worldviews remain unchanged.",
+  "new_llm_calls": 0,
+  "previous_bundle_path": "worldview_light_v2_1.json",
+  "previous_bundle_sha256": "253fe819d012b56c56f02e33bcb2f747e0237294c5a362f715e2d0425ee054ce",
+  "change": "Aggregate related developments into broad real-world topic families with compact subtopic labels; preserve conditional effects, strength distinctions and precise OR-of-AND retrieval alternatives.",
+  "inherited_strength_fields": [
+    "potentially_strong_when",
+    "usually_weak_when",
+    "strength_evidence"
+  ],
+  "subtopics_schema": "List of short strings; no nested full cards. Subtopic conditions stay in shared scenario/strength text and precise retrieval alternatives."
+}

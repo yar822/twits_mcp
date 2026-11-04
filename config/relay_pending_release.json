@@ -1,0 +1,14 @@
+{
+  "schema": "relay-pending-release-v2",
+  "release": "relay-1.5.0",
+  "expected_selector_sha256": "5f66c7f530aac178b5afd639143b6043f785f0e1d8eff0f65d46c8171c1a212d",
+  "reason": "User requested shared DeepSeek/OpenRouter capacity starting15 and maximum20; preserve existing jobs, holds, cooldowns and audit",
+  "provider_migrations": [
+    {
+      "backend": "openrouter",
+      "profile_file": "config/relay_provider_policies_v3.json",
+      "expected_sha256": "c1ec8915a04852fefcd0d44510498dbd9a79687f5397ad5d4d50feacfe1b4b26",
+      "start_at_initial": true
+    }
+  ]
+}

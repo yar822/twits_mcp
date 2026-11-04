@@ -191,6 +191,12 @@ async def test_structured_output_is_stable_clean_and_complete(tmp_path: Path) ->
             "ts": "2026-07-22T18:00:00Z",
             "text": "⚠️ Headline Details",
             "hashtags": ["#WBD"],
+            "raw_text": text,
+            "channel": "markettwits",
+            "channel_id": CHANNEL_ID,
+            "permalink": "https://t.me/markettwits/42",
+            "urls": [],
+            "match_reasons": ["hashtag:#wbd"],
         }
     ]
 

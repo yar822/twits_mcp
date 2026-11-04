@@ -1,0 +1,46 @@
+{
+  "version": "light-post-plan-correction-v1.0",
+  "created_at_utc": "2026-10-28T05:24:33.870908Z",
+  "status": "implemented_offline_verified_execution_authorized",
+  "judge_prompt_changed": false,
+  "parent_contract": "light-seven-field-contract-v2.7.0",
+  "contract": "light-seven-field-recovery-v1.0",
+  "harness": "light-postprocess-v1.0",
+  "input_layout": "numeric source_id and full original text only;correction feedback in user message",
+  "final_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "max_corrective_attempts_per_source": 3,
+  "corrections_after_all_initial_batches": true,
+  "single_source_corrections": true,
+  "strict_correction_text_alignment": true,
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "low",
+  "paths": {
+    "recovery": {
+      "path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\light_output_recovery_v1.py",
+      "sha256": "ca3cb5c63d247dcf5843fa286ef161b82496c4ea306e6132495b81081a5873c4"
+    },
+    "rounds": {
+      "path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\light_retry_workflow_v1.py",
+      "sha256": "bc116addb7b776603b60b7c5d4e37752e6fd99a5200920ce69d0ea4bbf0f4baf"
+    },
+    "runner": {
+      "path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\light_postprocess_v1.py",
+      "sha256": "f7574cbc648b4552f799be30fc185d8ae1f2978c0e911523828a2295bca4f39f"
+    },
+    "workflow": {
+      "path": "docs/light_worldview_judge_workflow_recovery_v1.md",
+      "sha256": "331a84d4bb7aea5b4597ad5678fffd1e783ad8a04adefdae5e28bf4b46871340"
+    }
+  },
+  "offline_tests_passed": 55,
+  "publication_changed": false
+}

@@ -1,0 +1,153 @@
+{
+  "version": "light-unattended-workflow-v2.4-backend-relay",
+  "parent": "light-unattended-workflow-v2.3-python-relay",
+  "status": "offline_verified_no_claude_inference",
+  "runner": "light-unattended-runner-v2.4-backend-relay",
+  "state": "light-unattended-state-v1.1",
+  "recovery": "light-unattended-recovery-v1.0",
+  "config_validator": "light-unattended-config-v1.0",
+  "parameters": {
+    "backend": {
+      "type": "string",
+      "values": [
+        "zcode_cli",
+        "claude_cli"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "values": [
+        "GLM-5.3",
+        "GLM-5.3-Flash",
+        "claude-sonnet-4-6",
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5"
+      ]
+    },
+    "reasoning": {
+      "type": "string",
+      "values": [
+        "low"
+      ]
+    },
+    "provider_slug": {
+      "type": "string",
+      "values": [
+        "zcode-cli",
+        "claude-cli"
+      ]
+    },
+    "provider_response_name": {
+      "type": "string",
+      "values": [
+        "Z.ai via ZCode CLI",
+        "Anthropic Claude subscription"
+      ]
+    },
+    "batch_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "batch_max_bytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "concurrency": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "max_correction_rounds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "request_schedule": {
+      "type": "string",
+      "values": [
+        "validated_seed_then_parallel"
+      ]
+    },
+    "normal_interval_ms": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 10000
+    },
+    "max_connect_attempts": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "timeout_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1200
+    },
+    "max_output_tokens": {
+      "type": "integer",
+      "minimum": 32768,
+      "maximum": 32768
+    },
+    "input_layout": {
+      "type": "string",
+      "values": [
+        "numeric_message_id_text_only_v1"
+      ]
+    },
+    "output_layout": {
+      "type": "string",
+      "binding": "selected_validator"
+    },
+    "worldview_selection": {
+      "type": "string",
+      "values": [
+        "explicit_prepared_pair_binding"
+      ]
+    },
+    "concurrency_cap": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "max_rate_limit_attempts": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "transport_cycle_wait_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "transport_no_progress_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3600
+    }
+  },
+  "invariants": [
+    "Exact unique expected ID; join original text locally; no judgment-value guessing",
+    "Accepted and held inputs never blindly replayed",
+    "Entire initial pass before corrections; cumulative checkpoint budget",
+    "Fully validated real seed before followers; original shared cooldowns/fatal stops",
+    "Frozen job settings/runtime on resume; no live rebasing or backend fallback"
+  ],
+  "documentation": "docs/light_unattended_workflow_v9.md",
+  "judge_prompt_changed": false,
+  "output_fields_changed": false,
+  "new_model_calls": 0,
+  "published": false,
+  "services_managed": false,
+  "change": "Digest-only policy integration with unchanged owned recovery, grading, fields and dispatch.",
+  "capacity_policy": {
+    "version": "capacity-learning/v1-five-minute-three-probes",
+    "healthy_seconds": 300,
+    "failed_probes_before_lock": 3,
+    "ordinary_rate_code": "1302",
+    "quota_stop_code": "1308"
+  },
+  "scheduler_client_contract": "relay-rpc-v1",
+  "offline_tests_passed": 27,
+  "default_http_transport": "python_api"
+}

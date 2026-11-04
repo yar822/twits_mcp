@@ -1,0 +1,34 @@
+{
+  "judge_version": "light-worldview-judge-v2.9-draft",
+  "validator": {
+    "path": "worldview_judge/light_contract_v29.py",
+    "version": "light-seven-field-contract-v2.9.0",
+    "sha256": "895515b094c5987f154e4989a7b6c7881f668c1f838d87b0e0b7ebe9f2370c23"
+  },
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain",
+    "excluded"
+  ],
+  "excluded": {
+    "topics": [],
+    "direction": "unclear",
+    "strength": null,
+    "reason": "required nonempty string"
+  },
+  "excluded_is_completed": true,
+  "excluded_is_retry_eligible": false,
+  "existing_grading_definitions_unchanged": true,
+  "model_quality_tested": false
+}

@@ -1,0 +1,32 @@
+{
+  "version": "gold-judge-v3-low-calibration-2",
+  "worldview_version": "gold-worldview-v3-compact-pilot",
+  "status": "isolated_prototype_not_published",
+  "instrument": "GC1!",
+  "framework_asset": "GD",
+  "source_channel": "marketfeed",
+  "timezone": "UTC",
+  "worldview_file": "config/worldview_construction/gold_stories_v3.json",
+  "prompt_file": "config/worldview_judging/gold_story_v3_prompt.txt",
+  "decoder": "twits_mcp.worldview_story_grouped.decode",
+  "output_contract": "unchanged v2.4 grouped fixed fields",
+  "routing": "Existing v2 AND/OR retrieval remains unchanged; this prototype judges supplied targets only.",
+  "pilot": {
+    "backend": "zcode_cli",
+    "model": "GLM-5.3",
+    "reasoning_effort": "low",
+    "batch_size": 20,
+    "max_output_tokens": 16384,
+    "max_inference_requests": 1,
+    "no_provider_fallback": true,
+    "calibration_set_not_holdout": true,
+    "review_batch_size": 6
+  },
+  "semantic_changes": [
+    "Material executed nontechnical Fed policy change can be High even when anticipated; do not assert a surprise or large price move.",
+    "Composite decision is judged on its own complete contents; peers never establish repetition.",
+    "Non-context roles require concrete scope or other; preserve unknown novelty as pending.",
+    "Projection-only releases require a substantial supplied-baseline change for High; uncertain ordinary observations remain L/M."
+  ],
+  "created_at_utc": "2026-10-22T20:39:50.281341+00:00"
+}

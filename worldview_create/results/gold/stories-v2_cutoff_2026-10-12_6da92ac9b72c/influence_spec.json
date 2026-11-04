@@ -1,0 +1,547 @@
+{
+  "version": "gold-story-influence-v1",
+  "stories": {
+    "iran_war_hormuz": {
+      "influence_guidance": {
+        "potential_power": "high_conditional",
+        "guideline": "Consequential conflict/deal changes have accompanied large positive and negative reported moves. Judge what changes versus expectations and the competing oil/rate and haven channels, not the presence of Iran or war alone.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "medium",
+          "isolated_magnitude": "low",
+          "reason": "Several explicit episode attributions and magnitudes exist, but they mix monetary, oil and sentiment effects and lack standardized event windows.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "A credible new action materially changes shipping/energy supply or conflict prospects",
+          "A substantial surprise changes expected inflation/rates or protection demand"
+        ],
+        "reduce_power_when": [
+          "Routine threats, repeated negotiation hopes or no change in consequence",
+          "Haven and rate channels oppose each other",
+          "The headline recaps a prior session or reports a price move without a new cause"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-941205",
+          "headline_id": "marketfeed:941205",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "explicit_reported_link",
+          "reported_move": {
+            "value": -2.6,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "as_much_as",
+            "source_phrase": "DROPPING AS MUCH AS 2.6%",
+            "event_window_return": false
+          },
+          "lesson": "Stalled talks and renewed-strike risk were linked to a large gold decline.",
+          "limitation": "Reported as much as move; no isolated onset/baseline or complete competing-event control."
+        },
+        {
+          "observation_id": "gold-headline-974789",
+          "headline_id": "marketfeed:974789",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "explicit_reported_link",
+          "reported_move": {
+            "value": 3.4,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SURGED 3.4%",
+            "event_window_return": false
+          },
+          "lesson": "Cancellation of planned Iran strikes and deal prospects were linked to a large gold gain.",
+          "limitation": "This is a reported episode attribution, not a guaranteed response to all de-escalation."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-959090",
+          "headline_id": "marketfeed:959090",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "explicit_reported_link",
+          "reported_move": {
+            "value": 0.4,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "as_much_as",
+            "source_phrase": "GOLD ROSE AS MUCH AS 0.4%",
+            "event_window_return": false
+          },
+          "lesson": "A strike delay also accompanied only a modest reported gold rise.",
+          "limitation": "Different surprise, scope and background conditions; this does not calibrate a ratio to the June cancellation.",
+          "counterexample_type": "same_broad_channel_modest_response"
+        },
+        {
+          "observation_id": "gold-headline-980388",
+          "headline_id": "marketfeed:980388",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "explicit_reported_link",
+          "reported_move": null,
+          "lesson": "Hawkish Fed concerns were reported to outweigh Iran-deal relief.",
+          "limitation": "No magnitude or isolated contribution is supplied.",
+          "counterexample_type": "competing_driver_overrides_relief"
+        }
+      ]
+    },
+    "us_rates_treasury_yields": {
+      "influence_guidance": {
+        "potential_power": "high_conditional",
+        "guideline": "Gold has substantial reported sensitivity to changes in the expected policy/yield path, including communication and debt management. Actual hikes are not automatically more influential than expectation surprises.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "medium",
+          "isolated_magnitude": "low",
+          "reason": "Multiple explicit gold/rate links exist, but direct macro episodes are confounded and daily/session/intraday horizons differ.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "Material unexpected policy-path, credible guidance, data or funding/debt-management change",
+          "Meaningful change relative to what was already priced"
+        ],
+        "reduce_power_when": [
+          "Expected decision with little change in guidance",
+          "Small data surprise or opposing growth/confidence effects",
+          "Treating an entire reported session move as the isolated announcement effect"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-979510",
+          "headline_id": "marketfeed:979510",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "explicit_reported_link",
+          "reported_move": null,
+          "lesson": "A hawkish debut and pricing of a future hike were linked to a sharp decline before an actual hike.",
+          "limitation": "Sharp is qualitative; level4265 is not a return or an event-window magnitude."
+        },
+        {
+          "observation_id": "gold-headline-997201",
+          "headline_id": "marketfeed:997201",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "explicit_reported_link",
+          "reported_move": {
+            "value": 1.3,
+            "unit": "percent",
+            "period": "session_settlement",
+            "qualifier": "reported",
+            "source_phrase": "SPOT GOLD SETTLING 1.3% HIGHER",
+            "event_window_return": false
+          },
+          "lesson": "Softer-than-expected inflation reduced near-term hike expectations and gold settled higher.",
+          "limitation": "Reported session settlement, not an isolated CPI-event return; preserve the Fed warning against extrapolating one print."
+        },
+        {
+          "observation_id": "gold-headline-1021366",
+          "headline_id": "marketfeed:1021366",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": {
+            "value": 3.6,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SURGES 3.6%",
+            "event_window_return": false
+          },
+          "lesson": "A concrete Treasury debt-management surprise coincided with substantial reported gold strength and lower nominal yields/USD.",
+          "limitation": "One coupled event, not isolated rates, dollar and fiscal effects; no return-window start is specified."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-1039681",
+          "headline_id": "marketfeed:1039681",
+          "context_headline_ids": [
+            "marketfeed:1039679"
+          ],
+          "direction": "negative",
+          "attribution": "contextual_pair",
+          "reported_move": {
+            "value": -0.5,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SLIPPED 0.5%",
+            "event_window_return": false
+          },
+          "lesson": "The reported September16 Fed-hike market-wrap episode includes only a modest gold decline, challenging a rule that an actual hike always produces a sharp fall.",
+          "limitation": "The prior contextual message describes the25bp hike; the gold fragment is a broad market wrap, not an independently measured policy-event return.",
+          "counterexample_type": "modest_response_to_material_event"
+        },
+        {
+          "observation_id": "gold-headline-1051867",
+          "headline_id": "marketfeed:1051867",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "explicit_reported_link",
+          "reported_move": {
+            "value": 0.3,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD ROSE 0.3%",
+            "event_window_return": false
+          },
+          "lesson": "Weak jobs data and lower hike expectations accompanied only a0.3% reported rise.",
+          "limitation": "Report timeframe and competing drivers are not isolated; this is not a universal weak-payroll multiplier.",
+          "counterexample_type": "same_broad_channel_modest_response"
+        },
+        {
+          "observation_id": "gold-headline-955440",
+          "headline_id": "marketfeed:955440",
+          "context_headline_ids": [],
+          "direction": "steady",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "Gold was described as steady despite hot inflation, firmer yields and USD.",
+          "limitation": "Steady is qualitative, not exactly0%; no isolated event return is given.",
+          "counterexample_type": "anticipated_direction_not_clear_in_net_move"
+        }
+      ]
+    },
+    "us_dollar": {
+      "influence_guidance": {
+        "potential_power": "potentially_high_but_often_shared",
+        "guideline": "Material dollar repricing can matter strongly for USD gold, but most clear examples also involve rates or geopolitical news. Do not add a separate dollar impact to an already counted macro event.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated",
+          "reason": "USD transmission is repeatedly reported, but the sample does not isolate a dollar-only response coefficient.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "Unexpected material currency/funding or policy development with a credible gold channel",
+          "New USD shock rather than a small cause-free tick"
+        ],
+        "reduce_power_when": [
+          "USD and yields react to the same event",
+          "Other channels dominate",
+          "Inferring a fixed inverse relation from sparse co-moves"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-1021366",
+          "headline_id": "marketfeed:1021366",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": {
+            "value": 3.6,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD SURGES 3.6%",
+            "event_window_return": false
+          },
+          "lesson": "A concrete Treasury debt-management surprise coincided with substantial reported gold strength and lower nominal yields/USD.",
+          "limitation": "One coupled event, not isolated rates, dollar and fiscal effects; no return-window start is specified."
+        },
+        {
+          "observation_id": "gold-headline-951678",
+          "headline_id": "marketfeed:951678",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "A surge was attributed jointly to Iran-deal hopes and lower dollar/yields.",
+          "limitation": "Surge is unquantified; the dollar component cannot be separated from rates or conflict news."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-989017",
+          "headline_id": "marketfeed:989017",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "Gold and USD rose together while investors reassessed the policy outlook.",
+          "limitation": "A market-wrap association does not identify an independent dollar-to-gold effect.",
+          "counterexample_type": "opposite_to_simple_inverse_usd_rule"
+        },
+        {
+          "observation_id": "gold-headline-947947",
+          "headline_id": "marketfeed:947947",
+          "context_headline_ids": [],
+          "direction": "steady",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "A weaker USD linked to yen intervention supported gold, but gold was described as steady.",
+          "limitation": "No exact gold return or isolated FX effect; supportive context need not produce a large net move.",
+          "counterexample_type": "support_without_large_net_response"
+        }
+      ]
+    },
+    "fiscal_currency_confidence": {
+      "influence_guidance": {
+        "potential_power": "potentially_high_low_isolated_evidence",
+        "guideline": "A consequential sovereign/currency-confidence shock may materially change protection demand. The cached fiscal narrative is plausible, but large reported gains here also involve ETF demand or debt-management/yield changes.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated",
+          "reason": "Reported fiscal/debasement narratives exist; neither the monthly rally nor the buyback episode identifies a stand-alone confidence shock return.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "A concrete unexpected credibility or sovereign-financing development changes protection demand",
+          "Material new policy/funding facts, with credibility and implementation status preserved"
+        ],
+        "reduce_power_when": [
+          "Generic debt opinions or unchanged forecasts",
+          "A buyback has only a yield-management channel with no supported confidence interpretation",
+          "Using a month-to-date rally as a one-headline fiscal return"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-1025604",
+          "headline_id": "marketfeed:1025604",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": {
+            "value": 14,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "approximately",
+            "source_phrase": "GOLD REMAINS UP ~14% THIS MONTH",
+            "event_window_return": false
+          },
+          "lesson": "A large reported monthly rise is associated jointly with ETF inflows and fiscal-debasement concerns.",
+          "limitation": "Month-to-date return combines many events and cannot be assigned to either story as its expected impact."
+        },
+        {
+          "observation_id": "gold-headline-1050558",
+          "headline_id": "marketfeed:1050558",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": {
+            "value": 0.5,
+            "unit": "percent",
+            "period": "unspecified_reported_move",
+            "qualifier": "reported",
+            "source_phrase": "GOLD ROSE 0.5%",
+            "event_window_return": false
+          },
+          "lesson": "French fiscal concerns were reported as haven support together with lower US yields and easing hike expectations.",
+          "limitation": "French fiscal risk is not a US fiscal action, and the0.5% reported move is not isolated confidence impact."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-1038847",
+          "headline_id": "marketfeed:1038847",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "reported_support_without_magnitude",
+          "reported_move": {
+            "value": -3,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "more_than",
+            "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+            "event_window_return": false
+          },
+          "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+          "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+          "counterexample_type": "support_does_not_determine_net_return"
+        },
+        {
+          "observation_id": "gold-headline-984005",
+          "headline_id": "marketfeed:984005",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "explicit_reported_link",
+          "reported_move": null,
+          "lesson": "The debasement trade was reported unwinding as tighter Fed expectations pressured gold.",
+          "limitation": "No percentage is supplied for gold; the Bitcoin forecast in this message is not a gold reaction.",
+          "counterexample_type": "monetary_channel_overrides_debasement_narrative"
+        }
+      ]
+    },
+    "central_bank_gold_buying": {
+      "influence_guidance": {
+        "potential_power": "structural_support_near_term_power_uncalibrated",
+        "guideline": "Official demand can be meaningful support, especially a new material program or change in buying capacity. This cache does not support a percentage response or automatic high impact for routine reserve releases.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated",
+          "reason": "Gold-support language exists, but the reaction examples combine official and ETF flows; physical reserve data has no measured price response.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "Unexpected material purchase/sale decision, funded program or buying-capacity change",
+          "Physical quantity and relevant flow period are established"
+        ],
+        "reduce_power_when": [
+          "Routine continuation or widely expected data",
+          "USD valuation/custody change mistaken for purchases",
+          "A combined FX-and-gold budget is treated as physical gold demand"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-1016049",
+          "headline_id": "marketfeed:1016049",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+          "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied."
+        },
+        {
+          "observation_id": "gold-headline-1053412",
+          "headline_id": "marketfeed:1053412",
+          "context_headline_ids": [
+            "marketfeed:1053410"
+          ],
+          "direction": "not_reported",
+          "attribution": "flow_context_no_price_reaction",
+          "reported_move": null,
+          "lesson": "China reported September physical reserves77.47m versus76.73m ounces.",
+          "limitation": "This is quantity context, not a measured gold-price reaction; no influence magnitude can be extracted."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-1038847",
+          "headline_id": "marketfeed:1038847",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "reported_support_without_magnitude",
+          "reported_move": {
+            "value": -3,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "more_than",
+            "source_phrase": "GOLD IS DOWN MORE THAN 3% IN SEPTEMBER",
+            "event_window_return": false
+          },
+          "lesson": "Gold can fall during a month despite reports of continued official buying and debasement support.",
+          "limitation": "This is month-to-date performance, not a response to a single purchase or fiscal headline; official buying is not isolated.",
+          "counterexample_type": "support_does_not_determine_net_return"
+        },
+        {
+          "observation_id": "gold-headline-1053410",
+          "headline_id": "marketfeed:1053410",
+          "context_headline_ids": [
+            "marketfeed:1053412"
+          ],
+          "direction": "not_reported",
+          "attribution": "flow_context_no_price_reaction",
+          "reported_move": null,
+          "lesson": "USD reserve value fell while physical ounces increased.",
+          "limitation": "Valuation is not purchases, sales or a gold-price return measured around this release.",
+          "counterexample_type": "valuation_is_not_flow_or_price_impact"
+        }
+      ]
+    },
+    "gold_investment_demand": {
+      "influence_guidance": {
+        "potential_power": "potentially_material_isolated_power_uncalibrated",
+        "guideline": "A new material change in private gold buying or redemption pressure can matter. The cache links flows to support, but does not provide a clean one-flow-event price-response estimate.",
+        "expected_return_percent": null,
+        "confidence": {
+          "mechanism": "medium",
+          "relative_power": "low",
+          "isolated_magnitude": "not_estimated",
+          "reason": "Clear support attributions and flow data exist, but combined official demand, fiscal narratives, crowding and reverse causality limit impact calibration.",
+          "assessment_type": "qualitative_editorial_not_statistical"
+        },
+        "high_power_conditions": [
+          "Unexpected material net-flow/commitment change relative to recent context",
+          "Identify the gold vehicle, region and measurement period"
+        ],
+        "reduce_power_when": [
+          "AUM valuation/turnover substituted for net flows",
+          "Overlapping local/global or cumulative amounts are added",
+          "Large flow amount or long streak is assumed to guarantee a large future return"
+        ]
+      },
+      "historical_reactions": [
+        {
+          "observation_id": "gold-headline-1016049",
+          "headline_id": "marketfeed:1016049",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": null,
+          "lesson": "ETF and official buying are both reported as support while oil/rate risks oppose them.",
+          "limitation": "No percentage, measurement period, or isolated split between private and official demand is supplied."
+        },
+        {
+          "observation_id": "gold-headline-1025604",
+          "headline_id": "marketfeed:1025604",
+          "context_headline_ids": [],
+          "direction": "positive",
+          "attribution": "joint_reported_link",
+          "reported_move": {
+            "value": 14,
+            "unit": "percent",
+            "period": "month_to_date",
+            "qualifier": "approximately",
+            "source_phrase": "GOLD REMAINS UP ~14% THIS MONTH",
+            "event_window_return": false
+          },
+          "lesson": "A large reported monthly rise is associated jointly with ETF inflows and fiscal-debasement concerns.",
+          "limitation": "Month-to-date return combines many events and cannot be assigned to either story as its expected impact."
+        }
+      ],
+      "counterexamples": [
+        {
+          "observation_id": "gold-headline-1019709",
+          "headline_id": "marketfeed:1019709",
+          "context_headline_ids": [],
+          "direction": "not_reported",
+          "attribution": "flow_context_no_price_reaction",
+          "reported_move": null,
+          "lesson": "Large gold-fund inflows were accompanied by a warning about excessively bullish investor positioning.",
+          "limitation": "No subsequent gold return is supplied and a crowding warning does not prove reversal. This is limiting evidence, not a measured opposite-price response.",
+          "counterexample_type": "competing_signal_no_isolated_reaction"
+        },
+        {
+          "observation_id": "gold-headline-987912",
+          "headline_id": "marketfeed:987912",
+          "context_headline_ids": [],
+          "direction": "negative",
+          "attribution": "explicit_reported_link",
+          "reported_move": null,
+          "lesson": "Fading retail enthusiasm was linked to gold heading for a very weak quarter.",
+          "limitation": "Heads for is prospective quarter-ranking language, not a finalized return or evidence that the August ETF flows caused weakness. This limits extrapolation across regimes.",
+          "counterexample_type": "horizon_and_regime_limit"
+        }
+      ]
+    }
+  },
+  "policy": [
+    "Historical percentages and sharp/surge wording describe reported observations, not expected future returns or universal thresholds.",
+    "Confidence is qualitative source review, not a probability, regression or statistical interval. Numerical isolated impact remains low confidence or not estimated.",
+    "Reported publication UTC, event onset and return measurement period differ. No unknown event-window start is invented; a session/month-to-date/multi-day move is not a one-headline return.",
+    "Use surprise, consequence, scale, funding/transmission and competing channels to judge new headlines. A later price move is never required for new-event relevance or high significance.",
+    "Shared observation IDs identify reused historical evidence across stories; do not add percentages or count them as independent shocks. Canonical event identity remains pending.",
+    "Counterexamples include explicit contrary/modest reactions and labelled evidence gaps; a missing magnitude or caution is not fabricated as an observed reversal.",
+    "Physical ounces/flow amounts, bond-yield basis points, Bitcoin returns and gold-price returns are distinct. No magnitude is inferred for a story from another asset or a valuation change.",
+    "Evidence cutoff remains October12,2026 exclusive. This enrichment was created later and was not available at historical decision time."
+  ]
+}

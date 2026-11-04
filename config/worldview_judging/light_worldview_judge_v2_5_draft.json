@@ -1,0 +1,61 @@
+{
+  "version": "light-worldview-judge-v2.5-draft",
+  "status": "draft_saved_not_activated",
+  "created_at_utc": "2026-10-27T16:05:58+00:00",
+  "parent": "light-worldview-judge-v2.4-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_5_draft.txt",
+    "sha256": "d7d0a817f5ed15cf07bc51714677192b10d2a5fc3a767311c7079ab8755dbe4b"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_4_draft.txt",
+    "sha256": "39d036d8d3481e4ac49f080a36bed31573f683f3590680fa2e02c8e7738b018c"
+  },
+  "change": "Reported consequence calibration, qualitative High support, conditional-risk/measurement/event-focus/coverage safeguards. Same seven-field contract.",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "other",
+    "uncertain"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/other:strength=null,direction=unclear;uncertain:strength=pending.",
+  "compatibility": "Cooked prompt prepared offline; previous frozen/default runners unchanged. Future calls must pin the new prompt/reference layout explicitly.",
+  "worldview_compatibility": "Mechanism-only projection preferred. Ignore embedded grading labels in legacy cards while retaining factual conditions/limitations.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "offline_checks": {
+    "example_json_parses": true,
+    "same_seven_field_contract": true,
+    "importance_owned_by_judge": true,
+    "model_quality_tested": false
+  },
+  "cooked_reference_version": "gold-worldview-v2.4.1-mechanisms-v2"
+}

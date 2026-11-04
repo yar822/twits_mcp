@@ -1,0 +1,30 @@
+{
+  "version": "light-worldview-v2-observed-strength-draft",
+  "status": "draft_not_activated_or_llm_tested",
+  "created_at_utc": "2026-10-27T09:25:11Z",
+  "parent": "light-worldview-v1-draft",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_observed_strength_draft.txt",
+      "sha256": "92b3cae5ea9420782cfcf4ff4baa9c45a3fa923f802abd9631cc0275b9450c2f"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_observed_strength_draft.txt",
+      "sha256": "845de845b2824b95a7524333110402ece8548cf36f52ea30dbe1217c2f5454da"
+    }
+  },
+  "added_topic_fields": [
+    "potentially_strong_when",
+    "usually_weak_when",
+    "strength_evidence"
+  ],
+  "strength_evidence_fields": {
+    "summary": "short text",
+    "strong_basis": "observed|inferred|insufficient",
+    "weak_basis": "observed|inferred|insufficient",
+    "evidence_ids": "up to3 supplied numeric IDs; empty only if strength evidence insufficient"
+  },
+  "input_contract": "Numeric source ID and full original text only; cutoff and dates validated locally; no later evidence.",
+  "execution_note": "Before a future authorized run, adapt validator/report renderer to these new fields and freeze new prompt/harness provenance. Existing runners/worldviews remain unchanged.",
+  "new_llm_calls": 0
+}

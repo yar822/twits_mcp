@@ -1,0 +1,20 @@
+'use strict';
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),assert=require('node:assert/strict');
+const {create}=require('../llm_backend/relay/client.cjs');
+const dir=process.argv[2];
+const policy={version:'shared-task-scheduler-v1.0',startConcurrency:1,maxConcurrency:1,normalIntervalMs:1,rateBackoffMs:10,capacityWindowMs:100,leaseTtlMs:1000,jobTtlMs:1000};
+(async()=>{
+ const c=create(dir,policy);await c.register('job',process.pid,1);await c.enqueue({id:'task',jobId:'job',eligibleAt:0});const admission=await c.admit('job');
+ const files={promptFile:'prompt.txt',audit:'audit.jsonl',responseFile:'response.sse',wireMessagesFile:'wire.json',outboundFile:'outbound.json'};
+ for(const k in files)files[k]=path.join(dir,files[k]);
+ fs.writeFileSync(files.promptFile,'prompt');fs.writeFileSync(files.wireMessagesFile,JSON.stringify([{role:'system',content:'Frozen system'},{role:'user',content:'{"sources":[{"source_id":1,"text":"Original"}]}'}]));
+ let calls=0;globalThis.fetch=async(_url,request)=>{calls++;const b=JSON.parse(request.body);assert.equal(b.model,'GLM-5.3');assert.equal(b.output_config.effort,'low');assert.equal(b.messages.length,1);return new Response('data: {"type":"message_stop"}\n\n',{status:200});};
+ const spec={...files,controller:dir,schedulerPolicy:policy,schedulerLease:admission.lease.id,model:'GLM-5.3',effort:'low',maxOutputTokens:32768,connectTimeoutMs:30000,responseTimeoutMs:1200000};
+ const specFile=path.join(dir,'spec.json');fs.writeFileSync(specFile,JSON.stringify(spec));process.env.TWITS_ZCODE_SPEC=specFile;process.argv.push('--prompt','__TWITS_INLINE__');
+ require('../llm_backend/adapters/zcode_relay_guard_v1.cjs');
+ const response=await fetch('https://api.z.ai/api/anthropic/v1/messages',{method:'POST',body:JSON.stringify({model:'GLM-5.3',stream:true,messages:[]})});
+ assert.equal((await c.snapshot()).leases.length,1);await response.text();
+ assert.equal((await c.snapshot()).leases.length,0);assert.equal(calls,1);
+ await assert.rejects(fetch('https://api.z.ai/api/anthropic/v1/messages',{method:'POST',body:'{}'}),/one connection/);
+ console.log('Single admitted connection; frozen model/input; release before JSON repair; second send rejected');
+})().catch(e=>{console.error(e);process.exitCode=1});

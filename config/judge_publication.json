@@ -1,0 +1,60 @@
+{
+  "version": "light-judge-publication-v2",
+  "default_configurations": {
+    "gold": "gold-judge294-world257-glm53-low"
+  },
+  "configurations": {
+    "gold": {
+      "legacy:light-worldview-judge-v2.8-draft:gold-light-worldview-v2.5.4-observed-reviewed-v1:GLM-5.3:low": {
+        "judge_version": "light-worldview-judge-v2.8-draft",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "worldview_construction_version": "gold-light-worldview-v2.5.4-observed-reviewed-v1"
+      },
+      "gold-judge294-world257-glm53-low": {
+        "judge_version": "light-worldview-judge-v2.9.4-draft",
+        "worldview_construction_version": "light-worldview-v2.5.7",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.0"
+      }
+    }
+  },
+  "datasets": {
+    "gold": {
+      "gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1": {
+        "manifest_path": "worldview_output/gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1/manifest.json",
+        "manifest_sha256": "832777a23cb25800cfea3408f60fc744cc0207c06a8bff52be7f24eb98d4f820",
+        "configuration_version": "legacy:light-worldview-judge-v2.8-draft:gold-light-worldview-v2.5.4-observed-reviewed-v1:GLM-5.3:low"
+      },
+      "gold_judge294_world257_dated_20261102_v1": {
+        "configuration_version": "gold-judge294-world257-glm53-low",
+        "manifest_path": "worldview_output/gold_judge294_world257_dated_20261102_v1/manifest.json",
+        "manifest_sha256": "948f3ec083a8d112f2c8afc5b5374fd322b3851aace312d1d6fd13c773d9e4f3",
+        "registered_at_utc": "2026-11-02T07:32:24.944752Z"
+      },
+      "gold_judge294_world257_dated_with_legacy_warmup_20261102_v1": {
+        "configuration_version": "gold-judge294-world257-glm53-low",
+        "manifest_path": "worldview_output/gold_judge294_world257_dated_with_legacy_warmup_20261102_v1/manifest.json",
+        "manifest_sha256": "aa952365b4b06bcabe0c5d09c54aa784138bc6b36b8388c4a545938ea59d1ebe",
+        "registered_at_utc": "2026-11-02T07:52:46.246528Z"
+      }
+    }
+  },
+  "configuration_datasets": {
+    "gold": {
+      "legacy:light-worldview-judge-v2.8-draft:gold-light-worldview-v2.5.4-observed-reviewed-v1:GLM-5.3:low": "gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1",
+      "gold-judge294-world257-glm53-low": "gold_judge294_world257_dated_with_legacy_warmup_20261102_v1"
+    }
+  },
+  "current": {
+    "gold": {
+      "manifest_path": "worldview_output/gold_judge294_world257_dated_with_legacy_warmup_20261102_v1/manifest.json",
+      "manifest_sha256": "aa952365b4b06bcabe0c5d09c54aa784138bc6b36b8388c4a545938ea59d1ebe"
+    }
+  },
+  "revision": 5,
+  "updated_at_utc": "2026-11-02T07:52:46.433921Z"
+}

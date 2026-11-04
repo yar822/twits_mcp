@@ -1,0 +1,1866 @@
+{
+  "version": "gold-light-worldview-v2.5.7-source-reviewed-v2",
+  "prompt_version": "light-worldview-v2.5.7",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2025-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+  "lookback_calendar_months": 6,
+  "available_at_utc": "2026-10-31T21:11:16.619009Z",
+  "harness": "worldview-snapshot-construction-v1.1",
+  "continuation": "worldview-refinement-presend-continuation-v1.1",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "application": "retrospective_source_bounded",
+  "parent_refined_path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\gold\\gold_light_worldview_v2_5_7_20251020_max_20261031_v3\\outputs\\refined.json",
+  "parent_refined_sha256": "d80f9e8040fe11285b32f907ffe6fc573ac71b201b9179fff12cbe4baa01f010",
+  "source_payload_sha256": "68eec680d0b6431365797fec7af8374c6d4836ce94b1ee56070fef0940fcc6ad",
+  "local_corrections": 23,
+  "published": false,
+  "result": {
+    "summary": "Mechanisms for USD gold: Fed-independence politics; US data and Fed rate path; US-China and broader trade policy; gold-specific tariff rulings; armed-conflict risk; central-bank reserve demand; Chinese and global ETF flows and positioning; US shutdowns; sovereign-credit stress; banking fears. Transmission runs through haven demand, the dollar, real yields and physical-market access. Headline-grade, multi-driver evidence with contrary episodes preserved.",
+    "topics": [
+      {
+        "id": "fed_independence_politics",
+        "name": "Political pressure on Federal Reserve independence",
+        "scope": "Executive-branch attacks on the Fed, leadership threats and personnel moves, and perceived erosion of Fed independence, via dollar confidence and policy credibility.",
+        "subtopics": [
+          "Attacks on Fed chair",
+          "Fire/replace threats",
+          "Governor appointments and removals",
+          "Independence erosion",
+          "Pressure for easing"
+        ],
+        "mechanism": "Attacks or personnel actions raise perceived risk of politically driven policy and institutional erosion; questioned credibility can weaken the dollar and shift haven demand toward gold, lifting it. De-escalation, such as affirming the chair stays, can firm the dollar and pull gold back. Demands for easier policy also work through expected rates alongside the credibility channel.",
+        "positive_change": {
+          "scenario": "New attacks on the chair, threats to remove leadership, politicizing personnel moves or executive demands for easier policy",
+          "effect": "Possible dollar-confidence erosion and haven bid lifting gold",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Affirmation that the chair stays, or credible de-escalation of the feud",
+          "effect": "Possible dollar rebound and partial gold pullback",
+          "basis": "supported"
+        },
+        "business_as_usual": "Verbal attacks, contested removal claims and appointment disputes persist; new statements or steps can shift dollar confidence.",
+        "ambiguity": "A governor appointment coincided with a dollar slide and gold surge; a reported removal letter met refusal to resign, its legal effect unresolved. Episodes share days with trade, data and dollar news, so the channel is rarely isolated.",
+        "evidence_limits": "Headline-level attribution; several reactions unquantified; concurrent trade, data and dollar moves confound episodes.",
+        "observed_strength": [
+          {
+            "event": "Trump escalates attacks on Fed chair Powell",
+            "reported_response": "Gold futures up over 3%, topping $3,400/oz for the first time; analyst says further escalation would keep gold outperforming",
+            "limits": "Single analyst quote; last futures print, not isolated effect",
+            "evidence_ids": [
+              647925
+            ]
+          },
+          {
+            "event": "Trump says he had no intention of firing Powell",
+            "reported_response": "Gold drops as stocks and bitcoin pop",
+            "limits": "No magnitude; risk-on attribution",
+            "evidence_ids": [
+              649004
+            ]
+          },
+          {
+            "event": "Trump says he won't fire Powell",
+            "reported_response": "Gold falls on stronger dollar",
+            "limits": "Dollar attribution; size unreported",
+            "evidence_ids": [
+              716757
+            ]
+          },
+          {
+            "event": "Trump posts letter removing Fed governor Cook with immediate effect; Cook says she will not resign",
+            "reported_response": "XAU outperforms after the letter; gold trims its drop",
+            "limits": "Removal effect contested; second wire garbled; unquantified",
+            "evidence_ids": [
+              766449,
+              766121
+            ]
+          },
+          {
+            "event": "Trump appoints Miran Fed governor, replacing Kugler",
+            "reported_response": "Dollar dumps; gold and crypto surge",
+            "limits": "Headline only; no gold magnitude",
+            "evidence_ids": [
+              752711
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Trump",
+              "President Trump",
+              "White House",
+              "the administration",
+              "US president"
+            ],
+            [
+              "attacks",
+              "attack",
+              "slams",
+              "lashes out",
+              "berates",
+              "blasts",
+              "criticizes",
+              "mocks",
+              "ridicules",
+              "calls",
+              "feud with"
+            ],
+            [
+              "Powell",
+              "Fed chair",
+              "Federal Reserve chair",
+              "Fed chief",
+              "central bank chief",
+              "Fed leadership",
+              "the Fed"
+            ]
+          ],
+          [
+            [
+              "fire",
+              "fires",
+              "firing",
+              "remove",
+              "removes",
+              "removing",
+              "oust",
+              "ousting",
+              "dismiss",
+              "dismissal",
+              "replace",
+              "replacing",
+              "demote",
+              "termination",
+              "threatens to fire"
+            ],
+            [
+              "Powell",
+              "Fed chair",
+              "Federal Reserve chair",
+              "Fed chief",
+              "Fed governor",
+              "Federal Reserve governor",
+              "Fed board",
+              "Fed leadership"
+            ]
+          ],
+          [
+            [
+              "appoints",
+              "nominates",
+              "names",
+              "picks",
+              "swears in",
+              "reshuffle",
+              "replacing"
+            ],
+            [
+              "Fed governor",
+              "Federal Reserve governor",
+              "Fed board",
+              "Federal Reserve Board",
+              "Fed leadership",
+              "vice chair"
+            ]
+          ],
+          [
+            [
+              "Fed independence",
+              "central bank independence",
+              "independence of the Fed",
+              "political interference in the Fed",
+              "politicize the Fed",
+              "politicization of the Fed",
+              "Fed autonomy",
+              "Fed credibility",
+              "attack on the Fed",
+              "pressure on the Fed",
+              "undermining the Fed"
+            ]
+          ],
+          [
+            [
+              "Trump",
+              "President Trump",
+              "White House",
+              "the administration"
+            ],
+            [
+              "Fed",
+              "Federal Reserve",
+              "Powell",
+              "Fed chair"
+            ],
+            [
+              "demands",
+              "insists",
+              "pressuring",
+              "pressure",
+              "calls on",
+              "urges",
+              "unless"
+            ],
+            [
+              "rate cuts",
+              "lower rates",
+              "lower interest rates",
+              "cut rates",
+              "easing",
+              "ease policy"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          647925,
+          649004,
+          766449
+        ]
+      },
+      {
+        "id": "us_data_fed_rate_path",
+        "name": "US data and Fed policy path",
+        "scope": "US inflation, labor and activity releases plus Fed decisions, minutes and speeches shifting the expected rate path, via yields and the dollar.",
+        "subtopics": [
+          "CPI/PPI/PCE",
+          "NFP/ADP/claims",
+          "Activity data",
+          "FOMC decisions and minutes",
+          "Speeches and guidance"
+        ],
+        "mechanism": "Weaker data lowers expected policy rates; yields and the dollar tend to ease, cutting gold's opportunity cost, so gold is bid; strong data or cautious guidance reverses the chain. A decision and its communication can diverge—gold printed a record after a 25bp cut, then fell as the chair spoke and the dollar rose.",
+        "positive_change": {
+          "scenario": "Soft inflation or labor data, or dovish Fed signals, deepen cut expectations",
+          "effect": "Possible lower yields and dollar, lifting gold",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hot inflation, strong jobs or cautious commentary pare cut bets",
+          "effect": "Possible higher yields/dollar and gold decline",
+          "basis": "supported"
+        },
+        "business_as_usual": "Scheduled releases, minutes and speeches continue; shutdown-suspended prints shift information flow to private substitutes.",
+        "ambiguity": "Soft data also feeds a growth-fear haven channel that can reinforce rates; some dovish-signals days still saw gold slip. Yield, dollar and risk-appetite channels can conflict same-day.",
+        "evidence_limits": "Same-day dollar and equity moves confound attribution; source marks are not isolated effects; rate-path framing is reporter interpretation.",
+        "observed_strength": [
+          {
+            "event": "Strong US jobs report",
+            "reported_response": "Gold dropped nearly 1% as July Fed cut hopes crushed",
+            "limits": "Single-day rate-path attribution",
+            "evidence_ids": [
+              705751
+            ]
+          },
+          {
+            "event": "US PPI data",
+            "reported_response": "Spot gold last up 0.8% at $3,653.89/oz after the release; separate wire: soft PPI lifts gold amid rate-cut expectations",
+            "limits": "Last mark after release, not isolated PPI effect",
+            "evidence_ids": [
+              777407,
+              777865
+            ]
+          },
+          {
+            "event": "Fed cuts 25bp; chair speaks",
+            "reported_response": "Gold hit an all-time high as Powell spoke after the cut; spot last down 0.8% at $3,660.69; dollar rose amid the cut and statements",
+            "limits": "Decision vs statements not separated; intraday reversal; last marks",
+            "evidence_ids": [
+              782869,
+              782917,
+              783242
+            ]
+          },
+          {
+            "event": "Fed chair signals possible September cut (Jackson Hole)",
+            "reported_response": "Gold held near $3,370; swaps priced ~85% easing chance; yields fell, dollar weakened; hedge funds trimmed bullish bets",
+            "limits": "Co-reported conditions, not isolated causation",
+            "evidence_ids": [
+              765201
+            ]
+          },
+          {
+            "event": "Same dovish signal, separate report",
+            "reported_response": "XAU/USD slides to $3,350 despite the dovish tone",
+            "limits": "Contrary sign; source gives no cause",
+            "evidence_ids": [
+              765211
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "US",
+              "United States",
+              "American",
+              "Washington",
+              "U.S.",
+              "U.S",
+              "USA"
+            ],
+            [
+              "CPI",
+              "PPI",
+              "PCE",
+              "consumer prices",
+              "consumer price index",
+              "producer prices",
+              "producer price index",
+              "personal consumption expenditures",
+              "inflation data",
+              "inflation report",
+              "core inflation",
+              "payrolls",
+              "jobs report",
+              "nonfarm payrolls",
+              "NFP",
+              "ADP",
+              "employment report",
+              "jobless claims",
+              "unemployment rate",
+              "retail sales",
+              "ISM",
+              "PMI",
+              "durable goods",
+              "consumer confidence",
+              "GDP",
+              "economic data"
+            ]
+          ],
+          [
+            [
+              "nonfarm payrolls",
+              "US payrolls",
+              "US CPI",
+              "US PPI",
+              "US PCE",
+              "US inflation",
+              "US jobs report",
+              "US retail sales",
+              "US GDP",
+              "initial jobless claims",
+              "ADP employment",
+              "US economic data",
+              "US data"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "the Fed"
+            ],
+            [
+              "cuts rates",
+              "cut rates",
+              "raise rates",
+              "raises rates",
+              "hike rates",
+              "hikes rates",
+              "lowers rates",
+              "slashes rates",
+              "slashing rates",
+              "holds rates",
+              "leaves rates unchanged",
+              "rate cut",
+              "rate hike",
+              "interest rate decision",
+              "policy rate",
+              "federal funds rate",
+              "basis points",
+              "bps",
+              "25bps",
+              "easing",
+              "tightening"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Fed chair",
+              "Federal Reserve chair",
+              "Powell",
+              "FOMC minutes",
+              "beige book"
+            ],
+            [
+              "says",
+              "said",
+              "expects",
+              "sees",
+              "signals",
+              "warns",
+              "notes",
+              "tells",
+              "projects",
+              "forecasts",
+              "anticipates",
+              "remarks",
+              "speech",
+              "testimony",
+              "press conference",
+              "minutes",
+              "guidance",
+              "believes",
+              "believe"
+            ],
+            [
+              "rates",
+              "rate path",
+              "interest rates",
+              "inflation",
+              "policy",
+              "easing",
+              "tightening",
+              "rate cuts",
+              "labor market",
+              "economic outlook"
+            ]
+          ],
+          [
+            [
+              "rate cut bets",
+              "rate cut expectations",
+              "rate cut hopes",
+              "rate cut odds",
+              "pricing in rate cuts",
+              "pricing in cuts",
+              "markets pricing",
+              "swap markets",
+              "rate path",
+              "dovish repricing",
+              "September rate cut",
+              "rate cut speculation",
+              "bets on rate cuts",
+              "bets on Fed cuts"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          777407,
+          782917,
+          705751
+        ]
+      },
+      {
+        "id": "us_china_trade_axis",
+        "name": "US-China trade relations",
+        "scope": "US-China tariff escalation and de-escalation: threats, truces, tariff-cut deals, talks and summits, breach accusations, devaluation fears and rare-earth/export-control frictions.",
+        "subtopics": [
+          "Tariff threats and escalation",
+          "Truces and tariff-cut deals",
+          "Talks, calls, summits",
+          "Breach accusations",
+          "Devaluation fears"
+        ],
+        "mechanism": "Escalation raises trade-war and growth risk; haven demand rises and the dollar often weakens, bidding gold, partly as a hedge against feared sharp currency devaluations. De-escalation reverses both: spot gold was last down 3% after a tariff-slash deal amid risk-on. Talk headlines can move prices before execution; breach reports reignited the bid.",
+        "positive_change": {
+          "scenario": "New tariff hikes, extreme-rate threats, collapsed talks or breach accusations",
+          "effect": "Possible renewed haven bid and gold rally, including devaluation hedging",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Truce, tariff-slash deal or constructive summit progress",
+          "effect": "Possible sharp gold pullback in risk-on, firmer-dollar conditions",
+          "basis": "supported"
+        },
+        "business_as_usual": "Consultation mechanisms and periodic talks continue; headlines can move gold either way; Chinese buying pace interacts with the truce backdrop.",
+        "ambiguity": "Sign instability: softened rhetoric once saw gold and silver soar; 'evaluating talks' wires preceded meltups; expectations around talks are unstable.",
+        "evidence_limits": "Multi-driver sessions; deal reactions bundle haven, dollar and devaluation channels; several moves qualitative.",
+        "observed_strength": [
+          {
+            "event": "US and China reach deal to slash tariffs",
+            "reported_response": "Spot gold last down 3%",
+            "limits": "Risk-on session; several haven drivers unwound; last mark",
+            "evidence_ids": [
+              662811
+            ]
+          },
+          {
+            "event": "US-China agree to cut reciprocal tariffs by 115% for 90 days (overnight digest)",
+            "reported_response": "Immediate risk-on: DXY, ES, crude bid; XAU and fixed income hit",
+            "limits": "Digest framing; no gold size",
+            "evidence_ids": [
+              663070
+            ]
+          },
+          {
+            "event": "China commodity-futures open after first round of US-China talks",
+            "reported_response": "Gold -2.2% while most other reported China commodity futures opened higher",
+            "limits": "China opening report; gold contract/exchange not explicitly identified; distinct from USD spot",
+            "evidence_ids": [
+              662659
+            ]
+          },
+          {
+            "event": "Optimism US-China talks will resume in Switzerland",
+            "reported_response": "Gold fell 1.6% after a strong two-day rally",
+            "limits": "Anticipation pricing; officials confirming talks only",
+            "evidence_ids": [
+              658773
+            ]
+          },
+          {
+            "event": "Trump's 100% tariff threats on China",
+            "reported_response": "XAU/USD forecast near $4,050 on safe-haven demand; spot above $4,000 after the comments",
+            "limits": "Forecast headline plus after-comment mark; no isolated size",
+            "evidence_ids": [
+              802123,
+              801106
+            ]
+          },
+          {
+            "event": "Trump softens China rhetoric",
+            "reported_response": "Stock futures jumped; gold and silver also soared (contrary to usual de-escalation sign)",
+            "limits": "Single wire; other drivers not identified",
+            "evidence_ids": [
+              802691
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "US",
+              "United States",
+              "Washington",
+              "Trump",
+              "White House"
+            ],
+            [
+              "China",
+              "Chinese",
+              "Beijing",
+              "Xi"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "trade war",
+              "trade tension",
+              "trade tensions",
+              "trade talks",
+              "trade deal",
+              "trade negotiations",
+              "trade agreement",
+              "trade truce",
+              "trade relations",
+              "trade terms",
+              "rare earth",
+              "rare earths",
+              "export controls",
+              "retaliation",
+              "retaliatory",
+              "sanctions",
+              "trade escalation"
+            ]
+          ],
+          [
+            [
+              "US-China trade",
+              "US China trade",
+              "US-China talks",
+              "US China talks",
+              "US-China tensions",
+              "US-China deal",
+              "US-China relations",
+              "US and China",
+              "Trump-Xi",
+              "Trump Xi call",
+              "Trump Xi summit",
+              "reciprocal tariffs",
+              "trade consultation mechanism",
+              "tariff truce",
+              "Phase One"
+            ]
+          ],
+          [
+            [
+              "breach",
+              "breached",
+              "breaching",
+              "violates",
+              "violated",
+              "reneges",
+              "reneging",
+              "backs out",
+              "backs away",
+              "undermining the deal"
+            ],
+            [
+              "trade deal",
+              "the deal",
+              "agreement",
+              "tariff deal",
+              "commitments"
+            ],
+            [
+              "China",
+              "Chinese",
+              "Beijing",
+              "US",
+              "United States",
+              "Washington"
+            ]
+          ],
+          [
+            [
+              "devaluation",
+              "devalue",
+              "devalues",
+              "currency devaluation",
+              "sharp currency devaluations",
+              "yuan devaluation",
+              "renminbi devaluation",
+              "competitive devaluation"
+            ],
+            [
+              "China",
+              "yuan",
+              "renminbi",
+              "Beijing",
+              "truce",
+              "tariffs",
+              "trade war"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          662811,
+          663070,
+          802123
+        ]
+      },
+      {
+        "id": "broader_trade_policy",
+        "name": "Broader US trade policy: deals, deadlines, legal challenges",
+        "scope": "US tariff actions toward other partners, sectoral threats, deadline/letter mechanics, baseline rates, and legal challenges to tariffs, via trade uncertainty and haven demand.",
+        "subtopics": [
+          "Partner deal progress",
+          "Sectoral tariff threats and delays",
+          "Deadlines, letters, baselines",
+          "Tariff court rulings and appeals"
+        ],
+        "mechanism": "New threats, confirmed deadlines or sectoral tariffs raise trade uncertainty and haven demand, bidding gold alongside bonds. Deals or eased sectoral tariffs cool haven demand and gold eases; a firmer dollar can compound the fall. Legal outcomes work through expected tariff durability: separate reports tied a 1% fall to a court block and a session high to confidence the ruling would be overturned.",
+        "positive_change": {
+          "scenario": "New sectoral threats, confirmed non-extended deadlines or tariff letters",
+          "effect": "Possible haven bid lifting gold with bonds",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Deal announcements or delayed/eased tariffs",
+          "effect": "Possible easing of haven demand and gold decline",
+          "basis": "supported"
+        },
+        "business_as_usual": "Negotiations with multiple partners, pending appeals and set deadlines continue; tariff-linked uncertainty persists across sessions.",
+        "ambiguity": "Baseline-setting can cap worst-case scenarios while extending tariff duration—net sign unclear. Court outcomes remain contested pending appeal. Deal-day equity and currency moves share the session; Fed speakers often pending.",
+        "evidence_limits": "Many deal reactions qualitative (tumbles, slips); multi-catalyst sessions; reversal expectations unverifiable.",
+        "observed_strength": [
+          {
+            "event": "US trade court blocks Trump tariffs",
+            "reported_response": "Spot gold fell 1% to $3,257.57/oz",
+            "limits": "Sign contested; separate report saw session high on reversal confidence",
+            "evidence_ids": [
+              675163
+            ]
+          },
+          {
+            "event": "Market confident trade-court ruling will be overturned",
+            "reported_response": "Gold at session high",
+            "limits": "Reporter attribution; no magnitude",
+            "evidence_ids": [
+              675540
+            ]
+          },
+          {
+            "event": "Report US and EU close in on 15% tariff deal",
+            "reported_response": "Gold tumbles as stocks and euro surge",
+            "limits": "Report-stage deal, not executed; no magnitude",
+            "evidence_ids": [
+              727120
+            ]
+          },
+          {
+            "event": "Trump threatens 25% tariff on Apple, 50% on Europe",
+            "reported_response": "Stock futures slide; bonds and bullion bid",
+            "limits": "No gold magnitude",
+            "evidence_ids": [
+              672078
+            ]
+          },
+          {
+            "event": "Trump eases auto tariffs",
+            "reported_response": "Gold steadies near $3,316/oz as haven demand cools slightly",
+            "limits": "Modest; weak US data same day; YTD gains noted as backdrop",
+            "evidence_ids": [
+              654001
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "United States",
+              "US",
+              "Washington",
+              "Trump",
+              "White House",
+              "USTR",
+              "America",
+              "American"
+            ],
+            [
+              "trade deal",
+              "tariff deal",
+              "trade agreement",
+              "trade pact",
+              "trade terms",
+              "trade framework",
+              "tariffs",
+              "tariff",
+              "trade war",
+              "trade policy",
+              "trade negotiations",
+              "trade talks"
+            ]
+          ],
+          [
+            [
+              "tariff",
+              "tariffs",
+              "Section 232",
+              "import duty",
+              "import duties"
+            ],
+            [
+              "autos",
+              "automobiles",
+              "steel",
+              "aluminum",
+              "copper",
+              "semiconductors",
+              "pharmaceuticals",
+              "drugs",
+              "aircraft",
+              "trucks",
+              "metals",
+              "Apple"
+            ]
+          ],
+          [
+            [
+              "Trump",
+              "White House",
+              "United States",
+              "US",
+              "administration",
+              "USTR"
+            ],
+            [
+              "tariff deadline",
+              "reciprocal tariffs",
+              "tariff letters",
+              "baseline tariff",
+              "10% baseline",
+              "deadline will not be extended",
+              "sets tariff rates",
+              "unilateral tariff",
+              "global tariff plan",
+              "notifies countries",
+              "tariff extension",
+              "delays tariffs",
+              "eases tariffs"
+            ]
+          ],
+          [
+            [
+              "appeals court",
+              "trade court",
+              "Court of International Trade",
+              "federal court",
+              "Supreme Court",
+              "court",
+              "judge",
+              "ruling",
+              "ruled",
+              "unconstitutional",
+              "overturn",
+              "overturned",
+              "strikes down",
+              "blocked",
+              "blocks",
+              "IEEPA"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "trade",
+              "IEEPA",
+              "reciprocal tariffs"
+            ]
+          ],
+          [
+            [
+              "trade optimism",
+              "trade detente",
+              "trade-deal hopes",
+              "easing trade tensions",
+              "trade fears",
+              "trade uncertainty",
+              "tariff uncertainty",
+              "trade war fears",
+              "trade relief"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          675163,
+          727120,
+          672078
+        ]
+      },
+      {
+        "id": "gold_specific_market_rules",
+        "name": "Gold-specific tariffs and bullion market rules",
+        "scope": "US customs tariff classifications or exemptions on gold bars (1kg/100oz), reported Swiss-bar levy risk, official clarifications, and futures/basis dislocation.",
+        "subtopics": [
+          "Bar classification rulings",
+          "Reported Swiss levy",
+          "Exemptions and clarifications",
+          "Basis and futures premium"
+        ],
+        "mechanism": "A customs classification putting investment bars under a tariff code would raise landed bullion cost (a reported 39% Swiss levy, if correct), threatening refining and logistics chains; dislocation fear sent US futures to records while a formal decision stayed pending. Assurance of no bullion tariffs saw spot ease then steady; the basis was reported reversing while clarification was awaited.",
+        "positive_change": {
+          "scenario": "New or expanded tariff classification covering gold products",
+          "effect": "Possible renewed dislocation fear, futures premium and gold bid",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Formal exemption or clarification that bullion is not tariffed",
+          "effect": "Possible premium/basis unwind and modest spot drift lower",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Status remains unsettled pending a formal decision; futures-spot spreads and basis stay sensitive to customs and White House statements.",
+        "ambiguity": "Tariffing bullion could also damp physical demand by raising importer costs—an offset. Reports flipped across sessions (imposition report, assurance, awaited ruling); distinguish signals from executed rules.",
+        "evidence_limits": "Conditional levy; cited reports lack a matched spot-premium measurement and await a formal decision; no final outcome established here.",
+        "observed_strength": [
+          {
+            "event": "Report US customs ruled 1kg/100oz gold bars fall under a tariff code",
+            "reported_response": "Gold futures peaked at $3,534.20, later up 0.6% at $3,475.40 a troy ounce in European afternoon trade",
+            "limits": "Conditional 39% Swiss levy 'if correct'; no matched spot price",
+            "evidence_ids": [
+              753294
+            ]
+          },
+          {
+            "event": "FT: US imposed tariffs on one-kilo gold bars",
+            "reported_response": "Futures surged to all-time high; same digest reports SPDR holdings +202,600 oz ($688M) in the last session",
+            "limits": "Holdings not causally linked to tariffs; holdings differ from flows",
+            "evidence_ids": [
+              753403
+            ]
+          },
+          {
+            "event": "Market awaits bullion-tariff clarification",
+            "reported_response": "Gold basis dramatically reversed",
+            "limits": "Basis only; sign and magnitude absent; uncertain source",
+            "evidence_ids": [
+              755200
+            ]
+          },
+          {
+            "event": "Trump says gold imports won't face tariffs",
+            "reported_response": "Gold fell despite the assurances, then steadied near $3,349/oz (+0.2%) as a formal decision was awaited",
+            "limits": "Assurance vs formal rule; mixed tariff signals",
+            "evidence_ids": [
+              755421,
+              756411
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU",
+              "gold market"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "levy",
+              "levies",
+              "duty",
+              "duties",
+              "import tax",
+              "customs",
+              "CBP",
+              "customs ruling",
+              "exemption",
+              "exempt"
+            ]
+          ],
+          [
+            [
+              "tariffs on gold",
+              "gold bar tariffs",
+              "bullion tariffs",
+              "gold import tariff",
+              "tariffed gold",
+              "no tariffs on bullion",
+              "gold won't be tariffed",
+              "bullion exemption",
+              "gold bars will be tariffed",
+              "tariff on gold bars"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "Comex",
+              "XAU"
+            ],
+            [
+              "basis",
+              "futures premium",
+              "premium over spot",
+              "EFP",
+              "exchange-for-physical",
+              "futures-spot spread",
+              "delivery bottleneck",
+              "physical dislocation",
+              "backwardation",
+              "contango",
+              "physical flows"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          753294,
+          753403,
+          755421
+        ]
+      },
+      {
+        "id": "armed_conflict_geopolitics",
+        "name": "Armed conflict escalation and de-escalation",
+        "scope": "State and military conflict risk: Israel-Iran hostilities and energy-infrastructure strikes, Russia-Ukraine war and peace efforts, and other regional conflicts.",
+        "subtopics": [
+          "Israel-Iran strikes and energy targets",
+          "Ceasefires and de-escalation",
+          "Russia-Ukraine war and peace efforts",
+          "Other regional conflicts"
+        ],
+        "mechanism": "Armed escalation triggers equity risk-off and, where energy infrastructure is struck, an oil spike; safe-haven demand lifts gold. Ceasefires or de-escalation reports unwind the haven premium; multi-theater de-escalation compounded the decline. Summits without ceasefires produced two-way trading before gains.",
+        "positive_change": {
+          "scenario": "New strikes, evacuation calls, infrastructure attacks or offensive escalation",
+          "effect": "Possible haven bid and gold rise, oil-assisted on energy targets",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Ceasefire announcements, de-escalation reports or peace progress",
+          "effect": "Possible haven unwind and gold decline",
+          "basis": "supported"
+        },
+        "business_as_usual": "Active conflicts persist with continuing strikes and negotiations; headline flow remains frequent and can cut both ways intraday.",
+        "ambiguity": "Haven and dollar channels align or conflict: a 'scripted' retaliation saw gold jump as the dollar dumped; oil-gold signals diverged at times; ceasefire headlines were revised within days.",
+        "evidence_limits": "Responses co-move with oil, dollar and equities; geopolitics often shares days with data or trade news; some wires contradictory.",
+        "observed_strength": [
+          {
+            "event": "Israel launches airstrikes on Tehran; strikes Iran",
+            "reported_response": "Spot gold rose nearly 1% to $3,416.73/oz; later jumped over $50 intraday to $3,433.16",
+            "limits": "Volatile intraday path; overlapping wires share quoted text",
+            "evidence_ids": [
+              686883,
+              686913,
+              687042
+            ]
+          },
+          {
+            "event": "Israel targets Iranian energy infrastructure",
+            "reported_response": "Oil and gold jump",
+            "limits": "Qualitative; no magnitudes",
+            "evidence_ids": [
+              689026
+            ]
+          },
+          {
+            "event": "Trump announces Israel-Iran ceasefire",
+            "reported_response": "Gold fell 2%; separate report below $3,350/oz; China commodities report lists gold -0.6%",
+            "limits": "Different reports, sizes and benchmarks; gold contract/exchange unspecified in China item; multi-driver unwind",
+            "evidence_ids": [
+              698161,
+              697021,
+              697078
+            ]
+          },
+          {
+            "event": "Ukraine drone strikes in Russia; intensified attacks on Kyiv",
+            "reported_response": "Gold rose up to 0.8% on safe-haven demand",
+            "limits": "Small size; single attribution",
+            "evidence_ids": [
+              677751
+            ]
+          },
+          {
+            "event": "India-Pakistan ceasefire holds; Ukraine peace push gains traction",
+            "reported_response": "Gold fell 1.3% to $3,281.29/oz",
+            "limits": "Bundled with US-China trade progress",
+            "evidence_ids": [
+              662626
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Israel",
+              "Israeli",
+              "IDF",
+              "Iran",
+              "Iranian",
+              "Tehran"
+            ],
+            [
+              "airstrikes",
+              "air strikes",
+              "strikes",
+              "attacks",
+              "missile",
+              "drone",
+              "war",
+              "military",
+              "offensive",
+              "retaliation",
+              "nuclear",
+              "evacuation",
+              "embassy",
+              "energy infrastructure",
+              "ceasefire",
+              "truce",
+              "de-escalation"
+            ]
+          ],
+          [
+            [
+              "Russia",
+              "Russian",
+              "Ukraine",
+              "Ukrainian",
+              "Putin",
+              "Zelensky",
+              "Kyiv",
+              "Kremlin"
+            ],
+            [
+              "drone strikes",
+              "strikes",
+              "attacks",
+              "offensive",
+              "war",
+              "peace talks",
+              "peace push",
+              "summit",
+              "ceasefire",
+              "truce",
+              "de-escalation",
+              "negotiations",
+              "mobilization",
+              "sanctions"
+            ]
+          ],
+          [
+            [
+              "India",
+              "Pakistan",
+              "Gaza",
+              "Hamas",
+              "Middle East",
+              "Mideast",
+              "Hormuz",
+              "Red Sea",
+              "Lebanon",
+              "Yemen"
+            ],
+            [
+              "conflict",
+              "tensions",
+              "war",
+              "ceasefire",
+              "escalation",
+              "strikes",
+              "attacks",
+              "violence",
+              "clashes",
+              "hostilities"
+            ]
+          ],
+          [
+            [
+              "geopolitical tensions",
+              "geopolitical risk",
+              "escalating tensions",
+              "war risk",
+              "military escalation",
+              "escalation risk",
+              "Mideast tensions",
+              "Middle East conflict",
+              "war premium"
+            ],
+            [
+              "gold",
+              "bullion",
+              "XAU",
+              "oil",
+              "safe-haven",
+              "haven demand",
+              "risk-off",
+              "markets",
+              "equities",
+              "Treasuries"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          686913,
+          698161,
+          662626
+        ]
+      },
+      {
+        "id": "central_bank_reserve_demand",
+        "name": "Central bank gold reserve accumulation",
+        "scope": "Official-sector gold purchases (streaks, quarterly totals), reported reserve diversification from Treasuries, and custodial-hub ambitions—announcements distinct from executed purchases.",
+        "subtopics": [
+          "Monthly buying streaks",
+          "Quarterly official totals",
+          "Treasury-diversification reports",
+          "Custodial-hub ambitions"
+        ],
+        "mechanism": "Persistent official buying absorbs supply and reinforces a fiat-alternative narrative; a tenth straight buying month was reported reinforcing haven demand alongside other drivers. Reduced Treasury demand on deficit concerns is cited as complementary. Custody ambitions are an expectations channel about where reserves could be held—not purchases; reallocation claims remain analyst opinion.",
+        "positive_change": {
+          "scenario": "Extended streaks, larger reported official purchases, confirmed diversification or a credible custody shift",
+          "effect": "Reported purchases can support demand; custody news may affect expectations without establishing new purchases or ownership transfers",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Reported pause or marked slowdown in official buying",
+          "effect": "Possible reduction of that demand component; price impact not observed in supplied window",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Monthly reported holdings updates and quarterly demand reports continue; each release is incremental information on the official bid.",
+        "ambiguity": "A 100-tons-in-days claim and the custodian-ambition report are single-source, unverified in scale or outcome; co-reported drivers prevent isolating official-demand effects.",
+        "evidence_limits": "Analyst claims and single-source reports; streak milestones coincide with weak data and Fed-politics news; no isolated event response.",
+        "observed_strength": [
+          {
+            "event": "WGC Q1 demand report",
+            "reported_response": "WGC: surging ETF inflows pivotal to gold's price rise; total demand 1,206t, highest first quarter since 2016; central banks bought 244t, slower than prior quarter but within three-year range; total investment demand 552t (+170% y/y)",
+            "limits": "Demand volumes, not an event response; attribution is council framing",
+            "evidence_ids": [
+              654161
+            ]
+          },
+          {
+            "event": "PBOC extends buying streak to a 10th straight month",
+            "reported_response": "Gold hovering just below record $3,600/oz",
+            "limits": "Same-day weak jobs data and Fed-independence worries",
+            "evidence_ids": [
+              775367
+            ]
+          },
+          {
+            "event": "Report: China quietly bought 100 tons of gold in days",
+            "reported_response": "Cited as behind the soaring gold price",
+            "limits": "Single-source retrospective claim; event timing not established by the headline; unverified scale",
+            "evidence_ids": [
+              648409
+            ]
+          },
+          {
+            "event": "Report: China aims to become custodian of foreign gold reserves",
+            "reported_response": "XAU at another all-time high, catching a bid on the report",
+            "limits": "Announcement, not purchase; single desk note",
+            "evidence_ids": [
+              787051
+            ]
+          },
+          {
+            "event": "Analyst: central banks shifting from Treasuries to gold",
+            "reported_response": "Gold held above $4,000/oz; deficit concerns said to weigh on Treasury demand",
+            "limits": "Analyst opinion; no transaction data",
+            "evidence_ids": [
+              800084
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "central bank",
+              "central banks",
+              "PBOC",
+              "People's Bank of China",
+              "official sector",
+              "monetary authority",
+              "reserve managers",
+              "central banker"
+            ],
+            [
+              "gold buying",
+              "gold purchases",
+              "bought gold",
+              "gold reserves",
+              "bullion buying",
+              "gold holdings",
+              "reserve accumulation",
+              "gold demand",
+              "adds gold",
+              "buying streak",
+              "extends gold buying",
+              "increases gold reserves"
+            ]
+          ],
+          [
+            [
+              "World Gold Council",
+              "WGC",
+              "gold demand trends",
+              "Gold Demand Trends",
+              "official gold demand",
+              "central bank gold survey"
+            ]
+          ],
+          [
+            [
+              "shifting from Treasuries",
+              "reducing Treasury holdings",
+              "selling Treasuries",
+              "reserve diversification",
+              "de-dollarization",
+              "dedollarization",
+              "diversify reserves",
+              "reserve reallocation"
+            ]
+          ],
+          [
+            [
+              "gold reserves",
+              "foreign gold reserves",
+              "bullion",
+              "gold custody"
+            ],
+            [
+              "custodian",
+              "custody",
+              "vault",
+              "storage",
+              "safekeeping"
+            ],
+            [
+              "China",
+              "Shanghai",
+              "Beijing",
+              "Hong Kong",
+              "aims",
+              "plans",
+              "hub"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          654161,
+          775367,
+          787051
+        ]
+      },
+      {
+        "id": "chinese_retail_etf_flows",
+        "name": "Gold investment flows and positioning",
+        "scope": "Chinese retail and ETF buying and liquidations, global gold-ETF flows and fragility warnings, and hedge-fund positions; positions, survey sentiment and realized flows are distinct.",
+        "subtopics": [
+          "Chinese retail/ETF meltups",
+          "Liquidation episodes",
+          "ETF inflow momentum and fragility",
+          "Hedge-fund positioning"
+        ],
+        "mechanism": "Record Chinese ETF inflows contributed to the mid-April rally; a buying lull coincided with a slide below the 50-DMA, while liquidation reports accompanied tumbles. Analysts warned elevated inflows leave profit-taking vulnerability, without establishing concentrated holdings or an eventual unwind. China-hours buying was more than reversed by European and lesser US ETF selling. Positions describe exposure states, not realized flows.",
+        "positive_change": {
+          "scenario": "Strong Chinese bidding returns or fresh record ETF inflows",
+          "effect": "Possible flow-momentum acceleration of rallies",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Liquidation wave or extended buying lull",
+          "effect": "Possible pullback if selling occurs or demand support weakens; vulnerability alone does not establish an unwind",
+          "basis": "supported"
+        },
+        "business_as_usual": "Reported holdings and bullish-bet updates continue; exposure states differ from executed flows.",
+        "ambiguity": "High-inflow fragility warnings coexisted with rising prices—positioning does not fix direction. The China lull coincided with the tariff truce easing devaluation fears, confounding attribution; position adjustments were cited without observed transactions.",
+        "evidence_limits": "Flow attribution retrospective; 'near-record' unquantified; meltups multi-causal; desk observations single-day.",
+        "observed_strength": [
+          {
+            "event": "Chinese retail investors flood into gold",
+            "reported_response": "Mid-April meltup in part thanks to record Chinese gold-ETF inflows; price then stabilized near $3,300",
+            "limits": "Retrospective, partial attribution; multi-driver meltup",
+            "evidence_ids": [
+              654079
+            ]
+          },
+          {
+            "event": "Near-record Chinese liquidations",
+            "reported_response": "Gold tumbles",
+            "limits": "'Near-record' unquantified; vehicle unspecified",
+            "evidence_ids": [
+              655120
+            ]
+          },
+          {
+            "event": "Prior-day ETF liquidation",
+            "reported_response": "Near-record ETF liquidation behind yesterday's gold selloff",
+            "limits": "Separate publication; relation to Chinese episode unknown",
+            "evidence_ids": [
+              650108
+            ]
+          },
+          {
+            "event": "China-hours buying vs European selling",
+            "reported_response": "Early-China physical and ETF buying more than reversed by European, lesser US ETF selling",
+            "limits": "Single-day desk observation",
+            "evidence_ids": [
+              671837
+            ]
+          },
+          {
+            "event": "Analyst warning on elevated ETF inflows",
+            "reported_response": "Futures +0.6% to $3,878.60 after touching $3,899.20; on track for >10% monthly gain; inflows strongest since March 2022 said to invite profit-taking",
+            "limits": "Warning conditional; 'on track' not realized",
+            "evidence_ids": [
+              793042
+            ]
+          },
+          {
+            "event": "Lull in Chinese retail/ETF buying amid tariff truce",
+            "reported_response": "Gold sold off 5 of the past 7 days, dropping below the 50-DMA",
+            "limits": "Truce and eased devaluation fears confound the flow story",
+            "evidence_ids": [
+              665572
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "China",
+              "Chinese",
+              "Shanghai",
+              "Asia",
+              "mainland"
+            ],
+            [
+              "gold",
+              "bullion",
+              "precious metals"
+            ],
+            [
+              "buying",
+              "demand",
+              "inflows",
+              "flood into",
+              "retail investors",
+              "melt-up",
+              "record buying",
+              "surge in buying",
+              "appetite"
+            ]
+          ],
+          [
+            [
+              "China",
+              "Chinese",
+              "Shanghai"
+            ],
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "liquidation",
+              "selling",
+              "outflows",
+              "profit-taking",
+              "dumped",
+              "dump",
+              "lull",
+              "retreat",
+              "exit",
+              "unwind",
+              "skids"
+            ]
+          ],
+          [
+            [
+              "ETF",
+              "ETFs",
+              "exchange-traded funds",
+              "SPDR",
+              "GLD",
+              "gold fund"
+            ],
+            [
+              "gold",
+              "bullion",
+              "precious metals"
+            ],
+            [
+              "inflows",
+              "outflows",
+              "holdings",
+              "redemption",
+              "redemptions",
+              "liquidation",
+              "creations",
+              "flows",
+              "assets",
+              "AUM"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU",
+              "precious metals"
+            ],
+            [
+              "investment inflows",
+              "inflows",
+              "fund inflows",
+              "record inflows",
+              "ETF inflows",
+              "money flowing into",
+              "investor demand",
+              "investment demand",
+              "safe-haven flows",
+              "received inflows"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU"
+            ],
+            [
+              "hedge funds",
+              "speculators",
+              "money managers",
+              "managed money",
+              "positioning",
+              "bullish bets",
+              "net long",
+              "long positions",
+              "trimming",
+              "cut bullish",
+              "position adjustments",
+              "crowding"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU"
+            ],
+            [
+              "investment fund",
+              "investment funds",
+              "gold funds"
+            ],
+            [
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "redemption",
+              "redemptions"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          654079,
+          655120,
+          671837
+        ]
+      },
+      {
+        "id": "us_government_shutdown",
+        "name": "US government shutdown and funding deadlock",
+        "scope": "US shutdown risk, onset and duration, failed or passing funding votes, suspension of official releases, and private-data substitution.",
+        "subtopics": [
+          "Shutdown risk and onset",
+          "Funding votes",
+          "Delayed releases",
+          "Dollar and growth concerns"
+        ],
+        "mechanism": "A shutdown works through reinforcing links: haven demand rises; the dollar comes under pressure; suspended releases (payrolls, CPI) delay information the Fed and markets use; growth-weakening worry builds. Reports tied records from roughly $3,800 toward $3,920 and near $4,000 to this mix, including a +1.8% day.",
+        "positive_change": {
+          "scenario": "Shutdown begins, prolongs, or funding votes fail",
+          "effect": "Possible haven bid and dollar pressure lifting gold",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Credible deal to reopen government",
+          "effect": "Possible unwind of shutdown-specific haven premium",
+          "basis": "inferred"
+        },
+        "business_as_usual": "The impasse persists with suspended official releases; private substitutes (e.g., ADP) still move prices; equities may look through.",
+        "ambiguity": "Coincident rate-cut bets, tech-valuation doubts and bank fears obscure the shutdown's share; one desk had the dollar 'on the front foot' despite the impasse; a bank study notes markets historically looked through shutdowns.",
+        "evidence_limits": "Record levels reflect cumulative multi-driver rallies; look-through statistics reference prior episodes, not gold.",
+        "observed_strength": [
+          {
+            "event": "Shutdown risk rattles markets",
+            "reported_response": "Gold rose 1.8% to $3,828.55 (S&P 500 +0.3%); earlier punched through $3,800",
+            "limits": "Trade-policy uncertainty and tariff impacts also cited",
+            "evidence_ids": [
+              792108,
+              791843
+            ]
+          },
+          {
+            "event": "Shutdown pressures dollar and delays data",
+            "reported_response": "Gold surged to all-time high $3,895.38/oz; 46% YTD gain cited",
+            "limits": "YTD is backdrop, not event response; central-bank buying and ETF inflows also cited",
+            "evidence_ids": [
+              794209
+            ]
+          },
+          {
+            "event": "Senate bills to end shutdown fail",
+            "reported_response": "Gold prints fresh ATHs near $4,000/oz; dollar described as on the front foot",
+            "limits": "Desk note; dollar channel contradicted",
+            "evidence_ids": [
+              797862
+            ]
+          },
+          {
+            "event": "Bank commentary on shutdown history",
+            "reported_response": "S&P 500 rose in last six shutdowns, 10-year yields fell in last five; currently gold at record, dollar weaker, yields edge higher",
+            "limits": "Historical pattern on other assets; uncertain source; not gold sensitivity",
+            "evidence_ids": [
+              793867
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "government shutdown",
+              "shutdown risk",
+              "shutdown fears",
+              "shutdown deadline",
+              "shutdown begins",
+              "shutdown starts",
+              "funding impasse",
+              "funding gap",
+              "spending standoff",
+              "government funding",
+              "continuing resolution",
+              "appropriations bill",
+              "spending bill",
+              "funding fight"
+            ]
+          ],
+          [
+            [
+              "shutdown",
+              "government closure",
+              "funding lapse"
+            ],
+            [
+              "ends",
+              "ended",
+              "deal to end",
+              "reopen",
+              "reopens",
+              "reopened",
+              "resolution",
+              "averted",
+              "avert",
+              "passes",
+              "passed",
+              "fails",
+              "failed",
+              "votes fall short",
+              "Senate vote",
+              "cloture"
+            ]
+          ],
+          [
+            [
+              "shutdown",
+              "government closure"
+            ],
+            [
+              "delayed data",
+              "data delay",
+              "suspended releases",
+              "payrolls delayed",
+              "CPI delayed",
+              "economic data delayed",
+              "data blackout",
+              "delayed releases",
+              "delayed statistics"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          792108,
+          794209,
+          793867
+        ]
+      },
+      {
+        "id": "us_sovereign_credit_fiscal",
+        "name": "US sovereign credit and fiscal stress",
+        "scope": "US credit-rating actions, Treasury auction results, deficit and debt-sustainability concerns, and sovereign-risk sentiment toward US assets.",
+        "subtopics": [
+          "Rating downgrades",
+          "Treasury auctions",
+          "Deficit and debt concerns",
+          "Sovereign-risk sentiment"
+        ],
+        "mechanism": "US fiscal concerns can support gold as confidence in sovereign debt weakens; an analyst links deficit concerns to lower Treasury demand and reserve reallocation. Terse separate headlines report gold rising with yields after a downgrade and alongside a bond-auction selloff, but omit the issuer. They illustrate possible confidence-versus-yield channels, not verified US event effects. US sovereign-risk commentary also reports bonds and gold falling together, leaving transmission uncertain.",
+        "positive_change": {
+          "scenario": "New downgrade, very weak auction or adverse deficit news",
+          "effect": "Possible yields-up, gold-up response on fiscal-confidence flight",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Strong auction or fiscal relief",
+          "effect": "Possible easing of the fiscal-risk bid",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Chronic deficit discourse and routine Treasury supply continue; auction quality varies.",
+        "ambiguity": "Real-rate channel (yields up, gold down) and fiscal-confidence channel (yields up, gold up) compete; broad risk sessions can align bond and gold selling. A two-week-high item was vague on catalyst.",
+        "evidence_limits": "Headline-level attribution; equity and data confounds; sign instability across episodes.",
+        "observed_strength": [
+          {
+            "event": "Moody's downgrade reported; issuer unspecified in headline",
+            "reported_response": "Futures slid; yields and gold jumped",
+            "limits": "Issuer unspecified; no gold magnitude; transmission unclear",
+            "evidence_ids": [
+              668188
+            ]
+          },
+          {
+            "event": "Weak bond-auction report; issuer unspecified in headline",
+            "reported_response": "Bond bloodbath; bullion jumped alongside bitcoin as big-tech dumped",
+            "limits": "Issuer and maturity unspecified; qualitative co-movement, not isolated auction effect",
+            "evidence_ids": [
+              670623
+            ]
+          },
+          {
+            "event": "US sovereign risk said to top Greece and China",
+            "reported_response": "Bonds and bullion battered together; stocks scattered",
+            "limits": "Contrary sign; joint fall's mechanism not established",
+            "evidence_ids": [
+              665355
+            ]
+          },
+          {
+            "event": "US fiscal worries mount",
+            "reported_response": "Gold hit a two-week high",
+            "limits": "Catalyst unspecified; no magnitude",
+            "evidence_ids": [
+              671975
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Moody's",
+              "S&P",
+              "S&P Global",
+              "Fitch",
+              "rating agency",
+              "ratings agency"
+            ],
+            [
+              "downgrade",
+              "downgrades",
+              "downgraded",
+              "upgrade",
+              "outlook cut",
+              "negative outlook",
+              "credit rating",
+              "rating action",
+              "watch"
+            ],
+            [
+              "US",
+              "United States",
+              "American",
+              "Treasury",
+              "Washington",
+              "US sovereign",
+              "US credit rating",
+              "US debt",
+              "AAA"
+            ]
+          ],
+          [
+            [
+              "US",
+              "United States",
+              "federal",
+              "American"
+            ],
+            [
+              "deficit",
+              "budget deficit",
+              "fiscal deficit",
+              "national debt",
+              "debt sustainability",
+              "fiscal worries",
+              "fiscal concerns",
+              "fiscal stress",
+              "debt ceiling",
+              "term premium",
+              "spending",
+              "borrowing costs"
+            ]
+          ],
+          [
+            [
+              "Treasury",
+              "UST",
+              "US government debt",
+              "United States"
+            ],
+            [
+              "auction",
+              "auctions",
+              "bond sale",
+              "refunding",
+              "refund",
+              "supply",
+              "issuance"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          671975,
+          665355,
+          800084
+        ]
+      },
+      {
+        "id": "banking_credit_stress",
+        "name": "Banking and credit-stress fears",
+        "scope": "Credit deterioration at US banks and broader financial-stability scares triggering flight-to-quality rotations.",
+        "subtopics": [
+          "Regional-bank loan losses",
+          "Financial-stability fears",
+          "Flight-to-quality episodes"
+        ],
+        "mechanism": "Credit deterioration at banks (bad loans at two US regionals) reignited systemic fear; investors rotated toward quality—gold and silver hit records, Treasuries strengthened, the yen gained, equities fell. A future liquidity squeeze could in principle force bullion sales, an offsetting channel, though none was observed here.",
+        "positive_change": {
+          "scenario": "New bank losses, failures or contagion signals",
+          "effect": "Possible flight-to-quality bid for gold",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Containment or reassuring disclosures",
+          "effect": "Possible unwind of the safety bid",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Bank earnings and credit disclosures continue; risk appetite can reassert between scares.",
+        "ambiguity": "The single episode overlapped renewed US-China tension, the shutdown delaying data and gradual Fed-cut signals; gold's attribution cannot be separated. Overlapping reports of the episode are not independent confirmations.",
+        "evidence_limits": "Single episode; no gold magnitude beyond 'record highs'; overlapping wires.",
+        "observed_strength": [
+          {
+            "event": "Bad loans at two US regional banks reignite financial-stability concerns",
+            "reported_response": "Gold and silver hit record highs; Treasuries strengthened; yen extended gains; Asian equities lower",
+            "limits": "Overlapped trade tension, shutdown and Fed signals; overlapping wires not independent",
+            "evidence_ids": [
+              807001,
+              807059
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "regional bank",
+              "regional banks",
+              "bank",
+              "banks",
+              "lender",
+              "lenders"
+            ],
+            [
+              "bad loans",
+              "loan losses",
+              "credit losses",
+              "charge-offs",
+              "write-downs",
+              "write-offs",
+              "delinquencies",
+              "fails",
+              "failure",
+              "rescue",
+              "deposit outflows",
+              "stress",
+              "troubled",
+              "credit deterioration"
+            ]
+          ],
+          [
+            [
+              "financial stability",
+              "banking fears",
+              "credit fears",
+              "credit stress",
+              "banking crisis",
+              "bank contagion",
+              "systemic risk",
+              "bank failure",
+              "liquidity crunch",
+              "flight to quality",
+              "financial-stability concerns"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          807001,
+          807059
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Resolution episodes (shutdown end, finalized bullion exemption, executed peace deals) are largely unobserved; several negative scenarios rest on inference from partial unwind evidence.",
+      "Banking-credit stress and the China custodian-hub report are single-episode/single-report; no independent confirmation or magnitude.",
+      "Other government or exchange rule changes on gold (taxes, rebates, subsidies, margin, collateral, leverage limits) are unevidenced in the supplied window.",
+      "Local-currency gold dynamics (e.g., JPY-denominated domestic records) are not modeled as USD-price mechanisms.",
+      "Mining supply, producer hedging, jewellery elasticity and technology demand appear only as WGC volume context; no USD-price transmission evidence.",
+      "Many reactions are qualitative without magnitudes or benchmark windows; several sessions carry three or more simultaneous catalysts, limiting attribution.",
+      "Sparse reports of hedge-fund bullish-bet changes do not provide a positioning dataset linked to subsequent flows.",
+      "Silver, platinum and palladium co-movements are noted but not developed as distinct gold mechanisms."
+    ]
+  },
+  "parent_reviewed_path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\gold\\gold_light_worldview_v2_5_7_20251020_max_20261031_v3\\outputs\\reviewed_v1\\worldview.json",
+  "parent_reviewed_sha256": "2e636df5d96c8c581c9ad27d655f3405ed5dc0d308afe1007d13d10f48c1eab4"
+}

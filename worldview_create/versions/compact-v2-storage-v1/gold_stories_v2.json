@@ -1,0 +1,852 @@
+{
+  "asset": "GD",
+  "artifact_version": "gold-story-worldview-v2",
+  "direction_definition": "Positive means USD gold up; negative means down. GD contract currency, multiplier, expiry and basis remain unspecified.",
+  "summary": "Six understandable stories describe gold: Iran/Hormuz, US rates/yields, USD, fiscal/currency confidence, official gold buying, and private investment demand. Stories share explicit mechanics; matches nominate candidates, not independent shocks or high-impact judgments.",
+  "mechanics": [
+    {
+      "id": "oil_inflation_policy",
+      "description": "Energy-supply risk can alter expected inflation and the policy path; gold sign depends on offsets."
+    },
+    {
+      "id": "haven_protection",
+      "description": "Demand for protection against geopolitical, sovereign or monetary uncertainty; no automatic directional guarantee."
+    },
+    {
+      "id": "yield_opportunity_cost",
+      "description": "Rates/yields affect opportunity cost; nominal and real yields are distinct. Reaction is separate from the initiating news."
+    },
+    {
+      "id": "usd_pricing_funding",
+      "description": "USD pricing and funding conditions affect gold; a currency reaction can share the same event as rates."
+    },
+    {
+      "id": "currency_sovereign_confidence",
+      "description": "Confidence in currency value and sovereign financing can alter desired protection allocations."
+    },
+    {
+      "id": "official_physical_flow",
+      "description": "Material new official purchases/sales or credible commitments; distinguish valuation and custody."
+    },
+    {
+      "id": "private_investment_flow",
+      "description": "Gold fund/ETF/bar investment demand or selling; distinguish AUM, turnover, cumulative totals and scope."
+    },
+    {
+      "id": "positioning_amplification",
+      "description": "Crowding, funding and forced flow can amplify a move; retrospective tallies are not new fundamental shocks."
+    }
+  ],
+  "stories": [
+    {
+      "id": "iran_war_hormuz",
+      "name": "Iran war and Hormuz",
+      "derived_from": [
+        "iran_conflict_inflation_rates",
+        "safe_haven_geopolitics"
+      ],
+      "hypothesis": "A changing Iran/Hormuz conflict can affect gold through opposing haven-demand and oil/inflation/rate channels. Keep both mechanics inside this understandable event story.",
+      "boundary": "Iran/Middle East/Hormuz episode only; unrelated sovereign or banking risks belong to their own story or the new-story review lane. Rate and dollar consequences are linked channels, not new independent events.",
+      "mechanic_ids": [
+        "oil_inflation_policy",
+        "haven_protection",
+        "yield_opportunity_cost"
+      ],
+      "evidence_ids": [
+        "marketfeed:943010",
+        "marketfeed:960829",
+        "marketfeed:963980",
+        "marketfeed:991777"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "A consequential credible de-escalation can support gold by easing oil/inflation/rate risks; a material escalation can also support protection demand. Judge the competing channels prospectively.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:960829",
+            "marketfeed:963980"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A consequential credible disruption that increases expected energy/inflation/rate pressure can weigh on gold; de-escalation can also remove haven demand. The net sign can remain uncertain.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:943010",
+            "marketfeed:944992"
+          ]
+        }
+      ],
+      "reaction_examples": [
+        {
+          "text": "July7 report says gold fell after Hormuz attacks; it does not establish which mechanism explained the move.",
+          "basis": "reported_reaction",
+          "evidence_ids": [
+            "marketfeed:991777"
+          ]
+        }
+      ],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "iran_concrete_event",
+            "route": "macro_bridge",
+            "all_of": [
+              "iran_scope",
+              "conflict_development"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "gold_iran_channel",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "iran_scope",
+              "gold_conflict_channel"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "New consequential action/report versus routine rhetoric or recap",
+        "Credibility separate from importance",
+        "Do not require oil, yields or gold to have moved",
+        "No inference of channel dominance from a bare after headline"
+      ]
+    },
+    {
+      "id": "us_rates_treasury_yields",
+      "name": "US rates and Treasury yields",
+      "derived_from": [
+        "dollar_and_yields",
+        "iran_conflict_inflation_rates"
+      ],
+      "hypothesis": "New Fed-path, macro-data or Treasury debt-management developments can alter gold's financing/opportunity-cost headwinds. Iran and fiscal news can be upstream triggers.",
+      "boundary": "Owns monetary/debt-management decisions and yield transmission. A Treasury buyback is not automatically fiscal panic or Fed QE. Dollar transmission may be linked without adding another shock.",
+      "mechanic_ids": [
+        "yield_opportunity_cost",
+        "usd_pricing_funding"
+      ],
+      "evidence_ids": [
+        "marketfeed:1021366",
+        "marketfeed:1050558",
+        "marketfeed:1051867",
+        "marketfeed:987308"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "A material unexpected policy/data/debt-management change credibly easing gold's yield headwind can support gold before execution or observed repricing.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1021366",
+            "marketfeed:1050558",
+            "marketfeed:1051867"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A material unexpected hawkish policy/path or data change credibly raising opportunity cost can pressure gold, subject to confidence and haven offsets.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:987308",
+            "marketfeed:1009417"
+          ]
+        }
+      ],
+      "reaction_examples": [
+        {
+          "text": "August19 report links a gold surge with expanded Treasury buybacks and lower nominal yields/USD; all describe one event.",
+          "basis": "reported_reaction",
+          "evidence_ids": [
+            "marketfeed:1021366"
+          ]
+        }
+      ],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "gold_rates_change",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "rate_context",
+              "rate_development"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "us_policy_decision",
+            "route": "macro_bridge",
+            "all_of": [
+              "us_policy_actor",
+              "policy_action"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "gold_debt_management",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "gold_debt_channel"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "Decision, credible new guidance, data surprise or commentary?",
+        "Nominal versus real yields",
+        "Buyback versus Fed QE; quantities and implementation",
+        "Keep reaction and fundamental trigger separate"
+      ]
+    },
+    {
+      "id": "us_dollar",
+      "name": "US dollar",
+      "derived_from": [
+        "dollar_and_yields"
+      ],
+      "hypothesis": "Gold can respond to a changing USD pricing/funding backdrop; dollar strength or weakness does not fix gold direction independently of other mechanics.",
+      "boundary": "Owns USD movement/transmission, not every Fed, inflation or deficit headline. If caused by the same announcement as yields, link to that event rather than count a second shock.",
+      "mechanic_ids": [
+        "usd_pricing_funding"
+      ],
+      "evidence_ids": [
+        "marketfeed:944471",
+        "marketfeed:1009417",
+        "marketfeed:1053300"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "A credible new material currency or policy development expected to weaken USD pricing/funding headwinds can support USD gold; no actual gold rally required.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:944471",
+            "marketfeed:1053300"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible new material currency or policy development expected to strengthen USD headwinds can pressure USD gold, with other channels assessed separately.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1009417",
+            "marketfeed:987308"
+          ]
+        }
+      ],
+      "reaction_examples": [],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "gold_dollar_change",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "dollar_context",
+              "dollar_development"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "material_usd_event",
+            "route": "macro_bridge",
+            "all_of": [
+              "us_dollar_anchor",
+              "material_currency_event"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "USD versus other currencies",
+        "Material new fact versus price tick",
+        "Explicit attribution versus co-movement",
+        "Shared origin with rates/fiscal/Iran event?"
+      ]
+    },
+    {
+      "id": "fiscal_currency_confidence",
+      "name": "Fiscal stress and currency confidence",
+      "derived_from": [
+        "fiscal_debasement",
+        "safe_haven_geopolitics"
+      ],
+      "hypothesis": "New sovereign/fiscal/currency-confidence developments can change demand for protection. A funded debt-management operation belongs primarily to rates unless confidence consequences are actually supported.",
+      "boundary": "Owns confidence/protection implications, not all Treasury borrowing/buybacks and not the same central-bank purchase already recorded under official demand. Reserve diversification is a motive, not automatically a second demand flow.",
+      "mechanic_ids": [
+        "currency_sovereign_confidence",
+        "haven_protection",
+        "usd_pricing_funding"
+      ],
+      "evidence_ids": [
+        "marketfeed:1025604",
+        "marketfeed:1027055",
+        "marketfeed:1028476",
+        "marketfeed:1050558"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "A credible consequential deterioration in sovereign financing or currency confidence can increase protection demand; assess opposing funding/rate channels and preserve claim uncertainty.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:1025604",
+            "marketfeed:1050558"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material restoration of confidence can remove some protection demand, unless offset by more supportive rate/USD channels.",
+          "basis": "inferred_opposite",
+          "evidence_ids": [
+            "marketfeed:1025604"
+          ]
+        }
+      ],
+      "reaction_examples": [],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "gold_confidence_story",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "confidence_channel"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "concrete_sovereign_event",
+            "route": "macro_bridge",
+            "all_of": [
+              "sovereign_actor",
+              "sovereign_event"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "Concrete event or attributed confidence narrative versus generic debt opinion",
+        "US versus foreign sovereign exposure",
+        "No automatic debt-management sign",
+        "Motivation versus an already counted actual purchase"
+      ]
+    },
+    {
+      "id": "central_bank_gold_buying",
+      "name": "Central-bank gold buying",
+      "derived_from": [
+        "central_bank_demand"
+      ],
+      "hypothesis": "Material new official gold purchases, sales or credible programs can change demand. Physical quantities and newly available commitments matter separately from marked-to-market reserve value.",
+      "boundary": "Owns official actor plus gold allocation/flow. Fiscal distrust or diversification can explain motivation but is not a second independent event. Custody relocation and USD valuation alone do not establish purchases.",
+      "mechanic_ids": [
+        "official_physical_flow",
+        "currency_sovereign_confidence"
+      ],
+      "evidence_ids": [
+        "marketfeed:946844",
+        "marketfeed:1053412",
+        "marketfeed:1053410",
+        "marketfeed:1030076"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "An unexpected material new purchase commitment or acceleration in official physical demand can support gold; preserve publication versus purchase period and scale.",
+          "basis": "hypothesis",
+          "evidence_ids": [
+            "marketfeed:946844",
+            "marketfeed:1053412"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material sale decision or deterioration in official buying capacity can remove demand support; the adverse direction is an inference here.",
+          "basis": "inferred_opposite",
+          "evidence_ids": [
+            "marketfeed:946844"
+          ]
+        }
+      ],
+      "reaction_examples": [
+        {
+          "text": "October7 reports show higher September ounces but lower USD reserve value; quantity and valuation must remain distinct.",
+          "basis": "reported_context",
+          "evidence_ids": [
+            "marketfeed:1053412",
+            "marketfeed:1053410"
+          ]
+        }
+      ],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "official_gold_action",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "official_actor",
+              "official_action"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "official_physical_reserve_report",
+            "route": "direct_asset",
+            "all_of": [
+              "gold_reserve_phrase",
+              "official_actor",
+              "physical_quantity"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "Physical units versus USD valuation",
+        "Buying versus relocation/reclassification",
+        "New surprise versus routine monthly continuation",
+        "Composite FX/gold amount is not a gold-only flow"
+      ]
+    },
+    {
+      "id": "gold_investment_demand",
+      "name": "Gold investment demand",
+      "derived_from": [
+        "etf_retail_flows"
+      ],
+      "hypothesis": "Material changes in gold ETF/fund/bar investment demand can support or challenge gold, while crowding and funding can amplify reactions.",
+      "boundary": "Owns private gold allocation/flow. China is a location modifier; retail, inflows or ETF alone are insufficient. Central-bank purchases belong to official demand. Jewellery, mine supply and new systemic funding stories retain a review escape route.",
+      "mechanic_ids": [
+        "private_investment_flow",
+        "positioning_amplification"
+      ],
+      "evidence_ids": [
+        "marketfeed:1014103",
+        "marketfeed:1016049",
+        "marketfeed:1019709",
+        "marketfeed:982845",
+        "marketfeed:987912"
+      ],
+      "high_positive_patterns": [
+        {
+          "text": "An unexpected material improvement in gold investment flows or a credible funded allocation can support gold. Local and global demand, flow periods and forecasts remain distinct.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:1014103",
+            "marketfeed:1016049",
+            "marketfeed:1019709"
+          ]
+        }
+      ],
+      "high_negative_patterns": [
+        {
+          "text": "A credible material reversal in private gold buying or new redemption/liquidation pressure can weigh on gold; do not require subsequent price losses.",
+          "basis": "observed_generalization",
+          "evidence_ids": [
+            "marketfeed:982845",
+            "marketfeed:987912"
+          ]
+        }
+      ],
+      "reaction_examples": [
+        {
+          "text": "August11 report attributes gold gains jointly to ETF and official buying while noting oil/rate headwinds; do not count the price reaction as another shock.",
+          "basis": "reported_reaction",
+          "evidence_ids": [
+            "marketfeed:1016049"
+          ]
+        }
+      ],
+      "retrieval": {
+        "any_of": [
+          {
+            "id": "gold_fund_flow",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "investment_vehicle",
+              "flow_action"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "identified_gold_fund_flow",
+            "route": "direct_asset",
+            "all_of": [
+              "gold_fund_id",
+              "flow_action"
+            ],
+            "max_span_words": 40
+          },
+          {
+            "id": "private_gold_demand",
+            "route": "direct_asset",
+            "all_of": [
+              "gold",
+              "private_buyer",
+              "private_demand_action"
+            ],
+            "max_span_words": 40
+          }
+        ]
+      },
+      "semantic_checks": [
+        "Gold vehicle versus equity/BTC ETF",
+        "Actual flow or commitment versus AUM/turnover/valuation",
+        "China/local scope versus global flows",
+        "Overlapping cumulative totals and reverse causality",
+        "Novelty and scale separate from direction"
+      ]
+    }
+  ],
+  "term_groups": {
+    "gold": [
+      "gold",
+      "bullion",
+      "XAU",
+      "XAUUSD",
+      "XAU/USD"
+    ],
+    "iran_scope": [
+      "Iran",
+      "Iranian",
+      "Hormuz",
+      "IRGC",
+      "Middle East",
+      "Mideast",
+      "Israel",
+      "Israeli",
+      "Lebanon"
+    ],
+    "conflict_development": [
+      "attack",
+      "attacks",
+      "strikes",
+      "blockade",
+      "closed",
+      "closure",
+      "reopens",
+      "reopening",
+      "ceasefire",
+      "peace deal",
+      "agreement",
+      "deal",
+      "military action",
+      "negotiations collapse",
+      "supply disruption",
+      "disruption",
+      "disruptions",
+      "agreed",
+      "deal progress"
+    ],
+    "gold_conflict_channel": [
+      "safe haven",
+      "haven demand",
+      "haven flows",
+      "inflation fears",
+      "rate expectations",
+      "rate hike",
+      "oil driven inflation",
+      "energy supply",
+      "inflation risks",
+      "rate hike bets",
+      "rate outlook"
+    ],
+    "rate_context": [
+      "Fed",
+      "FOMC",
+      "Federal Reserve",
+      "Treasury yields",
+      "Treasury yield",
+      "nominal yields",
+      "real yields",
+      "policy rates",
+      "rate hike",
+      "rate cut",
+      "hike bets",
+      "rate expectations",
+      "borrowing rates"
+    ],
+    "rate_development": [
+      "raises",
+      "cuts",
+      "held",
+      "hold",
+      "hikes",
+      "hike",
+      "cut",
+      "lower",
+      "higher",
+      "rose",
+      "fell",
+      "falling",
+      "rising",
+      "retreated",
+      "eased",
+      "repricing",
+      "reduced",
+      "increased",
+      "weaker jobs",
+      "payrolls"
+    ],
+    "us_policy_actor": [
+      "Federal Reserve",
+      "Fed",
+      "FOMC",
+      "US Treasury",
+      "U.S. Treasury",
+      "Treasury Department"
+    ],
+    "policy_action": [
+      "rate hike",
+      "rate cut",
+      "held rates",
+      "holds rates",
+      "raises rates",
+      "cuts rates",
+      "policy rate",
+      "bond buyback",
+      "bond buybacks",
+      "bond purchases",
+      "buybacks"
+    ],
+    "gold_debt_channel": [
+      "Treasury",
+      "debt management",
+      "bond buybacks",
+      "buyback",
+      "buybacks"
+    ],
+    "dollar_context": [
+      "dollar",
+      "USD",
+      "DXY",
+      "dollar index",
+      "US currency"
+    ],
+    "dollar_development": [
+      "weaker",
+      "stronger",
+      "softer",
+      "strength",
+      "weakness",
+      "rally",
+      "stall",
+      "stalls",
+      "stalled",
+      "repricing",
+      "fell",
+      "falls",
+      "rose",
+      "rises",
+      "lower",
+      "higher",
+      "intervention",
+      "devaluation"
+    ],
+    "us_dollar_anchor": [
+      "US dollar",
+      "U.S. dollar",
+      "dollar index",
+      "DXY"
+    ],
+    "material_currency_event": [
+      "intervention",
+      "devaluation",
+      "surges",
+      "plunges",
+      "jumps",
+      "falls sharply",
+      "rallies sharply",
+      "currency crisis"
+    ],
+    "confidence_channel": [
+      "fiscal concerns",
+      "fiscal stress",
+      "fiscal outlook",
+      "fiscal deficit",
+      "fiscal deficits",
+      "debasement",
+      "de dollarization",
+      "debt sustainability",
+      "currency confidence",
+      "reserve diversification",
+      "sovereign risk"
+    ],
+    "sovereign_actor": [
+      "US Treasury",
+      "U.S. Treasury",
+      "US government",
+      "U.S. government",
+      "United States",
+      "France",
+      "French government",
+      "US debt",
+      "U.S. debt"
+    ],
+    "sovereign_event": [
+      "failed auction",
+      "debt default",
+      "rating downgrade",
+      "downgrade",
+      "debt ceiling",
+      "debt restructuring",
+      "sovereign default"
+    ],
+    "official_actor": [
+      "central bank",
+      "central banks",
+      "PBOC",
+      "People's Bank of China",
+      "reserve manager",
+      "reserve managers",
+      "monetary authority"
+    ],
+    "official_action": [
+      "purchases",
+      "purchase",
+      "buys",
+      "buy",
+      "buying",
+      "bought",
+      "sells",
+      "sale",
+      "sales",
+      "sold",
+      "adds",
+      "added",
+      "increase",
+      "increased",
+      "allocation decision",
+      "purchase program",
+      "sale program"
+    ],
+    "gold_reserve_phrase": [
+      "gold reserves",
+      "gold holdings",
+      "gold purchases",
+      "gold sales",
+      "gold accumulation"
+    ],
+    "physical_quantity": [
+      "ounces",
+      "oz",
+      "fine troy",
+      "tonnes",
+      "tons"
+    ],
+    "gold_fund_id": [
+      "GLD",
+      "GLDM",
+      "IAU",
+      "SGOL",
+      "SPDR Gold Shares",
+      "iShares Gold Trust"
+    ],
+    "investment_vehicle": [
+      "ETF",
+      "ETFs",
+      "gold fund",
+      "gold funds",
+      "gold backed fund",
+      "gold backed funds",
+      "investment demand"
+    ],
+    "flow_action": [
+      "inflow",
+      "inflows",
+      "outflow",
+      "outflows",
+      "redemption",
+      "redemptions",
+      "subscription",
+      "subscriptions",
+      "net buying",
+      "net selling",
+      "net purchases",
+      "net sales"
+    ],
+    "private_buyer": [
+      "retail investors",
+      "gold investors",
+      "bar buyers",
+      "bullion buyers",
+      "investment bars",
+      "bar and coin",
+      "retail buying",
+      "retail demand",
+      "retail frenzy"
+    ],
+    "private_demand_action": [
+      "buying",
+      "selling",
+      "demand",
+      "purchases",
+      "liquidation",
+      "accumulation",
+      "fades",
+      "fading",
+      "weakens",
+      "declines"
+    ]
+  },
+  "story_links": [
+    {
+      "stories": [
+        "iran_war_hormuz",
+        "us_rates_treasury_yields",
+        "us_dollar"
+      ],
+      "relationship": "One conflict event can transmit through oil, inflation, rates and USD; preserve opposing haven effect."
+    },
+    {
+      "stories": [
+        "us_rates_treasury_yields",
+        "us_dollar",
+        "fiscal_currency_confidence"
+      ],
+      "relationship": "A Treasury buyback can link these stories; require confidence evidence before adding a fiscal interpretation."
+    },
+    {
+      "stories": [
+        "fiscal_currency_confidence",
+        "central_bank_gold_buying"
+      ],
+      "relationship": "Confidence/diversification can motivate a reserve purchase; actual purchase is one official-flow event."
+    },
+    {
+      "stories": [
+        "central_bank_gold_buying",
+        "gold_investment_demand"
+      ],
+      "relationship": "Different actors/flows may coexist; distinguish quantities and do not duplicate a shared report or overlapping totals."
+    }
+  ],
+  "event_policy": [
+    "Story membership is many-to-many; count one event once even when several stories/mechanics match.",
+    "Use a supplied validated event ID when available; otherwise keep event_id null/pending. Never generate an event ID from story labels or identical wording alone.",
+    "Store primary_story_id only if the new fact clearly supports it; otherwise null. Preserve related_story_ids and channel-specific directions.",
+    "New/update/repeat requires earlier-event evidence and changed-fact comparison; Boolean matching cannot decide it.",
+    "A fundamental decision/report and subsequent prices/liquidations can belong to the same episode; preserve publication/event times, pending and claim status."
+  ],
+  "selection_policy": [
+    "OR across alternative clauses, AND across concept groups in each clause, OR across literal terms in a group. Standalone China/retail/inflows/Fed/Iran does not qualify.",
+    "Require a complete clause inside a 40-word window; annotate matched terms and route. Apply to each headline/atomic item; split digests before matching rather than combining unrelated paragraphs.",
+    "direct_asset and macro_bridge are candidate routes, not proven gold relevance, novelty, materiality or direction. A semantic selector reviews concrete consequence, scale and uncertainty.",
+    "Do not require gold to be named for narrowly anchored consequential macro/sovereign/conflict routes. Do not require completed execution or subsequent price confirmation.",
+    "Unmatched direct-gold headlines and sampled unmatched macro headlines enter an auditable new-story/paraphrase review lane; unmatched is not irrelevant.",
+    "Term dictionaries are case-insensitive literal phrases with word boundaries, not flat OR keyword bags. No regex wildcards or implicit AND/OR ambiguity.",
+    "This version defines stories/rules and offline retrieval preview only. No live consumer or MCP integration is implied."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "light-recovery-workflow-v3",
+  "at_utc": "2026-10-28T11:52:32.225695Z",
+  "parent": "light-recovery-workflow-v2",
+  "judge_prompt_changed": false,
+  "output_fields_changed": false,
+  "recovery": "light-seven-field-recovery-v2.0",
+  "scheduler": "light-post-plan-batch-correction-v3.0",
+  "postprocessor": "light-postprocess-batch20-v3.0",
+  "text_authority": "original local text by exact unique expected numeric ID; model echo never triggers retry",
+  "max_cumulative_corrections": 3,
+  "batch_max": 20,
+  "batch_max_bytes": 50000,
+  "workers": 2,
+  "validated_real_seed": true,
+  "stable_system_prefix": true,
+  "normal_shared_spacing_seconds": 1,
+  "cooldowns_and_fatal_stops_retained": true,
+  "held_not_replayed": true,
+  "tests_passed": 86,
+  "modules": {
+    "worldview_judge\\light_postprocess_v3.py": "83be59b6f295664d73764e3dd64c057cb3b8d18a9ccad0190ef3dd3b8492eba7",
+    "worldview_judge\\light_output_recovery_v2.py": "b9d5ad2a8d8f7e70e3e8b87830188ace7cbbd0b28a8058b925647f6dd91f4397",
+    "worldview_judge\\light_batch_correction_v3.py": "4c6069c4c8ce91ae8d44d37bfb911a0903c5c2ad60f2e88d6c3e2d400cd3f9ea"
+  },
+  "workflow": "docs/light_worldview_judge_workflow_recovery_v3.md",
+  "published": false,
+  "activated": false
+}

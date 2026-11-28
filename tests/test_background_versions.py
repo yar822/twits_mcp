@@ -128,7 +128,7 @@ async def test_mcp_routes_v2_without_network_or_inference(dataset, monkeypatch):
     spec.loader.exec_module(server)
     schema = next(t for t in await server.mcp.list_tools() if t.name == 'get_asset_background').inputSchema
     assert schema['properties']['version']['default'] is None
-    assert schema['properties']['version']['anyOf'][0]['enum'] == ['v1', 'v2', 'v3']
+    assert schema['properties']['version']['anyOf'][0]['enum'] == ['v1', 'v2', 'v3', 'v4']
     result = await server.mcp.call_tool('get_asset_background', {
         'instrument': 'GC1!', 'channel': 'marketfeed', 'start': '2026-08-28',
         'end': '2026-08-29', 'as_of': '2026-08-29', 'version': 'v2'})

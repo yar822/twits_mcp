@@ -24,18 +24,21 @@ Construction identity comes from the sealed manifest construction.prompt_version
 
 ## MCP requests
 
-Use exactly one of these forms:
+Use asset and date, optionally pinning an exact snapshot with worldview_id. Exact-ID-only access also remains supported:
 
 ```json
 {"asset":"gold","as_of":"2025-10-20"}
 {"asset":"gold","as_of":"2026-02-20"}
 {"asset":"gold","as_of":"2026-02-20","construction_version":"light-worldview-v2.5.7"}
+{"asset":"gold","as_of":"2026-06-20","construction_version":"light-worldview-v2.5.13","worldview_id":"gold/gold-light-worldview-v2.5.13-sol-medium-reviewed-v1_cutoff_2026-06-20_8ffdf4b7aa1b"}
 {"worldview_id":"<exact ID from list_worldviews>"}
 ```
 
-Asset lookup requires as_of. Asset-only requests fail with a required-date message. Exact-ID access requires neither a date nor a default. Date and construction_version cannot be combined with an exact ID. The date must be a valid YYYY-MM-DD UTC day, with asset keys case-insensitive.
+Asset lookup requires as_of, including when worldview_id is supplied. Asset-only requests fail with a required-date message. The date must be a valid YYYY-MM-DD UTC day, with asset keys case-insensitive. A date or construction_version requires asset and as_of together. Exact-ID-only access requires neither a date nor a default.
 
-Reader `worldview-evidence-date-lookup-v4` chooses the explicit construction version or the instrument default FIRST. It then selects the latest saved exclusive evidence cutoff <= requested UTC day start within that version. Thus 19 February 2026 selects the October snapshot, while 20 February selects February. This retains the established latest-eligible-cutoff policy; it does not require an exact cutoff match.
+Reader `worldview-evidence-date-lookup-v5` treats optional worldview_id as an exact snapshot override. It validates the snapshot's asset, any explicit construction_version, and an exclusive evidence cutoff <= requested UTC day start. A mismatch fails without selecting another snapshot. The ID selects that specific saved revision even if a newer eligible cutoff or a different default exists. If construction_version is omitted, the pinned snapshot supplies its construction identity. Actual availability is returned separately and does not block retrospective access. Selection metadata records requested_worldview_id and the actual construction identity. Thus GLM and Sol can use identical asset/date/version fields, adding worldview_id to select Sol explicitly.
+
+Without worldview_id, the reader chooses the explicit construction version or the instrument default FIRST. It then selects the latest saved exclusive evidence cutoff <= requested UTC day start within that version. Thus 19 February 2026 selects the October snapshot, while 20 February selects February. This retains the established latest-eligible-cutoff policy; it does not require an exact cutoff match.
 
 A newer snapshot from another construction version never displaces this result. If that selected version has no eligible snapshot, status is no_eligible_worldview with null manifest/worldview. An asset without a configured construction default returns no_default_construction_version; an explicit construction_version can still be used. No other version, asset, future evidence or global snapshot fallback is used. The tool never constructs missing content.
 
@@ -65,4 +68,4 @@ No frozen job, active judge binding, headline publication, service or LLM call c
 
 The default detail=topics returns names, conditional effects, mechanisms and uncertainty. It omits observation/evidence lists and grading instructions. All four public detail modes (topics, compact, evidence, full) pass through recursive keyword/retrieval exclusion. Original source prose is preserved; private routing/matching fields remain local. Exact-ID access uses the same policy for every asset.
 
-Public layout remains worldview-topics-effects-v1. Internal exact artifact/judge readers and hashes are unchanged. Data maps are read from disk; the reader and MCP schema code require the user to restart an already running server. The agent must not manage that service. After restart, validate dated October/February access, asset-only rejection, list family markers, exact old IDs and keyword exclusion live. Finite in-process MCP tests do not establish that a running server has reloaded.
+Public layout remains worldview-topics-effects-v1. Internal exact artifact/judge readers and hashes are unchanged. Data maps are read from disk; the reader and MCP schema code require the user to restart an already running server. The agent must not manage that service. After restart, validate dated October/February access, asset-only rejection, list family markers, optional exact-ID overrides with dated constraints, exact old IDs and keyword exclusion live. Finite in-process MCP tests do not establish that a running server has reloaded.

@@ -19,6 +19,82 @@
         "model": "GLM-5.3",
         "reasoning": "low",
         "output_contract": "light-seven-field-contract-v2.9.0"
+      },
+      "gold-judge298-world2510-glm53-low": {
+        "judge_version": "light-worldview-judge-v2.9.8-draft",
+        "worldview_construction_version": "light-worldview-v2.5.10",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3"
+      },
+      "gold-judge299-world2510-glm53-sonnet55-low": {
+        "judge_version": "light-worldview-judge-v2.9.9-draft",
+        "worldview_construction_version": "light-worldview-v2.5.10",
+        "backend": "mixed",
+        "model": "GLM-5.3 + Sonnet 5.5",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "model_bindings": {
+          "primary": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low"
+          },
+          "sonnet_backup": {
+            "backend": "claude_cli",
+            "model": "claude-sonnet-5-5",
+            "reasoning": "low"
+          }
+        }
+      },
+      "gold-judge2916-world2510-glm53-sonnet55-low": {
+        "judge_version": "light-worldview-judge-v2.9.16-draft",
+        "worldview_construction_version": "light-worldview-v2.5.10",
+        "backend": "mixed",
+        "model": "GLM-5.3 + Sonnet 5.5",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "model_bindings": {
+          "primary": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low"
+          },
+          "sonnet_backup": {
+            "backend": "claude_cli",
+            "model": "claude-sonnet-5-5",
+            "reasoning": "low"
+          }
+        }
+      },
+      "gold-judge2916-world2513-glm53-sonnet55-low": {
+        "judge_version": "light-worldview-judge-v2.9.16-draft",
+        "worldview_construction_version": "light-worldview-v2.5.13",
+        "backend": "mixed",
+        "model": "GLM-5.3 + Sonnet 5.5",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "model_bindings": {
+          "primary": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low"
+          },
+          "sonnet_backup": {
+            "backend": "claude_cli",
+            "model": "claude-sonnet-5-5",
+            "reasoning": "low"
+          }
+        }
+      },
+      "gold-judge2916-world2513-sol-terra61-low": {
+        "judge_version": "light-worldview-judge-v2.9.16-draft",
+        "worldview_construction_version": "light-worldview-v2.5.13",
+        "backend": "codex_cli",
+        "model": "gpt-6.1-terra",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3"
       }
     }
   },
@@ -40,13 +116,88 @@
         "manifest_path": "worldview_output/gold_judge294_world257_dated_with_legacy_warmup_20261102_v1/manifest.json",
         "manifest_sha256": "aa952365b4b06bcabe0c5d09c54aa784138bc6b36b8388c4a545938ea59d1ebe",
         "registered_at_utc": "2026-11-02T07:52:46.246528Z"
+      },
+      "gold_judge298_world2510_20251020_20260220_20261112_v1": {
+        "configuration_version": "gold-judge298-world2510-glm53-low",
+        "manifest_path": "worldview_output/gold_judge298_world2510_20251020_20260220_20261112_v1/manifest.json",
+        "manifest_sha256": "2e8a4882ba29b8ad42d31ebbc2976692a8b0c6194b5c10f1a53ad911b9e9c53d",
+        "registered_at_utc": "2026-11-12T06:11:24.232547Z"
+      },
+      "gold_judge299_world2510_20251020_20260220_20261112_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_world2510_20251020_20260220_20261112_v1/manifest.json",
+        "manifest_sha256": "ef500a1dca45f7b7eb8dda6f13a9b26480578e343e4d7599bd8d1d0fdb2bde67",
+        "registered_at_utc": "2026-11-12T07:51:54.464233Z"
+      },
+      "gold_judge299_world2510_20251013_20260221_20261112_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_world2510_20251013_20260221_20261112_v1/manifest.json",
+        "manifest_sha256": "0f44e227483802d1cab0bf3f83236ee151d4b8b9e7060eaceb3c148524236cc5",
+        "registered_at_utc": "2026-11-12T08:19:37.344981Z"
+      },
+      "gold_judge299_world2510_20251013_20260221_20261114_reprint_review_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_world2510_20251013_20260221_20261114_reprint_review_v1/manifest.json",
+        "manifest_sha256": "e86439363ad4b7abded90463ad12f8963f2096b8e1f34f1fb53f9dc5b4c62f9a",
+        "registered_at_utc": "2026-11-14T13:13:20.578091Z"
+      },
+      "gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1/manifest.json",
+        "manifest_sha256": "567a547696f07b7c11886889635781b01fe2408f54f4d974d3c1d4e3288f2d24",
+        "registered_at_utc": "2026-11-14T13:51:33.345766Z"
+      },
+      "gold_judge299_world2510_20251013_20260221_20261115_reprint2_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_world2510_20251013_20260221_20261115_reprint2_v1/manifest.json",
+        "manifest_sha256": "bf5aa589197949286c2cfb0fb4b781a5ec35d335faa853a44b13e99046c696d9",
+        "registered_at_utc": "2026-11-15T06:51:27.306202Z"
+      },
+      "gold_judge299_with_judge2913_fallback_20261115_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_with_judge2913_fallback_20261115_v1/manifest.json",
+        "manifest_sha256": "80fcb4833ec8fcd205b0dba6c08c88a9490df93493315794426140aa9399a5d4",
+        "registered_at_utc": "2026-11-15T08:48:26.245228Z"
+      },
+      "gold_judge299_with_judge2916_oct20_week_20261116_v1": {
+        "configuration_version": "gold-judge299-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge299_with_judge2916_oct20_week_20261116_v1/manifest.json",
+        "manifest_sha256": "f31ba9c258002cb49568e136bc68eff4a4c515fd155e3757a5b5b8401a0d9f86",
+        "registered_at_utc": "2026-11-15T21:39:27.263601Z"
+      },
+      "gold_judge2916_world2510_20251010_20260220_20261116_v1": {
+        "configuration_version": "gold-judge2916-world2510-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge2916_world2510_20251010_20260220_20261116_v1/manifest.json",
+        "manifest_sha256": "8cdec3be31fe16e9e73fea4b2755247d6be38e72507da049e6dc250b69b7b4d0",
+        "registered_at_utc": "2026-11-16T06:06:54.507213Z"
+      },
+      "gold_judge2916_world2513_20260221_20260619_20261116_v1": {
+        "configuration_version": "gold-judge2916-world2513-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge2916_world2513_20260221_20260619_20261116_v1/manifest.json",
+        "manifest_sha256": "1ae63cd5f5bea34a3d1ce531b9c041361c85e6fc25a7c22b5d3b802efcd22dbf",
+        "registered_at_utc": "2026-11-16T18:29:16.412426Z"
+      },
+      "gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1": {
+        "configuration_version": "gold-judge2916-world2513-glm53-sonnet55-low",
+        "manifest_path": "worldview_output/gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1/manifest.json",
+        "manifest_sha256": "7ac8d731cf04e5b96a1c739ca9b7b16d39d551526f4c0fb130733a8e3e9a8824",
+        "registered_at_utc": "2026-11-18T23:22:10.867184Z"
+      },
+      "gold_judge2916_sol2513_terra61_low_20260620_20261019_20261119_v1": {
+        "configuration_version": "gold-judge2916-world2513-sol-terra61-low",
+        "manifest_path": "worldview_output/gold_judge2916_sol2513_terra61_low_20260620_20261019_20261119_v1/manifest.json",
+        "manifest_sha256": "3e39644efff3af086e7b195c51ad1ecad5b74fa853e247af3230fb66d74267f0",
+        "registered_at_utc": "2026-11-19T08:11:44.743655Z"
       }
     }
   },
   "configuration_datasets": {
     "gold": {
       "legacy:light-worldview-judge-v2.8-draft:gold-light-worldview-v2.5.4-observed-reviewed-v1:GLM-5.3:low": "gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1",
-      "gold-judge294-world257-glm53-low": "gold_judge294_world257_dated_with_legacy_warmup_20261102_v1"
+      "gold-judge294-world257-glm53-low": "gold_judge294_world257_dated_with_legacy_warmup_20261102_v1",
+      "gold-judge299-world2510-glm53-sonnet55-low": "gold_judge299_with_judge2916_oct20_week_20261116_v1",
+      "gold-judge2916-world2510-glm53-sonnet55-low": "gold_judge2916_world2510_20251010_20260220_20261116_v1",
+      "gold-judge2916-world2513-glm53-sonnet55-low": "gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1"
     }
   },
   "current": {
@@ -55,6 +206,6 @@
       "manifest_sha256": "aa952365b4b06bcabe0c5d09c54aa784138bc6b36b8388c4a545938ea59d1ebe"
     }
   },
-  "revision": 5,
-  "updated_at_utc": "2026-11-02T07:52:46.433921Z"
+  "revision": 17,
+  "updated_at_utc": "2026-11-19T08:11:44.743655Z"
 }

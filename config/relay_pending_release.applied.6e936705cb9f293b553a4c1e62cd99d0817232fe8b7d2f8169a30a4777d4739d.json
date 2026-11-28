@@ -1,0 +1,20 @@
+{
+  "schema": "relay-pending-release-v2",
+  "release": "relay-1.9.0",
+  "expected_selector_sha256": "03637fe189a68ca612053c6d09da2ed8dac090445663b3107f283805f253479f",
+  "reason": "Start Claude CLI and Codex CLI at ten concurrent calls with adaptive caps of twenty",
+  "provider_migrations": [
+    {
+      "backend": "claude_cli",
+      "profile_file": "config/relay_provider_policies_v5.json",
+      "expected_sha256": "1ede71a185ecf58f42bec2548f560d6c9b45924faf42e1e1c1c930620c0d4755",
+      "start_at_initial": true
+    },
+    {
+      "backend": "codex_cli",
+      "profile_file": "config/relay_provider_policies_v5.json",
+      "expected_sha256": "1ede71a185ecf58f42bec2548f560d6c9b45924faf42e1e1c1c930620c0d4755",
+      "start_at_initial": true
+    }
+  ]
+}

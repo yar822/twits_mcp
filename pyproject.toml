@@ -17,6 +17,9 @@ twits-tags = "twits_mcp.tags_export:main"
 twits-worldview = "twits_mcp.worldview_harness:main"
 twits-worldview-files = "twits_mcp.worldview_workspace:main"
 
+[project.optional-dependencies]
+dedup = ["rapidfuzz==3.14.6"]
+
 [tool.setuptools]
 packages = ["twits_mcp", "llm_backend", "llm_backend.adapters", "worldview_judge", "worldview_create"]
 
@@ -27,7 +30,7 @@ worldview_judge = "worldview_judge"
 worldview_create = "worldview_create"
 
 [tool.setuptools.package-data]
-twits_mcp = ["*.cjs"]
+twits_mcp = ["*.cjs", "dedup_plural_lexicon_v1.json", "digest_reviews_v1.json", "digest_reviews_v2_additions.json", "WORDNET_LICENSE"]
 llm_backend = ["config/*.json"]
 "llm_backend.adapters" = ["*.cjs"]
 

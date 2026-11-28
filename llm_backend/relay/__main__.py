@@ -22,7 +22,7 @@ def main():
     if args.action!='start':result=control(args.action)
     else:
         config=json.loads((ROOT/'config/relay.json').read_bytes())
-        if config['active_release']in('relay-1.3.0','relay-1.4.0','relay-1.5.0'):
+        if config['active_release']in('relay-1.3.0','relay-1.4.0','relay-1.5.0','relay-1.6.0','relay-1.7.0','relay-1.7.1','relay-1.8.0','relay-1.9.0','relay-1.9.1'):
             raise RuntimeError('Relay is owned by MCP. Start twits-mcp; Relay starts and stops with it.')
         try:
             result=control('status')

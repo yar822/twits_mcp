@@ -20,12 +20,24 @@
     "inference_on_query": false
   },
   "v3": {
-    "method": "cached_llm_evidence_selection_with_manual_digest_exclusion",
-    "default_for": "GC1!/marketfeed",
-    "active_revision": "v3-evidence-v621-r2",
+    "method": "cached_llm_evidence_selection_with_frozen_message_filters",
+    "active_revision": "v3-evidence-v621-r5",
     "inference_on_query": false,
     "historical_revisions": [
-      "v3-evidence-v621-r1"
+      "v3-evidence-v621-r1",
+      "v3-evidence-v621-r2",
+      "v3-evidence-v621-r3",
+      "v3-evidence-v621-r4"
     ]
+  },
+  "gold_marketfeed_default": "v4",
+  "v4": {
+    "active_revision": "v4-evidence-v629-r1",
+    "default_for": "GC1!/marketfeed",
+    "snapshot": {
+      "path": "worldview_create/background_versions/v4-evidence-v629-r1/publication.json",
+      "sha256": "553146e14bf41e9ee890b3a23bef8e5a173d70b8a3f73411d10df5578c4b098f"
+    },
+    "historical_revisions": []
   }
 }

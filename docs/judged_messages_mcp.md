@@ -109,6 +109,210 @@ paths, source-run files, model echoes or runtime credentials. Segment and row
 metadata identify the exact worldview version/hash/cutoff and model. The
 publication audit/provenance files remain local. MCP reads never infer or fetch.
 
+## Story context for selected Highs
+
+Wind can call `get_judge_story_context` after selecting Highs through
+`get_judged_messages`. Pass the exact dataset ID and the High source IDs.
+Omit `cutoff` to see each story as of its own High's publication time. In that
+mode, the response shows `cutoff_mode: "anchor_publication"` and each known
+source gets its own `cutoff`. To evaluate all sources at a Wind assessment
+time, pass an explicit inclusive timestamp with a UTC offset. Example request:
+
+```json
+{
+  "dataset_id": "gold_judge299_with_judge2913_fallback_20261115_v1",
+  "source_ids": [887803, 890431],
+  "cutoff": "2026-02-18T01:55:00Z",
+  "availability_mode": "historical_cutoff"
+}
+```
+
+The response includes one context per unique requested ID. A `linked`
+context returns a chronological list of eligible Medium and High reports
+with the original source facts, publication times and saved grades. The
+first-report and latest-material-update clocks are calculated from the
+eligible reports. At a later assessment cutoff, the same story can include
+additional reports already published by then. A repeat does not advance
+the update clock. An eligible High without linked evidence has
+`status: "no_linked_story"` and `story: null`. A future anchor has
+`status: "after_cutoff"`.
+
+The separate `config/judge_story_publication.json` registry pins reviewed
+story and summary files to the exact Judge manifest. A registered snapshot
+takes precedence. For any published Gold Judge dataset without one, the
+first lookup runs the deterministic story rules over its saved Medium and
+High rows and writes a cache in `data/judge_story_cache/`. Later lookups
+reuse it, including across server restarts. The cache key includes the
+dataset ID, Judge manifest hash, and rules implementation hash. A different
+dataset or changed rules gets a separate cache. The response's `snapshot`
+shows whether the lookup used a registered snapshot or a rules cache and
+whether the cache already existed.
+
+The historical mode allows a retrospective reconstruction and applies the
+original publication times and worldview cutoff. `strict_available`
+also requires that the story registration or cache build, Judge dataset,
+worldview and classifications were actually available by the requested
+timestamp. The lookup makes no model calls or Telegram fetches. A running
+MCP process needs a manual restart to load tool code changes.
+
+## Prepare story search metadata for published Highs
+
+### Saved relationship pilot in the same tool
+
+`get_judge_story_context` includes `story_relationships` for registered pilot
+anchors. Publication in `config/judge_story_relationships.json` pins the Judge
+manifest, saved packets, frozen evidence and review notes. The June 20 pilot
+covers three GLM and eight Terra High selections, representing ten unique
+headlines. Other requests continue using their deterministic timelines.
+
+`status` and `story` retain their deterministic meaning. A context may have
+`status: "no_linked_story"` and `relationship_status: "available"`: the pilot
+provides context while the deterministic rules have no event timeline.
+`story_relationships.reports` preserves original text, publication time,
+source link, saved Judge provenance within the selected history, Sonnet reasoning
+and supporting quotes. It distinguishes `same_event`,
+`development_of_story` and `background`. Unrelated and uncertain pairs are
+omitted. Each report is marked `pilot_provisional` and exposes applicable review
+notes. `provisional_event_role` is diagnostic. Event clocks remain supplied by
+the deterministic `story` field.
+
+The tool applies the cutoff and lookback to saved reports and validates exact
+quotes and source identities. Strict availability additionally gates pilot
+publication and per-report Judge availability, excluding archive-only evidence
+without historical ingestion timing. The tool does not invoke Sonnet, Qwen or
+archive downloads. Restart MCP after installing this code.
+
+### Dated history collections for deterministic timelines
+
+`get_judge_story_context` also accepts `history_collection_id` and
+`lookback_days` (1–365, default 21). The explicit dataset remains the anchor
+grade source. When a dataset has a history default in
+`config/judge_story_history.json`, the tool loads its hash-bound collection
+from `config/judge_story_history/`. Collections pin dated Judge manifests and
+topic aliases. Members must be contiguous and nonoverlapping, with unique source
+IDs. Invalid scopes, changed hashes and conflicting IDs fail validation.
+
+The Gold GLM collection joins October 10, 2025–February 20, 2026,
+February 21–June 19 and June 20–October 19. A separate Terra collection shares
+the first two GLM datasets and uses Terra for the final period. Each dataset has
+an explicit history default. Supply an exact collection ID to reproduce that
+selection. Future revisions must use new collection files and preserve old pins.
+
+The tool reconstructs existing deterministic event keys over the combined
+saved High/Medium rows and caches by collection and implementation hashes.
+Each request retains evidence from the High's publication minus the lookback
+through the assessment cutoff. First-report and material-update clocks are
+recomputed within this visible window. Reports include `dataset_id`;
+`history_datasets` pins their Judge manifests and configurations.
+`history_coverage_complete` indicates whether the collection covers the
+requested window. Collection retrieval supports existing event rules, including
+CPI and payrolls. A shared geopolitical topic alone does not establish a link.
+
+Registration of a new Judge dataset does not append it automatically. Create and
+validate a new immutable collection revision and explicitly select its dataset
+defaults. No inference or archive downloads are involved. Strict availability
+also requires the collection and its generated cache to exist by the cutoff.
+An MCP restart is required to load this tool code change.
+
+Run `python -m twits_mcp.gold_story_metadata prepare --dataset-id <id>
+--start <inclusive UTC start> --end <exclusive UTC end> --output <new directory>`
+to freeze the exact dataset, High source IDs, original text, extraction prompt
+and execution settings. Preparation makes no model calls.
+
+Run `python -m twits_mcp.gold_story_metadata run --output <directory>` to
+extract metadata with GLM-5.3 Low via Relay. To use Haiku 5.5 Low via Relay,
+pass `--model claude-haiku-5-5` at preparation. The request contains only the
+headlines and IDs. Accepted records go to `metadata.json`. The accompanying
+`search_plans.json` holds AND groups of OR aliases and separate date, value
+and claim-status fields for later candidate verification. A plan with too
+little identifying information is marked `insufficient_identity`.
+
+Run `python -m twits_mcp.gold_story_search --metadata-run <directory>
+--output <new search directory>` to apply the metadata offline. The shared
+loader supplies eligible archive headlines, including ones without a Judge
+grade. Each anchor searches strictly earlier headlines and emits original
+texts and timestamps for candidate verification. The archive snapshot
+provenance, applied metadata and any local field repairs are saved alongside
+the candidates. MCP continues to use its existing rules.
+
+## Collect semantic stories for selected Highs
+
+`collect_judge_story_context` takes the same `dataset_id`, `source_ids`, optional
+`cutoff`, `asset`, and `availability_mode` as `get_judge_story_context`. It
+uses a completed collection bound to the exact Judge manifest. Without a cutoff
+each High uses its own publication timestamp.
+Set `lookback_days` (1–365, default 21) to change how far before each High the
+fallback keyword search looks outside the Judge dataset. Recognized developments
+use their own search windows.
+
+The offline workflow discovers durable story tags and keyword groups from
+Highs, reviews/merges the registry, then semantically assigns judged headlines
+using their saved topics. The lookup screens same-story Judge reports and
+eligible MarketFeed originals for relevance to each High. Recognized anchors use
+specific evidence such as a survey measure, release window, nomination, or
+tariff deadline and rate. CPI commentary can recover an earlier official
+print through a comparable US reading across story tags. Other anchors use a
+configurable lookback and require overlap with the anchor lead in addition to the
+story keywords for archive retrieval. Results are ranked by relevance.
+`same_story_report_count` gives the eligible same-tag Judge pool size,
+`judged_report_count` gives the number of relevant Judge reports, and
+`relevance_rule` identifies the rule used. Archive candidates remain
+unverified. The tool returns up to ten judged reports and eight archive hits
+per story.
+Older fallback matches beyond 21 days are returned separately in
+`archive_background_candidates` (up to four per story).
+Strict availability omits archive hits when archival ingestion timing cannot
+be verified. The lookup makes no model calls or Telegram fetches.
+
+Build or refresh the local archive full-text index with
+`python -m twits_mcp.gold_story_archive_index`. It indexes eligible originals
+from the shared message loader. Normal MarketFeed sync refreshes a built index
+after accepted filter appends. External archive changes can be picked up by
+running the same command. Filter rebuilds replace the indexed documents
+transactionally. Lookups use the shared loader scan while the index is missing
+or stale. `archive_search_backend`, `archive_index_revision`, and
+`archive_cache_hit` report which path was used.
+
+Prepare and run the stages with
+`python -m twits_mcp.gold_story_collection prepare --dataset-id <id> --output <new directory>`,
+then `discover --output <directory>` and `assign --output <directory>` using
+the same module. Review the discovery output between the last two commands.
+The assignment stage expects `discovery_reviewed.json` with the reviewed
+`stories`, `unresolved`, and `audit.original_sha256` for the original
+`discovery.json`. Retain both files for provenance. For the Gold v2.9.16
+collection, see
+[`discovery_reviewed.json`](../research/reviews/gold/story_collection_2916_sonnet55_20261116_v1/discovery_reviewed.json).
+Once the collection finishes, publish it with
+`python -m twits_mcp.judge_story_collection_publish --output <run directory>`.
+A running MCP service needs a restart to expose the new tool.
+
+## Collect stories with Qwen embeddings
+
+`collect_judge_story_context_embedding` is the separate
+`gold-story-qwen3-embedding-v1` tool. It has the same inputs as
+`collect_judge_story_context`. The initial index covers October 20–26, 2025
+UTC. The response gives the indexed range and flags incomplete coverage for
+each High. A `lookback_days` value governs the vector search, within the
+installed index coverage.
+
+The tool selects the 32 nearest eligible earlier headlines by vector
+similarity and checks development or release details before returning up to
+five `related_reports` and three `background_candidates`. Relations are
+rule-supported. The response preserves original text, publication time,
+source link, and a Judge grade when the indexed original matches the
+published Judge record. The 15 original pilot Highs have precomputed query
+vectors. Other supported Highs use the configured local LM Studio
+Qwen3-Embedding-0.6B Q8_0 endpoint on a cache miss. The tool makes no
+generative calls or Telegram downloads.
+
+Refresh or extend the index explicitly with
+`python -m twits_mcp.gold_story_embedding_index --start <inclusive UTC timestamp> --end-exclusive <exclusive UTC timestamp>`.
+Supply the entire intended window, including the old range when extending it.
+The refresh reuses vectors for unchanged eligible texts and embeds new or
+changed texts locally. Reconciliation removes newly excluded entries. The
+matching pilot can be imported with `--import-pilot <run directory>` without
+embedding calls. Restart the running MCP service to expose the new tool.
+
 ## Register and promote without restart
 
 ```powershell
@@ -126,6 +330,26 @@ idempotent. Rollback promotes a preserved registered dataset rather than
 rewriting it. `build` creates an immutable export from completed audited runs;
 held cases remain separate and explicit policy exclusions stay outside public
 rows. Original saved judging evidence is never modified.
+
+To append completed judgments for additional originals within an existing
+dataset's date and worldview coverage, use `append-supplement` with
+`--asset`, `--dataset-id`, `--parent-dataset-id`, and `--runs-file`.
+The runs file maps each existing segment ID to its completed run path. The
+export preserves the base configuration for lookup and each row's actual
+judge version and model. It rejects overlapping IDs, mismatched worldview or
+date bindings, and incomplete pools. The manifest pins the parent and run
+evidence. Register with `--prefer` to replace the preference within a
+non-default configuration. The existing MCP reader can serve the combined
+snapshot without a restart.
+
+To replace a bounded range with a completed rerun, use `replace-window`
+with `--asset`, `--dataset-id`, `--parent-dataset-id`, `--segment-id`,
+`--start-utc`, `--end-exclusive-utc`, and `--run`. The run must match the
+window and its existing worldview binding. It must cover every published
+source in the window with its original text and timestamp. The export
+retains all rows outside that window and each row's actual Judge and model
+provenance. Register the new manifest with `--prefer` to select it within a
+non-default configuration.
 
 The registry retains the legacy dataset
 `gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1` under its exact

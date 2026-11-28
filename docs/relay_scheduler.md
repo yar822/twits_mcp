@@ -85,3 +85,49 @@ For a release replacement: drain workflows, drain and stop Relay, verify the new
 immutable release manifest, change its single active selector, then start it.
 Do not change scheduling policy on live state without a compatible, audited
 state migration. Prompt or worldview changes require no Relay replacement.
+
+## Codex CLI
+
+Relay 1.6.0 admits native desktop Codex CLI requests under the local ChatGPT
+login. On Relay 1.9.1 all three models share ten initial concurrent invocations,
+an adaptive cap of fifteen, and 1000 ms start spacing. Claude CLI has the same
+settings on a separate account gate. Individual workflow worker limits still apply.
+The profile in `llm_backend/config/codex_luna_low.json` selects the desktop
+executable and defaults to `gpt-6-luna` with Low reasoning. Pass
+`--model gpt-6.1-terra` or `--model gpt-6.1-sol` to select Terra or Sol at Low.
+
+After the MCP restart applies the staged release, verify that
+`python -m llm_backend.relay status` lists `codex_cli`, then run:
+
+```powershell
+'Reply with only OK' | python -m llm_backend.adapters.codex_relay_v1 --output luna-smoke.json
+```
+
+The wrapper prints the final response and writes the result JSON and a sibling
+`.audit` directory containing the Relay admission and native JSONL events. Use
+a fresh output filename for each run. An uncertain delivery is recorded without
+automatic replay. The CLI uses an ephemeral read-only workspace and the local
+ChatGPT login. This wrapper is available independently of asset workflow settings.
+
+## Concurrency history
+
+Relay 1.7.1 checks concurrency at startup and every 60 seconds. It appends a
+sample only if at least one provider has a started or reserved lease at the
+check. Each row reports both kinds of lease separately for every provider,
+aggregated across Relay-managed accounts and keys. Daily UTC JSONL files are
+stored in `llm_backend/runtime/relay/concurrency/`. A nonzero `unreadable_gates`
+count marks an incomplete sample. Requests that finish between checks can be missed.
+
+## Z.ai protected-stop recovery
+
+On Relay 1.8.0, an eligible queued request on the configured Z.ai key can
+trigger one GLM-5.3 probe for a saved HTTP 429/code 1310 stop. The probe
+runs under a shared Relay lease and starts only after any existing leases and
+pacing deadlines clear. Concurrent admissions wait behind that probe. A
+completed response clears only the exact stop the probe verified. Failures
+retain it and leave at least five minutes between probe starts, extended
+by a provider Retry-After. The gate database records the probe intent and outcome.
+
+The recovery request uses a fixed prompt and the same key as the blocked
+request. Normal admission resumes after successful verification. Existing
+jobs use their checkpoints to reconcile delivery and resume eligible work.

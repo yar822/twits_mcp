@@ -18,18 +18,23 @@ def resolve(root,backend,*,document=None):
     root=Path(root)
     selector=json.loads((root/'config/relay.json').read_bytes())
     if document is None:document=json.loads((root/selector.get('provider_policies','config/relay_provider_policies.json')).read_bytes())
-    schemas={'relay-provider-policies-v1':{'zcode_cli','claude_cli'},'relay-provider-policies-v2':{'zcode_cli','claude_cli','openrouter'},'relay-provider-policies-v3':{'zcode_cli','claude_cli','openrouter'}}
+    schemas={'relay-provider-policies-v1':{'zcode_cli','claude_cli'},'relay-provider-policies-v2':{'zcode_cli','claude_cli','openrouter'},'relay-provider-policies-v3':{'zcode_cli','claude_cli','openrouter'},
+             'relay-provider-policies-v4':{'zcode_cli','claude_cli','codex_cli','openrouter'},
+             'relay-provider-policies-v5':{'zcode_cli','claude_cli','codex_cli','openrouter'}}
     if (set(document)!={'schema','providers'} or document.get('schema')not in schemas or
         set(document['providers'])!=schemas[document['schema']]):
         raise ValueError('Explicit provider profiles required for the selected schema')
     for name,p in document['providers'].items():
+        schema=document['schema']
+        ceiling=20 if (schema=='relay-provider-policies-v5' and name!='zcode_cli' or
+                       name=='openrouter' and schema in ('relay-provider-policies-v3','relay-provider-policies-v4')) else 10
         if (set(p)!=FIELDS or any(type(p[k])is not int or p[k]<1 for k in FIELDS) or
-            p['startConcurrency']>p['maxConcurrency'] or p['maxConcurrency']>(20 if name=='openrouter'and document['schema']=='relay-provider-policies-v3'else 10)):
+            p['startConcurrency']>p['maxConcurrency'] or p['maxConcurrency']>ceiling):
             raise ValueError('Invalid provider admission policy: '+name)
     if backend not in document['providers']:raise ValueError('Unknown Relay provider')
     return {**json.loads((root/selector['policy']).read_bytes()),**document['providers'][backend]}
 
-def migrate(backend,expected_sha256,reason,*,root=ROOT,profile_file=None,start_at_initial=False):
+def migrate(backend,expected_sha256,reason,*,root=ROOT,profile_file=None,start_at_initial=False,preflight_only=False):
     """Only explicitly migrate drained provider gates. Never touches workflows."""
     root=Path(root)
     if type(start_at_initial)is not bool:raise ValueError('Explicit boolean capacity rebaseline required')
@@ -58,6 +63,7 @@ def migrate(backend,expected_sha256,reason,*,root=ROOT,profile_file=None,start_a
                 if identity(s['policy'])!=s['policyId']:raise ValueError('Stored provider policy hash mismatch')
                 if {k:v for k,v in s['policy'].items()if k not in FIELDS}!={k:v for k,v in policy.items()if k not in FIELDS}:
                     raise ValueError('Migration supports only the three provider settings')
+        if preflight_only:return dict(status='verified',backend=backend,gates=len(files))
         runtime.mkdir(parents=True,exist_ok=True)
         journal=runtime/'provider_policy_migrations.jsonl'
         migrated=0
@@ -84,7 +90,7 @@ def migrate(backend,expected_sha256,reason,*,root=ROOT,profile_file=None,start_a
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--backend',required=True,choices=['zcode_cli','claude_cli','openrouter'])
+    parser.add_argument('--backend',required=True,choices=['zcode_cli','claude_cli','codex_cli','openrouter'])
     parser.add_argument('--expected-sha256',required=True)
     parser.add_argument('--reason',required=True)
     args=parser.parse_args()

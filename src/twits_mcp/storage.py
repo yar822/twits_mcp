@@ -98,6 +98,15 @@ class MessageStorage:
             if "urls_json" not in columns:
                 connection.execute("ALTER TABLE messages ADD COLUMN urls_json TEXT NOT NULL DEFAULT '[]'")
 
+            if connection.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='message_filters_current'"
+            ).fetchone():
+                connection.execute("""
+                    CREATE INDEX IF NOT EXISTS message_filter_duplicate_count
+                    ON message_filters_current(channel_id, duplicate_of_message_id, policy_hash, build_id)
+                    WHERE duplicate_decision = 'skip'
+                """)
+
     def upsert_messages(self, messages: list[ChannelMessage]) -> None:
         if not messages:
             return
@@ -149,6 +158,21 @@ class MessageStorage:
         if row is None or row["covered_from"] is None:
             return None
         return parse_utc(row["covered_from"]), parse_utc(row["covered_to"])
+
+    def duplicate_download_fence(self, channel_id: int, start: datetime,
+                                 end: datetime, status: str) -> None:
+        from .duplicate_filter_incremental_v1 import download_fence
+        download_fence(self.database_path, channel_id, utc_iso(start), utc_iso(end), status)
+
+    def process_duplicate_pending(self, channel_id: int) -> dict:
+        from .duplicate_filter_incremental_v1 import drain, release_covered_fences
+        release_covered_fences(self.database_path, channel_id, self.missing_ranges)
+        from .message_filter_pipeline_v1 import enabled, drain as combined_drain
+        with self._connect() as connection:
+            combined = enabled(connection)
+        if combined:
+            return combined_drain(self.database_path, channel_id)
+        return drain(self.database_path, channel_id)
 
     def missing_ranges(
         self, channel_id: int, start: datetime, end: datetime
@@ -258,6 +282,19 @@ class MessageStorage:
             return rows, False
         return rows[:limit], len(rows) > limit
 
+
+    def count_window_messages(self, channel_id: int, start: datetime, end: datetime,
+                              query: str = "") -> int:
+        """Count all raw-text matches in the window, independently of pagination."""
+        sql = """SELECT COUNT(*) FROM messages
+                 WHERE channel_id=? AND message_datetime>=? AND message_datetime<=?"""
+        params = [channel_id, utc_iso(start), utc_iso(end)]
+        if query:
+            sql += " AND instr(casefold(message), ?) > 0"
+            params.append(query.casefold())
+        with self._connect() as connection:
+            connection.create_function("casefold", 1, lambda value: value.casefold())
+            return int(connection.execute(sql, params).fetchone()[0])
 
     def window_messages(self, channel_id: int, start: datetime, end: datetime,
                         query: str = "", limit: int | None = None,

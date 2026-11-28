@@ -1,3 +1,4 @@
+from tests.asset_reader_test_support import preserved_asset_tool
 """Finite cached snapshot tests; never start a server or invoke a model."""
 import importlib.util
 import json
@@ -131,10 +132,11 @@ async def test_mcp_schema_dispatch_without_server(tmp_path,monkeypatch):
     class NoSync:
         async def ensure_range(self,*a,**kw):pytest.fail('No Telegram sync')
     for service in server.services.values():service.synchronizer=NoSync()
-    schema=next(t for t in await server.mcp.list_tools() if t.name=='asset_twits').inputSchema
+    asset_tool = await preserved_asset_tool(server)
+    schema = asset_tool.inputSchema
     assert VIEW in schema['properties']['view']['enum']
     for channel in (None,'all','marketfeed'):
-        result=await server.mcp.call_tool('asset_twits',dict(instrument='COMEX:GC1!',view=VIEW,
+        result=await asset_tool.call_tool('asset_twits',dict(instrument='COMEX:GC1!',view=VIEW,
             channel=channel,format='structured',**PERIOD))
         q=json.loads(result[0].text)
         assert q['total_count']==1 and q['judgment_pending_summary']['total']==3

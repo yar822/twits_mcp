@@ -1,21 +1,21 @@
 {
   "schema_version": "active-workflows-v2",
-  "revision": 95,
-  "last_updated_at_utc": "2026-11-04T07:11:11.434161Z",
-  "last_used_at_utc": "2026-11-01T20:39:28.274429Z",
+  "revision": 171,
+  "last_updated_at_utc": "2026-11-18T22:03:24.853566Z",
+  "last_used_at_utc": "2026-11-19T08:45:46.517561Z",
   "last_use": {
-    "at_utc": "2026-11-01T20:39:28.274429Z",
-    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\results\\gold\\gold_light_judge294_world257_20260620_20261101_low_20261101_v3_relay_renewed",
+    "at_utc": "2026-11-19T08:45:46.517561Z",
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\reviews\\gold\\story_relationship_pilot_jun20_20261119_v1\\run",
     "instrument": "gold",
     "workflow": "worldview_judging",
-    "workflow_version": "light-worldview-judge-v2.9.4-draft",
-    "snapshot_revision": 85,
-    "instrument_revision": 81,
-    "snapshot_settings_sha256": "b55cf2f7ee3c7f276de8f1682d0df5b47c3059cd148e84bb527e3ed7ae2dcd0f",
-    "snapshot_configuration_sha256": "daaefec465e993780defe68ec12c34e5c72e7a5916a113cd71ed7c602ff24dd8",
-    "active_revision_at_use": 86,
-    "current_instrument_revision_at_use": 82,
-    "used_current_instrument_settings": false
+    "workflow_version": "light-worldview-judge-v2.9.16-draft",
+    "snapshot_revision": 171,
+    "instrument_revision": 167,
+    "snapshot_settings_sha256": "3c70a61ef1fb84b5148dc70ad4ca9b7d171c369a4af955ad08de7f1b2d6ede38",
+    "snapshot_configuration_sha256": "56a1c48a4b5ba51075a2ec5281c28575a0fa5d4faa076e8494d63561154c6850",
+    "active_revision_at_use": 171,
+    "current_instrument_revision_at_use": 167,
+    "used_current_instrument_settings": true
   },
   "resources": {
     "settings_resolver": {
@@ -96,16 +96,16 @@
       "snapshot": "copy"
     },
     "background_selection_bundle": {
-      "path": "config/worldview_construction/asset_evidence_selection_v6_2_4.json",
-      "version": "generic_asset_v6_2_4_draft",
+      "path": "config/worldview_construction/asset_evidence_selection_v6_2_9.json",
+      "version": "generic_asset_v6_2_9_draft",
       "snapshot": "copy",
-      "sha256": "8f76201fc67867642c97415c8c1351c30d1c456a4356cab128d92bd4e769d3c5"
+      "sha256": "8efc6d15bfb84a0e07fa42df808cd3725940fb03596a9841f275d21d22c1d07b"
     },
     "background_selection_prompt": {
-      "path": "config/worldview_construction/asset_evidence_select_v6_2_4_draft.txt",
-      "version": "generic_asset_v6_2_4_draft",
+      "path": "config/worldview_construction/asset_evidence_select_v6_2_9_draft.txt",
+      "version": "generic_asset_v6_2_9_draft",
       "snapshot": "copy",
-      "sha256": "a1d3865d1397b709dce6f62c2289269e62ceab34770b8409043e92839fee4585"
+      "sha256": "0b647ac20aa99fa4f71c709a168c6589e25e91ec64b1434899991e960a878075"
     },
     "background_selection_harness": {
       "path": "worldview_create/evidence_selection.py",
@@ -114,21 +114,22 @@
       "version": "source-evidence-selection-v2.11"
     },
     "background_candidate_harness": {
-      "path": "worldview_create/evidence_candidates_v3_2.py",
-      "version": "asset-evidence-preparation-v3.2",
+      "path": "worldview_create/evidence_candidates_v3_4.py",
+      "version": "asset-evidence-preparation-v3.4-mechanism",
       "snapshot": "copy",
-      "sha256": "a51350547c76693b0eaf3d9ddedc6147fdcf4131899c8f964904a5892c5578d5"
+      "sha256": "6241e3d452f35398e6794bd97dc321d7cd1121e899c52415e2a0000a2fc620d8"
     },
     "background_reader_descriptor": {
-      "path": "worldview_create/background_versions/v3-evidence-v621-r2/version.json",
-      "sha256": "59b3e23e2f91e661a8525ffb709f8c4a5f905f84ae554cc48c9127ad7d4bbeba",
+      "path": "worldview_create/background_versions/v3-evidence-v621-r5/version.json",
+      "sha256": "8fc2f1771e5b14bd45cb32c17405723eef8a44b08d100114a4ec6eac3743085a",
       "snapshot": "copy",
-      "version": "v3-evidence-v621-r2"
+      "version": "v3-evidence-v621-r5"
     },
     "background_reader": {
       "path": "worldview_create/background_evidence.py",
-      "sha256": "f98edba453176c00e18b3cf1b698901e3aace942182618dc188b62d06d01fda3",
-      "snapshot": "copy"
+      "sha256": "1d2eed3ff45ba9c58d5c8a803a8ff6598f428a042c1c40989bdfd9994d12d2ed",
+      "snapshot": "copy",
+      "version": "v3-evidence-v621-r5"
     },
     "gold_candidate_filter": {
       "path": "config/worldview_construction/gold_evidence_candidates_v2_8.json",
@@ -146,22 +147,6 @@
       "sha256": "5020ed7c30e0907b56814d8209e31eaf5239b014eab45307af982a5ab95e6f0e",
       "snapshot": "reference",
       "version": "gold-v6.2.1-consolidated-no-digests-v2"
-    },
-    "construction_bundle": {
-      "path": "config/worldview_construction/worldview_light_v2_5_7_digest_v3.json",
-      "version": "light-worldview-v2.5.7",
-      "snapshot": "copy",
-      "sha256": "05e116869989c15b7353b954501e54afd03587ffb4c18e7dcca38d22269242ce"
-    },
-    "construction_prompt": {
-      "path": "config/worldview_construction/worldview_light_construct_v2_5_7.txt",
-      "sha256": "e19dfdfdd4904612f18673d369c0320b805ef5eb6af7a98c5934fa9f6a1af00c",
-      "snapshot": "copy"
-    },
-    "refinement_prompt": {
-      "path": "config/worldview_construction/worldview_light_refine_v2_5_7.txt",
-      "sha256": "d42a3328963315d4faa69dc83f4e6e8024f176e83da4beb30624e0537a67b1f7",
-      "snapshot": "copy"
     },
     "construction_budget_execution": {
       "path": "research/llm_benchmarks/worldview_budget_execution_v3.py",
@@ -194,39 +179,16 @@
       "sha256": "c23cc66b24d1e249371ab7af5d6087dca8b68a610de4187183ff79adfeb9dd0b",
       "snapshot": "copy"
     },
-    "gold_reviewed_worldview": {
-      "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/worldview.json",
-      "sha256": "546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41",
-      "snapshot": "copy",
-      "version": "gold-light-worldview-v2.5.4-observed-reviewed-v1"
-    },
-    "gold_reviewed_reference": {
-      "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/reference_payload.json",
-      "sha256": "0ace63c68374932583a282b6e2759b42ed33ce15889ce0b65611bcd2ef1b7199",
-      "snapshot": "copy"
-    },
     "gold_reviewed_manifest": {
       "path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/judge_reference_manifest.json",
       "sha256": "363b8977ca8b367d8fce94960055b4a7eb0be2de6a749d0e91ffe090a3e5609a",
       "snapshot": "copy"
-    },
-    "judge_bundle": {
-      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_world257reviewed_v2.json",
-      "version": "light-worldview-judge-v2.9.5-draft",
-      "snapshot": "copy",
-      "sha256": "4c67dba0d63e35ba7ff9c556af823129a69a191fbd606265a53e0c93d7a17e73"
     },
     "judge_prompt": {
       "path": "config/worldview_judging/light_worldview_judge_v2_9_5_draft.txt",
       "version": "light-worldview-judge-v2.9.5-draft",
       "snapshot": "copy",
       "sha256": "389f43d4246c5d32de9c66a32855ef60f5cdb7259ff78b6e076538ec055d9e0e"
-    },
-    "judge_workflow_bundle": {
-      "path": "config/worldview_judging/light_digest_workflow_v1_8_market_movers.json",
-      "version": "light-digest-workflow-v1.8-market-movers",
-      "snapshot": "copy",
-      "sha256": "9f8db6fcb52856058ba44670f0c6d59d16d8c330890a97b78cd93892fec0ed5d"
     },
     "judge_pipeline": {
       "path": "worldview_judge/light_digest_pipeline_v2.py",
@@ -276,23 +238,11 @@
       "sha256": "d9bcafb1d25da25f40d62befc0a8114570bc1b73781b1e97a6d318a063f955be",
       "snapshot": "copy"
     },
-    "gold_judge_prepared_prefix": {
-      "path": "config/worldview_judging/light_worldview_judge_v2_9_5_gold_world257_20251020_system_prompt.txt",
-      "version": "light-worldview-judge-v2.9.5-draft",
-      "snapshot": "copy",
-      "sha256": "72b63ece9d620ebe5bd573cbd772f4a6ae2386a921e399844bd1673f94188258"
-    },
     "worldview_publication": {
       "path": "config/worldview_publication.json",
-      "sha256": "4b15597c3b817f051199fc95cb72e60e0091ae6b2884fa4b37eb602af9188aeb",
+      "sha256": "07250f1b93fa5fc8e1bba8517e0d16a4f61aa3bf1ad29f6d28d84721b4ac58e3",
       "snapshot": "copy",
       "version": "worldview-publication-v3"
-    },
-    "judge_unattended_runner": {
-      "path": "worldview_judge/unattended_v18.py",
-      "sha256": "ad525f50476592a2ca5dc1b303cfefc6e41d2359b97e365aa36d573733f40419",
-      "snapshot": "copy",
-      "version": "light-unattended-runner-v2.8-openrouter-low"
     },
     "judge_unattended_state": {
       "path": "worldview_judge/unattended_state_v2.py",
@@ -310,9 +260,10 @@
       "snapshot": "copy"
     },
     "judge_unattended_manifest": {
-      "path": "config/worldview_judging/light_unattended_workflow_v18_glm53flash.json",
-      "sha256": "339f59e04763a4dc05a88c73fa081f948f6b640f81c7087513ea4b204e831cc8",
-      "snapshot": "copy"
+      "path": "config/worldview_judging/light_unattended_workflow_v38_positioning_high_openrouter_glm53.json",
+      "sha256": "c3a0040a3a747830f0fef84a4526c2b325857962be34bdab0f299c15bc23798a",
+      "snapshot": "copy",
+      "version": "light-unattended-workflow-v2.15-positioning-high"
     },
     "judge_unattended_document": {
       "path": "docs/openrouter_glm53flash_v1.md",
@@ -336,38 +287,17 @@
       "snapshot": "copy",
       "version": "news-digest-exclusion-v1"
     },
-    "construction_runner": {
-      "path": "worldview_create/construction_v13.py",
-      "sha256": "cb7cea02f4144f2310ab2437b83acb66a11a1d8999151af13e5237257a11654e",
-      "snapshot": "copy",
-      "version": "worldview-construction-runner-v1.12-openrouter-low"
-    },
     "construction_job_launcher": {
       "path": "worldview_create/job.py",
       "version": "construction-job-launcher-v1.1-dedicated-python",
       "snapshot": "copy",
       "sha256": "49f30d0e3257bcb2282b4062c39741cc8e830d4eb6ec79612ff4840f8c69af9f"
     },
-    "construction_bootstrap": {
-      "path": "worldview_create/construction_bootstrap_v13.py",
-      "sha256": "17da25bbaa8ccd71144ccc77ca4dbba2e6667b484adb4215a26263d42e3bfd07",
-      "snapshot": "copy"
-    },
     "construction_schema": {
       "path": "worldview_create/light_contract_v1.py",
       "sha256": "2000371f56da000110b6721f950a4ddb2d55147e47819992140307b7e30f65ad",
       "snapshot": "copy",
       "version": "light-worldview-contract-v1.0"
-    },
-    "construction_runner_manifest": {
-      "path": "config/worldview_construction/construction_runner_v13.json",
-      "sha256": "b6278894b3e66ac8b6e6c3037a3c74c086c24960418c3b7e735199912a19e868",
-      "snapshot": "copy"
-    },
-    "construction_runner_document": {
-      "path": "docs/openrouter_glm53flash_v1.md",
-      "sha256": "d11c443efcce3df003189aece48afa6c0059d0ac7e86818b93130398b6515c4d",
-      "snapshot": "copy"
     },
     "gold_construction_profile": {
       "path": "config/worldview_construction/gold_construction_profile_v1.json",
@@ -485,9 +415,10 @@
       "snapshot": "copy"
     },
     "judge_scheduled_engine": {
-      "path": "worldview_judge/relay_engine_v6.py",
-      "sha256": "5ab0d358e9b523f6c4b243e4f6e7f2f555e56981816576a23a257a40c5f5824a",
-      "snapshot": "copy"
+      "path": "worldview_judge/relay_engine_v7.py",
+      "sha256": "263dea4e7eeaebd1f367a8a9495274b6b2afed0d4f88340976afdb191f6f9669",
+      "snapshot": "copy",
+      "version": "light-relay-engine-v1.6-weekly-context"
     },
     "judge_scheduled_delivery": {
       "path": "worldview_judge/scheduled_delivery_v1.py",
@@ -500,9 +431,10 @@
       "snapshot": "copy"
     },
     "judge_durable_seed": {
-      "path": "worldview_judge/seed_validation_v2.py",
-      "sha256": "8c9c80fb6b6ca5899f634aac943449d61e2eeff6ecd4fa4dde66b13e5455b9dd",
-      "snapshot": "copy"
+      "path": "worldview_judge/seed_validation_v3.py",
+      "sha256": "f70160b8fc0c29ddb08cd058b8e7ff389b37bbfd1dd86323b3e4d7d2238b8413",
+      "snapshot": "copy",
+      "version": "light-durable-seed-validation-v1.2-weekly-context"
     },
     "construction_scheduled_stage_transport": {
       "path": "llm_backend/relay_stage_transport_v7.py",
@@ -617,8 +549,8 @@
       "snapshot": "copy"
     },
     "openrouter_relay_profile": {
-      "path": "config/openrouter_model_routes_v5.json",
-      "sha256": "ab4ec62da389db0f9ffa89052efc07c2785a7a4631838f495e7d9f402f6ff86c",
+      "path": "config/openrouter_model_routes_v6.json",
+      "sha256": "fd98b8eb897f2bb74868ed18df9b7164d56e4b4a2d670f2836d2aac4fea18a06",
       "snapshot": "copy"
     },
     "openrouter_relay_llm_backend_relay_backend_v2_py": {
@@ -750,31 +682,224 @@
       "path": "research/llm_benchmarks/worldview_budget_execution_v3.py",
       "sha256": "8dfccaae5acae8c7f07489e4c7f5a2e0e2983c9a706f4e24fd82c176805394b8",
       "snapshot": "copy"
+    },
+    "background_headline_policy": {
+      "path": "worldview_create/background_single_story_v2.py",
+      "sha256": "2c93c2f6305b9ae3b74ea80b4c6703d7c8ead44d6c0ca5622c762ff367323658",
+      "version": "background-single-story-v2",
+      "snapshot": "copy"
+    },
+    "message_loader": {
+      "path": "src/twits_mcp/message_loader.py",
+      "sha256": "a4aee9a1f071505c40238bed5ae6ec065cce1d1dcef84abb663a9c0b9d0bf34c",
+      "snapshot": "copy",
+      "version": "filtered-message-loader-v1"
+    },
+    "gold_message_source": {
+      "path": "config/message_sources/gold_marketfeed_v1.json",
+      "sha256": "021e29a76f8c5bc51f7a6ef3958113d8988f62ea080d24bf45e44eb7494eadae",
+      "snapshot": "copy"
+    },
+    "message_loader_guide": {
+      "path": "docs/shared_message_loader.md",
+      "sha256": "54fc43776898843e4257e72b640cb3ef7a7fe88a67b630fa3f264e73571c404a",
+      "snapshot": "copy"
+    },
+    "background_selection_preparer": {
+      "path": "worldview_create/evidence_selection_v6_2_9.py",
+      "version": "generic_asset_v6_2_9_draft",
+      "snapshot": "copy",
+      "sha256": "9f54f02391ff8d8ac6139ac790f4eae27a7e7b2b1ffb4e60019a12b4a418483c"
+    },
+    "background_mechanism_asset_settings": {
+      "path": "config/worldview_construction/gold_evidence_asset_v2.json",
+      "version": "gold-evidence-asset-v2",
+      "snapshot": "copy",
+      "sha256": "4d1579faa3b4470c3554cec2239bbd31d57a2f4975107e3a40a25ea6726bab28"
+    },
+    "gold_background_mechanism_candidate_profile": {
+      "path": "config/worldview_construction/gold_evidence_candidates_v2_9.json",
+      "version": "gold-evidence-candidates-v2.9",
+      "snapshot": "copy",
+      "sha256": "418e5a6e5ab2f8760545fedd35795d8fed1771329bca8b34901de76a15887961"
+    },
+    "gold_construction_v259_runner": {
+      "path": "worldview_create/construction_v15.py",
+      "snapshot": "copy",
+      "sha256": "dc6c075fa83a34453ab78d5549e9f262a36a3d874edf4acafa13ef56dd26b874"
+    },
+    "gold_construction_v259_bootstrap": {
+      "path": "worldview_create/construction_bootstrap_v15.py",
+      "snapshot": "copy",
+      "sha256": "8cdad8ce193284f44e4ef12d43abfaf39f074444221de9185822f21648077326"
+    },
+    "gold_construction_v259_runner_manifest": {
+      "path": "config/worldview_construction/construction_runner_v15.json",
+      "snapshot": "copy",
+      "sha256": "720ff74bcb41539bcb563aefa1ecbf894aaa91035829835f3223cac0a3167908"
+    },
+    "gold_construction_v259_background": {
+      "path": "worldview_create/background_versions/v4-evidence-v629-r1/publication.json",
+      "snapshot": "reference",
+      "sha256": "553146e14bf41e9ee890b3a23bef8e5a173d70b8a3f73411d10df5578c4b098f"
+    },
+    "gold_construction_v259_companion_judge_bundle": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_4_draft.json",
+      "snapshot": "copy",
+      "sha256": "1483da4723893b4220237c9ad78ad842cf763047b6030077d22c6dbc3a1f442b"
+    },
+    "gold_construction_v259_companion_judge_prompt": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_4_draft.txt",
+      "snapshot": "copy",
+      "sha256": "d635ef15f530d2c92b31a32d44a3ff9f496ba6033c119b0fecc946d36b724901"
+    },
+    "judge_dependency_worldview_retrieval_v2": {
+      "path": "research/llm_benchmarks/worldview_retrieval_v2.py",
+      "sha256": "2577775b5f5d1c9b84080d87291967206b6826ca5a9e417b5a4429984606fcf1",
+      "snapshot": "copy",
+      "version": "worldview-retrieval-v2-scoped-exclusions"
+    },
+    "judge_keyword_retrieval_guide": {
+      "path": "docs/judge_worldview_keyword_retrieval.md",
+      "sha256": "ebccdf5907a1060b9fd15870333ef93a6db41886180d23d330b61f9af235c38b",
+      "snapshot": "copy"
+    },
+    "gold_construction_v2511_review_document": {
+      "path": "docs/gold_worldview_evidence_based_selection.md",
+      "snapshot": "copy",
+      "sha256": "ad4167fd51c9aba202d0b55ad584df8049a4ff15c547f9ff5aadf42a7b1bb423"
+    },
+    "judge_weekly_background_v4": {
+      "path": "worldview_create/background_versions/v4-evidence-v629-r1/publication.json",
+      "sha256": "553146e14bf41e9ee890b3a23bef8e5a173d70b8a3f73411d10df5578c4b098f",
+      "snapshot": "copy",
+      "version": "v4"
+    },
+    "judge_weekly_context_builder": {
+      "path": "worldview_judge/weekly_context_v1.py",
+      "sha256": "e8bdebd67f29d5b1605f61eb007371ca518c143f59fecf1495e71f49e5f48b83",
+      "snapshot": "copy",
+      "version": "weekly-context-v1"
+    },
+    "judge_weekly_guide": {
+      "path": "docs/judge_weekly_background_v1.md",
+      "sha256": "46b43896fb49db2844aea4bf085eef9db38a66a4f95030a8c40760581cf616c9",
+      "snapshot": "copy"
+    },
+    "judge_partial_stream_recovery": {
+      "path": "worldview_judge/partial_stream_recovery_v1.py",
+      "sha256": "b5f2e36be41495783d0d2ffb8a9e3bc87490cbdbaa3cb962f93dd27c2b83c02e",
+      "snapshot": "copy",
+      "version": "light-partial-stream-recovery-v1"
+    },
+    "judge_partial_recovery_guide": {
+      "path": "docs/judge_partial_stream_recovery_v1.md",
+      "sha256": "d5cb1ae19cd7c37466a910b0b940484a47916f9fc5dc31c8166d5f52b5b75c34",
+      "snapshot": "copy"
+    },
+    "judge_sonnet_backup": {
+      "path": "worldview_judge/sonnet_backup_v1.py",
+      "sha256": "63e5742f11d46cbd6f96bdcbed08091326a376b77b1ae08cfe94ed6d5912c609",
+      "snapshot": "copy",
+      "version": "sonnet-backup-v1"
+    },
+    "judge_sonnet_backup_guide": {
+      "path": "docs/judge_sonnet_backup_v1.md",
+      "sha256": "7164c419c62842029030611aff089e60cd90612b297614e81cab0e6656cacbe6",
+      "snapshot": "copy"
+    },
+    "gold_judge299_gold_reviewed_worldview": {
+      "path": "worldview_create/results/gold/gold-light-worldview-v2.5.10-source-reviewed-v1_cutoff_2025-10-20_f9dbe4f7efe4/worldview.json",
+      "sha256": "f9dbe4f7efe4f3a1c44413ffc732ba08c6fd850d016e668ce536699183e5199f",
+      "snapshot": "copy"
+    },
+    "judge_reprint_review_module": {
+      "path": "worldview_judge/reprint_review_v1.py",
+      "sha256": "92bf5c25ae39853ce26daea15536652de287c7c0ab11f7986d9bc69e793ba64e",
+      "snapshot": "copy",
+      "version": "medium-reprint-review-v1"
+    },
+    "judge_reprint_review_policy": {
+      "path": "config/worldview_judging/gold_medium_reprint_review_threshold2_v1.json",
+      "sha256": "351f8442047f2b0a755c285a2379c69edd8482b8925ed967ee9b5ec67f2df5e9",
+      "snapshot": "copy",
+      "version": "medium-reprint-review-v1"
+    },
+    "gold_construction_v2512_construction_prompt": {
+      "path": "config/worldview_construction/worldview_light_construct_v2_5_12.txt",
+      "snapshot": "copy",
+      "sha256": "93807870a048e0278dad03f3a216802813c5c056f44ab435c6c7926ac4358176"
+    },
+    "gold_construction_v2512_refinement_prompt": {
+      "path": "config/worldview_construction/worldview_light_refine_v2_5_12.txt",
+      "snapshot": "copy",
+      "sha256": "a690456c7967f6c121f4b1c0bd88371dbad316bf9f4543963b74b682514f7ed7"
+    },
+    "gold_construction_v2513_bundle": {
+      "path": "config/worldview_construction/worldview_light_v2_5_13.json",
+      "sha256": "05f37197c664e6b434e830cd2438b1406628fe34c1029aa20f895f23f88a6899",
+      "snapshot": "copy"
+    },
+    "gold_judge2910_unattended_runner": {
+      "path": "worldview_judge/unattended_v26.py",
+      "sha256": "95193d126cd03a2c891c72d7a4842360c1cba2bf8d6e8115b5a24356decffea5",
+      "snapshot": "copy",
+      "version": "light-unattended-runner-v2.15-direct-gold"
+    },
+    "judge_direct_gold_fallback": {
+      "path": "config/worldview_construction/worldview_light_v2_5_13.json",
+      "sha256": "05f37197c664e6b434e830cd2438b1406628fe34c1029aa20f895f23f88a6899",
+      "snapshot": "copy",
+      "version": "gold-direct-mention-v2"
+    },
+    "gold_judge2915_impact_layout_reference": {
+      "path": "config/worldview_judging/gold_world2510_expected_impact_reference_v1.json",
+      "sha256": "fc54990891e762bd9448caa848eb9010219ead32844fe4ef18a11f0910a9c546",
+      "snapshot": "copy",
+      "version": "gold-worldview-expected-impact-layout-v1"
+    },
+    "gold_judge2916_judge_weekly_prompt": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_16_draft.txt",
+      "sha256": "97b25b7fc7791708d3d8832920a6176d9a98a09d734f83c3762843cb8563d6ff",
+      "snapshot": "copy",
+      "version": "light-worldview-judge-v2.9.16-draft"
+    },
+    "gold_judge2916_impact_layout_prefix": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_16_gold_world2510_20251020_impact_layout_v1_system_prompt.txt",
+      "sha256": "9839e2b74abf018043b1c72dda5573665d9810a7abe999f4cd19c68305b74a5a",
+      "snapshot": "copy",
+      "version": "gold-worldview-expected-impact-layout-v1"
+    },
+    "gold_judge2916_impact_layout_bundle": {
+      "path": "config/worldview_judging/light_worldview_judge_v2_9_16_world2510reviewed_impact_layout_v1.json",
+      "sha256": "a631cbcecc9ddaf49a7434f0a42f052618cdfb1e2f27ec3b5d1acfa810cc1315",
+      "snapshot": "copy",
+      "version": "light-worldview-judge-v2.9.16-draft"
     }
   },
   "instruments": {
     "gold": {
-      "revision": 91,
-      "last_updated_at_utc": "2026-11-04T07:11:11.434161Z",
-      "last_used_at_utc": "2026-11-01T20:39:28.274429Z",
+      "revision": 167,
+      "last_updated_at_utc": "2026-11-18T22:03:24.853566Z",
+      "last_used_at_utc": "2026-11-19T08:45:46.517561Z",
       "last_use": {
-        "at_utc": "2026-11-01T20:39:28.274429Z",
-        "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\worldview_judge\\results\\gold\\gold_light_judge294_world257_20260620_20261101_low_20261101_v3_relay_renewed",
+        "at_utc": "2026-11-19T08:45:46.517561Z",
+        "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\reviews\\gold\\story_relationship_pilot_jun20_20261119_v1\\run",
         "instrument": "gold",
         "workflow": "worldview_judging",
-        "workflow_version": "light-worldview-judge-v2.9.4-draft",
-        "snapshot_revision": 85,
-        "instrument_revision": 81,
-        "snapshot_settings_sha256": "b55cf2f7ee3c7f276de8f1682d0df5b47c3059cd148e84bb527e3ed7ae2dcd0f",
-        "snapshot_configuration_sha256": "daaefec465e993780defe68ec12c34e5c72e7a5916a113cd71ed7c602ff24dd8",
-        "active_revision_at_use": 86,
-        "current_instrument_revision_at_use": 82,
-        "used_current_instrument_settings": false
+        "workflow_version": "light-worldview-judge-v2.9.16-draft",
+        "snapshot_revision": 171,
+        "instrument_revision": 167,
+        "snapshot_settings_sha256": "3c70a61ef1fb84b5148dc70ad4ca9b7d171c369a4af955ad08de7f1b2d6ede38",
+        "snapshot_configuration_sha256": "56a1c48a4b5ba51075a2ec5281c28575a0fa5d4faa076e8494d63561154c6850",
+        "active_revision_at_use": 171,
+        "current_instrument_revision_at_use": 167,
+        "used_current_instrument_settings": true
       },
       "workflows": {
         "asset_background": {
-          "version": "generic_asset_v6_2_4_draft",
-          "validation_status": "promoted_for_new_preparation; offline_tested_not_model_executed",
+          "version": "generic_asset_v6_2_9_draft",
+          "validation_status": "candidate_prompt_comparison",
           "resources": [
             "settings_resolver",
             "digest_filter",
@@ -801,7 +926,14 @@
             "gold_asset_settings",
             "gold_background_dataset",
             "legacy_digest_filter",
-            "legacy_digest_filter_v2"
+            "legacy_digest_filter_v2",
+            "background_headline_policy",
+            "message_loader",
+            "gold_message_source",
+            "message_loader_guide",
+            "background_selection_preparer",
+            "background_mechanism_asset_settings",
+            "gold_background_mechanism_candidate_profile"
           ],
           "defaults": {
             "backend": "zcode_cli",
@@ -825,7 +957,7 @@
               "keys": [
                 "version"
               ],
-              "equals": "generic_asset_v6_2_4_draft"
+              "equals": "generic_asset_v6_2_9_draft"
             },
             {
               "resource": "background_selection_bundle",
@@ -846,20 +978,22 @@
               "keys": [
                 "digest_policy"
               ],
-              "equals": "news-digest-exclusion-v3"
+              "equals": "marketfeed-digest-v2-structure"
             }
           ],
-          "notes": "New future selection prompt adds multi-company digest clarification; shared v3 prefilter. No new background model calls; existing v6.2.1 saved evidence retains original provenance.",
+          "notes": "Two explicit admission routes: reported causal response and direct material demand, supply or trading evidence.",
           "asset_settings": {
             "instrument": "GC1!",
             "source": "marketfeed",
             "saved_data_inference_version": "generic_asset_v6_2_1_draft",
-            "saved_data_postprocessing": "manual digest exclusions v2; do not relabel as v6.2.2"
+            "saved_data_postprocessing": "manual digest exclusions v2; do not relabel as v6.2.2",
+            "message_source_resource": "gold_message_source",
+            "candidate_profile_resource": "gold_background_mechanism_candidate_profile"
           }
         },
         "worldview_creation": {
-          "version": "light-worldview-v2.5.7",
-          "validation_status": "openrouter_glm53flash_offline_verified_no_paid_calls",
+          "version": "light-worldview-v2.5.13",
+          "validation_status": "source_reviewed_february_v4_build_accepted",
           "resources": [
             "settings_resolver",
             "digest_filter",
@@ -876,9 +1010,9 @@
             "backend_adapters_zcode_stream_py",
             "backend_adapters_zcode_stream_cjs",
             "backend_pool",
-            "construction_bundle",
-            "construction_prompt",
-            "refinement_prompt",
+            "gold_construction_v2513_bundle",
+            "gold_construction_v2512_construction_prompt",
+            "gold_construction_v2512_refinement_prompt",
             "construction_budget_execution",
             "construction_budget_transport",
             "construction_helper_worldview_checks_v2",
@@ -887,13 +1021,13 @@
             "construction_helper_worldview_inflections_v1",
             "gold_candidate_filter",
             "gold_asset_settings",
-            "gold_background_dataset",
-            "construction_runner",
+            "gold_construction_v259_background",
+            "gold_construction_v259_runner",
             "construction_job_launcher",
-            "construction_bootstrap",
+            "gold_construction_v259_bootstrap",
             "construction_schema",
-            "construction_runner_manifest",
-            "construction_runner_document",
+            "gold_construction_v259_runner_manifest",
+            "gold_construction_v2511_review_document",
             "gold_construction_profile",
             "construction_diagnostics",
             "construction_companion_judge_bundle",
@@ -954,7 +1088,12 @@
             "openrouter_low_llm_backend_relay_transport_v6_py",
             "openrouter_low_llm_backend_adapters_openrouter_relay_v4_py",
             "openrouter_low_llm_backend_execution_v4_py",
-            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py"
+            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py",
+            "message_loader",
+            "gold_message_source",
+            "message_loader_guide",
+            "gold_construction_v259_companion_judge_bundle",
+            "gold_construction_v259_companion_judge_prompt"
           ],
           "defaults": {
             "backend": "zcode_cli",
@@ -979,38 +1118,39 @@
           },
           "contracts": [
             {
-              "resource": "construction_bundle",
+              "resource": "gold_construction_v2513_bundle",
               "keys": [
                 "version"
               ],
-              "equals": "light-worldview-v2.5.7"
+              "equals": "light-worldview-v2.5.13"
             }
           ],
-          "notes": "Explicit OpenRouter GLM-5.3-Flash Low uses Together, BaseTen FP8, Z.AI FP8 in order with OpenRouter key only. Existing DeepSeek routes, no caps, shared OpenRouter budget and direct GLM backend defaults unchanged. No inference authorized by registration.",
+          "notes": "February 20, 2026 Gold build accepted with eight reviewed drivers. Direct asset fallback verified offline as a separate routing rule.",
           "asset_settings": {
             "instrument": "GC1!",
             "source": "marketfeed",
             "reviewed_reference_cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
             "reviewed_reference_available_at_utc": "2026-10-27T23:16:21.295723Z",
             "construction_bindings": {
-              "runner": "construction_runner",
+              "runner": "gold_construction_v259_runner",
               "profile": "gold_construction_profile",
-              "evidence": "gold_background_dataset",
-              "bundle": "construction_bundle",
-              "construction_prompt": "construction_prompt",
-              "refinement_prompt": "refinement_prompt",
+              "evidence": "gold_construction_v259_background",
+              "bundle": "gold_construction_v2513_bundle",
+              "construction_prompt": "gold_construction_v2512_construction_prompt",
+              "refinement_prompt": "gold_construction_v2512_refinement_prompt",
               "diagnostics": "construction_diagnostics",
-              "judge_bundle": "construction_companion_judge_bundle",
-              "judge_prompt": "judge_prompt"
+              "judge_bundle": "gold_construction_v259_companion_judge_bundle",
+              "judge_prompt": "gold_construction_v259_companion_judge_prompt"
             },
             "scheduler_profile_resource": "backend_scheduler_profile",
-            "scheduler_client_contract": "relay-rpc-v1"
+            "scheduler_client_contract": "relay-rpc-v1",
+            "message_source_resource": "gold_message_source"
           },
-          "runner_resource": "construction_runner"
+          "runner_resource": "gold_construction_v259_runner"
         },
         "worldview_judging": {
-          "version": "light-worldview-judge-v2.9.5-draft",
-          "validation_status": "openrouter_glm53flash_offline_verified_no_paid_calls",
+          "version": "light-worldview-judge-v2.9.16-draft",
+          "validation_status": "offline_only_model_quality_unverified",
           "resources": [
             "settings_resolver",
             "digest_filter",
@@ -1027,9 +1167,9 @@
             "backend_adapters_zcode_stream_py",
             "backend_adapters_zcode_stream_cjs",
             "backend_pool",
-            "judge_bundle",
-            "judge_prompt",
-            "judge_workflow_bundle",
+            "gold_judge2916_impact_layout_bundle",
+            "gold_judge2916_judge_weekly_prompt",
+            "judge_unattended_manifest",
             "judge_pipeline",
             "judge_validator",
             "judge_dependency_digest_filter",
@@ -1040,16 +1180,15 @@
             "judge_dependency_light_failure_scope_v1",
             "judge_workflow_document",
             "worldview_publication",
-            "judge_unattended_runner",
+            "gold_judge2910_unattended_runner",
             "judge_unattended_state",
             "judge_unattended_recovery",
             "judge_unattended_syntax_contract",
-            "judge_unattended_manifest",
             "judge_unattended_document",
-            "gold_reviewed_worldview",
-            "gold_reviewed_reference",
+            "gold_judge299_gold_reviewed_worldview",
+            "gold_judge2915_impact_layout_reference",
             "gold_reviewed_manifest",
-            "gold_judge_prepared_prefix",
+            "gold_judge2916_impact_layout_prefix",
             "judge_unattended_config",
             "judge_job_launcher",
             "judge_adaptive_capacity",
@@ -1118,7 +1257,22 @@
             "openrouter_low_llm_backend_relay_transport_v6_py",
             "openrouter_low_llm_backend_adapters_openrouter_relay_v4_py",
             "openrouter_low_llm_backend_execution_v4_py",
-            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py"
+            "openrouter_low_research_llm_benchmarks_worldview_budget_execution_v3_py",
+            "message_loader",
+            "gold_message_source",
+            "message_loader_guide",
+            "judge_dependency_worldview_retrieval_v2",
+            "judge_keyword_retrieval_guide",
+            "judge_weekly_background_v4",
+            "judge_weekly_context_builder",
+            "judge_weekly_guide",
+            "judge_partial_stream_recovery",
+            "judge_partial_recovery_guide",
+            "judge_sonnet_backup",
+            "judge_sonnet_backup_guide",
+            "judge_reprint_review_module",
+            "judge_reprint_review_policy",
+            "judge_direct_gold_fallback"
           ],
           "defaults": {
             "backend": "zcode_cli",
@@ -1145,14 +1299,14 @@
           },
           "contracts": [
             {
-              "resource": "judge_bundle",
+              "resource": "gold_judge2916_impact_layout_bundle",
               "keys": [
                 "version"
               ],
-              "equals": "light-worldview-judge-v2.9.5-draft"
+              "equals": "light-worldview-judge-v2.9.16-draft"
             },
             {
-              "resource": "judge_bundle",
+              "resource": "gold_judge2916_impact_layout_bundle",
               "keys": [
                 "ordered_fields"
               ],
@@ -1167,14 +1321,14 @@
               ]
             },
             {
-              "resource": "judge_workflow_bundle",
+              "resource": "judge_unattended_manifest",
               "keys": [
                 "judge_version"
               ],
-              "equals": "light-worldview-judge-v2.9.5-draft"
+              "equals": "light-worldview-judge-v2.9.16-draft"
             },
             {
-              "resource": "judge_workflow_bundle",
+              "resource": "judge_unattended_manifest",
               "keys": [
                 "validator",
                 "version"
@@ -1182,21 +1336,28 @@
               "equals": "light-seven-field-contract-v2.9.1-digest-v3"
             }
           ],
-          "notes": "Explicit OpenRouter GLM-5.3-Flash Low uses Together, BaseTen FP8, Z.AI FP8 in order with OpenRouter key only. Existing DeepSeek routes, no caps, shared OpenRouter budget and direct GLM backend defaults unchanged. No inference authorized by registration.",
+          "notes": "Explicit OpenRouter GLM-5.3-Flash Low uses Together, BaseTen FP8, Z.AI FP8 in order with OpenRouter key only. Existing DeepSeek routes, no caps, shared OpenRouter budget and direct GLM backend defaults unchanged. No inference authorized by registration. New preparations use accepted SQL digest/duplicate eligibility through message_loader; frozen resumes unchanged. After shared SQL eligibility, new runs admit frozen worldview topic matches or direct Gold fallback matches. New runs freeze cumulative retrospective Background v4 by UTC headline week. Judge v2.9.7 calibrates material reversals and single releases for High-only Wind. Offline partial stream recovery validates complete saved records without replay. Final Sonnet 5.5 Low backup on eligible unresolved items, with separate model provenance. Gold judge v2.9.16 separates certainty about reported events from missing magnitude or attribution details and permits source-grounded driver grades outside the bound v2.5.10 topic coverage and batch size 20. Harness v2.13.1 preserves the worldview hash when freezing the Sonnet binding. Freeze linked reprints through the run end and queue Medium judgments with 2+ links for review. Assess the potential for published surveys to affect positioning, without a grade ceiling based on survey format. Assess immediate importance and preserve the distinction between reported attribution and inferred transmission. Grade the consequence supported at the applicable worldview mechanism stage and explain why any missing fact materially limits importance. Judge reference layout v1 groups historical observations beside their applicable expected impacts. Material positioning updates qualify for High.",
           "asset_settings": {
             "instrument": "GC1!",
             "source": "marketfeed",
-            "prepared_prefix_worldview_sha256": "546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41",
+            "prepared_prefix_worldview_sha256": "f9dbe4f7efe4f3a1c44413ffc732ba08c6fd850d016e668ce536699183e5199f",
             "prepared_prefix_cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
             "unattended_bindings": {
-              "worldview": "gold_reviewed_worldview",
-              "reference": "gold_reviewed_reference",
-              "prefix": "gold_judge_prepared_prefix"
+              "worldview": "gold_judge299_gold_reviewed_worldview",
+              "reference": "gold_judge2915_impact_layout_reference",
+              "prefix": "gold_judge2916_impact_layout_prefix"
             },
             "scheduler_profile_resource": "backend_scheduler_profile",
-            "scheduler_client_contract": "relay-rpc-v1"
+            "scheduler_client_contract": "relay-rpc-v1",
+            "message_source_resource": "gold_message_source",
+            "background_v4_resource": "judge_weekly_background_v4",
+            "judge_prompt_resource": "gold_judge2916_judge_weekly_prompt",
+            "judge_bundle_resource": "gold_judge2916_impact_layout_bundle",
+            "sonnet_backup_enabled": true,
+            "reprint_review_resource": "judge_reprint_review_policy",
+            "direct_gold_resource": "judge_direct_gold_fallback"
           },
-          "runner_resource": "judge_unattended_runner"
+          "runner_resource": "gold_judge2910_unattended_runner"
         }
       }
     }

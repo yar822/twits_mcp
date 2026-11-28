@@ -1,0 +1,31 @@
+{
+  "version": "generic_asset_v6_2_9_draft",
+  "parent": "generic_asset_v6_2_8_draft",
+  "status": "candidate_prompt_comparison",
+  "prompt": "asset_evidence_select_v6_2_9_draft.txt",
+  "prompt_sha256": "0b647ac20aa99fa4f71c709a168c6589e25e91ec64b1434899991e960a878075",
+  "candidate_preparation": "asset-evidence-preparation-v3.4-mechanism",
+  "candidate_profile": "gold_evidence_candidates_v2_9.json",
+  "candidate_profile_sha256": "418e5a6e5ab2f8760545fedd35795d8fed1771329bca8b34901de76a15887961",
+  "candidate_harness": {
+    "path": "worldview_create/evidence_candidates_v3_4.py",
+    "version": "asset-evidence-preparation-v3.4-mechanism",
+    "snapshot": "copy",
+    "sha256": "6241e3d452f35398e6794bd97dc321d7cd1121e899c52415e2a0000a2fc620d8"
+  },
+  "selection_preparer": {
+    "path": "worldview_create/evidence_selection_v6_2_9.py",
+    "version": "generic_asset_v6_2_9_draft",
+    "snapshot": "copy",
+    "sha256": "9f54f02391ff8d8ac6139ac790f4eae27a7e7b2b1ffb4e60019a12b4a418483c"
+  },
+  "asset_settings": {
+    "path": "config/worldview_construction/gold_evidence_asset_v2.json",
+    "version": "gold-evidence-asset-v2",
+    "snapshot": "copy",
+    "sha256": "4d1579faa3b4470c3554cec2239bbd31d57a2f4975107e3a40a25ea6726bab28"
+  },
+  "digest_policy": "marketfeed-digest-v2-structure",
+  "input_layout": "numeric_message_id_text_only_v1",
+  "output_layout": "id_reason_decision_v1"
+}

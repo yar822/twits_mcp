@@ -10,6 +10,21 @@ from twits_mcp import judge_promotion as promotion
 def save(path,value):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(value)+'\n')
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
+
+def test_replace_window_requires_exact_existing_source_coverage():
+    window = dict(start_utc='2025-10-20T00:00:00Z', end_exclusive_utc='2025-10-27T00:00:00Z')
+    inside = dict(source_id=1, text='Published original', publication_time='2025-10-20T00:00:00Z')
+    outside = dict(source_id=2, text='Other week', publication_time='2025-10-27T00:00:00Z')
+    seen = {1: (inside['text'], j.instant(inside['publication_time']))}
+    assert promotion.replace_window_rows([inside, outside], seen, window) == ({1: inside}, [outside])
+    with pytest.raises(ValueError, match='missing published source'):
+        promotion.replace_window_rows([inside, outside], {}, window)
+    with pytest.raises(ValueError, match='identity changed'):
+        promotion.replace_window_rows([inside, outside], {1: ('Changed', seen[1][1])}, window)
+    with pytest.raises(ValueError, match='out-of-window'):
+        promotion.replace_window_rows([inside, outside], {**seen, 2: seen[1]}, window)
+
+
 def dataset(root,ident='first',config='c1',grade='high'):
     cfg=dict(judge_version='judge-v1',worldview_construction_version='world-v1',backend='zcode_cli',model='GLM-5.3',reasoning='low',output_contract='seven')
     dates=[('2025-10-20','2026-02-20'),('2026-02-20','2026-06-20'),('2026-06-20','2026-11-02')];segments=[];rows=[]

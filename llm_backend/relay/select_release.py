@@ -18,7 +18,7 @@ def select(release, expected_sha256, *, root=ROOT):
         config=json.loads(original)
         if (root/config['runtime']/'endpoint.json').exists():
             raise ValueError('Relay endpoint exists; manually drain/stop before selection')
-        if release not in ('relay-1.0.0','relay-1.1.0','relay-1.2.0','relay-1.3.0','relay-1.4.0','relay-1.5.0'):
+        if release not in ('relay-1.0.0','relay-1.1.0','relay-1.2.0','relay-1.3.0','relay-1.4.0','relay-1.5.0','relay-1.6.0','relay-1.7.0','relay-1.7.1','relay-1.8.0','relay-1.9.0','relay-1.9.1'):
             raise ValueError('Unsupported Relay release')
         manifest=root/'llm_backend/relay/releases'/release/'manifest.json'
         for name,expected in json.loads(manifest.read_bytes())['files'].items():
@@ -27,12 +27,12 @@ def select(release, expected_sha256, *, root=ROOT):
                 raise ValueError('Relay release file mismatch')
         config.update(active_release=release,release_manifest=manifest.relative_to(root).as_posix(),
                       manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest())
-        if release in ('relay-1.2.0','relay-1.3.0','relay-1.4.0','relay-1.5.0'):
+        if release in ('relay-1.2.0','relay-1.3.0','relay-1.4.0','relay-1.5.0','relay-1.6.0','relay-1.7.0','relay-1.7.1','relay-1.8.0','relay-1.9.0','relay-1.9.1'):
             from llm_backend.relay.provider_policy import resolve
-            profile='config/relay_provider_policies_v3.json' if release=='relay-1.5.0' else'config/relay_provider_policies_v2.json' if release=='relay-1.4.0' else'config/relay_provider_policies.json'
+            profile='config/relay_provider_policies_v6.json' if release=='relay-1.9.1' else 'config/relay_provider_policies_v5.json' if release=='relay-1.9.0' else 'config/relay_provider_policies_v4.json' if release in ('relay-1.6.0','relay-1.7.0','relay-1.7.1','relay-1.8.0') else 'config/relay_provider_policies_v3.json' if release=='relay-1.5.0' else'config/relay_provider_policies_v2.json' if release=='relay-1.4.0' else'config/relay_provider_policies.json'
             document=json.loads((root/profile).read_bytes())
             for backend in document['providers']:resolve(root,backend,document=document)
-            if release in('relay-1.4.0','relay-1.5.0') and 'openrouter'not in document['providers']:raise ValueError('OpenRouter profile required')
+            if release in('relay-1.4.0','relay-1.5.0','relay-1.6.0','relay-1.7.0','relay-1.7.1','relay-1.8.0','relay-1.9.0','relay-1.9.1') and 'openrouter'not in document['providers']:raise ValueError('OpenRouter profile required')
             config['provider_policies']=profile
         else:
             config.pop('provider_policies',None)

@@ -16,6 +16,7 @@ from .sync import HistorySynchronizer
 from .telegram_provider import TelegramHistoryProvider
 from . import worldview_store
 from . import judged_messages
+from . import judge_story_collection, judge_story_context, judge_story_embedding
 from llm_backend.relay.mcp_lifecycle import RelayProcess
 
 
@@ -49,41 +50,25 @@ mcp = FastMCP(
     instructions=(
         "Search configured Telegram news archives. Use list_channels for sources. "
         "Use get_message_by_id with an exact source key and numeric message_id to read the original local archived message, without fetching, filtering or judging. Missing messages return found=false. "
-        "Use get_asset_background for source price explanations: omitted version defaults to v3 for GC1!/marketfeed, reading pinned v6.2.1 includes with manual digest exclusions; digests and broad market roundups are excluded. Original text, saved LLM summaries and provenance are returned; all other assets/sources default to v1 local patterns. Explicit v1/v2 remain available; v2 is the partial Aug24–30,2026 Gold extraction. All versions are read-only, use inclusive start/end and exclusive publication as_of, never fetch or invoke models, and report coverage gaps. V3 has no exact-quote spans. Judgment availability is separate from publication as_of; saved results are retrospective. "
+        "Use get_asset_background for source price explanations: omitted version reads the configured Gold/marketfeed publication. v4 serves the current sealed dataset and hot-loads publication updates. Explicit v3 preserves the v6.2.1 snapshot. Original text, saved LLM summaries and provenance are returned; all other assets/sources default to v1 local patterns. Explicit v1/v2 remain available; v2 is the partial Aug24–30,2026 Gold extraction. All versions are read-only, use inclusive start/end and exclusive publication as_of, never fetch or invoke models, and report coverage gaps. V3 has no exact-quote spans. Judgment availability is separate from publication as_of; saved results are retrospective. "
         "Use list_worldviews and get_worldview to inspect saved worldview frameworks, versions, historical evidence and UTC evidence cutoffs. These tools never fetch headlines or invoke models. Evidence cutoff and actual worldview availability are distinct; a retrospective reconstruction is not proof of historical availability. "
         "Use list_judge_datasets to discover published judging configurations, defaults and dated worldview segments. get_judged_messages hot-loads the explicitly selected dataset/default; optional configuration_version and dataset_id preserve older versions. as_of means UTC day start: historical_cutoff admits retrospective judgments using eligible cutoffs, while strict_available also enforces actual publication/availability. Headline dates use their own eligible worldview segment. Held/technical sources are opt-in via status. No filtering, fetching or inference is rerun. "
         "Time policy: use UTC for all query periods and returned timestamps, including publication, classification availability and context cutoff. "
         "Normalize explicit source/input offsets to UTC (for example 03:00+03:00 becomes 00:00Z); structured timestamps use ISO-8601 Z and text timestamps identify UTC. "
         "Do not shift timestamps already in UTC or infer a source offset from the Telegram client's display timezone. Offset-free query dates are interpreted as UTC. "
-        "MarketTwits uses original hashtags; Market Feed uses generated topic tags mapped to assets. "
-        "Use list_topics to inspect topic mappings; min_relevance defaults to macro (direct plus macro). "
-        "Use view=events for local event grouping and min_materiality=medium or high for priority filtering. "
-        "Materiality estimates potential importance, not measured price impact. Raw is the default view. "
-        "view=major defaults to major_source=batch20: read collected DeepSeek-20 classifications for BRN1! (Oil) or NQ1! (Nasdaq-100) on marketfeed, without Telegram or paid LLM calls. "
-        "Full collected history is supported. Use major_limit and next_cursor as major_cursor, keeping the query unchanged, to retrieve every page. "
-        "Check major_summary.coverage_complete, classified_through and review_pending; missing classification intervals are reported, never silently generated. "
-        "Major is materiality only: direction=not_assessed, actionable=null. Cached metadata includes headline IDs, publication time, model/prompt provenance, novelty_status and provisional event_id with explicit link status. "
-        "Pending judgments have major=null and classification_status=pending in review_pending; they are not minor. "
-        "Batch prompts expose later headlines: classification_context_cutoff (legacy Oil evaluation_available_at) is the latest visible input time. NQ records retrospective classification_available_at where present; Oil availability is unknown. Neither establishes historical real-time availability. "
-        "major_source=single explicitly selects the older Oil-only potentially paid per-message judge, maximum seven days; NQ accepts batch20 only. "
-        "Use view=worldview for published cached NQ1!, BRN1! Oil, GC1! Gold (USD) and BTCUSD Bitcoin worldview judgments on marketfeed, and MX1! Russian equities and USDRUB (SI1!) across marketfeed+markettwits. For BTC and Gold worldview, omitted channel or all uses marketfeed only; markettwits is unsupported. For MX and SI worldview, omitted channel or channel=all combines both sources; either channel name filters the cached results. classification defaults to high: high returns high only, medium returns high+medium, low returns high+medium+low. "
-        "worldview_limit and next_cursor as worldview_cursor paginate messages; keep classification, dates, format and limit unchanged. End defaults to the published coverage cutoff. "
-        "Worldview reads a separate snapshot; it never overwrites view=major or fetches Telegram or calls an LLM. Legacy keyword relevance is not reapplied. Leave min_relevance/min_materiality/major options at defaults. "
-        "Inspect worldview_summary coverage, source_coverage_gaps and classification_counts. Pending judged rows are separate in review_pending with classification=null; upstream_pending_summary reports unresolved selection. Dedup review flags remain attached. SI positive means USD/RUB rises (ruble weakens); negative means USD/RUB falls (ruble strengthens). BTC positive means BTC/USD rises; negative means BTC/USD falls. Gold positive means USD gold rises; negative means USD gold falls, without RUB translation. Oil, MX, SI, BTC and Gold classifications are provisional: inspect worldview_summary.quality for known direction and duplicate issues. "
-        "Worldview messages preserve classification, impact_kind (fundamental/market_reaction/context/uncertain), direction, supports/challenges relation, novelty, provisional event links and UTC provenance. High importance is not automatically actionable. "
-        "Use view=worldview_v2 for the separate Gold GC1! story-v2 snapshot on marketfeed, including published retrospective backfills. It supports the same period, cumulative classification and worldview pagination parameters. Filter effective classification; preserve materiality_strength separately. Freshness-unresolved high materiality is review_pending with classification=null, never returned as completed high. event_groups preserve reviewed pilot episodes; new singleton groups are provisional and do not imply independent distinct events. IDs respect requested period/classification. Upstream selection pending is separate. Inspect published coverage rather than assuming current-day data; wider queries report gaps and never fetch/judge. Original pilot decisions and availability survive backfills. Existing worldview and major views are unchanged. "
-        "Use view=worldview_v2.2 for updated grouped Gold GC1! judgments from August 3 through the published cached cutoff. It is a separate snapshot, leaving worldview_v2 unchanged. high returns only high, medium adds medium, low adds low; Pending judgments and upstream uncertainties remain separate with classification=null. Check current counts rather than assuming those totals for every period. IDs identify event groups or headline singletons; exact source_messages retain Telegram IDs, UTC publication times and links. Groups are filtered by packet-complete publication time, with earlier members explicitly context, not in-period headlines. evidence_role_status and metadata_pending_fields preserve unresolved metadata. canonical_event_id links reviewed repeats; novelty_status and novelty_review_pending are separate from materiality. High repeats remain visible; refreshes_driver_state=false means do not refresh persistent pressure. True is novelty eligibility only, not trading permission. model_novelty and reconciliation_available_at_utc preserve the original decision and later review timing. The view name v2.2 is distinct from the frozen v2.4 judge version. Queries never fetch or invoke models. "
-        "Use view=v3_son55_low for cached Gold GC1! Sonnet 5.5 Low results from August 3 through the published cutoff, with fixed-system continuation. Default high; medium adds medium, low adds low. Separate review_pending and upstream_pending have classification=null; failed judgments have no classification availability. Source times are UTC, groups match packet completion, and prompt_layout/inherited_from_parent preserve mixed-layout provenance. The v3 view name is a public alias for full-v2 criteria, not a new worldview. No model or Telegram calls. "
-        "Use view=v2_glm53_low for the separately published cached GLM-5.3 Low Gold full-v2 run from August 3 to its cached cutoff. It preserves completed classifications and explicit pending categories; 76 upstream uncertainties are separate. Defaults to high; medium includes high+medium and low adds low. It uses UTC, period filtering and worldview pagination. No models or Telegram calls are made. Existing views remain unchanged. "
-        "worldview_application=retrospective_fixed applies one frozen later-built worldview to earlier headlines; inspect worldview_source_cutoff_utc. classification_context_cutoff_utc includes that worldview cutoff, while headline_context_cutoff_utc records headline/batch context separately. This is not an as-of historical simulation. "
-        "Worldview event_group annotations are retrospective full-pilot grouping, with a separate grouping_context_cutoff_utc and in-period headline count; do not use later group annotations as evidence available at the headline time. "
-        "Missing raw/events date ranges are fetched from Telegram automatically. "
-        "Use search_messages for raw archive search, including messages without hashtags."
+        "Use get_messages for a complete channel/date range and search_messages for literal case-insensitive text search, including untagged messages. "
+        "Both download missing history first. Set filtered=true for eligible headlines using accepted SQL digest/duplicate flags: MarketFeed structural digests then RapidFuzz 80% within 120 minutes. Other channels use their own policy. "
+        "Filtering preserves complete original text, happens before pagination and fails if flags are missing, stale or incomplete. Raw filtered=false remains the default. total_matches counts the selected mode; message_filter reports settings and exclusions when enabled. "
+        "Cursor pages must keep channel, query, filtered and limit unchanged. Filtered cursors bind the policy/build and matching result inventory; restart pagination if these change. "
+        "get_messages returns up to 1000 messages per page; search_messages returns up to 50. Use next_cursor to retrieve every page. "
+        "asset_twits is temporarily disabled and is not an MCP tool. Use list_topics to inspect source topic mappings. "
+        "Saved Background and judged snapshots remain separate immutable outputs. Current raw-message flags do not silently rewrite published results."
     ),
 )
 
 
-@mcp.tool()
+# Temporarily unregistered by user request. Preserve the internal implementation
+# and saved-view readers; remote MCP clients cannot invoke asset_twits.
 async def asset_twits(
     instrument: Annotated[
         str,
@@ -175,16 +160,19 @@ def get_asset_background(
     start: Annotated[str, Field(description="Inclusive ISO-8601 publication start; offset-free means UTC")],
     end: Annotated[str, Field(description="Inclusive ISO-8601 publication end; offset-free means UTC")],
     as_of: Annotated[str, Field(description="Exclusive publication cutoff; does not reconstruct historical text edits")],
-    version: Annotated[Literal['v1', 'v2', 'v3'] | None, Field(description="Omitted/null: v3 for GC1!/marketfeed, v1 otherwise. v1: local patterns. v2: partial saved Aug24–30,2026 Gold extraction. v3: pinned v6.2.1 Gold includes/reason summaries, March2025–Oct20,2026 partial day. No inference or fallback.")] = None,
+    version: Annotated[Literal['v1', 'v2', 'v3', 'v4'] | None, Field(description="Omitted/null: configured Gold/marketfeed publication, v1 otherwise. v1: local patterns. v2: partial saved Gold extraction. v3: preserved v6.2.1 snapshot. v4: current sealed Gold Background, including material demand, supply and trading developments.")] = None,
 ) -> dict:
-    """Read source price explanations, newest first; Gold/marketfeed defaults to v3.
+    """Read saved Gold price explanations and mechanism evidence, newest first.
 
-    Includes digest passages and retrospective explanations; excludes price-only
-    reports. Matches are heuristic reported attribution, not verified causality.
+    V3 and V4 use frozen MarketFeed eligibility. V4 hot-loads the published dataset pointer.
+    V4 adds duplicate_count for processed reprints published strictly before as_of.
+    Counts are null if the published filter build cannot be read from the current archive.
+    Single-story analysis is retained regardless of length or
+    line count. V1/V2 can include digest passages. Attribution is not verified causality.
     No Telegram downloads, model calls, sampling quotas or silent result cap.
     Inspect coverage.gaps and explanation_spans. All timestamps are UTC.
     V2 reads only saved partial judge metadata; inspect review_pending and dataset.
-    V3 reads only consolidated include decisions; reasons are LLM summaries,
+    V3 and V4 read saved include decisions; reasons are LLM summaries,
     explanation_spans is empty, and judgment availability is reported separately.
     It never generates missing metadata or falls back to another version.
     """
@@ -249,6 +237,52 @@ def get_judged_messages(
 
 
 @mcp.tool()
+def get_judge_story_context(
+    dataset_id: Annotated[str, Field(description="Exact published Judge dataset used to select the High headlines")],
+    source_ids: Annotated[list[int], Field(min_length=1, max_length=500, description="Numeric source IDs of selected Highs")],
+    cutoff: Annotated[str | None, Field(description="Inclusive assessment timestamp with UTC offset. Omit to use each High's own publication time.")] = None,
+    asset: str = 'gold',
+    availability_mode: Literal['historical_cutoff', 'strict_available'] = 'historical_cutoff',
+    history_collection_id: Annotated[str | None, Field(description="Exact frozen history collection. Omit for this dataset's explicit history default.")] = None,
+    lookback_days: Annotated[int, Field(strict=True, ge=1, le=365, description="Days before the High to retain from its history collection.")] = 21,
+) -> dict:
+    """Fetch deterministic timelines plus saved pilot story_relationships when registered. Pilot roles are provisional and never set clocks. No inference or downloads."""
+    return judge_story_context.query(dataset_id=dataset_id, source_ids=source_ids, cutoff=cutoff,
+        asset=asset, availability_mode=availability_mode, project=settings.project_root,
+        history_collection_id=history_collection_id, lookback_days=lookback_days)
+
+
+@mcp.tool()
+def collect_judge_story_context(
+    dataset_id: Annotated[str, Field(description="Exact published Judge dataset for the selected Highs")],
+    source_ids: Annotated[list[int], Field(min_length=1, max_length=500, description="Numeric source IDs of selected Highs")],
+    cutoff: Annotated[str | None, Field(description="Inclusive UTC-offset timestamp. Defaults to each High's publication time.")] = None,
+    asset: str = 'gold',
+    availability_mode: Literal['historical_cutoff', 'strict_available'] = 'historical_cutoff',
+    lookback_days: Annotated[int, Field(strict=True, ge=1, le=judge_story_collection.MAX_LOOKBACK_DAYS,
+        description="Days before each High for fallback archive keyword search outside the Judge dataset. Recognized developments use their own windows.")] = judge_story_collection.DEFAULT_LOOKBACK_DAYS,
+) -> dict:
+    """Collect saved semantic story assignments and unverified archive keyword hits for Highs. No model calls or downloads."""
+    return judge_story_collection.query(dataset_id=dataset_id, source_ids=source_ids, cutoff=cutoff,
+        asset=asset, availability_mode=availability_mode, lookback_days=lookback_days, project=settings.project_root)
+
+
+@mcp.tool()
+def collect_judge_story_context_embedding(
+    dataset_id: Annotated[str, Field(description="Exact published Judge dataset for the selected Highs")],
+    source_ids: Annotated[list[int], Field(min_length=1, max_length=500, description="Numeric source IDs of selected Highs")],
+    cutoff: Annotated[str | None, Field(description="Inclusive UTC-offset timestamp. Defaults to each High's publication time.")] = None,
+    asset: str = 'gold',
+    availability_mode: Literal['historical_cutoff', 'strict_available'] = 'historical_cutoff',
+    lookback_days: Annotated[int, Field(strict=True, ge=1, le=judge_story_collection.MAX_LOOKBACK_DAYS,
+        description="Days before each High to search inside the installed vector index.")] = judge_story_collection.DEFAULT_LOOKBACK_DAYS,
+) -> dict:
+    """Retrieve rule-screened reports using Qwen embeddings. Reports partial index coverage. An uncached High uses one local embedding request."""
+    return judge_story_embedding.query(dataset_id=dataset_id, source_ids=source_ids, cutoff=cutoff,
+        asset=asset, availability_mode=availability_mode, lookback_days=lookback_days, project=settings.project_root)
+
+
+@mcp.tool()
 def list_worldviews(asset: Annotated[str | None, Field(description="Saved asset key, e.g. gold, nq, oil, mx, si or btc; omit for all")] = None) -> dict:
     """List saved snapshots and explicit default construction versions; multiple dates can share the default version. No inference or fetching."""
     return worldview_store.public_worldview_list(asset, project=settings.project_root)
@@ -256,15 +290,47 @@ def list_worldviews(asset: Annotated[str | None, Field(description="Saved asset 
 
 @mcp.tool()
 def get_worldview(
-    worldview_id: Annotated[str | None, Field(description="Exact worldview_id from list_worldviews; provide this or asset")] = None,
+    worldview_id: Annotated[str | None, Field(description="Optional exact snapshot override from list_worldviews. May accompany asset, as_of and construction_version, which must agree with the snapshot. Exact-ID-only requests also remain supported.")] = None,
     detail: Literal['topics','compact','evidence','full'] = 'topics',
-    asset: Annotated[str | None, Field(description="Asset key, e.g. gold; requires as_of. Omit when using an exact worldview_id")] = None,
-    as_of: Annotated[str | None, Field(description="Required with asset: YYYY-MM-DD UTC day. Within the default or explicit construction version, selects latest exclusive evidence cutoff <= day start. Actual availability is separate.")] = None,
-    construction_version: Annotated[str | None, Field(description="Optional construction/prompt version, e.g. light-worldview-v2.5.7; defaults to the configured instrument construction version. Saved review revisions are distinct; use exact worldview_id for a particular revision.")] = None,
+    asset: Annotated[str | None, Field(description="Asset key, e.g. gold; requires as_of. With worldview_id, validates that the snapshot belongs to this asset.")] = None,
+    as_of: Annotated[str | None, Field(description="Required with asset: YYYY-MM-DD UTC day. Selects latest exclusive evidence cutoff <= day start, or validates that an explicit worldview_id has no later cutoff. Actual availability is separate.")] = None,
+    construction_version: Annotated[str | None, Field(description="Optional construction/prompt version, e.g. light-worldview-v2.5.13. Without worldview_id, overrides the instrument default; with worldview_id, must match the snapshot's construction version. Saved review/model revisions are selected by worldview_id.")] = None,
 ) -> dict:
-    """Read topics and conditional effects by default. Every detail level omits keyword/retrieval rules. No inference or refresh."""
+    """Read saved topics and conditional effects; optional worldview_id pins a dated request. Every detail level omits keyword/retrieval rules. No inference or refresh."""
     return worldview_store.public_worldview(worldview_id,detail,asset=asset,as_of=as_of,
         construction_version=construction_version,project=settings.project_root)
+
+
+@mcp.tool()
+def list_worldview_toolkit(
+    asset: Annotated[str | None, Field(description="Asset key such as gold, nq, oil, mx, si or btc. Omit for all.")] = None,
+    tool: Literal['all', 'background', 'judge', 'worldview'] = 'all',
+) -> dict:
+    """Discover readable versions, defaults, dates, and pipeline metadata without retrieving content."""
+    from .worldview_toolkit import list_versions
+    return list_versions(asset, tool, project=settings.project_root,
+                         channels={name: item.settings.channel_id for name, item in services.items()})
+
+
+@mcp.tool()
+async def get_messages(
+    channel: Annotated[str, Field(description="Exact configured source key; use list_channels")],
+    start: Annotated[str | None, Field(description="Inclusive ISO-8601 start; required on first page. Date-only and naive timestamps mean UTC midnight")] = None,
+    end: Annotated[str | None, Field(description="Inclusive ISO-8601 end; required on first page. Date-only means UTC midnight, not end of day")] = None,
+    limit: Annotated[int, Field(ge=1, le=1000)] = 1000,
+    cursor: Annotated[str | None, Field(description="next_cursor from previous page; keep channel unchanged; omit dates to reuse the frozen period")] = None,
+    filtered: Annotated[bool, Field(strict=True, description="False: raw archive (default). True: exclude digests and later duplicates using accepted SQL flags; preserves complete original text. Keep this option and limit unchanged across cursor pages.")] = False,
+    as_of: Annotated[str | None, Field(description="With filtered=true, optional inclusive ISO-8601 publication cutoff for duplicate_count only. Omit for all currently linked reprints. Cursor pages inherit this cutoff.")] = None,
+) -> dict:
+    """Get raw messages for a period, downloading missing Telegram history first.
+
+    Returns up to 1000 messages per page, newest first. filtered=true applies
+    saved digest/duplicate eligibility before pagination; incomplete flags fail.
+    count is the page size; total_matches counts the full period before pagination.
+    has_more/next_cursor report remaining pages; sync reports download and coverage.
+    Downloads are not capped by limit. Uses no model calls.
+    """
+    return await service.get_messages(channel, start, end, limit, cursor, filtered, as_of)
 
 
 @mcp.tool()
@@ -274,17 +340,22 @@ async def search_messages(
     start: Annotated[str | None, Field(description="Inclusive ISO-8601 UTC start")] = None,
     end: Annotated[str | None, Field(description="Inclusive ISO-8601 UTC end; defaults to now")] = None,
     days: Annotated[int, Field(ge=1, le=3650)] = 5,
-    limit: Annotated[int, Field(ge=1, le=1000)] = 100,
+    limit: Annotated[int, Field(ge=1, le=50)] = 50,
     cursor: Annotated[str | None, Field(description="next_cursor from the previous page; keep channel and query unchanged")] = None,
+    filtered: Annotated[bool, Field(strict=True, description="False: search raw text (default). True: return only SQL-eligible headlines, excluding digests and later duplicates. Full original text is preserved; keep filtered and limit unchanged across pages.")] = False,
+    as_of: Annotated[str | None, Field(description="With filtered=true, optional inclusive ISO-8601 publication cutoff for duplicate_count only. Omit for all currently linked reprints. Cursor pages inherit this cutoff.")] = None,
 ) -> dict:
     """Search raw archived text independently of instrument classification.
 
-    Pages are newest first. A cursor freezes the original date window.
+    filtered=true uses accepted SQL eligibility before pagination and fails if
+    filtering is incomplete. Pages contain at most 50 messages. total_matches counts all
+    matches in the window before pagination; count is the current page size.
+    A cursor freezes the original date window.
     has_more and next_cursor explicitly report remaining results.
     All timestamps and windows use UTC; explicit input/source offsets are
     converted to UTC once. Structured timestamps end in Z.
     """
-    return await service.search_messages(channel, query, start, end, days, limit, cursor)
+    return await service.search_messages(channel, query, start, end, days, limit, cursor, filtered, as_of)
 
 
 def main() -> None:

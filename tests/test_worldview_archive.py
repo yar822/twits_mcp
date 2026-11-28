@@ -1,3 +1,4 @@
+from tests.asset_reader_test_support import preserved_asset_tool
 import importlib.util
 import json
 from dataclasses import replace
@@ -452,7 +453,8 @@ async def test_mcp_schema_and_threshold_dispatch_without_starting_server(tmp_pat
     spec=importlib.util.spec_from_file_location('twits_mcp._worldview_mcp_test_server',ROOT/'src/twits_mcp/server.py')
     server=importlib.util.module_from_spec(spec);spec.loader.exec_module(server)
     for svc in server.services.values():svc.synchronizer=NoSync()
-    schema=next(t for t in await server.mcp.list_tools() if t.name=='asset_twits').inputSchema
+    asset_tool = await preserved_asset_tool(server)
+    schema = asset_tool.inputSchema
     assert 'worldview' in schema['properties']['view']['enum']
     assert schema['properties']['classification']['default']=='high'
     assert schema['properties']['classification']['enum']==['high','medium','low']
@@ -463,21 +465,21 @@ async def test_mcp_schema_and_threshold_dispatch_without_starting_server(tmp_pat
     assert 'GC1!' in schema['properties']['view']['description']
     for instrument in ('NQ1!','BRN1!','MX1!','USDRUB','SI1!','MOEX:SI1!','BTCUSD','GC1!','COMEX:GC1!'):
         for level,count in [('high',2),('medium',3),('low',4)]:
-            result=await server.mcp.call_tool('asset_twits',dict(instrument=instrument,channel='all' if instrument not in ('NQ1!','BRN1!') else 'marketfeed',view='worldview',
+            result=await asset_tool.call_tool('asset_twits',dict(instrument=instrument,channel='all' if instrument not in ('NQ1!','BRN1!') else 'marketfeed',view='worldview',
                 start='2026-10-12',end='2026-10-18T23:59:59Z',classification=level,format='structured'))
             data=json.loads(result[0].text)
             assert data['instrument']==('USDRUB' if 'SI1!' in instrument else 'GC1!' if instrument=='COMEX:GC1!' else instrument)
             assert data['total_count']==count and data['review_pending'][0]['classification'] is None
             assert data['sync']['mode']=='worldview_snapshot_only'
     for channel in (None,'marketfeed','markettwits'):
-        result=await server.mcp.call_tool('asset_twits',dict(instrument='SI1!',channel=channel,view='worldview',
+        result=await asset_tool.call_tool('asset_twits',dict(instrument='SI1!',channel=channel,view='worldview',
             start='2026-10-12',end='2026-10-18T23:59:59Z',classification='low',format='structured'))
         data=json.loads(result[0].text)
         assert data['total_count']==(4 if channel is None else 2)
         assert data['channel']==(channel or 'all')
 
     for channel in (None,'all','marketfeed'):
-        result=await server.mcp.call_tool('asset_twits',dict(instrument='BTCUSD',channel=channel,view='worldview',
+        result=await asset_tool.call_tool('asset_twits',dict(instrument='BTCUSD',channel=channel,view='worldview',
             start='2026-10-12',end='2026-10-18T23:59:59Z',classification='low',format='structured'))
         data=json.loads(result[0].text)
         assert data['total_count']==4 and data['channel']=='marketfeed'
@@ -485,7 +487,7 @@ async def test_mcp_schema_and_threshold_dispatch_without_starting_server(tmp_pat
     with pytest.raises(ValueError,match='marketfeed'):
         await server.services['markettwits'].asset_twits('BTCUSD',view='worldview',channel='markettwits')
     for channel in (None,'all','marketfeed'):
-        result=await server.mcp.call_tool('asset_twits',dict(instrument='GC1!',channel=channel,view='worldview',
+        result=await asset_tool.call_tool('asset_twits',dict(instrument='GC1!',channel=channel,view='worldview',
             start='2026-10-12',end='2026-10-18T23:59:59Z',classification='low',format='structured'))
         data=json.loads(result[0].text)
         assert data['total_count']==4 and data['channel']=='marketfeed'

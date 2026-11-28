@@ -1,3 +1,4 @@
+from tests.asset_reader_test_support import preserved_asset_tool
 import copy
 import importlib.util
 import json
@@ -115,11 +116,12 @@ async def test_schema_and_dispatch_in_process_no_server(tmp_path,monkeypatch):
     class NoSync:
         async def ensure_range(self,*a,**k):pytest.fail('Snapshot query must not sync')
     for service in server.services.values():service.synchronizer=NoSync()
-    schema=next(t for t in await server.mcp.list_tools() if t.name=='asset_twits').inputSchema
+    asset_tool = await preserved_asset_tool(server)
+    schema = asset_tool.inputSchema
     assert 'worldview_v2.2' in schema['properties']['view']['enum']
     assert 'source_messages' in schema['properties']['view']['description']
     for channel in (None,'all','marketfeed'):
-        result=await server.mcp.call_tool('asset_twits',dict(instrument='COMEX:GC1!',view='worldview_v2.2',channel=channel,format='structured',**PERIOD))
+        result=await asset_tool.call_tool('asset_twits',dict(instrument='COMEX:GC1!',view='worldview_v2.2',channel=channel,format='structured',**PERIOD))
         q=json.loads(result[0].text);assert q['total_count']==1 and len(q['review_pending'])==2
     with pytest.raises(ValueError,match='GC1!'):await server.services['marketfeed'].asset_twits('NQ1!',view='worldview_v2.2')
     with pytest.raises(ValueError,match='marketfeed'):await server.services['markettwits'].asset_twits('GC1!',view='worldview_v2.2',channel='markettwits')

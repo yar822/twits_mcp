@@ -1,3 +1,4 @@
+from tests.asset_reader_test_support import preserved_asset_tool
 import copy
 import importlib.util
 import json
@@ -186,12 +187,13 @@ async def test_mcp_schema_and_real_dispatch_in_process_only(tmp_path, monkeypatc
             pytest.fail('Cached v2 must never call Telegram synchronization')
     for svc in server.services.values():
         svc.synchronizer = NoSync()
-    schema = next(t for t in await server.mcp.list_tools() if t.name == 'asset_twits').inputSchema
+    asset_tool = await preserved_asset_tool(server)
+    schema = asset_tool.inputSchema
     assert 'worldview_v2' in schema['properties']['view']['enum']
     assert 'materiality_strength' in schema['properties']['classification']['description']
-    assert 'freshness' in server.mcp.instructions.lower()
+    assert 'freshness' in schema['properties']['classification']['description'].lower()
     for channel in (None, 'all', 'marketfeed'):
-        result = await server.mcp.call_tool('asset_twits', dict(
+        result = await asset_tool.call_tool('asset_twits', dict(
             instrument='COMEX:GC1!', view='worldview_v2', channel=channel, format='structured', **ARGS))
         q = json.loads(result[0].text)
         assert q['view'] == 'worldview_v2' and q['total_count'] == 3 and len(q['event_groups']) == 2

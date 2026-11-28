@@ -1,0 +1,116 @@
+{
+  "version": "light-worldview-v2.5.12",
+  "status": "draft_prompts_saved_not_built",
+  "created_at_utc": "2026-11-14T21:13:10.799033Z",
+  "parent": "light-worldview-v2.5.11",
+  "previous_bundle_path": "worldview_light_v2_5_11.json",
+  "previous_bundle_sha256": "123b0895d22bb52ce1f10ec5fe7c2f170826da67ac6dfa6ff040e405d0cf93be",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_5_12.txt",
+      "sha256": "93807870a048e0278dad03f3a216802813c5c056f44ab435c6c7926ac4358176"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_5_12.txt",
+      "sha256": "a690456c7967f6c121f4b1c0bd88371dbad316bf9f4543963b74b682514f7ed7"
+    }
+  },
+  "change": "Improve event-class keyword coverage and define a separate local direct-Gold admission fallback.",
+  "schema_change": false,
+  "removed_topic_fields": [],
+  "added_topic_fields": [],
+  "topic_fields": [
+    "id",
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "evidence_limits_schema": "Qualitative string, at most40words; no historical reaction-size catalogue or grade prerequisites.",
+  "input_contract": "Construction: numeric source_id/text only. Refinement reviewed examples add matched_topics/finding only for rule repair; local dates/provenance and fixed causal citation set.",
+  "judge_reference_fields": [
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength"
+  ],
+  "local_only_topic_fields": [
+    "id",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_limits_words": 40,
+    "priority": "Causal completeness and honest limitations before compression;180 is a target,not a hard content cap."
+  },
+  "companion_judge": {
+    "version": "light-worldview-judge-v2.9.4-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_9_4_draft.json",
+    "sha256": "1483da4723893b4220237c9ad78ad842cf763047b6030077d22c6dbc3a1f442b"
+  },
+  "execution_note": "Offline construction keyword update. A compatible judge gate must consume the bundle fallback. No model calls.",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "published": false,
+  "schema_version": "light-worldview-v2.5.4",
+  "diagnostic_suite": {
+    "path": "gold_lexical_regression_v3.json",
+    "sha256": "970d0580175b7205cde57cb10f112a04183516621ee29a0ff5cbf343e020cc64",
+    "version": "gold-lexical-regression-v3",
+    "refinement_cases": 24,
+    "confirmation_cases": 8,
+    "confirmation_withheld_from_model": true,
+    "meaning": "Exposed regression cases,not fresh confirmation or semantic accuracy."
+  },
+  "observed_strength_schema": {
+    "fields": [
+      "event",
+      "reported_response",
+      "limits",
+      "evidence_ids"
+    ],
+    "judge_fields": [
+      "event",
+      "reported_response",
+      "limits"
+    ],
+    "no_usable_observation": "empty list plus gap;no fabricated magnitude",
+    "budget": "brief representative observations,separately counted from180word mechanism target"
+  },
+  "direct_asset_retrieval": {
+    "version": "gold-direct-mention-v1",
+    "asset": "gold",
+    "scope": "Candidate admission after shared message eligibility. OR with topic matches, deduplicate by source ID. Leave topic IDs empty for fallback-only candidates.",
+    "keyword_rules": [
+      [
+        [
+          "gold",
+          "xau",
+          "xauusd",
+          "xau/usd",
+          "$gld",
+          "$iau",
+          "$sgol",
+          "gc1!",
+          "mgc1!"
+        ]
+      ]
+    ]
+  }
+}

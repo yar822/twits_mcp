@@ -15,9 +15,25 @@ from llm_backend.adapters.openrouter_relay_v4 import OpenRouter
 
 OVERRIDES=json.loads((ROOT/'config/workflow_overrides/openrouter_deepseek_flash_v4.json').read_bytes())
 
+
+def pin_parent_preparation_versions(cfg,judge_manifest='config/worldview_judging/light_unattended_workflow_v18.json'):
+    # These tests exercise the preserved parent versions, independently of which
+    # newer preparation is selected in the user's live active settings.
+    for name,path,version in [
+        ('judge_unattended_runner','worldview_judge/unattended_v18.py',judge.VERSION),
+        ('judge_unattended_manifest',judge_manifest,None),
+        ('construction_runner','worldview_create/construction_v13.py',constructor.VERSION),
+        ('construction_bootstrap','worldview_create/construction_bootstrap_v13.py',None),
+        ('construction_runner_manifest','config/worldview_construction/construction_runner_v13.json',constructor.VERSION),
+    ]:
+        cfg['resources'][name].update(path=path,sha256=constructor.sha(ROOT/path))
+        if version:cfg['resources'][name]['version']=version
+    return cfg
+
+
 @pytest.fixture
 def configured(tmp_path,monkeypatch):
-    project=tmp_path/'project';project.mkdir();cfg=candidate()
+    project=tmp_path/'project';project.mkdir();cfg=pin_parent_preparation_versions(candidate())
     paths={v['path']for v in cfg['resources'].values()}
     paths.update(constructor.dependencies(ROOT,['worldview_create/construction_v13.py']))
     paths.update(['worldview_create/construction_bootstrap_v13.py','src/twits_mcp/__init__.py'])

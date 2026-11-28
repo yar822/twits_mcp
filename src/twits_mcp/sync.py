@@ -42,7 +42,11 @@ class HistorySynchronizer:
         total = 0
         for range_start, range_end in ranges:
             total += await self._fetch_range(range_start, range_end)
-        return {
+        # Process only after complete ranges: Telegram streams newest-first and
+        # commits raw batches before older originals from that range arrive.
+        duplicate_filter = await asyncio.to_thread(
+            self.storage.process_duplicate_pending, self.settings.channel_id)
+        result = {
             **bounds,
             "fetched": total,
             "ranges": [
@@ -50,6 +54,16 @@ class HistorySynchronizer:
                 for value in ranges
             ],
         }
+        if duplicate_filter['status'] != 'not_enabled':
+            result['duplicate_filter'] = duplicate_filter
+        project = getattr(self.settings, 'project_root', None)
+        if project is not None and duplicate_filter['status'] == 'idle' and duplicate_filter.get('processed_total', 0):
+            from .gold_story_archive_index import refresh_if_present
+            index_refresh = await asyncio.to_thread(refresh_if_present, project,
+                                                    self.storage.database_path, self.settings.channel_id)
+            if index_refresh is not None:
+                result['story_archive_index'] = index_refresh
+        return result
 
     async def sync_all(self) -> dict:
         return await self.ensure_range(
@@ -59,6 +73,7 @@ class HistorySynchronizer:
     async def _fetch_range(self, start: datetime, end: datetime) -> int:
         stored_count = 0
         batch: list[ChannelMessage] = []
+        self.storage.duplicate_download_fence(self.settings.channel_id, start, end, 'active')
         try:
             async for message in self.provider.iter_range(start, end):
                 batch.append(message)
@@ -73,6 +88,7 @@ class HistorySynchronizer:
                 self.storage.ensure_topics(self.settings.channel_id, start, end,
                                            TopicClassifier(self.settings.project_root))
             self.storage.extend_coverage(self.settings.channel_id, start, end)
+            self.storage.duplicate_download_fence(self.settings.channel_id, start, end, 'finished')
         except BaseException:
             # Telegram backfills can be interrupted after many batches. Preserve
             # the final partial batch and log what was actually committed. A
@@ -85,6 +101,7 @@ class HistorySynchronizer:
                     batch.clear()
                 except Exception:
                     pass
+            self.storage.duplicate_download_fence(self.settings.channel_id, start, end, 'interrupted')
             self._record(stored_count, "failure")
             raise
         self._record(stored_count, "success")

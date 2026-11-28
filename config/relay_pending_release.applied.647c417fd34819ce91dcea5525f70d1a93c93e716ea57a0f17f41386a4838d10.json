@@ -1,0 +1,14 @@
+{
+  "schema": "relay-pending-release-v2",
+  "release": "relay-1.7.1",
+  "expected_selector_sha256": "22a3c1f79793e215a9b49c7b7f472e0c284c25d3ea835deba42d2770308ef21e",
+  "reason": "Apply Codex 8\u201310 admission and collect one-minute concurrency samples while busy",
+  "provider_migrations": [
+    {
+      "backend": "codex_cli",
+      "profile_file": "config/relay_provider_policies_v4.json",
+      "expected_sha256": "577a866d3fd5b4a5f828afc8b82b9d798129de20de7b01a3f96c11851792c547",
+      "start_at_initial": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": "light-worldview-judge-v2.9.6-draft",
+  "status": "offline_verified_not_model_executed",
+  "parent": "light-worldview-judge-v2.9.5-draft",
+  "prompt": {
+    "path": "light_worldview_judge_v2_9_6_draft.txt",
+    "sha256": "dabe0ff7b5d1bcea20eb0987126fcf4a5e81956f00f6dde427fefc41246c418e"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_9_5_draft.txt",
+    "sha256": "389f43d4246c5d32de9c66a32855ef60f5cdb7259ff78b6e076538ec055d9e0e"
+  },
+  "change": "Reconcile worldview drift with frozen cumulative Background v4 before the headline week",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Array of exact supplied worldview topic name strings;no numeric IDs or invented aliases.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain",
+    "excluded"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated/excluded:strength=null,direction=unclear;unrelated/excluded:topics=[];uncertain:strength=pending.",
+  "compatibility": "Existing seven-field output contract and validator; weekly Background is system context.",
+  "worldview_compatibility": "Accept source-grounded observed_strength semantic entries without evidence IDs;mechanism-only older references remain usable without fabricated sensitivity.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "high_definition_sha256": "6e7fa7b985bd1d84d27700e17383a56117514f0efb0dddc974e1fc00b80b9707",
+  "limitations": [
+    "Retrospective Background publication-time cutoff; actual availability recorded locally",
+    "Model quality and provider cache behavior require a later inference test"
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [],
+      "added": []
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v291.py",
+    "version": "light-seven-field-contract-v2.9.1-digest-v3",
+    "sha256": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb"
+  },
+  "pending_worldview": {
+    "status": "prepared_source_reviewed_v2",
+    "selected_version": "gold-light-worldview-v2.5.7-source-reviewed-v2",
+    "selected_reference_path": "research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/reference_payload.json",
+    "selected_reference_sha256": "0ace63c68374932583a282b6e2759b42ed33ce15889ce0b65611bcd2ef1b7199",
+    "cooked_prefix_prepared": true,
+    "actual_availability_unchanged": true
+  },
+  "workflow": {
+    "path": "docs/judge_weekly_background_v1.md",
+    "sha256": "46b43896fb49db2844aea4bf085eef9db38a66a4f95030a8c40760581cf616c9"
+  },
+  "prepared_pair": {
+    "system_prompt_path": "config/worldview_judging/light_worldview_judge_v2_9_6_gold_world257_20251020_system_prompt.txt",
+    "system_prompt_sha256": "2aea500a79f21aa42a7990b44c30c4f06d7f269ad1acf2ca935ebc705615eae9",
+    "worldview_version": "gold-light-worldview-v2.5.7-source-reviewed-v2",
+    "worldview_sha256": "546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41",
+    "reference_sha256": "0ace63c68374932583a282b6e2759b42ed33ce15889ce0b65611bcd2ef1b7199",
+    "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+    "worldview_actual_available_at_utc": "2026-10-31T21:11:16.619009Z",
+    "reference_suffix_unchanged": true,
+    "executed": false
+  },
+  "experiment_parent_bundle_sha256": "4c67dba0d63e35ba7ff9c556af823129a69a191fbd606265a53e0c93d7a17e73"
+}

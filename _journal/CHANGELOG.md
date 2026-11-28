@@ -1,3 +1,408 @@
+## 2026-11-18T23:22:10Z — Release June GLM Judge dataset in MCP
+
+Registry revision 16 registers `gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1` and prefers it within `gold-judge2916-world2513-glm53-sonnet55-low`. It covers June 20–October 19, 2026 UTC with 12,418 public judgments and 768 Highs. Sixteen digest/policy exclusions remain outside public rows. Live MCP verified exact and configuration lookup, worldview hash and date boundaries. Earlier February data remains registered under its exact dataset ID. Gold-wide default remains v2.9.4. [Manifest](../worldview_output/gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1/manifest.json).
+
+## 2026-11-18T21:52:42Z — Stage Claude and Codex 10–15 concurrency
+
+Relay 1.9.1 selects provider profile v6. Both CLI providers start at 10 and adapt up to 15. The next manual MCP restart rebaselines both gates to 10 while preserving history, confirmed levels, cooldowns and protected stops. Twenty-seven offline tests passed. [Relay guide](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-18T21:25:17Z — Verified optional worldview ID after user MCP restart
+
+Live MCP now reports reader v5 and the updated optional-ID schema. Twelve tool calls passed: nine reads covering GLM default, Sol with identical dated fields plus its ID, all four private-rule-free detail modes, legacy exact IDs and listing; three expected asset/date/version mismatches were rejected. All 106 protected artifact/configuration hashes unchanged. This closes the restart-pending state below; no further restart required. No inference or service management. [Live verification](../research/mcp_checks/worldview_optional_id_restarted_v1/verification.json).
+
+## 2026-11-18T21:22:00Z — Allow optional exact worldview ID in dated MCP requests
+
+Reader `worldview-evidence-date-lookup-v5` accepts optional `worldview_id` alongside the existing asset/as_of/construction_version fields. The ID pins a saved revision while validating the asset, any explicit prompt family and an evidence cutoff no later than the requested UTC day start. Without the ID, existing default/preference selection is preserved; exact-ID-only requests still work. Updated the MCP field descriptions, README and publication guide. Sixty-seven targeted tests and seven in-process MCP reads passed; 106 stored artifact/configuration files unchanged. Live server still reports reader v4 and rejects the combined request, so the user must restart MCP to activate this code/schema update. No services managed or model calls. [Verification](../research/mcp_checks/worldview_optional_id_v1/verification.json).
+
+## 2026-11-18T21:11:41Z — Register Sol Medium June Gold worldview for MCP inspection
+
+Added immutable snapshot `gold/gold-light-worldview-v2.5.13-sol-medium-reviewed-v1_cutoff_2026-06-20_8ffdf4b7aa1b` through the accepted-worldview helper with `--keep-default`. Same v2.5.13 construction identity and unchanged seven-topic Sol result; distinct saved revision and sealed source review. GLM remains selected for date-based June requests. Seven live MCP calls passed, including all four detail modes without private routing fields; 100 existing artifact/configuration hashes preserved. No service restart required or performed. [Verification](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/verification.json).
+
+## 2026-11-18T17:25:02Z — Stage 10–20 admission for Claude and Codex CLI
+
+Relay 1.9.0 selects provider policy v5. Claude and Codex each start at 10 concurrent calls and adapt up to 20 with one-second spacing. The next manual MCP restart migrates both account gates and preserves previous confirmation records and cooldowns. ZCode and OpenRouter retain their budgets. Twenty-six offline tests passed. [Relay guide](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-18T10:13:27Z — Stage automatic Z.ai 429/1310 recovery
+
+Relay 1.8.0 uses a single audited lease to probe the configured Z.ai key on eligible admission against a saved 429/1310 stop. A completed response clears only the exact unchanged stop. Failed or uncertain probes leave the stop and use a five-minute minimum between probe starts, extended by Retry-After. Five new offline tests and 25 related tests passed. The next manual MCP restart activates recovery. No live probe was sent. [Guide](../docs/relay_scheduler.md#zai-protected-stop-recovery).
+
+## 2026-11-18T09:27:18Z — Register OpenRouter GLM-5.3 Low for Gold
+
+Settings revision 166 accepts the explicit OpenRouter GLM-5.3 Low override for new Gold judging and construction preparations. Route order is Together then Z.AI FP8 on the existing OpenRouter key and Relay gate. Both current workflow snapshots froze and validated the new binding offline. No model requests or service restart. [Override](../config/workflow_overrides/openrouter_glm53_v1.json) · [Route map](../config/openrouter_model_routes_v6.json).
+
+## 2026-11-17T07:41:51Z — Stage Codex CLI concurrency 8–10
+
+Supersedes the pending 6–8 budget. The next manual MCP restart applies eight initial Codex calls with an adaptive cap of ten and one-second start spacing. The same restart activates one-minute busy-only samples. All 26 offline tests passed. [Relay guide](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-17T07:20:25Z — Stage one-minute busy-only Relay samples
+
+Relay 1.7.1 supersedes the staged ten-second sampler. It checks every 60 seconds and appends a row only when there is a started or reserved lease. The next manual MCP restart also applies the staged Codex 6–8 migration. Twenty-six offline tests passed. [Relay guide](../docs/relay_scheduler.md#concurrency-history).
+
+## 2026-11-17T07:18:15Z — Stage periodic Relay concurrency history
+
+Relay 1.7.0 records started and reserved lease counts per provider at startup and every ten seconds, including idle samples, in daily UTC JSONL under `llm_backend/runtime/relay/concurrency/`. The existing Codex 6–8 migration remains staged for the same manual MCP restart. One sampler test and 25 related offline tests passed. [Relay guide](../docs/relay_scheduler.md#concurrency-history).
+
+## 2026-11-17T06:06:55Z — Stage Codex CLI concurrency 6–8
+
+The next manual MCP restart migrates the existing Codex gate to six initial concurrent invocations with an adaptive cap of eight and the existing 1000 ms start spacing. The migration preserves request history, cooldowns and protected stops. Confirmed Codex turns now report healthy leases to Relay. Twenty-five focused offline tests pass. [Relay guide](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-17T04:39:56Z — Add GPT-6.1 Sol to Codex CLI
+
+Accept `gpt-6.1-sol` as an explicit Low-reasoning model through the existing Codex gate. Luna Low remains the default. Nine focused offline tests passed and CLI help lists the model. Live Relay 1.6.0 needs no restart for this adapter change. [Usage](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-17T04:37:15Z — Verify live Codex CLI through Relay 1.6.0
+
+After the MCP restart, both native ChatGPT CLI smoke calls passed through the shared Codex gate. Default GPT-6-Luna Low returned LUNA_OK and GPT-6.1 Terra Low returned TERRA_OK. Both CLI event logs show a completed turn. [Luna audit](../llm_backend/runtime/codex_cli/smoke-20261117-073620/luna.json) · [Terra audit](../llm_backend/runtime/codex_cli/smoke-20261117-073620/terra.json).
+
+## 2026-11-17T04:27:33Z — Stage Relay Codex CLI backend
+
+Relay 1.6.0 adds one shared native ChatGPT login gate for GPT-6-Luna and GPT-6.1 Terra. The standalone wrapper defaults to GPT-6-Luna Low and records local JSONL events and Relay admission. Both models use Low and a one-request budget. Twenty-four offline tests passed. The staged release applies on the next manual MCP restart. Live model access remains to be verified. [Usage](../docs/relay_scheduler.md#codex-cli).
+
+## 2026-11-16T18:29:16Z — Publish the February-cutoff Gold Judge continuation
+
+Registry revision 15 registers `gold_judge2916_world2513_20260221_20260619_20261116_v1` as the preferred dataset for `gold-judge2916-world2513-glm53-sonnet55-low`. Live MCP verified 12,948 judgments and 801 Highs from February 21 through June 19 UTC, including 108 on February 21–22 and 80 on June 19. The February 20 boundary remains in the earlier dataset. The Gold-wide Judge default remains v2.9.4. [Manifest](../worldview_output/gold_judge2916_world2513_20260221_20260619_20261116_v1/manifest.json).
+
+## 2026-11-16T15:47:42Z — Earlier tariff rates in embedding story history
+
+`collect_judge_story_context_embedding` can return earlier rate reports when the U.S. tariff action on China and deadline match. These reports carry `earlier_rate_same_tariff_deadline`. Verified on the saved October 21 cutoff for High 809020, recovering the October 10 100% and October 11 130% phases from existing vectors. Eleven focused tests passed. Restart MCP manually to load the new screen.
+
+## 2026-11-16T10:41:17Z — Indexed Gold story archive retrieval
+
+`collect_judge_story_context` uses a local SQLite FTS5 index over eligible MarketFeed originals, with the shared loader scan available for missing or stale indexes. Normal accepted appends refresh an existing index. Results are cached by Judge and archive revisions with the cutoff and lookback, and extended fallback history is returned separately. Built 368,166 documents and verified in-process MCP and 49 focused tests. Restart MCP manually to enable the indexed path. [Tool guide](../docs/judged_messages_mcp.md#collect-semantic-stories-for-selected-highs).
+
+## 2026-11-16T08:37:48Z — Configurable Gold story archive lookback
+
+`collect_judge_story_context` accepts `lookback_days` from 1 to 365, default 21, for fallback keyword retrieval outside the Judge dataset. Recognized development windows and judged-report retrieval retain their existing behavior. Verified the MCP schema and that a wider window returns an older eligible candidate while preserving the cutoff. Fourteen focused tests passed. A manual MCP restart exposes the new input. [Tool guide](../docs/judged_messages_mcp.md#collect-semantic-stories-for-selected-highs).
+
+## 2026-11-16T08:30:27Z — Verified Gold story relevance on live MCP
+
+After the operator restarted MCP, the live `collect_judge_story_context` audit passed across all 246 Gold Highs. It verified 946 source/cutoff pairs and the targeted expected and excluded reports. [Live audit](../research/reviews/gold/story_collection_relevance_audit_20261116_v1/all_high_live.json).
+
+## 2026-11-16T07:51:29Z — Screen Gold story context against the selected High
+
+`collect_judge_story_context` now ranks evidence for the anchor's development or release. Recognized events use specific keyword and date rules. Fallback searches use the story keywords and overlap with the anchor lead. The response includes the relevance rule and eligible same-topic pool size. Fourteen focused tests passed, and the full 246-High in-process MCP audit preserved all expected reports and excluded all audited distractors. A manual MCP restart is required for live use. [Tool guide](../docs/judged_messages_mcp.md#collect-semantic-stories-for-selected-highs).
+
+## 2026-11-16T07:06:45Z — Semantic Gold story collection through MCP
+
+Added `collect_judge_story_context` with the same inputs as the existing lookup. It reads a sealed semantic story collection for the exact Judge manifest and searches eligible local archive text using each story's keyword groups. Returned archive candidates require verification. Tested cutoff and archive boundaries offline, verified MCP schema, and exercised Gold v2.9.16 BofA and Warsh anchors. Restart the MCP service manually to expose the tool. [Usage](../docs/judged_messages_mcp.md#collect-semantic-stories-for-selected-highs).
+
+## 2026-11-16T06:06:54Z — Publish full Gold Judge v2.9.16 history
+
+Registry revision 14 registers the preferred snapshot for the new `gold-judge2916-world2510-glm53-sonnet55-low` configuration. The export combines individually authorized contiguous look-ahead windows under the existing MCP warmup contract and validates both sealed runs. Coverage is Oct 10, 2025–Feb 20, 2026 inclusive UTC. The export retains 7,915 public rows (246 High), with eight digest/policy exclusions outside public rows. All rows match the completed pools and per-headline model bindings. Live MCP verified exact and configuration lookup, the October cutoff, February 20 and the BofA story clock. 33 tests passed. The instrument default stays v2.9.4; hot-loaded without restart. [Manifest](../worldview_output/gold_judge2916_world2510_20251010_20260220_20261116_v1/manifest.json).
+
+## 2026-11-15T22:51:36Z — Gold story metadata search over eligible archive headlines
+
+The separate preparation job supports Haiku 5.5 Low through Relay. The offline search command applies emitted metadata and source-grounded aliases to earlier eligible archive headlines, retaining original text, timestamps and archive provenance. Seven focused tests passed. No MCP service changes. [Usage](../docs/judged_messages_mcp.md#prepare-story-search-metadata-for-published-highs).
+
+## 2026-11-15T22:36:40Z — Separate Gold story search metadata pipeline
+
+Frozen prepare/run stages extract source-grounded metadata for published Highs through GLM-5.3 Low via Relay and emit grouped search plans. October and February preparation (14/22 Highs) and mocked execution checked offline. No model calls or MCP wiring. [Usage](../docs/judged_messages_mcp.md#prepare-story-search-metadata-for-published-highs).
+
+## 2026-11-15T21:40:14Z — Publish v2.9.16 for the October 20 Gold Judge week
+
+Registry revision 13 selects a new preferred copy of the combined Gold dataset for its explicit v2.9.9 configuration. Replaced 548 existing October 20–26 UTC judgments and added one new Low (812802), preserving the 7,180 out-of-window rows except the new dataset ID. New dataset has 7,729 rows and 235 Highs; the replacement week has 14 Highs. Original 803730 remains Medium; 809219 is published High/mixed and live MCP story lookup preserves the October 14 material clock. Existing Gold-wide v2.9.4 default remains selected. 33 focused tests passed. No Wind replay or new Judge inference. [Manifest](../worldview_output/gold_judge299_with_judge2916_oct20_week_20261116_v1/manifest.json).
+
+## 2026-11-15T20:13:44Z — Optional story lookup cutoff
+
+get_judge_story_context accepts dataset_id and source_ids without cutoff. Each known anchor uses its own inclusive publication timestamp and reports it alongside the context. An explicit cutoff still applies uniformly to the batch. Strict availability also applies at the effective cutoff. In-process MCP verified omitted and explicit modes with the Warsh sequence; 32 focused tests passed. Running MCP needs a manual restart to load the updated schema. [Contract](../docs/judged_messages_mcp.md#story-context-for-selected-highs).
+
+## 2026-11-15T20:07:17Z — Build Gold Judge story caches on first MCP lookup
+
+get_judge_story_context uses the registered story snapshot when present and otherwise builds a persistent rules-based cache for the exact published Gold Judge dataset. The cache key pins the dataset ID, manifest hash and rule code; cutoff filtering still applies per call. Strict mode also checks actual cache or snapshot availability. In-process MCP verified cache miss/hit and February cutoffs; reader smoke tests covered all ten published Gold datasets, including legacy rows. 31 focused tests passed. The running MCP server needs a manual restart to load the new code. No inference or Wind replay. [Contract](../docs/judged_messages_mcp.md#story-context-for-selected-highs).
+
+## 2026-11-15T19:56:47Z — Expose saved Judge story context through MCP
+
+Added get_judge_story_context with exact Judge dataset binding, High anchor IDs, inclusive UTC assessment cutoff and retrospective/strict availability. Registered gold_story_rules_saved_judge_full_20261115_v1 by artifact and Judge manifest hashes. Verified the January 30 Warsh packet and February 18 early/late minutes cutoffs via in-process MCP. Thirty focused tests passed. Running MCP needs a manual restart to expose the tool. No inference, Judge regrading or Wind replay. [MCP contract](../docs/judged_messages_mcp.md#story-context-for-selected-highs).
+
+## 2026-11-15T12:22:52Z — Script-only Gold story recovery two-week pilot
+
+Used existing combined MCP Judge rows and controlled topic/subtype keys. Oct 20–26: 7/15 in-week Highs linked; Feb 16 week through Feb 20: 1/22 and three recognized carry-in Highs. Verified original tariff, survey, payrolls and Warsh clocks, CPI repeated component suppression, separate flow windows and no post-anchor evidence. October GLM comparison: one new linked High and four omitted linked Highs. Zero model calls; no active Judge, publication or Wind changes. [Report](../research/reviews/gold/story_rules_two_weeks_20261115_v1/REPORT.md).
+
+## 2026-11-15T12:03:15Z — High-anchored Gold story reconciliation
+
+Oct 20–26 UTC: expanded retrieval covered all 15 published Highs within 154 in-week Medium/High targets. Final GLM-5.3 Low run returned 119 verified verdicts with no unresolved pairs. Offline v1.4 reconciliation prioritizes direct repeats and keeps each timeline as of the anchor. Ten Highs linked, up from two. China tariff 810248 and 813166 share the Oct 20 material clock; standalone inflow measurements remain separate. CPI cross-branch component novelty remains a limitation. Five focused tests passed. No grade, publication or Wind changes. [Report](../research/reviews/gold/story_verify_week20251020_20261115_v4/REPORT.md).
+
+## 2026-11-15T11:49:24Z — Separate Gold story verification via Relay
+
+Oct 20–26 UTC pilot on 154 published Medium/High judgments with 192 earlier-context rows. GLM-5.3 Low verified 29 pairs; v1.1 corrected the initial split of CPI components and accepted 28 links, rejected one. Twenty anchor timelines, two attached to the original 15 Highs. Survey 809219 repeats 803730 and retains the October 14 clock. All pair quotes and chronology validated; two focused tests passed. No regrading, publication or Wind replay. [Report](../research/reviews/gold/story_verify_week20251020_20261115_v2/REPORT.md).
+
+## 2026-11-15T11:28:13Z — Gold Judge v2.9.16 positions and crowding High rule
+
+Gold settings revision 153 selects v2.9.16, parent v2.9.15. Material positioning updates are High, including credible broad survey findings ranking a Gold trade first for perceived crowding among respondents. Preserve reported scope and distinguish perceptions from actual trades. Impact reference layout v1 and seven fields retained. Offline launcher verification on 809219 and 11 focused tests passed. No inference or publication. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_16_draft.txt).
+
+## 2026-11-15T11:23:33Z — Gold Judge worldview expected-impact layout v1
+
+Gold settings revision 152 selects a derived v2.5.10 reference grouping all 46 historical observations and limits alongside conditional impacts. Judge prompt v2.9.15 and accepted worldview unchanged. Paired Oct 20–26 UTC reruns used identical 549 sources, weekly Background and batch cap 20, each 529 GLM-5.3 Low and 20 Sonnet backup. All accepted with zero technical unresolved. On 529 same-GLM pairs, High 13 to 16, six added and three removed, 396 identical grades. 809219 stayed Medium; 812227 and 812231 were High in both. No publication or Wind change. Eleven focused offline tests passed. [Comparison](../worldview_judge/results/gold/gold_judge2915_world2510_week20251020_impact_layout_20261115_v1/comparison.json).
+
+## 2026-11-15T11:08:53Z — Gold judge v2.9.15 supported-consequence calibration
+
+Gold settings revision 151 selects v2.9.15, parent v2.9.14. The prompt grades the consequence supported by the source at the applicable stage of the worldview mechanism and asks for the specific missing fact that materially limits importance. It separates direction and realized transmission from importance. The same worldview, runner and seven-field contract remain active. Standard offline preparation verified the new weekly prefix on three archived headlines, and 11 focused tests passed. No inference or publication. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_15_draft.txt).
+
+## 2026-11-15T10:50:37Z — Gold judge v2.9.14 worldview expected-impact calibration
+
+Settings revision 150 selects v2.9.14, parent v2.9.13. Judge weighs substantive changes in the understanding of Gold drivers and explains how applicable worldview effects, their conditions, and limitations support the grade. Worldview construction and the seven-field contract are unchanged. Offline standard-launcher preparation verified both rules in the weekly prefix; 11 focused tests passed. No inference or publication. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_14_draft.txt).
+
+## 2026-11-15T10:08:10Z — Full Gold story-review scan
+
+Scanned all 7,728 judgments in the current combined v2.9.9/v2.9.13 MCP dataset. Three reviewed seed stories, eight additional exact-repeat groups, and 296 unverified near matches. The offline replay files contain 236 baseline Highs and 235 candidate Highs (adds payrolls 886097, suppresses Warsh repeats 878134 and 887803). Five prior manual reviews reused; eight further queue entries pending. Verified deterministic artifacts, strictly prior candidate evidence, and exact full-feed differences. No LLM calls, publication or Wind replay. [Report](../research/reviews/gold/story_review_full_gold_20261115_v1/REPORT.md).
+
+## 2026-11-15T10:05:46Z — Separate Gold story-review pilot for February 16
+
+Read the immutable combined v2.9.9/v2.9.13 MCP publication and three existing linked stories. Verified 13 source timestamps, strictly earlier evidence per packet and deterministic artifacts. Five manual Medium/Low reviews proposed one replay-only High (886097); the candidate suppresses two Warsh repeat triggers (878134, 887803) and preserves the original Fed minutes clock. No model calls, Judge publication changes or Wind replay. [Pilot report](../research/reviews/gold/story_review_feb16_20261115_v1/REPORT.md).
+
+## 2026-11-15T08:49:27Z — Publish Gold v2.9.13 supplement through MCP
+
+Registry revision 12 prefers the combined dataset for the explicit v2.9.9 configuration. Preserved 6,883 parent rows, appended 845 v2.9.13 judgments with row-level provenance, and kept three digest exclusions outside public rows. Combined 7,728 rows, 236 High. The v2.9.4 instrument default and Wind are unchanged. The publication CLI validates the append against the pinned parent and completed runs. Live MCP verified old and new row versions, digest exclusion, and the unchanged default; 28 existing tests passed. No restart or inference. [Manifest](../worldview_output/gold_judge299_with_judge2913_fallback_20261115_v1/manifest.json).
+
+## 2026-11-15T08:38:32Z — Gold judge v2.9.13 immediate importance rerun
+
+Parent v2.9.12. Added source-grounded action/reaction/transmission separation and immediate-horizon High calibration; settings 147 selected it and 148/149 froze and restored the scoped warmup authorization. Same 848 inputs (71 warmup, 777 main), v2.5.10 worldview, weekly Background v4, seven fields, batch cap 20 and GLM-5.3 Low via shared Relay. Eleven focused offline checks passed. All 848 accepted by the primary model after recovery; eight semantic pending, zero technical unresolved. High 8 to 14 (seven added, one removed), Medium 102 to 95, Low 224 to 239, ungraded 506 to 492. CME 855763 stayed Medium/negative with an inferred unwind expressed conditionally; rationale still omits why it is below High. No publication or Wind change. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_13_draft.txt) · [Comparison](../worldview_judge/results/gold/gold_judge2913_world2510_fallback848_20261115_v1/RESULT.json).
+
+## 2026-11-15T07:59:04Z — Gold judge v2.9.12 survey impact calibration
+
+Gold settings revision 144 selects v2.9.12, parent v2.9.11. Published surveys can change participant expectations and positioning and qualify under the standard High criteria regardless of format. Offline launcher admitted 809219 through direct Gold fallback and included the rule in its weekly prefix. Eleven focused tests passed. Seven-field contract, worldview, Background and Wind retained. No model calls, rerun or publication. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_12_draft.txt).
+
+## 2026-11-15T07:49:08Z — Gold judge certainty calibration
+
+Gold v2.9.11 assesses missing details by whether they materially limit supported consequences. It restores the full grading rubric and retains the direct Gold fallback. Verified through offline preparation and 11 focused tests. No inference, publication or restart. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_11_draft.txt).
+
+## 2026-11-15T07:19:52Z — Gold judge grading outside worldview topic coverage
+
+Active Gold judge v2.9.10 admits direct Gold fallback after shared eligibility
+and can grade concrete driver facts without a matching topic. The frozen weekly
+prefix retains the v2.5.10 worldview and Background v4 binding. Verified via
+offline launcher preparation and existing seven-field validator. No model calls,
+MCP publication or restart. [Active settings](../config/active_workflows.json).
+
+## 2026-11-15T07:09:52.892946Z — Gold v2.9.9 judges 848 direct-mention fallback candidates
+
+Scoped runner v2.15 admits direct Gold fallback after the shared filter, alongside v2.5.10 topic matching. v2.5.13 alias list, v2.9.9 prompt, weekly Background v4, batch cap 20, GLM-5.3 Low and existing Sonnet backup through Relay. All 848 audited: {'low': 141, 'ungraded': 528, 'medium': 111, 'pending': 52, 'high': 16}. Model origins {'primary': 848}. 71 authorized retrospective Oct 13–19 warmup and 777 Oct 20–Feb 20 inclusive UTC. Temporary settings 139/140 restored in 141. Supplemental results remain unpublished. [Results](../worldview_judge/results/gold/gold_judge299_world2510_fallback848_20261115_v1/RESULT.json) · [Runner](../worldview_judge/unattended_v26.py).
+
+## 2026-11-15T06:51:27.306231Z — Gold v2.9.9 publishes nine requested reprint-review Highs
+
+Registry r11 prefers `gold_judge299_world2510_20251013_20260221_20261115_reprint2_v1`. From the sealed revised 3+ and exactly-two GLM reviews, applied only 805479, 822205, 888665, 816722, 876582, 880685, 880686, 886115 and 886213. Original text, other judgments and Gold default preserved. 6,883 judgments and 222 High. Review model and publication-time availability recorded per changed row. Live MCP verified all nine and the October look-ahead guard. No new inference or Wind run. [Audit](../worldview_output/gold_judge299_world2510_20251013_20260221_20261115_reprint2_v1/publication_audit.json).
+
+## 2026-11-15T06:49:34.206823Z — Gold routine reprint review threshold set to two
+
+Settings revision 138 selects the two-link policy for Medium judgments. The v2.14 runner freezes links and emits candidates for review. Existing research results and MCP dataset retained. Standard offline preparation verified 179 inputs and the frozen threshold. [Policy](../config/worldview_judging/gold_medium_reprint_review_threshold2_v1.json).
+
+## 2026-11-15T06:44:24Z — Gold construction expands fallback aliases
+
+Construction v2.5.13 selects fallback v2 with precious metals variants, bullion and yellow metal. Sixteen offline matcher cases passed, including standalone unrelated metals and venue mentions. Judge admission still requires a topic match. No inference or service reload. [Bundle](../config/worldview_construction/worldview_light_v2_5_13.json).
+
+## 2026-11-14T21:13:10Z — Gold construction expands keyword guidance
+
+V2.5.12 strengthens topic keyword guidance and defines a separate direct-Gold admission rule in the frozen construction bundle. Topic selection still follows the general evidence rule. A judge-side consumer is required to enable standalone fallback admission. Thirteen offline routing cases passed. No service reload or inference. [Bundle](../config/worldview_construction/worldview_light_v2_5_12.json).
+
+## 2026-11-14T13:51:33.345798Z — GLM decides Gold reprint-review High promotions
+
+All 45 original Medium candidates accepted by GLM-5.3 Low through Relay. Frozen v2.9.9 / worldview v2.5.10 weekly prefixes reused with a review instruction and first three reprints per source. Manual decisions withheld. GLM marked 864983 and 877870 High, while 805479 remained Medium under the High-only overlay. Published 6,883 judgments and 213 High under preferred explicit dataset `gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1`; prior manual revision retained. Live MCP verification and 28 publisher tests passed. Wind and Gold default unchanged. [Publication audit](../worldview_output/gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1/publication_audit.json).
+
+## 2026-11-14T13:13:20.578122Z — Gold v2.9.9 reviewed Senate vote enters High
+
+Applied the sealed reprint review through `judge_promotion apply-reprint-review` and registered preferred explicit dataset `gold_judge299_world2510_20251013_20260221_20261114_reprint_review_v1`, registry r9. One judgment changed: 805479 Medium to High with reviewed rationale and current availability. All 6,883 IDs retained, 212 High, other rows identical except dataset ID. Original immutable revision keeps Medium. Authorized October warmup and early as-of guard verified live. 28 tests, no inference or restart, Gold MCP default and Wind unchanged. [Manifest](../worldview_output/gold_judge299_world2510_20251013_20260221_20261114_reprint_review_v1/manifest.json) · [Publication audit](../worldview_output/gold_judge299_world2510_20251013_20260221_20261114_reprint_review_v1/publication_audit.json).
+
+## 2026-11-14T13:03:23.421646Z — Gold judge runner v2.14 queues Medium headlines with 3+ reprints
+
+Gold settings revision 135 selects `light-unattended-runner-v2.14-reprint-review`, parent v2.13.1. During preparation, freeze same-build MarketFeed links and original linked text before the exclusive run end. After the processed pool completes, write `reprint_review_queue.json` for Medium judgments with at least three links, retaining the original judgment and third reprint publication timestamp. Queue creation makes no grading or Wind changes. Judge v2.9.9, seven fields, v2.5.10 binding and Relay unchanged. Offline historical replay reproduced 45 candidates byte-for-byte, standard launcher froze 179 February 20 inputs, and 14 tests passed. No inference, publication or restart. [Policy](../config/worldview_judging/gold_medium_reprint_review_v1.json) · [Runner](../worldview_judge/unattended_v25.py).
+
+## 2026-11-14T12:00:58Z — Reprint counts in Gold Background v4
+
+MCP adds duplicate_count using the published filter build and exclusive as_of cutoff. Counts are null with an availability reason if the build cannot be read. Verified 652 selected headlines, 70 linked reprints and 12 tests. User restart required. [Guide](../docs/mcp_filtered_messages.md).
+
+## 2026-11-14T10:42:12Z — Reprint counts in filtered MCP retrieval
+
+Filtered get_messages/search_messages attach duplicate_count from current same-channel, same-build duplicate links across the archive. Optional inclusive as_of limits reprint publication times and follows the cursor. Storage initialization adds a lookup index when the master exists. 51 tests passed, including incremental arrivals and the cutoff boundary. User restart required. [Guide](../docs/mcp_filtered_messages.md).
+
+## 2026-11-12T08:19:37.345013Z — Gold v2.9.9 February 20 and October warmup available through MCP
+
+Preferred explicit v2.9.9 dataset `gold_judge299_world2510_20251013_20260221_20261112_v1`, registry r8, Gold v2.9.4 default unchanged. Retains all 6,133 earlier published rows except dataset ID and adds 179 February 20 judgments (19 High) and 571 October 13–19 judgments (12 High). 6,883 judged, 211 High, zero unresolved, five earlier digest exclusions preserved. Both runs use v2.9.9, runner v2.13.1, seven-field validator, batch cap 20, GLM-5.3 Low via Relay and the exact v2.5.10 source-reviewed-v1 worldview (2025-10-20 cutoff, actual availability 2026-11-11T22:44:11.865073Z). February extension reuses the byte-identical February 16 weekly Background v4 prefix (167 observations). User explicitly accepted look-ahead for October 13–19; sealed warmup carries that authorization and zero Background observations. Live MCP verified exact windows, no coverage gaps, October 19 as-of guard and unchanged default. 28 tests passed. No Wind run or service restart. [Manifest](../worldview_output/gold_judge299_world2510_20251013_20260221_20261112_v1/manifest.json) · [Audit](../worldview_output/gold_judge299_world2510_20251013_20260221_20261112_v1/publication_audit.json).
+
+## 2026-11-12T07:51:54.464254Z — Gold v2.9.9 mixed-model pool registered for explicit MCP reads
+
+Registered `gold_judge299_world2510_20251020_20260220_20261112_v1` under `gold-judge299-world2510-glm53-sonnet55-low` (registry r7). 6,133 judged rows including 180 High, zero held and five audited digest exclusions. Published rows preserve all seven judgment fields and actual backend/model/reasoning (5,995 GLM-5.3 Low and 138 Sonnet 5.5 Low). Export validates both checkpoint audits and sealed pooled records. Live MCP discovery, High and exact cross-model reads passed. Gold default v2.9.4 remains selected. 28 tests passed. No inference or restart. [Manifest](../worldview_output/gold_judge299_world2510_20251020_20260220_20261112_v1/manifest.json) · [Audit](../worldview_output/gold_judge299_world2510_20251020_20260220_20261112_v1/publication_audit.json).
+
+## 2026-11-12T06:56:30.437000Z — Preserve frozen worldview identity in the Sonnet backup harness
+
+Gold runner v2.13.1 freezes the alternate Sonnet backend separately from the worldview hash and verifies the protocol against the retrieval binding. Both models retain the same source and weekly context contract. Actual full archive preparation verified. [Runner](../worldview_judge/unattended_v24.py).
+
+## 2026-11-12T06:47:03.448099Z — Gold runner v2.13 adds final Sonnet backup and processed pool
+
+Selected `light-unattended-runner-v2.13-sonnet-backup`, parent v2.12, settings 130/126. Existing judge v2.9.7, seven fields, weekly Background and primary GLM-5.3 Low retained. After primary completion, Sonnet 5.5 Low through Relay processes eligible rejected, uncertain-delivery and exhausted sources with unchanged inputs and context, a separate seed, checkpoint and request audit. Original results and model identity are preserved in pooled provenance. Twenty offline tests and real archive preparation passed. October–February v2.9.8/v2.5.10 pooled from saved 6,058 GLM judgments, eight validated GLM fragments and 72 Sonnet judgments. 6,138 total, 192 High, no technical holds. Byte-identical repeat, zero new model calls. No Wind or MCP publication changes. [Workflow](../docs/judge_sonnet_backup_v1.md) · [Pool](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/run/processed_pool/SUMMARY.json)
+
+## 2026-11-12T06:11:24.232567Z — Reconciled Gold v2.9.8 dataset published for explicit MCP selection
+
+Registered `gold_judge298_world2510_20251020_20260220_20261112_v1` under `gold-judge298-world2510-glm53-low`, registry r6. Covers 2025-10-20 through 2026-02-20 exclusive UTC, with 6,059 judged (192 High), 72 opt-in held and seven audited digest exclusions. Exporter revalidates all eight offline recoveries and pins the recovery evidence without altering the original run. Retained public judgments match the reconciled seven fields exactly. Existing Gold v2.9.4 default retained. Live MCP discovery, judged, High, held and recovered-ID reads passed without restarting. 29 targeted tests passed. No inference. [Manifest](../worldview_output/gold_judge298_world2510_20251020_20260220_20261112_v1/manifest.json) · [Audit](../worldview_output/gold_judge298_world2510_20251020_20260220_20261112_v1/publication_audit.json)
+
+## 2026-11-12T06:06:49.949544Z — Gold judge locally recovers validated partial response rows
+
+New runner v2.12 reconciles complete saved HTTP 200 Python API records before final export. Incomplete delivery and provider content rejections remain held. A read-only CLI rebuilds reconciled datasets from audited frozen weekly runs. Offline tests and the full October–February reconciliation passed. No service restart is required. [Recovery workflow](../docs/judge_partial_stream_recovery_v1.md)
+
+## 2026-11-11T23:31:10.858783Z — Gold judge calibrates importance for the High-only Wind gate
+
+New Gold judge jobs use v2.9.7 with a regenerated weekly base prefix. The prompt assesses material easing and reversal on the same consequence criteria as escalation. Offline validation passed. Frozen runs keep their original settings. No MCP restart is required. [Judge tracker](JUDGE_VERSION_TRACKER.md)
+
+## 2026-11-11T23:22:27.116688Z — Gold judge freezes cumulative weekly Background v4
+
+New Gold jobs add compact eligible Background observations to a stable prompt and worldview prefix, with exclusive UTC week boundaries and no cross-week batches. The prompt reconciles directional drift with source facts and competing mechanisms. Offline verification passed on the standard preparation launcher and 18 tests. Existing frozen jobs retain their original inputs. No MCP restart required. [Workflow](../docs/judge_weekly_background_v1.md) · [Runner](../worldview_judge/unattended_v21.py)
+
+## 2026-11-11T22:54:09Z — Gold construction uses a uniform topic-selection rule
+
+V2.5.11 removes topic-specific exclusions from construction and refinement. Review feedback reports source facts and limitations, while the model decides topic disposition. Matcher diagnostics only guide routing for retained scope. Verified active prompt hashes, runner binding and existing MCP default offline. [Review procedure](../docs/gold_worldview_evidence_based_selection.md).
+
+## 2026-11-11T22:47:30.847271Z — Gold headline judging applies worldview keyword retrieval
+
+Gold runner v2.10 queues only SQL-eligible headlines matching at least one topic rule in the judge-bound worldview. Preparation freezes topic matches and unmatched IDs with the original inputs and SQL exclusions. Sixteen offline tests passed. This runner change requires no MCP restart. [Workflow](../docs/judge_worldview_keyword_retrieval.md) · [Tests](../tests/test_shared_message_preparation.py)
+
+## 2026-11-11T22:23:27Z — Gold construction adds a reaction-strength review gate
+
+V2.5.10 selects standalone drivers by distinct reported Gold response and requires a concise reaction summary in the mechanism text. Refinement checks the Wind-visible projection against the original sources, and records omitted drivers in coverage gaps. The launcher, Background v4 binding and output schema are retained. [Construction plan](../research/worldview_construction/gold/gold_light_worldview_v2_5_10_20251020_max_v4_plan/PLAN.md).
+
+## 2026-11-11T21:43:25Z — Gold construction runner binds sealed Background v4
+
+Runner v1.14 reads the hash-bound v4 descriptor, summary and complete decisions through the publication reader. It validates source and coverage, applies shared eligibility, and freezes the selected inputs and evidence identity. Gold configuration revision 106 selects v2.5.9 and the exact companion reference bundle. Real October preparation verified 279 eligible inputs. Sixteen targeted offline checks passed. No service reload is required for this launcher change. [Runner](../worldview_create/construction_v15.py) · [Frozen protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/protocol.json).
+
+## 2026-11-11T21:10:45.377920Z — MCP worldview toolkit version catalog
+
+Added list_worldview_toolkit with asset/component filters, metadata-only Background, Judge and Worldview inventory, read arguments, versions, defaults, UTC dates, coverage and pipeline provenance. Reads existing publication sources. Background catalog verifies the descriptor and summary without loading decision rows; Judge and Worldview reuse published validation and default resolution. Existing list tools remain available. 88 targeted tests pass, including same-MCP-instance default switches for all three components, exact reader parity, and metadata allowlist checks. One manual restart to load the new tool. Later publication updates hot-load. No publication, inference or service changes. [Usage](../README.md#asset-background-for-worldview-creation).
+
+## 2026-11-11T20:55:42.785094Z — Gold Background v6.2.9 published as MCP default
+
+User authorized publication of the sealed 652-message set. MCP Gold/marketfeed now selects v4-evidence-v629-r1 by a hash-bound registry read per request. Explicit v3 retains the 553-message archive. Publisher checks frozen candidates and output hashes, atomically changes the pointer with CAS, and journals previous/new revisions. 51 tests pass, including same-service hot-load and tamper rejection; actual in-process MCP tool returned exact 652 IDs/text/reasons and explicit v3 returned553. Idempotence and stale identity rejection verified. One manual restart to load the code/schema; future dataset switches need none. No service or inference launched. [Publication guide](../docs/gold_background_mcp_publication.md).
+
+## 2026-11-11T20:34:28.310621Z — Gold Background v6.2.9 and GLM-5.3 Low selected
+
+Scoped promotion selects prompt v6.2.9 with full GLM-5.3 Low for new Gold Background runs. Candidate v3.4, shared eligibility and published MCP Background retained. Gold settings revision 100. [Paired test](../research/reviews/gold/background_glm53_v629_20261111_v1/comparison.json).
+
+## 2026-11-11T20:10:58.398994Z — Gold Background v6.2.9 prompt candidate added
+
+Versioned two-route prompt and preparation bundle. Flash Low matched 600-message and separate March Turkey checks complete. Active Gold Background settings and published MCP dataset retained. [Matched review](../research/reviews/gold/background_flash_v629_20261111_v1/comparison.json).
+
+## 2026-11-11T16:31:55.687580Z — Gold Background v6.2.8 candidate tested
+
+Added versioned timing-versus-attribution prompt and preparation bundle. Matched 600-message Flash Low test complete. Active Gold Background and saved MCP dataset retained. [Matched evidence](../research/reviews/gold/background_flash_v628_20261111_v1/comparison.json).
+
+## 2026-11-11T16:19:50.509986Z — Gold Background v6.2.7 prompt candidate added
+
+Versioned tighter observed-response checks with retained mechanism-evidence route. Flash Low verified on original and earlier held-out 300-message samples. Active Background settings and published dataset retained. [Comparison](../research/reviews/gold/background_flash_v627_20261111_v1/comparison.json).
+
+## 2026-11-11T16:10:23.968392Z — Gold Background v6.2.6 prompt candidate added
+
+Versioned prompt and preparation bundle for tighter observed-response attribution. Same three-field output and mechanism-evidence route. Compared on frozen 300-message Flash Low sample. Active settings and published dataset remain at previous versions. No service restart. [Paired comparison](../research/reviews/gold/background_flash_v626_20261111_v1/comparison.json).
+
+## 2026-11-11T13:44:27.485432Z — Background recovery runner v1 added
+
+Added a separate Relay-backed Background runner for frozen v6.2.5 selections. It validates the seed, recovers completed JSON locally, preserves accepted judgments, and makes up to three targeted corrections per unresolved output ID. Holds HTTP and delivery failures outside correction. Offline tests and 21-message frozen preparation passed. No live run, activation, publication or service changes. [Guide](../docs/background_recovery_v1.md).
+
+## 2026-11-11T12:47:46.978275Z — Gold Background v3.4 and v6.2.5 selected
+
+Promoted Gold Background candidate filter v3.4 and prompt v6.2.5 with scoped compare-and-swap. Gold revision 99 and active file revision 103. Shared eligibility, saved MCP dataset, other workflows and frozen runs retained. Offline verified. No inference or restart. [Offline evidence](../research/reviews/gold/background_mechanism_20261111_v1/REPORT.md).
+
+## 2026-11-11T12:29:32.967241Z — Gold Background mechanism-evidence candidate v6.2.5
+
+Added reusable candidate v3.4 asset/mechanism/development route and v6.2.5 prompt with Gold-specific profile/mechanism settings. Existing price-response route and shared SQL eligibility retained. Frozen candidate settings and prompt preparation verified offline. 56 tests passed. Candidate settings prepared for scoped promotion. No active settings, publication, service or inference changes. [Report](../research/reviews/gold/background_mechanism_20261111_v1/REPORT.md).
+
+## 2026-11-04T21:58:51.280108+00:00 — MCP filtered headlines and temporary asset_twits removal
+
+User authorized filtered=true on get_messages/search_messages (raw false default) and disablingasset_twits. Added paginated shared-readiness adapter with one SQL transaction, original hashes, filtering before counts/pages, Unicode literal search and full raw_text. Filtered cursors bind mode/limit/policy/build/result inventory; changes/missingflags fail clearly, legacyrawcursors compatible. asset_twits unregistered, internal saved-view readers/data preserved; MCP instructions/AGENTS/README updated.117tests pass incl68preservedcachedviewchecks; actualstored183->142(41duplicate) read0.110s. Activeworkflows102valid, no flags/snapshots/backend/inference/service changes. Userrestartrequired; notperformed. [Evidence](../research/filters/mcp_filtered_messages_20261105_v1/REPORT.md), [guide](../docs/mcp_filtered_messages.md).
+
+## 2026-11-04T21:44:57.279590+00:00 — Shared SQL message loader activated for new preparations
+
+User authorized common eligibility and discoverability. Added message_loader v1 with read-only consistent SQL, accepted policy/code/settings validation without requiring scoring package, original text/ID/date/hash checks, fail-closed readiness and frozen provenance. New Gold Background candidatev3.3, constructor1.13/v14 and headline runner2.9/v19 use shared digestv2-structure/Fuzzy80%/120min flags. Constructor covers include+uncertain plus frozen full archive review/preview/refinement eligibility; headline runtime no longer reapplies old digest rules. Gold settings102/98 via audited scoped CLI; r5 reader pins reconciled. AGENTS.md/README/guide explain why, rules, MCP refresh hooks and frozen snapshots. Old runners/runs/data preserved; no SQL flag/service/inference changes.114tests pass, actual dedicated-runtime preparation233/266construction and142/183judge, Background619->553exact. No restart required for standalone preparation changes. [Evidence](../research/filters/shared_message_loader_20261105_v1/REPORT.md).
+
+## 2026-11-04T21:01:12.700703+00:00 — Filtered Gold Background MCP revision r5
+
+User authorized saving the accepted filtered Background for MCP. New immutable v3-evidence-v621-r5 freezes SQL digest v2-structure and Fuzzy80%/120min for all619 original selected IDs:553 retained,42digest and24duplicate exclusions. Original dataset/judgments and r1–r4 preserved. Reader verifies overlay hash, source text hashes, complete include-ID coverage and decisions; no SQL/network/inference at read time. Default remains Gold/marketfeed v3; v1/v2 unchanged. Exact553IDs/fulltexts match accepted Excel;97 relevant tests pass. Manual MCP restart required; no service managed. [Revision/evidence](../worldview_create/background_versions/v3-evidence-v621-r5/version.json).
+
+## 2026-11-04T18:55:13.904898Z — Simplified structure-only MarketFeed digest policy installed
+
+User authorized simplification after questioning region/company/topic keywords. Active configschema2 now format headings+two counts only; digestv2-structure removes region, issuer, earnings/CEO and domain/reaction-word lists. Headings must occur as headings; separate narrative sections/ticker-led reports required, session labels need structured lists; quotes/tags/single-event/ambiguous cases protected. Old sources/frozen results preserved. Eighteen explicit reviewed additions;580previous reviewed decisions retained. Seven false-positive regression controls preserve prose at market open, option anecdote/promos and quote-board commentary. No otherasset rules/defaults or inference/publication changes.
+
+All458,915MarketFeed rows rebuilt:368,024eligible/89,513dup/1,378digest;336newdigestexclusions/2ambiguousreportsrestored. Allchangedexclusionsstructurallychecked, riskcases/fullcontrols reviewed; not whole-set semantic certification.141tests including combinedmastermigration/rollback; allhashes and89,513pairsverified, installed0gaps/pending,574,430totalrows. MarketTwits115,515fullrows/policystateunchanged. Old canonicalflags/state/runtime/queue archived; ordinaryincremental processing retained.229.329s finitecalculation; no raw/model/network/serviceoperations. Userrestartneededfornewhandler, notperformed. [Evidence](../research/filters/marketfeed_structure_v2_20261104_v2/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
+
+## 2026-11-04T18:04:56.545483Z — Digest vocabulary moved to filter_digest.json, no decision changes
+
+User authorized the settings-file move. Added strict filter_digest_settings loader/compiler and config/filter_digest.json with existing vocabulary/stems/domain groups/headings/housekeeping and18structural thresholds. Complex matching/guards/decision logic remain code; reviewed580exception registry separate; duplicate80/120fileunchanged. Combined pipelinev1.1-config loads one snapshot per batch, validates full accepted settings/hash in SQL, freezes bothconfigfiles/loader; unaccepted changes holdMarketFeedwork, otherchannelsunaffected.
+
+Frozen-parent replay458,915storedtexts+580reviews:0decision/reason/details/version changes,62.813s.144tests pass. Proof-gated known-parent metadata handoff rebinds458,915MarketFeed policy references and processor pins only; all574,430decisionrows excludingpolicyhash identical bySHA256. Audit0missing/changed/orphan/pending, bothreadinesspass. Old metadata/affectedIDs and source/config frozen; original acceptedrun untouched. No raw/inference/service operations. Userrestartneededtoloadsettingsreader. [Evidence](../research/filters/digest_settings_move_20261104_v1/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
+
+## 2026-11-04T17:13:39.074110Z — MarketFeed digest+duplicate SQL master installed
+
+User authorized reconciled digest rules, asset-independent MarketFeed scope and one shared table. New `message_filters_current` has separate digest and duplicate decisions/reasons/version/details plus generated skip_processing. Digest skips are not_evaluated_digest for duplication and never anchors. Existing v1.3.1Fuzzy80%/2h/config preserved. MarketTwits115,515duplicate results and policy state unchanged; other channels digestnot_applied. Legacy names are read-only compatibility views, no research run selectors. New combined pipeline/hash-bound580review registry, quote-board/common-catalyst/reaction-summary protections; sharedv3/conservative Background structure, no author/length/line-only exclusion. No inference/active workflow settings or published snapshots changed.
+
+Staged historical MarketFeed458,915 ->368,292eligible/89,579duplicate skips/1,044digest skips;61old duplicate skips restored/11old keeps newly duplicate skipped under unchanged accepted fuzzy tolerance. Draftv1preserved; reaction906096protection reduced draft1046digests to1044. Final129tests/580review cases pass; all candidate input hashes and89,579pairs validated; installed full audit0missing/changed/orphan/pending/fences, total574,430rows. Previous master/state/runtime/queue archived atomically. Incremental100real messages0.1499s with identical replay decisions. User restart needed for new storage/download dispatch; no process management or Telegram/model calls. [Evidence](../research/filters/marketfeed_digest_duplicate_20261104_v2/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
+
+## 2026-11-04T16:31:39.631084Z — Duplicate threshold/window moved into filter_duplicate.json
+
+Per user naming/scope, created `config/filter_duplicate.json` with only threshold_percent80/window_minutes120. Strict shared loader consumed by baseline builder and incremental v1.1-config; other settings remain code. File values must match accepted SQL policy, no fallback/silent drift. New build settings frozen under config/. Known-parent processor metadata handoff preserves all574,430flags, policy state and checkpoints/hash chains (full hash comparison); audit0missing/changed/orphan/queued.100tests pass. No recalculation/services/model/download calls. User restart needed to load new Python settings reader. [Evidence](../research/dedup/filter_duplicate_config_20261104_v1/REPORT.md).
+
+## 2026-11-04T15:38:52.038353Z — Incremental duplicate queue and download-completion processing enabled
+
+User authorized replacing minute-frequency full recalculation with append-only batches. Added `duplicate_filter_incremental_v1`: transactional raw-change queue, pinned runtime/watermark/hash chain, active/interrupted download fences,500-message serialized batches with2hretained context, explicit audit/requeue and downstream readiness helper. New chronological arrivals append flags only; edits/deletions/older backfills hold reconciliation and preserve historical decisions. Legacy full replacement blocked. `sync.py`/`storage.py` hooks drain after all downloaded ranges complete (not newest-first500-row commits), recover after interruptions/cache hits and report filtering errors without losing committed downloads. No daemon/scheduler/models; existing judge selection/digest eligibility unchanged.
+
+Live migration0.958s; all572,271historical result rows byte-content hash unchanged. Cold audit0missing/changed/orphaned/queued.153tests pass including replay equivalence, concurrency, transaction rollback, reverse multi-batch ordering and interrupted download resume.100real archived headlines replayed in isolated SQL in0.0855s, matching full-history decisions/anchors. Queue triggers active now; user must restart existing MCP/collector for Python hook reload, not performed. [Evidence](../research/dedup/sql_incremental_rapidfuzz80_2h_20261104_v1/REPORT.md), [guide](../docs/current_duplicate_filter_sql.md).
+
+## 2026-11-04T15:15:29.530496Z — Current SQL duplicate filter installed: RapidFuzz80 / 2h
+
+User requested the first operational duplicate table after selecting Fuzzy80%/2h. Added finite `twits_mcp.duplicate_filter_store`, current table `message_duplicates_current`, per-channel policy/coverage `message_duplicate_filter_state`, and consumer view `message_duplicates_ready` in existing `data/market_twits.sqlite3`. One keep/skip result per raw key; hashes/reasons/earlier retained IDs/scores/gaps/policy/build provenance. Fixed accepted policy has no research scorer/threshold overrides. Complete staged calculation installed atomically with raw-digest and initial-master-state conflict detection; later rebuilds archive old master outside SQL. Raw inserts/deletes/text/time/key changes invalidate affected channel; view-count updates do not. Stale/missing flags are not keeps. Initial implementation is finite full rebuild, not automatic incremental ingestion. No digest gate, downstream/MCP reader changes, inference or service operations; no restart needed for direct SQL use.
+
+Full archive572,271messages: MarketFeed456,756 ->367,233keep/89,523skip; MarketTwits115,515 ->114,826keep/689skip. Total482,059keep/90,212skip;291.102s build/install. All572,271text hashes/raw channel digests,90,212pair scores/guards/time gaps, retained anchors and complete counts verified;89focused tests pass including invalidation, archive, source conflict and rollback. Accepted known semantic error level remains. [Installed evidence](../research/dedup/sql_current_rapidfuzz80_2h_20261104_v1/REPORT.md), [SQL guide](../docs/current_duplicate_filter_sql.md).
+
+## 2026-11-04T13:59:07.446492Z — Modest formatting cleanup implemented; RapidFuzz fully evaluated
+
+Authorized cleanup and library evaluation completed in new standalone `overlap_dedup_v13.py`, final `word-containment-dedup-v1.3.1-formatting`. Decodes HTML entities, removes zero-width/BOM, normalizes &→and, strips anchored BREAKING/JUST IN/ICYMI and normalizes explicit publisher spacing. Keeps articles/possessives/meaning-bearing words and financial identifiers. Default stays80%word overlap/2h/plurals; RapidFuzz token_set_ratio is explicit optional scorer. RapidFuzz3.14.6 optional extra/lock added and locally installed; all existing locked package versions unchanged. Old modules/runs preserved; no MCP/inference integration or restart.
+
+Same577background/259,585marketfeed throughNov1covered archive. Final background retained/skipped:overlap80=565/12;RF80=561/16;RF90/RF95=565/12. Fullfeed:overlap80=221,615/37,970;RF80=215,141/44,444;RF90=222,060/37,525;RF95=225,802/33,783. Formatting alone165newskips/52restored(net113). FirstRF95review found changed actual CPI/index values scoring100because sets ignore repetitions; audited refinement preserves literal short-text guard and adds numeric-Counter conflict check forRF, keeping these cases. Parent results/runtime unchanged. Four different-claim/location controls allkeptatRF95; RF80wronglymerges a Chinese official's Mexican-counterpart meeting with WestinghouseCEO meeting. No universal accuracy claim. Recommend RF95 as conservative explicit alternative; overlap80remains selected.81tests,lockcheck, all8final output ID/text/anchor/score/window/guard/hash checks and frozenRF replay pass. New561-messageRF80Background Excel with16skipped pairs supports review. No models/source writes/services. [Report](../research/dedup/formatting_rapidfuzz_evaluation_20261104_v1/REPORT.md), [guide](../docs/word_overlap_dedup.md).
+
+## 2026-11-04T12:55:16.606416Z — User-selected 80%/two-hour dedup with noun plurals
+
+User accepted prior removal behavior for evaluation and requested plural normalization with80%/2h. Added standalone `overlap_dedup_v12.py`, final v1.2.1-plurals, and `noun_plurals_v1.py` with hash-pinned WordNet3.0 English noun dictionary/license; unknown/ambiguous forms and ticker/tag IDs preserved. No runtime model/dependency download. Defaults80%/120min; old v1.1 module/runtimes/output immutable. Initial full pass38,016skips exposed AT CLOSE→complete-close-headline containment after closes→close; audited continuation adds identical-Counter requirement below4tokens. Final background577→565kept/12skipped; fullfeed259,585→221,728kept/37,857skipped. Same-guard no-plurals37,483skips; net374plural effect.69tests and exhaustive ID/text/anchor/score/guard/window checks pass; final frozen runtime verified. Package data includes dictionary/license. New565-message Excel matches final contents. No LLM calls, publication, inference settings or services changed; no restart needed for standalone script. [Report](../research/dedup/plural_overlap_80pct_2h_20261104_v1/REPORT.md), [guide](../docs/word_overlap_dedup.md).
+
+## 2026-11-04T10:35:02.065897Z — Asset-independent word-containment deduplication validated offline
+
+User authorized standalone script, background-first/full-marketfeed validation and autonomous review/refinement/reruns. New `src/twits_mcp/overlap_dedup.py` v1.1 applies oldest-first shorter-text word-count containment, retained-only inclusive 60-minute window, default 90%, numeric ID tie-breaks, source/optional-asset isolation, full skip audit and frozen input/code hashes. Refined guards preserve conflicting numeric sets, changed negation/correction markers and partial matches shorter than 12 tokens. No event keywords/models. Legacy exact-copy helper and production readers unchanged.
+
+Saved Gold r4 background: 577→566 kept/11 skipped (plain baseline:12 skipped). Raw marketfeed Oct20,2025→Nov1,2026 18:46:13Z covered archive:259,585→226,940 kept/32,645 skipped, versus baseline36,249 and first refined32,737. Final full pass58.454s. 80%trial36,935skips includes distinct-claim false match1063274/1063273; default90 retained. Reviewed95selected90%pairs plus40lower-threshold examples; no corpus-wide semantic precision claim. Pure lexical90 catches only1of5user pairs; paraphrases remain explicit limitation.61focused tests plus full ID/text/score/window/guard/no-chain/hash verification pass. All originals/previous runs preserved; zero model/download/service operations; no publication or automatic integration/restart. [Report](../research/dedup/word_overlap_validation_20261104_v1/REPORT.md), [guide](../docs/word_overlap_dedup.md).
+
+## 2026-11-04T09:49:57.400695Z — Corrected Gold background filter; single-topic analysis restored
+
+User correction821550 exposed overbroad r3 size/multi-line gates. New reader `v3-evidence-v621-r4` / `background-single-story-v2` drops both gates, preserving long/title+body/single-topic/common-event analysis. Reviewed119previous removals;83restored,36compilations excluded,577messages returned (was494; original live613). ING821550 and WGC654161 restored consistently. Unlabelled compilations989017/988258/819176 use exact reviewed text hashes; labelled roundups require multiple blocks.54focused tests pass;577full Excel texts/reasons verified. Gold settings96→97 scoped promotion; frozen dataset, inference defaults, other assets, old policy/bundles/exports preserved. No inference/service operations. Manual MCP restart required. [Report](../research/reviews/gold/background_single_story_20261104_v2/REPORT.md).
+
+## 2026-11-04T09:41:47.074166Z — Gold background v3 standalone-headline display policy
+
+User flagged11 aggregate/report messages; live original-message lookup confirmed all11. Reader `v3-evidence-v621-r3` adds separate `background-standalone-headlines-v1`: excludes compilation/podcast labels, >800characters/>120words, multiple substantive lines; metadata-only lines allowed. Retains494of613previously returned messages;119new removals audited. Includes short headline-plus-body reports among exclusions. Frozen dataset619include decisions/text/reasons/provenance unchanged; shared inference digest policies and other instruments unchanged. Gold-scoped settings promotion95→96 pins new reader/policy.47focused tests pass; Excel494full messages/reasons verified. No models/downloads/services. **Manual MCP restart required.** [Report](../research/reviews/gold/background_headlines_20261104_v1/REPORT.md).
+
+## 2026-11-04T09:28:33Z — Period-only get_messages MCP tool
+
+Added `get_messages(channel, start, end, limit=1000, cursor=None)`: explicit
+configured channel and first-page period, inclusive UTC bounds, up to 1,000
+newest-first messages, full-period `total_matches`, page `count`, cursors and
+sync/coverage metadata. Missing history downloads through the existing
+synchronizer without a collection cap; cursor pages retain the original window.
+Date-only values retain midnight semantics. Shared service retrieval keeps
+`search_messages` at its separate default/max 50 and existing literal filtering.
+Updated `src/twits_mcp/{server,service}.py`, README and history coverage knowledge.
+68 focused tests passed (channels, storage, sync, message lookup), including
+1,001-message download/pagination with no duplicate IDs, extended-window fetch,
+offsets/inclusive bounds, empty periods, invalid inputs/cursors and MCP schema/call.
+No live Telegram/model calls or service operations. User must restart MCP
+manually to load the new tool.
+
+## 2026-11-04T09:22:27Z — Raw message search capped at 50 with full match totals
+
+`search_messages` now defaults to 50 messages and rejects limits outside 1–50
+in both the MCP schema and service. Added `total_matches` for the complete
+channel/time/query filter after synchronization, independent of pagination;
+`count` remains the returned page size. Literal Unicode case-insensitive search,
+inclusive UTC boundaries, newest-first cursors and missing-history downloads
+remain unchanged. Counts reflect the current local archive and sync coverage.
+Updated `src/twits_mcp/{server,service,storage}.py`, README and channel tests.
+Verification: 51 tests passed across channel search, storage, synchronization
+and message-by-ID lookup, including MCP schema/call, multi-page totals, Unicode
+and literal punctuation, channel/time isolation and download versus return caps.
+No services managed or real Telegram/model calls made. User must manually
+restart MCP to load the updated tool schema and implementation.
+
 ## 2026-11-04T07:11:41Z — Explicit GLM-5.3-Flash OpenRouter profile registered
 
 Added z-ai/glm-5.3-flash Low with together→baseten/fp8→z-ai/fp8 allowlist, OpenRouterkeyonly/no pricecaps. Profilemapv5 and extendedjudgecapabilities work with unchanged judge2.8/constructor1.12 clients. Settings94→95/Gold90→91 scopedCAS; directZCode/defaults/DeepSeek/background/otherinstruments/priorregisteredresources preserved.21offlinechecks pass including threeproviderwireauth, separatebackendgates and bothworkflowpreps; stableGLMjudge1dummy/construction266source0-callpreps+isolatedverify pass. No realkeyreads/inference/serviceoperations; modeladditionneedsnorestart. Separatestaged15/20capacitycutoverunchanged. [Report](../research/reviews/gold/openrouter_glm53flash_20261104_v1/REPORT.md), [guide](../docs/openrouter_glm53flash_v1.md).
@@ -1294,3 +1699,31 @@ Native-progress window renewal and exact request parity recorded. No semantic
 judgment repair, trade change, Relay change or service restart. Prior partial
 strategy results are incomplete and unsuitable for full-period comparisons.
 Evidence: wind_gate/reconstructions/20261102_gold_price_context_low_python_v2_fix/continuation.json.
+## 2026-11-16T11:26:18Z — Separate Qwen embedding story collection MCP tool
+
+Added `collect_judge_story_context_embedding` v1 using a dated SQLite vector index and a factual relevance screen. Imported 4,137 eligible archive vectors and 15 High query vectors from the frozen October 20–26 pilot. The tool exposes partial coverage and keeps weaker background candidates separate. In-process MCP checked all 15 Highs, reference hits, and cutoff behavior. Eighteen focused tests passed. A manual MCP restart exposes the tool. [Tool guide](../docs/judged_messages_mcp.md#collect-stories-with-qwen-embeddings).
+
+## 2026-11-16T18:32:37Z — Gold v2.9.16 continuation story snapshot
+
+Registered an exact-manifest `get_judge_story_context` snapshot for February 21–June 19, 2026. The standard cache produced zero groups because its rules match older topic labels. The snapshot applies the continuation's four recorded worldview topic aliases to the exact published rows. It contains five timelines and 31 reports. Verified live MCP on the two Highs with links at publication, including cutoff enforcement. No restart or inference was needed. [Snapshot summary](../research/reviews/gold/gold_story_rules_saved_judge_world2513_20260221_20260619_20261116_v1/summary.json).
+
+## 2026-11-17 — Gold embedding relevance screen v1.2
+
+The embedding lookup links U.S. PPI release components, tariff refund reports and matching numbered negotiation proposals. It returns named energy facility warning context and limits recurring detection alerts to 30 minutes. Verified using saved vectors and a fresh 24-High replay. Restart MCP manually to load the revised screen. [Screen code](../src/twits_mcp/gold_story_embedding_relevance.py).
+
+## 2026-11-19 — June GLM Judge deterministic story snapshot
+
+Registered the exact-manifest story snapshot for `gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1`. Five explicit topic aliases adapt the June worldview labels to the existing saved-Judge rules. Six CPI/payrolls timelines contain 47 reports. Verified all 768 Highs through live MCP, including publication cutoffs and a future-anchor boundary. Fifteen Highs have linked earlier reports; 753 return no linked story under the current rules. [Verification](../research/reviews/gold/gold_story_rules_saved_judge_glm2513_20260620_20261019_20261119_v1/live_verification.json).
+
+## 2026-11-19 — Terra June Judge and deterministic stories available
+
+Registered the requested Sol worldview/Terra Judge dataset with judge_promotion, then registered its exact-manifest story snapshot using five explicit topic aliases. Five timelines contain 16 reports. Verified all 1,250 Highs in live get_judge_story_context: one linked at publication (1031688, August payrolls) and 1,249 without links under current rules. Verified cutoff boundaries. [Verification](../research/reviews/gold/gold_story_rules_saved_judge_sol2513_terra61_20260620_20261019_20261119_v1/live_verification.json).
+
+## 2026-11-19 — Versioned cross-dataset story history collections
+
+`get_judge_story_context` accepts an explicit history collection and 1–365 day lookback, default 21. Dataset defaults select frozen hash-bound dated members. Gold GLM and Terra experiment chains include Oct 2025–Feb 2026 and Feb–Jun history. The requested dataset supplies anchor grades. Returned reports retain dataset provenance and clocks are recomputed over the cutoff-visible window. Member pins, date gaps/overlaps and duplicate/conflicting IDs fail validation. Existing snapshots remain preserved. Fifteen focused tests passed and offline production replays verified every June-period High, 768 GLM and 1,250 Terra. The three June 20 GLM Hormuz Highs still have no linked story under existing event rules. Restart MCP manually to load the new parameters and behavior. [Guide](../docs/judged_messages_mcp.md) · [Verification](../research/reviews/gold/story_history_collections_20261119_v1/verification.json).
+
+## 2026-11-19 — Saved Sonnet pilot exposed through get_judge_story_context
+
+Registered the June 20 GLM/Terra pilot with exact Judge, packet, evidence and review hash pins. The existing tool returns additive `story_relationships` and `relationship_status` for the 11 selections. Model roles remain provisional diagnostics, with review concerns attached. Deterministic status and clocks keep their existing meaning. Verified all covered anchors in process and 16 focused tests, including cutoff/lookback, strict availability, artifact integrity and fallback. Restart MCP manually to load the code. No inference ran for publication. [Example response](../research/reviews/gold/story_relationship_pilot_jun20_20261119_v1/mcp_inprocess_example.json).
+

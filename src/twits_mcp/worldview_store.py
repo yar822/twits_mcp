@@ -191,7 +191,7 @@ def list_worldviews(asset=None, *, project=PROJECT):
 
 
 PUBLIC_LAYOUT = 'worldview-topics-effects-v1'
-DATE_LOOKUP_VERSION = 'worldview-evidence-date-lookup-v4'
+DATE_LOOKUP_VERSION = 'worldview-evidence-date-lookup-v5'
 
 
 def without_keywords(value):
@@ -308,8 +308,8 @@ def public_worldview_list(asset=None, *, project=PROJECT):
             'count': len(rows), 'new_model_calls': 0, 'telegram_fetches': 0, 'timezone': 'UTC'}
 
 
-def worldview_at_date(asset, as_of, construction_version=None, *, project=PROJECT):
-    """Choose construction identity first, then a retrospective evidence cutoff."""
+def worldview_at_date(asset, as_of, construction_version=None, *, worldview_id=None, project=PROJECT):
+    """Choose a dated snapshot, optionally pinning an exact eligible result."""
     key = label(asset.lower())
     if not isinstance(as_of, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', as_of):
         raise ValueError('as_of must be an ISO date YYYY-MM-DD (UTC day)')
@@ -317,14 +317,33 @@ def worldview_at_date(asset, as_of, construction_version=None, *, project=PROJEC
         boundary = datetime.strptime(as_of, '%Y-%m-%d').replace(tzinfo=timezone.utc)
     except ValueError as error:
         raise ValueError('as_of must be a valid ISO date YYYY-MM-DD') from error
-    version = label(construction_version) if construction_version is not None else resolve_default_construction_version(key, project=project)
+    pinned = None
+    if worldview_id is not None:
+        _, pinned = get_worldview(worldview_id, project=project)
+        if pinned['asset'] != key:
+            raise ValueError('worldview_id does not match the requested asset')
+        version = construction_version_of(pinned, project=project)
+        if construction_version is not None and label(construction_version) != version:
+            raise ValueError('worldview_id does not match the requested construction_version')
+        if instant(pinned['evidence_end_exclusive_utc']) > boundary:
+            raise ValueError('worldview_id evidence cutoff is after the requested as_of UTC day start')
+    else:
+        version = label(construction_version) if construction_version is not None else resolve_default_construction_version(key, project=project)
     selection = {'lookup_version': DATE_LOOKUP_VERSION, 'asset': key,
                  'requested_date': as_of, 'boundary_utc': utc(boundary.isoformat()),
                  'construction_version_filter': construction_version,
                  'selected_construction_version': version,
-                 'construction_version_source': 'explicit' if construction_version is not None else 'configured_default',
+                 'construction_version_source': ('explicit' if construction_version is not None else
+                                                 'worldview_id' if pinned is not None else 'configured_default'),
                  'mode': 'retrospective_evidence_cutoff',
                  'rule': 'Select construction version first, then latest exclusive evidence cutoff at or before requested UTC day start; actual availability is separate.'}
+    if pinned is not None:
+        available = pinned.get('available_at_utc')
+        return pinned['worldview_id'], dict(selection, status='selected',
+            requested_worldview_id=worldview_id,
+            selected_worldview_id=pinned['worldview_id'],
+            rule='Select the exact worldview_id, validating the asset, optional construction version and evidence cutoff at or before requested UTC day start; actual availability is separate.',
+            available_by_requested_date=(instant(available) <= boundary) if available else None)
     if version is None:
         return None, dict(selection, status='no_default_construction_version')
     candidates = [m for m in list_worldviews(key, project=project)
@@ -354,10 +373,10 @@ def public_worldview(worldview_id=None, detail='topics', *, asset=None, as_of=No
                      construction_version=None, project=PROJECT):
     if detail not in ('topics', 'compact', 'evidence', 'full'):
         raise ValueError('Use topics, compact, evidence or full')
-    if (worldview_id is None) == (asset is None):
-        raise ValueError('Provide exactly one of worldview_id or asset')
+    if worldview_id is None and asset is None:
+        raise ValueError('Provide asset with as_of, or an exact worldview_id')
     if as_of is not None and asset is None:
-        raise ValueError('as_of requires asset, not worldview_id')
+        raise ValueError('as_of requires asset, including when worldview_id is provided')
     if construction_version is not None and as_of is None:
         raise ValueError('construction_version requires asset and as_of')
     selection = None
@@ -365,7 +384,8 @@ def public_worldview(worldview_id=None, detail='topics', *, asset=None, as_of=No
         if as_of is None:
             raise ValueError('as_of is required with asset; alternatively provide an exact worldview_id')
         else:
-            worldview_id, selection = worldview_at_date(asset, as_of, construction_version, project=project)
+            worldview_id, selection = worldview_at_date(asset, as_of, construction_version,
+                                                        worldview_id=worldview_id, project=project)
             if worldview_id is None:
                 return {'manifest': None, 'worldview': None, 'selection': selection,
                         'public_layout': PUBLIC_LAYOUT, 'new_model_calls': 0, 'telegram_fetches': 0}

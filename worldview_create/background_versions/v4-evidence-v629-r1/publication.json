@@ -1,0 +1,36 @@
+{
+  "schema": "gold-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-evidence-v629-r1",
+  "instrument": "GC1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "published_at_utc": "2026-11-11T20:54:53.750218Z",
+  "scope": {
+    "start_utc": "2025-03-01T00:07:51Z",
+    "end_exclusive_utc": "2026-11-04T21:05:26.000001Z"
+  },
+  "run_id": "background_v629_full_filtered_20261111_v1",
+  "pipeline_version": "background-recovery-v1",
+  "summary": {
+    "path": "worldview_judge/results/gold/background_v629_full_filtered_20261111_v1/consolidated/summary.json",
+    "sha256": "76276a4d0b905cfd31b1d2b9c3c50943782b0c137f394c99a376a94496131127"
+  },
+  "decisions": {
+    "path": "worldview_judge/results/gold/background_v629_full_filtered_20261111_v1/consolidated/decisions.jsonl",
+    "sha256": "b1aad8d407ecafae936d3b53c76ecf4d2363354581caa36f6bc4653438bea469"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v1",
+    "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+    "build_id": "marketfeed_structure_v2_20261104_v2",
+    "digest_version": "marketfeed-digest-v2-structure",
+    "threshold_percent": 80.0,
+    "window_minutes": 120,
+    "counts": {
+      "input": 459098,
+      "eligible": 368166,
+      "excluded": 90932
+    }
+  }
+}

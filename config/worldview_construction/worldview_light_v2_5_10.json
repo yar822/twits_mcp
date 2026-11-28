@@ -1,0 +1,96 @@
+{
+  "version": "light-worldview-v2.5.10",
+  "status": "draft_prompts_saved_not_built",
+  "created_at_utc": "2026-11-11T22:23:27.014124Z",
+  "parent": "light-worldview-v2.5.9",
+  "previous_bundle_path": "worldview_light_v2_5_9.json",
+  "previous_bundle_sha256": "25a771ac783acee8336f32807ccd570a0bf2271317d0e35e6dcd11929aa590da",
+  "prompts": {
+    "construction": {
+      "path": "worldview_light_construct_v2_5_10.txt",
+      "sha256": "cf51140be3e8eec49a87e7f8b8d9d69fc5e1fca7b4df8a4178a2f29495c2a41e"
+    },
+    "refinement": {
+      "path": "worldview_light_refine_v2_5_10.txt",
+      "sha256": "1081a68153b1cf3cf30ff9bf54b0e46d37cfa2bcea9be948c40d97564c1417ac"
+    }
+  },
+  "change": "Retain distinct drivers with interpretable material reported Gold reactions. Require a compact source-grounded reaction-strength summary inside mechanism.",
+  "schema_change": false,
+  "removed_topic_fields": [],
+  "added_topic_fields": [],
+  "topic_fields": [
+    "id",
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "evidence_limits_schema": "Qualitative string, at most40words; no historical reaction-size catalogue or grade prerequisites.",
+  "input_contract": "Construction: numeric source_id/text only. Refinement reviewed examples add matched_topics/finding only for rule repair; local dates/provenance and fixed causal citation set.",
+  "judge_reference_fields": [
+    "name",
+    "scope",
+    "subtopics",
+    "mechanism",
+    "positive_change",
+    "negative_change",
+    "business_as_usual",
+    "ambiguity",
+    "evidence_limits",
+    "observed_strength"
+  ],
+  "local_only_topic_fields": [
+    "id",
+    "keyword_rules",
+    "evidence_ids"
+  ],
+  "narrative_budget": {
+    "summary_words": 60,
+    "topic_words_target": 180,
+    "evidence_limits_words": 40,
+    "priority": "Causal completeness and honest limitations before compression;180 is a target,not a hard content cap."
+  },
+  "companion_judge": {
+    "version": "light-worldview-judge-v2.9.4-draft",
+    "path": "../worldview_judging/light_worldview_judge_v2_9_4_draft.json",
+    "sha256": "1483da4723893b4220237c9ad78ad842cf763047b6030077d22c6dbc3a1f442b"
+  },
+  "execution_note": "Gold October 2025 rebuild uses the sealed Background v4 and two planned GLM-5.3 Max model stages. Acceptance checks the name and mechanism projection.",
+  "new_llm_calls": 0,
+  "built_snapshots": [],
+  "published": false,
+  "schema_version": "light-worldview-v2.5.4",
+  "diagnostic_suite": {
+    "path": "gold_lexical_regression_v3.json",
+    "sha256": "970d0580175b7205cde57cb10f112a04183516621ee29a0ff5cbf343e020cc64",
+    "version": "gold-lexical-regression-v3",
+    "refinement_cases": 24,
+    "confirmation_cases": 8,
+    "confirmation_withheld_from_model": true,
+    "meaning": "Exposed regression cases,not fresh confirmation or semantic accuracy."
+  },
+  "observed_strength_schema": {
+    "fields": [
+      "event",
+      "reported_response",
+      "limits",
+      "evidence_ids"
+    ],
+    "judge_fields": [
+      "event",
+      "reported_response",
+      "limits"
+    ],
+    "no_usable_observation": "empty list plus gap;no fabricated magnitude",
+    "budget": "brief representative observations,separately counted from180word mechanism target"
+  }
+}

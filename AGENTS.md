@@ -1,5 +1,29 @@
 # Project instructions
 
+## Shared message eligibility for new preparations
+
+- Use [`twits_mcp.message_loader.load_messages`](src/twits_mcp/message_loader.py)
+  for new Background selection, worldview/context construction (`include` and
+  `uncertain` evidence), and headline-judge input preparation. We created it
+  because raw SQL and saved selections otherwise bypass the accepted digest and
+  duplicate rules. Do not implement another eligibility filter or treat missing
+  flags as a keep. Raw SQL remains allowed for inspection, verification and audit.
+- `message_filters_current` owns eligibility/reasons. MarketFeed uses structural
+  digest/aggregate exclusions, then RapidFuzz 80% / 120 minutes against earlier
+  retained originals across the full channel. Other sources use their own policy.
+- Successful MCP downloads/refreshes automatically queue new raw messages and
+  update their flags after the range completes. Raw messages remain intact.
+  Cached reads and saved Background snapshots do not refresh/download themselves.
+  The shared reader checks readiness; it performs no downloads or recalculation.
+- Freeze scope, original IDs/text hashes, exclusions, policy/build and loader
+  identity in each new run. Resume existing runs from their frozen inputs; never
+  rebase them on newer flags. See [the API and workflow guide](docs/shared_message_loader.md).
+- MCP headline retrieval: use `get_messages(..., filtered=true)` or
+  `search_messages(..., filtered=true)` for eligible headlines. Raw mode remains
+  the default for audit/inspection. Keep mode and page limit unchanged with a
+  cursor; restart pagination on a changed filter policy/result set. `asset_twits`
+  is temporarily unregistered. See [MCP filtered reads](docs/mcp_filtered_messages.md).
+
 ## Relay startup message — user clarification, 2026-11-04
 
 - Show only the running Relay release/PID and configured backends at MCP startup; omit the list of other installed releases. The user's earlier “latest version only” wording referred to this message, not deleting release files. Preserve prior releases under the existing audit/rollback rule below; the prior retention override was a misunderstanding and is revoked.

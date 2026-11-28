@@ -7,9 +7,10 @@ from pathlib import Path
 
 from .background import instant, utc
 from .digest_filter import VERSION as DIGEST_POLICY, digest_exclusion_reason
+from .background_single_story_v2 import VERSION as HEADLINE_POLICY, headline_exclusion_reason
 
 PROJECT = Path(__file__).resolve().parents[1]
-MANIFEST = 'worldview_create/background_versions/v3-evidence-v621-r2/version.json'
+MANIFEST = 'worldview_create/background_versions/v3-evidence-v621-r5/version.json'
 
 
 def load_dataset():
@@ -50,6 +51,27 @@ def load_dataset():
             dict(Counter(r['decision'] for r in rows))!=summary['counts'] or
             data['coverage.json']['processing_pending']!=0):
         raise ValueError('Background v3 completion/count mismatch')
+    reference = version.get('message_filter_snapshot')
+    if reference:
+        snapshot_path = (PROJECT/reference['path']).resolve()
+        if not snapshot_path.is_relative_to(PROJECT.resolve()):
+            raise ValueError('Unsafe background filter snapshot path')
+        raw = snapshot_path.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=reference['sha256']:
+            raise ValueError('Background filter snapshot changed')
+        snapshot = json.loads(raw)
+        filters = snapshot['messages']
+        includes = {r['source_id']:r for r in rows if r['decision']=='include'}
+        if set(filters)!=set(includes):
+            raise ValueError('Background filter snapshot coverage mismatch')
+        for ident, record in filters.items():
+            if (record['source_text_sha256']!=includes[ident]['source_text_sha256'] or
+                    record['digest_decision'] not in ('keep','skip') or
+                    record['duplicate_decision'] not in ('keep','skip','not_evaluated_digest') or
+                    type(record['skip_processing']) is not bool or
+                    record['skip_processing']!=(record['digest_decision']=='skip' or record['duplicate_decision']=='skip')):
+                raise ValueError('Background filter snapshot decision mismatch')
+        data['message_filter_snapshot'] = snapshot
     return version, data
 
 
@@ -61,13 +83,22 @@ def get_asset_background(instrument, channel, channel_id, start, end, as_of):
         raise ValueError('start must not be later than end')
     version, data = load_dataset()
     summary, coverage = data['summary.json'], data['coverage.json']
-    messages, counts = [], Counter()
+    messages, counts, display_exclusions = [], Counter(), []
+    snapshot = data.get('message_filter_snapshot')
     for row in data['decisions.jsonl']:
         published = instant(row['publication_time'])
         if not (begin<=published<=finish and published<cutoff):
             continue
         # Defense in depth: future pinned data must not leak a mislabeled digest.
-        decision='exclude' if digest_exclusion_reason(row['text']) else row['decision']
+        exclusion = digest_exclusion_reason(row['text']) or headline_exclusion_reason(row['text'])
+        if snapshot and row['decision']=='include':
+            filtered = snapshot['messages'][row['source_id']]
+            # The accepted combined filter supersedes older display rules for saved includes.
+            exclusion = (filtered['digest_reason'] if filtered['digest_decision']=='skip'
+                         else filtered['duplicate_reason']) if filtered['skip_processing'] else None
+        decision='exclude' if exclusion else row['decision']
+        if exclusion and row['decision'] == 'include':
+            display_exclusions.append({'source_id':row['source_id'], 'reason':exclusion})
         counts[decision]+=1
         if decision!='include':
             continue
@@ -94,6 +125,8 @@ def get_asset_background(instrument, channel, channel_id, start, end, as_of):
         'rule_version':version['revision'],'selection_method':'cached_llm_evidence_selection',
         'count':len(messages),'messages':messages,'source_status_counts':dict(counts),
         'processing_pending_count':0,'review_pending':[],
+        'headline_policy':HEADLINE_POLICY,'display_exclusions':display_exclusions,
+        'message_filter':snapshot['policy'] if snapshot else None,
         'coverage':{'complete':not gaps,'gaps':gaps,
             'effective_end':utc(effective_end) if effective_end>=begin else None,
             'processed_start_inclusive_utc':utc(low),'processed_through_inclusive_utc':utc(high),
@@ -106,6 +139,7 @@ def get_asset_background(instrument, channel, channel_id, start, end, as_of):
             'reasoning_effort':summary['reasoning_effort'],'source_count':summary['sources'],
             'counts':summary['counts'],'retrospective':True,
             'background_exclusion_policy':DIGEST_POLICY,
+            'headline_policy':HEADLINE_POLICY,
             'postprocessing':summary.get('postprocessing')},
         'as_of_policy':'publication_time_exclusive; judgment availability is returned separately and is not filtered by as_of; historical source text edits are not reconstructed',
         'new_model_calls':0,'telegram_fetches':0}

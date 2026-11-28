@@ -1,0 +1,25 @@
+{
+  "schema": "relay-provider-policies-v5",
+  "providers": {
+    "zcode_cli": {
+      "startConcurrency": 8,
+      "maxConcurrency": 10,
+      "normalIntervalMs": 1000
+    },
+    "claude_cli": {
+      "startConcurrency": 10,
+      "maxConcurrency": 15,
+      "normalIntervalMs": 1000
+    },
+    "openrouter": {
+      "startConcurrency": 15,
+      "maxConcurrency": 20,
+      "normalIntervalMs": 1000
+    },
+    "codex_cli": {
+      "startConcurrency": 10,
+      "maxConcurrency": 15,
+      "normalIntervalMs": 1000
+    }
+  }
+}

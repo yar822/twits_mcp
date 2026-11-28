@@ -1,0 +1,23 @@
+{
+  "background_version": "v3",
+  "revision": "v3-evidence-v621-r3",
+  "parent": "v3-evidence-v621-r2",
+  "status": "offline_verified_requires_manual_server_restart",
+  "method": "cached_llm_evidence_selection_with_manual_digest_exclusion",
+  "dataset_version": "gold-v6.2.1-consolidated-no-digests-v2",
+  "dataset_manifest": {
+    "path": "worldview_judge/results/gold/gold_v6_2_1_consolidated_no_digests_20261028_v2/manifest.json",
+    "sha256": "5020ed7c30e0907b56814d8209e31eaf5239b014eab45307af982a5ab95e6f0e"
+  },
+  "digest_policy": "news-digest-exclusion-v1",
+  "instrument": "GC1!",
+  "channel": "marketfeed",
+  "inference_on_query": false,
+  "reason_type": "llm_summary",
+  "files": {
+    "background_headlines_v1.py": "d071f35c1577d1bfcaee35310b9e1a2097538889f7d0b700e81c93fad5141342",
+    "digest_filter.py": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c",
+    "reader.py": "12ca97c1fc0f0ec1d483e609a45c34d762bc4a4e6f34b1614042e0abc38f511a"
+  },
+  "headline_policy": "background-standalone-headlines-v1"
+}

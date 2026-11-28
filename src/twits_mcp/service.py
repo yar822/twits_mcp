@@ -290,10 +290,57 @@ class TwitsService:
         if not channel:
             raise ValueError("channel must be an exact configured source key")
         selected = self.select_channel(channel)
+        instrument = normalize_instrument(instrument)
+        scope = (instrument, selected.settings.default_channel, selected.settings.channel_id)
+        from worldview_create import background_publication
+        if version == 'v4' or (version is None and scope == background_publication.SCOPE):
+            index, _ = background_publication.read_index(selected.settings.project_root)
+            if version == 'v4' or index.get('gold_marketfeed_default') == 'v4':
+                result = background_publication.get_asset_background(
+                    *scope, start, end, as_of, index=index, project=selected.settings.project_root)
+                selected._attach_background_duplicate_counts(result)
+                return result
+            version = 'v3'
         return get_asset_background(
-            selected.settings.database_path, normalize_instrument(instrument),
-            selected.settings.default_channel, selected.settings.channel_id,
-            selected.settings.channel_username, start, end, as_of, version)
+            selected.settings.database_path, *scope, selected.settings.channel_username,
+            start, end, as_of, version)
+
+    def _attach_background_duplicate_counts(self, result: dict) -> None:
+        from contextlib import closing
+        import sqlite3
+        from .message_loader import _ready
+        from .message_loader_query import count_duplicate_links
+
+        messages = result["messages"]
+        if not messages:
+            return
+        channel_id = self.settings.channel_id
+        message_ids = [int(message["source_id"].split(":")[-1]) for message in messages]
+        cutoff = result["as_of"]
+        try:
+            database = self.settings.database_path.resolve().as_uri() + "?mode=ro"
+            with closing(sqlite3.connect(database, uri=True)) as connection:
+                connection.row_factory = sqlite3.Row
+                connection.execute("BEGIN")
+                identity = _ready(connection, channel_id, result["start"], cutoff)
+                if any(result["message_filter"].get(key) != value for key, value in identity.items()):
+                    raise ValueError("Current filter build differs from the published Background build")
+                if connection.execute(
+                    "SELECT 1 FROM duplicate_filter_pending WHERE channel_id=? LIMIT 1",
+                    (channel_id,),
+                ).fetchone():
+                    raise ValueError("Message filtering pending")
+                counts = count_duplicate_links(
+                    connection, channel_id, identity, message_ids, as_of=cutoff, inclusive=False,
+                )
+        except (sqlite3.Error, ValueError) as exc:
+            result["duplicate_count_status"] = {"available": False, "reason": str(exc), "as_of": cutoff}
+            for message in messages:
+                message["duplicate_count"] = None
+        else:
+            result["duplicate_count_status"] = {"available": True, "as_of": cutoff}
+            for message, message_id in zip(messages, message_ids):
+                message["duplicate_count"] = counts.get(message_id, 0)
 
     def select_channel(self, channel: str | None):
         key = channel or self.settings.default_channel
@@ -362,13 +409,37 @@ class TwitsService:
 
     async def search_messages(self, channel: str | None = None, query: str = "",
                               start: str | None = None, end: str | None = None,
-                              days: int = 5, limit: int = 100,
-                              cursor: str | None = None) -> dict:
+                              days: int = 5, limit: int = 50,
+                              cursor: str | None = None, filtered: bool = False,
+                              as_of: str | None = None) -> dict:
+        return await self._query_messages(channel, query, start, end, days, limit, cursor, 50, filtered, as_of)
+
+    async def get_messages(self, channel: str, start: str | None = None,
+                           end: str | None = None, limit: int = 1000,
+                           cursor: str | None = None, filtered: bool = False,
+                           as_of: str | None = None) -> dict:
+        if not isinstance(channel, str) or not channel:
+            raise ValueError("channel must be an exact configured source key; use list_channels")
+        if not cursor and (not start or not end):
+            raise ValueError("start and end are required for the first page")
+        return await self._query_messages(channel, "", start, end, 5, limit, cursor, 1000, filtered, as_of)
+
+    async def _query_messages(self, channel: str | None, query: str,
+                              start: str | None, end: str | None, days: int,
+                              limit: int, cursor: str | None, max_limit: int, filtered: bool = False,
+                              as_of: str | None = None) -> dict:
         selected = self.select_channel(channel)
         if selected is not self:
-            return await selected.search_messages(None, query, start, end, days, limit, cursor)
-        if isinstance(limit, bool) or not isinstance(limit, int) or not 1 <= limit <= 1000:
-            raise ValueError("limit must be an integer between 1 and 1000")
+            return await selected._query_messages(None, query, start, end, days, limit, cursor, max_limit, filtered, as_of)
+        if type(filtered)is not bool:raise ValueError('filtered must be a boolean')
+        if as_of is not None:
+            if not filtered:
+                raise ValueError("as_of requires filtered=true")
+            if not isinstance(as_of, str) or not as_of.strip():
+                raise ValueError("as_of must be an ISO-8601 timestamp")
+            as_of = utc_iso(parse_datetime(as_of))
+        if isinstance(limit, bool) or not isinstance(limit, int) or not 1 <= limit <= max_limit:
+            raise ValueError(f"limit must be an integer between 1 and {max_limit}")
         if isinstance(days, bool) or not isinstance(days, int) or not 1 <= days <= 3650:
             raise ValueError("days must be an integer between 1 and 3650")
         before = None
@@ -377,6 +448,22 @@ class TwitsService:
                 token = json.loads(base64.urlsafe_b64decode(cursor.encode()).decode())
                 if token["channel"] != self.settings.default_channel or token["query"] != query:
                     raise ValueError()
+                if type(token.get('filtered',False))is not bool or token.get('filtered',False)!=filtered:
+                    raise ValueError()
+                if filtered:
+                    binding=token.get('message_filter')
+                    if (not isinstance(binding,dict)or any(not isinstance(binding.get(k),str)for k in ('policy_hash','build_id','result_sha256'))
+                            or type(binding.get('limit'))is not int):raise ValueError()
+                    cursor_cutoff = token.get("as_of")
+                    if cursor_cutoff is not None and (
+                        not isinstance(cursor_cutoff, str)
+                        or not cursor_cutoff
+                        or utc_iso(parse_datetime(cursor_cutoff)) != cursor_cutoff
+                    ):
+                        raise ValueError()
+                    if as_of is not None and as_of != cursor_cutoff:
+                        raise ValueError()
+                    as_of = cursor_cutoff
                 if start is not None and utc_iso(parse_datetime(start)) != token["start"]:
                     raise ValueError()
                 if end is not None and utc_iso(parse_datetime(end)) != token["end"]:
@@ -393,18 +480,41 @@ class TwitsService:
         if self.settings.matching == "text":
             self.storage.ensure_topics(self.settings.channel_id, window_start, window_end,
                                        TopicClassifier(self.settings.project_root))
-        rows = self.storage.window_messages(self.settings.channel_id, window_start, window_end,
-                                            query, limit + 1, before)
-        has_more = len(rows) > limit
-        rows = rows[:limit]
+        filter_metadata=None
+        if filtered:
+            from .message_loader_query import query_messages
+            result=await asyncio.to_thread(query_messages,self.settings.database_path,
+                channel_id=self.settings.channel_id,start=utc_iso(window_start),end=utc_iso(window_end),
+                query=query,limit=limit,before=before,expected_filter=token['message_filter']if cursor else None,
+                as_of=as_of)
+            rows=result['rows'];total_matches=result['total_matches'];has_more=result['has_more']
+            filter_metadata=result['message_filter']
+        else:
+            rows = self.storage.window_messages(self.settings.channel_id, window_start, window_end,
+                                                query, limit + 1, before)
+            total_matches = self.storage.count_window_messages(
+                self.settings.channel_id, window_start, window_end, query)
+            has_more = len(rows) > limit
+            rows = rows[:limit]
         next_cursor = None
         if has_more:
             token = {"channel": self.settings.default_channel, "query": query,
                      "start": utc_iso(window_start), "end": utc_iso(window_end),
                      "before": [rows[-1]["message_datetime"], rows[-1]["message_id"]]}
+            token['filtered']=filtered
+            if filtered:
+                token['message_filter']={k:filter_metadata[k]for k in ('policy_hash','build_id','result_sha256')}|{'limit':limit}
+                token['as_of'] = as_of
             next_cursor = base64.urlsafe_b64encode(json.dumps(token).encode()).decode()
-        return {"channel": self.settings.default_channel, "channel_id": self.settings.channel_id,
+        response={"channel": self.settings.default_channel, "channel_id": self.settings.channel_id,
                 "query": query, "start": utc_iso(window_start), "end": utc_iso(window_end),
-                "count": len(rows), "has_more": has_more, "next_cursor": next_cursor,
+                "count": len(rows), "total_matches": total_matches,
+                "has_more": has_more, "next_cursor": next_cursor,
                 "truncated": has_more, "sync": sync,
+                "filtered":filtered,
                 "messages": [self.structured_message(row, ["text search"] if query else []) for row in rows]}
+        if filtered:
+            response['message_filter'] = filter_metadata
+            for message, row in zip(response['messages'], rows):
+                message['duplicate_count'] = result['duplicate_counts'].get(row['message_id'], 0)
+        return response

@@ -4,6 +4,29 @@ Local SQLite archive and MCP search service for Telegram channels
 [`@markettwits`](https://t.me/markettwits) (`-1001203560567`) and
 [`@marketfeed`](https://t.me/marketfeed) (`-1001263412188`).
 
+## Shared filtered messages for processing
+
+New Background selection, context/worldview construction and headline-judge
+preparation use `twits_mcp.message_loader.load_messages`, reading accepted SQL
+eligibility directly. This prevents raw/archive selections from bypassing digest
+and duplicate exclusions. MarketFeed uses structural aggregate filtering and
+RapidFuzz 80% / 120 minutes; full original texts remain stored. Successful MCP
+downloads incrementally update the filter flags after each complete range.
+Saved Background/publication snapshots remain frozen until explicitly updated.
+See [usage, provenance and failure handling](docs/shared_message_loader.md).
+
+## MCP filtered headlines
+
+`get_messages` and `search_messages` accept `filtered=true` to omit saved digest
+and duplicate exclusions while retaining complete original text. Raw results
+remain the default (`filtered=false`). Counts and pagination apply after filtering;
+responses include the accepted filter policy and exclusion counts. Keep mode and
+limit unchanged across pages.
+
+**`asset_twits` is temporarily disabled as an MCP tool.** Its implementation and
+saved datasets remain preserved; examples of its older views below are historical.
+Restart MCP manually after this server update. See [examples and cursor behavior](docs/mcp_filtered_messages.md).
+
 ## Folder structure
 
 | What | Location |
@@ -35,6 +58,23 @@ for archive categories and relocated files. Experiments are published to MCP
 only as a separate requested step.
 
 ## What it stores
+
+Current filtering decisions are stored separately from raw messages in
+`message_filters_current`: MarketFeed digest eligibility followed by
+RapidFuzz80%/2h, one result per message with separate reasons, earlier-message
+reference, similarity and policy identity. Other channels retain duplicate-only
+decisions. Use the combined readiness check and `message_filters_ready` with
+`skip_processing=0`; legacy duplicate names are read-only compatibility views.
+After a completed download, incremental filtering drains the durable new-message
+queue oldest-first using only retained originals in the preceding two hours.
+Historical decisions remain unchanged. Interrupted downloads block processing;
+historical edits/backfills require reconciliation. Consumers use the readiness
+check and `message_filters_ready`. Existing published background/judge snapshots
+remain unchanged. See
+the [combined SQL filtering guide](docs/marketfeed_message_filters.md).
+Duplicate threshold/window live in `config/filter_duplicate.json`; digest
+format headings and two structural minimums live in `config/filter_digest.json`.
+Accepted settings are hash-bound to SQL policy; unreviewed edits hold processing.
 
 Use MCP `get_message_by_id({"source":"marketfeed","message_id":855763})` to retrieve
 one original archived message by its exact source and numeric Telegram ID.
@@ -139,8 +179,9 @@ MarketTwits source and its existing hashtag matching:
 ```text
 list_channels()
 asset_twits(instrument="NQ1!", channel="marketfeed", days=28, format="structured")
-search_messages(channel="marketfeed", query="CoreWeave", days=28, limit=100)
-search_messages(channel="marketfeed", query="", days=1, limit=100)
+search_messages(channel="marketfeed", query="CoreWeave", days=28, limit=50)
+search_messages(channel="marketfeed", query="", days=1, limit=50)
+get_messages(channel="marketfeed", start="2026-11-01T00:00:00Z", end="2026-11-02T00:00:00Z")
 ```
 
 Market Feed constructs internal topic tags, then links those tags to instruments.
@@ -231,11 +272,16 @@ not start or restart it on the user's behalf (see `AGENTS.md`).
 substring. An empty query returns every archived text message in the requested
 window. It ignores instrument mappings. Both date boundaries are inclusive;
 `end` defaults to now, and `start` defaults to `end - days` (five days by default).
-Results are newest first, ordered by timestamp and message ID. `limit` is 1–1000.
+Results are newest first, ordered by timestamp and message ID. `limit` is 1–50,
+defaulting to 50. Missing history may be downloaded before returning results;
+the limit caps the response, not collection.
 Continue with `next_cursor`, retaining the same channel and query; omit dates to
 reuse the cursor's fixed window. `count` is the current page size, `has_more` and
 `truncated` indicate more pages, and the final `next_cursor` is null. Cursors are
 opaque pagination tokens, not authentication or permanent snapshots of edits.
+`total_matches` counts all locally archived messages matching the channel, query,
+and full requested window after synchronization, regardless of the page or cursor.
+It may change if the archive changes; inspect sync coverage metadata for gaps.
 
 Structured messages include the original `id`, `ts`, cleaned `text`, and
 `hashtags`, plus `raw_text`, `channel`, `channel_id`, `permalink`, `urls`, and
@@ -246,13 +292,52 @@ Sync metadata includes `effective_start`, `effective_end`, and
 not imply complete archive coverage. Successful covered intervals are cached;
 they are not periodically rescanned for edited/deleted Telegram posts.
 
+`get_messages` retrieves a period without text filtering. Supply an exact
+configured `channel` and both `start` and `end` on the first call. It returns
+up to 1,000 messages per page by default (`limit`: 1–1000), newest first, using
+the same message fields and synchronization as `search_messages`. Missing
+history is downloaded before returning; collection is not capped by `limit`.
+`count` is the page size and `total_matches` counts the full period, independent
+of pagination. `has_more`, `next_cursor`, `truncated` and `sync` report remaining
+results and coverage. Continue with the same channel and `next_cursor` as
+`cursor`; omit dates to retain the frozen period, or repeat the same dates.
+Both boundaries are inclusive. Offsets are converted to UTC; date-only and
+naive timestamps mean UTC midnight (a date-only end does not include that
+entire day). To request newly available history, start a fresh query with an
+extended end. Covered intervals are cached, not rescanned for edits/deletions.
+No model calls are made. `search_messages` retains its separate 50-message cap.
+
+```python
+get_messages(channel="marketfeed", start="2026-11-01T00:00:00Z",
+             end="2026-11-03T23:59:59.999999Z")
+get_messages(channel="marketfeed", cursor="<next_cursor from previous response>")
+```
+
 ## Asset background for worldview creation
 
-`get_asset_background` defaults to **v3 for Gold (`GC1!`) on `marketfeed`**,
-reading the pinned consolidated v6.2.1 evidence dataset. Other instrument/channel
-pairs default to v1 patterns. Explicit `version="v1"`, `"v2"` and `"v3"` remain
-available. Every version reads existing local data without LLM calls or Telegram
-downloads. An omitted/null version selects the instrument-specific default:
+Use `list_worldview_toolkit(asset="gold")` to discover the readable Background,
+Judge and Worldview versions and defaults. The catalog returns version and
+snapshot identities, UTC dates, coverage, and available pipeline metadata.
+`tool="background"`, `"judge"` or `"worldview"` limits the response to one
+component. `list_judge_datasets` and `list_worldviews` still provide detailed
+dataset and dated snapshot discovery.
+
+`get_asset_background` defaults to the configured publication for Gold
+(`GC1!`) on `marketfeed`, currently `v4` revision `v4-evidence-v629-r1` with 652
+selected messages. Other instrument/channel pairs default to v1 patterns.
+Explicit `v3` preserves the 553-message v6.2.1 snapshot with its frozen digest
+and RapidFuzz 80% / 120-minute duplicate overlay. V4 publication switches take
+effect on the next request. See the [Background publication guide](docs/gold_background_mcp_publication.md).
+
+The earlier reader revision `v3-evidence-v621-r4` uses `background-single-story-v2`:
+exclude labelled multi-block roundups and reviewed independent-story compilations
+(matched by full original text SHA256). Keep single-topic news/analysis, including
+headline-plus-body reports, long reports and common-event reactions across assets.
+Length, line/paragraph count, bullets or a source name alone never cause exclusion.
+The earlier r3 size/multi-line restrictions were overbroad and are superseded.
+Original text and judgments remain unchanged; `display_exclusions` records
+removed include IDs and reasons. That previous revision returned 577 messages.
+V1/V2 and inference workflow digest rules retain their existing behavior.
 
 ```json
 {
@@ -1951,7 +2036,7 @@ paths, with relocation recorded in `research/index.json`.
 
 ### MCP worldview content
 
-`get_worldview({"asset":"gold","as_of":"2026-02-20"})` returns the latest eligible saved Gold topics and conditional effects within the default construction/prompt version. `as_of` is required with asset; an explicit `construction_version` overrides the default. The default selects a prompt version, while the date selects its saved snapshot. Every asset/detail mode omits keyword and retrieval rules. Exact IDs remain supported. See [publication contract](docs/mcp_worldview_publication.md).
+`get_worldview({"asset":"gold","as_of":"2026-02-20"})` returns the latest eligible saved Gold topics and conditional effects within the default construction/prompt version. `as_of` is required with asset; an explicit `construction_version` overrides the default. Optional `worldview_id` pins a particular saved revision while validating the same asset/date and any explicit construction version, allowing model comparisons with otherwise identical requests. Without that ID, the default selects a prompt version and the date selects its preferred saved snapshot. Every asset/detail mode omits keyword and retrieval rules. Exact-ID-only requests remain supported. See [publication contract](docs/mcp_worldview_publication.md).
 
 Date lookup: `get_worldview({"asset":"gold","as_of":"2025-11-20"})` selects the latest exclusive evidence cutoff at or before the requested UTC day start within the selected construction version. Optional `construction_version` overrides the configured default; missing and ambiguous snapshots are explicit. Actual construction availability remains separate.
 

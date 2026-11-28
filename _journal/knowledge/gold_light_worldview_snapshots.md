@@ -1,5 +1,17 @@
 # Light Gold worldviews and historical cutoff boundaries
 
+## 2026-11-18T21:25:17Z — Optional-ID request is live
+
+User restart verified: reader v5 and updated tool schema are active. Identical Gold June 20 asset/as_of/v2.5.13 requests select GLM without worldview_id and Sol Medium with its exact ID. Twelve live tool calls passed, including all four detail modes without private rules and three mismatch rejections. No further restart needed. Supersedes restart-pending guidance below. [Verification](../../research/mcp_checks/worldview_optional_id_restarted_v1/verification.json).
+
+## 2026-11-18T21:22:00Z — Optional snapshot ID in the shared dated request
+
+Reader v5 now permits asset + as_of + optional construction_version + optional worldview_id. Adding Sol's exact ID selects Sol while retaining the same other fields used for GLM. The ID validates instrument, explicit construction family and cutoff <= requested UTC day start; it can select an older eligible revision and does not require that its family be the current default. Omitting the ID keeps GLM's configured preference. Exact-ID-only access is preserved. This supersedes the earlier restriction that IDs and dated fields were mutually exclusive. Code/schema update passes 67 tests and seven real in-process MCP reads; running server remains v4 and requires user restart. Existing Sol exact-ID access still works. No artifact/default changes. [Contract](../../docs/mcp_worldview_publication.md) · [Verification](../../research/mcp_checks/worldview_optional_id_v1/verification.json).
+
+## 2026-11-18T21:11:41Z — Explicit Sol access alongside the preferred June GLM snapshot
+
+Current Gold construction default is `light-worldview-v2.5.13`. June 20 date lookup selects reviewed GLM snapshot ending `4afc61f3edbe`. Sol Medium is separately registered as `gold/gold-light-worldview-v2.5.13-sol-medium-reviewed-v1_cutoff_2026-06-20_8ffdf4b7aa1b`; use exact `worldview_id`, since model identity does not create a different prompt family. Seven topics/25 observations from the same frozen 202 Background v4 inputs. Research inspection acceptance retains known keyword gaps and shared/unquantified reactions. Seven live reads verified listing, private-field exclusion in all four detail modes and preserved GLM preference. No restart needed. This updates older default and Sol-unregistered guidance; historical records below remain preserved. [Verification](../../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/verification.json).
+
 2026-11-01T10:56:28.857267Z — Current construction selection rolled back by user to light-worldview-v2.5.7 **include-only**. Settings68; compatibility runner1.4 preserves direct-key request-local recovery. Scoped keyword negatives/v2.5.8 remain research only and must not be inferred as current from newest filenames. Judge preparation uses include-only pipeline1.8; judge2.9.5/concurrency8-cap10/digestv3 and accepted worldviews unchanged.25offlinechecks, no inference. [Evidence](../../research/reviews/gold/keyword_exclusions_settings_rollback_20261101_v1/VERIFICATION.json).
 
 

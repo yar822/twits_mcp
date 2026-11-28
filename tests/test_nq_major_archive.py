@@ -1,3 +1,4 @@
+from tests.asset_reader_test_support import preserved_asset_tool
 import importlib.util
 import json
 from collections import Counter
@@ -154,9 +155,10 @@ async def test_mcp_schema_and_dispatch_without_starting_server(tmp_path,monkeypa
     spec=importlib.util.spec_from_file_location('twits_mcp._nq_mcp_test_server',ROOT/'src/twits_mcp/server.py')
     server=importlib.util.module_from_spec(spec);spec.loader.exec_module(server)
     for service in server.services.values():service.synchronizer=NoSync()
-    schema=next(t for t in await server.mcp.list_tools() if t.name=='asset_twits')
+    asset_tool = await preserved_asset_tool(server)
+    schema = asset_tool
     assert 'NQ1!' in schema.inputSchema['properties']['view']['description']
-    result=await server.mcp.call_tool('asset_twits',dict(instrument='NQ1!',channel='marketfeed',
+    result=await asset_tool.call_tool('asset_twits',dict(instrument='NQ1!',channel='marketfeed',
         start='2026-10-12',end='2026-10-18T23:59:59Z',view='major',format='structured'))
     structured=json.loads(result[0].text)
     assert structured['instrument']=='NQ1!' and structured['total_count']==2

@@ -1,0 +1,97 @@
+{
+  "schema": "openrouter-model-routes-v4",
+  "status": "runtime_integrated",
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "provider": {
+        "order": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "only": [
+          "deepinfra/fp8/priority",
+          "deepseek"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepInfra",
+        "DeepSeek"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "provider": {
+        "order": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "only": [
+          "deepseek",
+          "baidu/fp8"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "DeepSeek",
+        "Baidu"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    },
+    "z-ai/glm-5.3-flash": {
+      "provider": {
+        "order": [
+          "together",
+          "baseten/fp8",
+          "z-ai/fp8"
+        ],
+        "only": [
+          "together",
+          "baseten/fp8",
+          "z-ai/fp8"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "Together",
+        "BaseTen",
+        "Z.AI"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    },
+    "z-ai/glm-5.3": {
+      "provider": {
+        "order": [
+          "together",
+          "z-ai/fp8"
+        ],
+        "only": [
+          "together",
+          "z-ai/fp8"
+        ],
+        "allow_fallbacks": true
+      },
+      "provider_response_names": [
+        "Together",
+        "Z.AI"
+      ],
+      "context_window": 1040000,
+      "max_output_tokens": 65536,
+      "reasoning": "low"
+    }
+  },
+  "notes": [
+    "Provider fallback stays restricted to the listed endpoints of the same model.",
+    "No price caps. Explicit reasoning.effort=low for all configured OpenRouter models.",
+    "All these models use only the project OpenRouter key and share its Relay admission budget.",
+    "The provider z-ai/fp8 is an OpenRouter upstream; it does not select the direct Z.ai key.",
+    "Existing frozen runs retain their original profile. Direct ZCode configuration is unchanged."
+  ],
+  "key_file": "_secrets/openrouter_api.txt"
+}

@@ -1,0 +1,31 @@
+{
+  "background_version": "v3",
+  "revision": "v3-evidence-v621-r5",
+  "parent": "v3-evidence-v621-r4",
+  "status": "offline_verified_requires_manual_server_restart",
+  "method": "cached_llm_evidence_selection_with_frozen_message_filters",
+  "dataset_version": "gold-v6.2.1-consolidated-no-digests-v2",
+  "dataset_manifest": {
+    "path": "worldview_judge/results/gold/gold_v6_2_1_consolidated_no_digests_20261028_v2/manifest.json",
+    "sha256": "5020ed7c30e0907b56814d8209e31eaf5239b014eab45307af982a5ab95e6f0e"
+  },
+  "digest_policy": "news-digest-exclusion-v1",
+  "instrument": "GC1!",
+  "channel": "marketfeed",
+  "inference_on_query": false,
+  "reason_type": "llm_summary",
+  "files": {
+    "reader.py": "1d2eed3ff45ba9c58d5c8a803a8ff6598f428a042c1c40989bdfd9994d12d2ed",
+    "background_single_story_v2.py": "2c93c2f6305b9ae3b74ea80b4c6703d7c8ead44d6c0ca5622c762ff367323658",
+    "digest_filter.py": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c",
+    "filter_digest.json": "d5b5c5d2f89e8ad07c3200a0f4f81a21e9d241826f469f9f34aae92a6c5acdab",
+    "filter_duplicate.json": "01c60240901f1e978b28fb76e685e351d047edba7e6c1a190885f19b8c22e5da",
+    "publish_filtered_background.py": "2d2114d6083c0062abc68ce3336f1174325aa307049003df0708e89f9254936e",
+    "message_filters.json": "d8a8686ec0d0313189d8148270d62ebb6db275f376a5dc2085b25aa22fcfb4fb"
+  },
+  "headline_policy": "background-single-story-v2",
+  "message_filter_snapshot": {
+    "path": "worldview_create/background_versions/v3-evidence-v621-r5/message_filters.json",
+    "sha256": "d8a8686ec0d0313189d8148270d62ebb6db275f376a5dc2085b25aa22fcfb4fb"
+  }
+}

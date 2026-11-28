@@ -1,3 +1,115 @@
+## 2026-11-18T21:25:17Z — MCP worldview reader v5 live after user restart
+
+Status advanced from code-tested/restart-pending to live-verified. Twelve live tool calls confirmed identical dated requests selecting GLM by default or Sol through optional worldview_id, private-rule exclusion in all detail modes, legacy IDs and three mismatch rejections. Existing construction versions, snapshots and preferences unchanged. No further restart required. [Verification](../research/mcp_checks/worldview_optional_id_restarted_v1/verification.json).
+
+## 2026-11-18T21:22:00Z — MCP worldview reader v5 supports optional pinned ID
+
+Parent `worldview-evidence-date-lookup-v4`; new reader `worldview-evidence-date-lookup-v5`, code-tested and awaiting user MCP restart. Optional worldview_id can accompany the same dated asset/construction_version request, selecting an exact eligible revision with consistency checks. Construction prompt families and all saved results remain unchanged. Gold June GLM/Sol real-snapshot checks passed in process; 67 targeted tests passed. Live reader v4 behavior remains until restart. [Reader](../src/twits_mcp/worldview_store.py) · [Contract](../docs/mcp_worldview_publication.md) · [Verification](../research/mcp_checks/worldview_optional_id_v1/verification.json).
+
+## 2026-11-18T21:11:41Z — Gold Sol Medium June snapshot registered for MCP
+
+Registered `gold/gold-light-worldview-v2.5.13-sol-medium-reviewed-v1_cutoff_2026-06-20_8ffdf4b7aa1b` for explicit-ID research inspection. New saved revision of the completed Sol comparison; construction identity remains `light-worldview-v2.5.13`, schema v2.5.4, runner v1.14 Background v4 with Codex comparison adapter. Same frozen 202 Gold/MarketFeed sources from December 20, 2025 inclusive through June 20, 2026 exclusive UTC; GPT-6.1 Sol Medium. Seven topics and 25 observations retained unchanged after final offline source review of 31 cited originals. Artifact availability is explicit in its wrapper; original construction completion remains separately recorded. Register-only preserves GLM's construction default and June snapshot preference. Seven live MCP calls verified listing, all four exact-ID detail modes, dated GLM selection and exact GLM access. One hundred protected artifact/configuration hashes unchanged; zero new model calls or service actions. [Registered source and review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/worldview.json) · [Verification](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/verification.json).
+
+## 2026-11-18T19:34:09Z — Gold v2.5.13 tested with GPT-6.1 Sol Medium
+
+Research-only June 20, 2026 exclusive UTC cutoff, six months from December 20, 2025 inclusive. Same frozen 202-source Gold/MarketFeed Background v4 evidence, v2.5.13 prompts, v2.5.4 schema and review procedure as the Terra comparisons. Both Codex CLI stages completed via Relay 1.8.0 with Medium effort verified before dispatch and in recorded results. Seven drivers and 25 observations; actual completed research availability recorded in the run's completion seal. Raw model output retained without editorial fixes or publication. [Frozen protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/protocol.json) · [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/COMPARISON.md).
+
+## 2026-11-18T19:16:48Z — Gold v2.5.13 tested with GPT-6.1 Terra Max
+
+Research-only June 20, 2026 cutoff, six-month 202-source Gold/MarketFeed Background v4 evidence. Same v2.5.13 prompts, v2.5.4 schema and review procedure as earlier Terra comparisons. Both stages completed via Codex CLI and Relay 1.8.0 with Max effort verified before dispatch and in recorded results. Eight drivers and 24 observations. Raw model output retained without editorial fixes or publication. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_max_comparison/COMPARISON.md).
+
+## 2026-11-18T12:19:34Z — Gold v2.5.13 tested with GPT-6.1 Terra Extra High
+
+Research-only June comparison on the same Gold/MarketFeed six-month Background v4 inputs through the 2026-06-20 exclusive UTC cutoff. Two completed Codex CLI Extra High stages via Relay 1.8.0, existing v2.5.13 prompts and v2.5.4 schema. Seven drivers, 22 observations and no publication. A preceding mismatched Low attempt is preserved separately. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_xhigh_comparison_run2/COMPARISON.md).
+
+## 2026-11-18T11:54:33Z — Gold v2.5.13 tested with GPT-6.1 Terra Low
+
+Research comparison, same June cutoff and six-month Background v4 evidence as reviewed GLM v2. Two completed Codex CLI stages via Relay, same v2.5.13 prompts and schema, comparison adapter and inputs sealed. Schema-valid refinement with six drivers and 17 observations. No publication. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_low_comparison/COMPARISON.md).
+
+## 2026-11-18T11:36:15Z — Gold v2.5.13 June rebuild accepted and preferred
+
+Registered `gold/gold-light-worldview-v2.5.13-source-reviewed-v2_cutoff_2026-06-20_4afc61f3edbe`, available 2026-11-18T11:36:15.640837Z. Same frozen June evidence as v1: 202 Background v4 sources, six months from 2025-12-20 inclusive through 2026-06-20 exclusive UTC. Two GLM-5.3 Max calls via ZCode Python/Relay, runner v1.14, v2.5.4 schema, settings 166/Gold162. Ten retained topics, 40 observations, 45 cited sources and 38 logged field edits. Local MCP date-boundary checks verified February, new June and October selection. Old June accessible by exact ID. [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4_run2/outputs/reviewed_v2/worldview.json).
+
+## 2026-11-18T11:11:35Z — Gold v2.5.13 June rebuild prepared
+
+Fresh run frozen and verified with runner v1.14, Background v4, GLM-5.3 Max via ZCode Python and settings 166/Gold162. UTC window 2025-12-20 inclusive through 2026-06-20 exclusive, 170 include and 32 uncertain. Evidence payload, source records, filter provenance and exclusions match the accepted June run byte for byte. Preparation only, zero model calls. [Frozen protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4_run2/protocol.json).
+
+## 2026-11-16T16:06:31Z — Gold v2.5.13 October 2026 build accepted and registered
+
+Snapshot `gold/gold-light-worldview-v2.5.13-source-reviewed-v1_cutoff_2026-10-20_906d30870f15`, available 2026-11-16T16:06:31.609714Z. Gold/MarketFeed, 2026-04-20 inclusive to 2026-10-20 exclusive UTC, 154 include and 43 uncertain from Background v4. Two GLM-5.3 Max passes via ZCode Python/Relay, runner v1.14, schema v2.5.4, frozen settings 162/Gold158. Model retained six drivers. Editorial review omitted trading rules for lack of a distinct global reaction tied to an identified rule. Accepted five drivers, 21 observations and 24 cited sources. Local MCP verified June on Oct 19 and October on Oct 20, with private retrieval fields absent in all four detail modes. [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20261020_max_v4/outputs/reviewed_v1/worldview.json).
+
+## 2026-11-16T15:41:38Z — Gold v2.5.13 June build accepted and registered
+
+Snapshot `gold/gold-light-worldview-v2.5.13-source-reviewed-v1_cutoff_2026-06-20_ab30183e601e`, actual availability 2026-11-16T15:41:38.497447Z. Gold/MarketFeed, 2025-12-20 inclusive to 2026-06-20 exclusive UTC. Background v4 supplied 170 include and 32 uncertain. Two GLM-5.3 Max passes via ZCode Python/Relay, runner v1.14, schema v2.5.4, frozen settings 161/Gold157. Ten model-selected drivers retained, 38 reported observations, 45 cited sources and 32 logged field edits. Verified June 19 selects February and June 20 selects June, with private retrieval fields omitted in all MCP detail modes. [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4/outputs/reviewed_v1/worldview.json).
+
+## 2026-11-16T15:07:48Z — Gold v2.5.13 February build accepted and promoted
+
+Snapshot `gold/gold-light-worldview-v2.5.13-source-reviewed-v1_cutoff_2026-02-20_62ac15b1951e`, actual availability 2026-11-16T15:07:48.291341Z. Gold/MarketFeed, 2025-08-20 inclusive to 2026-02-20 exclusive UTC. Background v4 supplied 213 include and 51 uncertain. Two GLM-5.3 Max calls via ZCode Python/Relay, runner v1.14, schema v2.5.4, frozen settings 159/Gold155. Eight model-selected drivers retained through 27 logged field edits; 42 reported observations and 55 cited sources. MCP default, explicit October v2.5.10 access and four public layouts verified locally. [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260220_max_v4/outputs/reviewed_v1/worldview.json).
+
+## 2026-11-15T06:44:24Z — Gold light-worldview-v2.5.13 expands fallback aliases
+
+Parent v2.5.12. Fallback v2 adds precious metals, precious-metals, precious metal, bullion and yellow metal. Construction/refinement prompts carried forward. Settings revision 137, 16 offline matcher checks, zero model calls. Judge still requires a topic match. [Bundle](../config/worldview_construction/worldview_light_v2_5_13.json).
+
+## 2026-11-14T21:13:10Z — Gold light-worldview-v2.5.12 keyword guidance selected
+
+Parent v2.5.11. Construction and refinement cover ordinary reversal, crowding, liquidation and margin wording where supported by retained drivers. The bundle declares separate Gold and instrument aliases for candidate admission. The current judge gate still requires a topic match. Gold settings revision 136, thirteen offline matcher checks, zero model calls. [Bundle](../config/worldview_construction/worldview_light_v2_5_12.json).
+
+## 2026-11-11T22:54:09Z — Gold light-worldview-v2.5.11 selected for future construction
+
+Parent v2.5.10. Removes named topic exclusions from both prompts and applies a uniform reaction-evidence rule. The model decides which candidates to retain, combine or omit. Factual review findings and matcher expectations cannot prescribe coverage. Existing output schema and Background v4 runner. Gold settings revision 113 verified offline. No inference or new snapshot. [Bundle](../config/worldview_construction/worldview_light_v2_5_11.json) · [Review procedure](../docs/gold_worldview_evidence_based_selection.md).
+
+## 2026-11-11T22:44:11Z — Gold light-worldview-v2.5.10 October build accepted and promoted
+
+Snapshot `gold/gold-light-worldview-v2.5.10-source-reviewed-v1_cutoff_2025-10-20_f9dbe4f7efe4`, actual availability 2026-11-11T22:44:11.865073Z. Same six-month 2025-04-20 to 2025-10-20 exclusive UTC scope and 279 Background v4 sources as parent v2.5.9. Two GLM-5.3 Max calls via ZCode Python/Relay, runner v1.14 and schema v2.5.4, frozen settings revision 109. Seven retained drivers carry source-reviewed reaction-strength summaries, 46 observations and 54 cited sources. Twenty-one local edits recorded. Active readiness recorded at revision 111. Default and all four public details verified in the local MCP reader. [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_10_20251020_max_v4/outputs/reviewed_v1/worldview.json).
+
+## 2026-11-11T22:23:27Z — Gold light-worldview-v2.5.10 reaction-summary rebuild prepared
+
+Parent v2.5.9. Requires a source-grounded reaction-strength summary inside every retained mechanism and omits standalone candidates with muted, unclear or duplicative Gold reaction evidence. Existing schema and v1.14 Background v4 runner. Gold settings revision 109 froze 279 inputs for 2025-04-20 inclusive through 2025-10-20 exclusive UTC, with GLM-5.3 Max via ZCode Python and Relay. [Prompt bundle](../config/worldview_construction/worldview_light_v2_5_10.json) · [Frozen protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_10_20251020_max_v4/protocol.json).
+
+## 2026-11-11T22:02:15Z — Gold light-worldview-v2.5.9 October build accepted and promoted
+
+Snapshot `gold/gold-light-worldview-v2.5.9-source-reviewed-v1_cutoff_2025-10-20_a3d1d8293cf6`, SHA256 `a3d1d8293cf6d7e925f9d4095fbb8d0103eb5c572038ada3dfea7435743ff11b`. Six months from 2025-04-20 inclusive to 2025-10-20 exclusive UTC, actual availability 2026-11-11T22:02:15.586839Z. Background v4, 231 include plus 48 uncertain, two GLM-5.3 Max requests via ZCode Python and shared Relay. Frozen runner v1.14, schema v2.5.4, settings revision 106. Raw refinement, source review and 26 logged local edits retained. Accepted 10 topics, 41 reported observations and 63 cited sources. MCP default now selects the v2.5.9 family. In-process lookup verifies exact selection, privacy in all detail modes and explicit v2.5.7 June access. [Frozen protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/protocol.json) · [Accepted artifact](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/outputs/reviewed_v1/worldview.json).
+
+## 2026-11-11T21:38:53Z — Gold light-worldview-v2.5.9 draft and October construction plan
+
+Parent light-worldview-v2.5.7. Standalone conditional mechanism text for Wind, explicit competing paths and reversal, episode-level support, and local retrieval derived after causal review. Existing v2.5.4 output schema retained. Planned GLM-5.3 Max/ZCode Python via Relay, 2025-04-20 inclusive to 2025-10-20 exclusive UTC. Hash-verified Background v4 preflight through the shared loader found 231 include and 48 uncertain, all eligible. Draft only, with a versioned v4 reader binding pending before a runnable snapshot. [Bundle](../config/worldview_construction/worldview_light_v2_5_9.json) · [Run plan](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_v4_plan/PLAN.md).
+
+## 2026-11-11T20:34:28.310621Z — Gold Background generic_asset_v6_2_9_draft selected
+
+Full GLM-5.3 Low paired verification kept 14/14 positives and excluded 20/20 targeted negatives. Gold selects v6.2.9 for new runs. Publication unchanged. Gold settings revision 100. [Paired test](../research/reviews/gold/background_glm53_v629_20261111_v1/comparison.json).
+
+## 2026-11-11T20:10:58.398994Z — Gold Background generic_asset_v6_2_9_draft tested on Flash Low
+
+Parent generic_asset_v6_2_8_draft. Two explicit admission routes for reported price attribution and material demand/supply/trading facts, with source status preserved. 600 matched and 21 Turkey-window messages validated. Candidate remains unselected due to timing and cross-asset attribution regressions. [Matched review](../research/reviews/gold/background_flash_v629_20261111_v1/comparison.json).
+
+## 2026-11-11T16:31:55.687580Z — Gold Background generic_asset_v6_2_8_draft tested on Flash Low
+
+Parent generic_asset_v6_2_7_draft. Separate timing and causal-chain checks, same mechanism-evidence route and three-field contract. Exact paired 600 complete. Both target cases fixed with new regressions in intermediate-driver and event-chain treatment. Candidate remains unselected. [Matched evidence](../research/reviews/gold/background_flash_v628_20261111_v1/comparison.json).
+
+## 2026-11-11T16:19:50.509986Z — Gold Background generic_asset_v6_2_7_draft tested on Flash Low
+
+Parent generic_asset_v6_2_6_draft. Explicit timing, anticipation and intermediate-driver exclusions plus concrete-attribution check. Original 300 and disjoint earlier 300 completed. All 12 positive controls kept; 18/19 targeted excludes correct. Additional review found concrete Treasury-buyback chain regression. Candidate remains unselected. [Comparison](../research/reviews/gold/background_flash_v627_20261111_v1/comparison.json).
+
+## 2026-11-11T16:10:23.968392Z — Gold Background generic_asset_v6_2_6_draft tested on Flash Low
+
+Parent generic_asset_v6_2_5_draft. Clarifies concrete-event attribution, excludes anticipation and speculative drivers alone, and permits reported multi-step transmission. Prompt candidate tested on same 300 sources; all valid after recovery. Six of ten targeted fixes, six of six positive controls. Candidate remains unselected. [Paired comparison](../research/reviews/gold/background_flash_v626_20261111_v1/comparison.json).
+
+## 2026-11-11T13:44:27.486146Z — Background runner background-recovery-v1, offline verified
+
+Parent execution flow source-evidence-selection-v2.11 with Gold candidate v3.4 and generic_asset_v6_2_5_draft. Separate versioned execution entry point adds local JSON recovery and per-ID corrections. Prompt and three-field contract retained. No inference or activation. [Guide](../docs/background_recovery_v1.md).
+
+## 2026-11-11T12:47:46.978275Z — Gold Background generic_asset_v6_2_5_draft selected
+
+Parent generic_asset_v6_2_4_draft. Candidate v3.4 and Gold profile v2.9 are selected for future Background preparations at Gold settings revision 99. Status is offline prepared with zero model calls. [Offline evidence](../research/reviews/gold/background_mechanism_20261111_v1/REPORT.md).
+
+## 2026-11-11T12:29:32.967241Z — Gold Background generic_asset_v6_2_5_draft, offline verified
+
+Parent generic_asset_v6_2_4_draft. Candidate v3.4 and Gold profile v2.9 admit material mechanism candidates without requiring a movement cue. Generic prompt adds an established-mechanism route with Gold-specific mechanisms supplied by the asset profile. Prepared settings candidate, no inference or activation. [Bundle](../config/worldview_construction/asset_evidence_selection_v6_2_5.json) · [Report](../research/reviews/gold/background_mechanism_20261111_v1/REPORT.md).
+
+## 2026-11-04T21:44:57.279590+00:00 — Construction runner1.13-filtered-input and Background candidatev3.3 selected
+
+Parent constructor1.12/v13 and candidatev3.2 preserved. Newconstructor_v14 uses shared eligibility for include+uncertain evidence and frozen full-window review/preview/refinement examples; evidence payload and provenance immutable per run. Backgroundv3.3 uses copied snapshot loader/profile, channel-wide flags replacing old per-candidate digest/48hcopy gates. Prompt family2.5.7 and selection6.2.4 unchanged; no worldview built or promoted. Goldsettings102/98; real6month Oct20,2025exclusivecutoff266->233(181include/52uncertain), original availability retained, GLM5.3Max default,0calls. Fullreviewarchive160779->122262.114relatedchecks and dedicated-runtime frozenverify; no modelquality claim. [Evidence](../research/filters/shared_message_loader_20261105_v1/REPORT.md).
+
 # Worldview version tracker
 
 ## 2026-11-04T07:11:41Z — Constructor1.12 explicit OpenRouter GLM-5.3-Flash configured

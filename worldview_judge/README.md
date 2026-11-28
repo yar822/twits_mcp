@@ -1,5 +1,17 @@
 # Worldview headline judging
 
+## Active Gold judge pipeline
+
+New Gold jobs use `python -m worldview_judge.job prepare` or `run`.
+The selected runner checks the supplied headline JSONL against the shared
+digest and duplicate decisions, then applies the frozen worldview's topic
+keyword rules. Only matching headlines enter the LLM queue. The pipeline
+performs both steps automatically. See the [current workflow](../docs/judge_worldview_keyword_retrieval.md).
+
+Judge v2.9.6 then binds every batch to its UTC week's frozen prompt and all
+eligible Background v4 observations published since the worldview cutoff and
+before that week. See [weekly context and drift](../docs/judge_weekly_background_v1.md).
+
 ## Prepared light judge v2.9: digest exclusions
 
 [Workflow](../docs/light_worldview_judge_workflow_v2_9.md) and

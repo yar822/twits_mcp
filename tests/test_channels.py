@@ -85,20 +85,169 @@ async def test_cursor_orders_timestamp_ties_and_freezes_window(tmp_path):
     first = await service.search_messages("marketfeed", start=(AT - timedelta(days=1)).isoformat(),
                                           end=AT.isoformat(), limit=1)
     assert first["has_more"] is True
+    assert first["total_matches"] == 3
     assert first["messages"][0]["id"].endswith(":42")
     second = await service.search_messages("marketfeed", limit=1, cursor=first["next_cursor"])
     assert second["messages"][0]["id"].endswith(":41")
+    assert second["total_matches"] == 3
     assert second["start"] == first["start"] and second["end"] == first["end"]
     third = await service.search_messages("marketfeed", limit=1, cursor=second["next_cursor"])
     assert third["messages"][0]["id"].endswith(":40")
     assert third["next_cursor"] is None
     assert third["has_more"] is False
+    assert third["count"] == 1 and third["total_matches"] == 3
     for kwargs in ({"channel": "markettwits"}, {"channel": "marketfeed", "query": "changed"},
                    {"channel": "marketfeed", "end": (AT + timedelta(days=1)).isoformat()}):
         with pytest.raises(ValueError, match="cursor"):
             await service.search_messages(cursor=first["next_cursor"], **kwargs)
     with pytest.raises(ValueError, match="cursor"):
         await service.search_messages("marketfeed", cursor="malformed")
+
+
+async def test_search_default_cap_and_total_across_pages_after_download(tmp_path):
+    registry, providers, storage = services(tmp_path)
+    service = registry["markettwits"]
+    channel_id = registry["marketfeed"].settings.channel_id
+    providers["marketfeed"].messages = [
+        ChannelMessage(channel_id, ident, AT, "Straße 100%_ growth", 1, ())
+        for ident in range(1, 53)
+    ] + [ChannelMessage(channel_id, 53, AT, "unrelated", 1, ()),
+         ChannelMessage(channel_id, 54, AT + timedelta(seconds=1), "Straße 100%_ growth", 1, ())]
+    storage.upsert_messages([
+        ChannelMessage(service.settings.channel_id, 99, AT, "Straße 100%_ growth", 1, ())])
+    first = await service.search_messages("marketfeed", "STRASSE 100%_", AT.isoformat(), AT.isoformat())
+    assert first["count"] == len(first["messages"]) == 50
+    assert first["total_matches"] == 52
+    assert first["has_more"] and first["truncated"]
+    assert first["sync"]["fetched"] == 53  # Collection is not capped by the response limit.
+    assert first["messages"][0]["id"].endswith(":52")
+    second = await service.search_messages("marketfeed", "STRASSE 100%_", cursor=first["next_cursor"])
+    assert second["count"] == 2 and second["total_matches"] == 52
+    assert not second["has_more"] and second["next_cursor"] is None
+    assert second["sync"]["fetched"] == 0
+    all_messages = await service.search_messages("marketfeed", "", AT.isoformat(), AT.isoformat())
+    assert all_messages["count"] == 50 and all_messages["total_matches"] == 53
+    missing = await service.search_messages("marketfeed", "missing", AT.isoformat(), AT.isoformat())
+    assert missing["count"] == missing["total_matches"] == 0
+    assert missing["messages"] == [] and missing["next_cursor"] is None
+
+
+@pytest.mark.parametrize("limit", [0, 51, 1000, True, 1.5, "50"])
+async def test_search_invalid_limit_rejected_before_download(tmp_path, limit):
+    registry, providers, _ = services(tmp_path)
+    with pytest.raises(ValueError, match="between 1 and 50"):
+        await registry["markettwits"].search_messages("marketfeed", limit=limit)
+    assert providers["marketfeed"].requests == []
+
+
+async def test_search_mcp_schema_and_total_matches(tmp_path, monkeypatch):
+    from twits_mcp import server
+
+    registry, _, _ = services(tmp_path)
+    monkeypatch.setattr(server, "service", registry["markettwits"])
+    tool = next(t for t in await server.mcp.list_tools() if t.name == "search_messages")
+    limit = tool.inputSchema["properties"]["limit"]
+    assert limit["default"] == limit["maximum"] == 50
+    assert limit["minimum"] == 1
+    response = await server.mcp.call_tool("search_messages", {
+        "channel": "marketfeed", "start": AT.isoformat(), "end": AT.isoformat(), "limit": 1})
+    data = response[1] if isinstance(response, tuple) else json.loads(response[0].text)
+    assert data["count"] == 1 and data["total_matches"] == 2
+
+
+async def test_get_messages_downloads_full_period_and_pages_1000(tmp_path):
+    registry, providers, storage = services(tmp_path)
+    service = registry["markettwits"]
+    channel_id = registry["marketfeed"].settings.channel_id
+    providers["marketfeed"].messages = [
+        ChannelMessage(channel_id, ident, AT, f"Original text #{ident}", 1, ())
+        for ident in range(1, 1002)
+    ] + [ChannelMessage(channel_id, 1002, AT - timedelta(seconds=1), "Before period", 1, ())]
+    storage.upsert_messages([
+        ChannelMessage(service.settings.channel_id, 9999, AT, "Other channel", 1, ())])
+    first = await service.get_messages("marketfeed", AT.isoformat(), AT.isoformat())
+    assert first["count"] == len(first["messages"]) == 1000
+    assert first["total_matches"] == first["sync"]["fetched"] == 1001
+    assert first["sync"]["requested_range_covered"] is True
+    assert first["has_more"] and first["truncated"]
+    assert first["messages"][0]["raw_text"] == "Original text #1001"
+    assert first["messages"][0]["permalink"] == "https://t.me/marketfeed/1001"
+    second = await service.get_messages("marketfeed", cursor=first["next_cursor"])
+    assert second["count"] == 1 and second["total_matches"] == 1001
+    assert second["messages"][0]["id"].endswith(":1")
+    assert second["start"] == first["start"] and second["end"] == first["end"]
+    assert second["sync"]["fetched"] == 0
+    assert not second["has_more"] and second["next_cursor"] is None
+    ids = [message["id"] for page in (first, second) for message in page["messages"]]
+    assert len(ids) == len(set(ids)) == 1001
+    assert providers["markettwits"].requests == []
+    # A newly requested extension downloads only uncovered history.
+    providers["marketfeed"].messages.append(
+        ChannelMessage(channel_id, 1003, AT + timedelta(seconds=1), "New period", 1, ()))
+    extended = await service.get_messages(
+        "marketfeed", AT.isoformat(), (AT + timedelta(seconds=1)).isoformat(), limit=1)
+    assert extended["total_matches"] == 1002
+    assert extended["messages"][0]["raw_text"] == "New period"
+    assert len(providers["marketfeed"].requests) == 2
+
+
+async def test_get_messages_cursor_filters_and_empty_period(tmp_path):
+    registry, providers, _ = services(tmp_path)
+    service = registry["markettwits"]
+    first = await service.get_messages("marketfeed", AT.isoformat(), AT.isoformat(), limit=1)
+    for kwargs in ({"channel": "markettwits"},
+                   {"channel": "marketfeed", "end": (AT + timedelta(days=1)).isoformat()}):
+        with pytest.raises(ValueError, match="cursor"):
+            await service.get_messages(cursor=first["next_cursor"], **kwargs)
+    with pytest.raises(ValueError, match="cursor"):
+        await service.get_messages("marketfeed", cursor="malformed")
+    # Offset boundaries normalize to UTC; date-only boundaries mean midnight.
+    offset = AT.astimezone(timezone(timedelta(hours=3))).isoformat()
+    same = await service.get_messages("marketfeed", offset, offset)
+    assert same["total_matches"] == 2 and same["start"] == first["start"]
+    empty = await service.get_messages("marketfeed", "2026-10-19", "2026-10-19")
+    assert empty["count"] == empty["total_matches"] == 0
+    assert empty["messages"] == [] and empty["next_cursor"] is None
+    assert not empty["has_more"]
+
+
+@pytest.mark.parametrize("kwargs", [
+    {}, {"start": AT.isoformat()}, {"end": AT.isoformat()},
+    {"start": (AT + timedelta(seconds=1)).isoformat(), "end": AT.isoformat()},
+    {"start": "bad-date", "end": AT.isoformat()},
+    *[{"start": AT.isoformat(), "end": AT.isoformat(), "limit": limit}
+      for limit in (0, 1001, True, 1.5, "1000")],
+])
+async def test_get_messages_invalid_arguments_do_not_download(tmp_path, kwargs):
+    registry, providers, _ = services(tmp_path)
+    with pytest.raises(ValueError):
+        await registry["markettwits"].get_messages("marketfeed", **kwargs)
+    assert providers["marketfeed"].requests == []
+
+
+@pytest.mark.parametrize("channel", [None, "", "unknown", "@marketfeed"])
+async def test_get_messages_requires_exact_channel(tmp_path, channel):
+    registry, providers, _ = services(tmp_path)
+    with pytest.raises(ValueError, match="channel"):
+        await registry["markettwits"].get_messages(channel, AT.isoformat(), AT.isoformat())
+    assert all(not provider.requests for provider in providers.values())
+
+
+async def test_get_messages_mcp_schema_and_call(tmp_path, monkeypatch):
+    from twits_mcp import server
+
+    registry, _, _ = services(tmp_path)
+    monkeypatch.setattr(server, "service", registry["markettwits"])
+    tool = next(t for t in await server.mcp.list_tools() if t.name == "get_messages")
+    assert tool.inputSchema["required"] == ["channel"]
+    assert "query" not in tool.inputSchema["properties"]
+    limit = tool.inputSchema["properties"]["limit"]
+    assert limit["default"] == limit["maximum"] == 1000 and limit["minimum"] == 1
+    response = await server.mcp.call_tool("get_messages", {
+        "channel": "marketfeed", "start": AT.isoformat(), "end": AT.isoformat()})
+    data = response[1] if isinstance(response, tuple) else json.loads(response[0].text)
+    assert data["count"] == data["total_matches"] == 2
+    assert data["sync"]["fetched"] == 2
 
 
 async def test_marketfeed_relevance_and_raw_search_are_separate(tmp_path):

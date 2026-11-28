@@ -43,7 +43,7 @@ def test_current_gold_exact_binding_and_effect_fidelity():
 def test_asset_requires_date_and_exact_access_remains():
     with pytest.raises(ValueError, match='as_of is required'):
         s.public_worldview(asset='gold')
-    with pytest.raises(ValueError, match='exactly one'):
+    with pytest.raises(ValueError, match='Provide asset with as_of'):
         s.public_worldview(project=__import__('pathlib').Path('.'))
 
 

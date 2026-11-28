@@ -4,7 +4,7 @@ from pathlib import Path
 from types import SimpleNamespace
 import shutil
 import pytest
-from tests.test_openrouter_low_workflows_v4 import configured
+from tests.test_openrouter_low_workflows_v4 import configured,pin_parent_preparation_versions
 from tests.test_python_api_relay_v1 import Relay,Response,Connection
 from research.llm_benchmarks.register_openrouter_glm53flash_v1 import candidate,ROOT,MODEL
 from twits_mcp import workflow_settings as settings
@@ -19,7 +19,7 @@ OVERRIDE=json.loads((ROOT/'config/workflow_overrides/openrouter_glm53_flash_v1.j
 
 @pytest.fixture
 def project(configured):
-    cfg=candidate()
+    cfg=pin_parent_preparation_versions(candidate(),'config/worldview_judging/light_unattended_workflow_v18_glm53flash.json')
     for resource in cfg['resources'].values():
         source=ROOT/resource['path'];target=configured/resource['path']
         target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)

@@ -177,7 +177,7 @@ async def test_mcp_worldview_tools_without_listener_or_telegram(tmp_path,monkeyp
     spec=importlib.util.spec_from_file_location('twits_mcp._worldview_workspace_test_server',s.PROJECT/'src/twits_mcp/server.py')
     server=importlib.util.module_from_spec(spec);spec.loader.exec_module(server)
     tools={t.name:t for t in await server.mcp.list_tools()}
-    assert {'list_worldviews','get_worldview','asset_twits'} <= tools.keys()
+    assert {'list_worldviews','get_worldview','list_worldview_toolkit'} <= tools.keys()
     result=await server.mcp.call_tool('list_worldviews',{'asset':'gold'})
     body=json.loads(result[0].text)
     assert body['count']==1 and body['new_model_calls']==0

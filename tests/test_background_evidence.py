@@ -8,7 +8,7 @@ import socket
 
 import pytest
 
-from worldview_create import background_evidence as reader
+from worldview_create import background_evidence as reader, background_publication
 from worldview_create.background import get_asset_background
 from twits_mcp import config
 from twits_mcp.mapping import InstrumentMapping
@@ -118,6 +118,7 @@ def test_other_assets_keep_pattern_default(tmp_path):
 
 
 async def test_service_normalization_and_mcp_omitted_version(dataset,tmp_path,monkeypatch):
+    monkeypatch.setattr(background_publication, 'read_index', lambda project: ({'gold_marketfeed_default': 'v3'}, None))
     root=Path(__file__).resolve().parents[1]
     settings=replace(config.load_settings(root/'config.yaml'),database_path=tmp_path/'archive.sqlite3')
     storage=MessageStorage(settings.database_path)
@@ -139,8 +140,8 @@ async def test_service_normalization_and_mcp_omitted_version(dataset,tmp_path,mo
 
 def test_actual_pinned_dataset_counts_and_five_price_only_regressions():
     result=query(start='2025-03-01',end='2026-10-20T11:44:14.977930Z',as_of='2026-10-21')
-    assert result['count']==619 and result['coverage']['complete']
-    assert result['source_status_counts']=={'exclude':2691,'include':619,'uncertain':169}
+    assert result['count']==553 and result['coverage']['complete']
+    assert result['source_status_counts']=={'exclude':2784,'include':553,'uncertain':142}
     excluded={809709,809776,809779,809785,809806}
     assert not excluded & {int(r['source_id'].split(':')[-1]) for r in result['messages']}
     assert query(start='2025-03-01',end='2026-10-20T23:59:59Z',as_of='2026-10-21')['coverage']['gaps']
@@ -148,8 +149,32 @@ def test_actual_pinned_dataset_counts_and_five_price_only_regressions():
 
 def test_background_defense_excludes_mislabeled_digest_before_return(dataset,monkeypatch):
     version,data=reader.load_dataset()
-    data['decisions.jsonl'][0]['text']='Market News Digest\nGold rose after CPI.'
+    data['decisions.jsonl'][0]['text']='Market News Digest\n\nGold rose after CPI.\n\nOil fell after inventory data.'
     monkeypatch.setattr(reader,'load_dataset',lambda:(version,data))
     result=query()
     assert result['count']==1
     assert result['source_status_counts']=={'include':1,'exclude':2,'uncertain':1}
+
+
+def test_filtered_snapshot_matches_accepted_excel_without_sql_or_network(monkeypatch):
+    monkeypatch.setattr('sqlite3.connect',lambda *a,**kw:pytest.fail('Frozen read must not open SQL'))
+    monkeypatch.setattr(socket,'create_connection',lambda *a,**kw:pytest.fail('Frozen read must not use network'))
+    result=query(start='2025-03-01',end='2026-10-20T11:44:14.977930Z',as_of='2026-10-21')
+    assert result['rule_version']=='v3-evidence-v621-r5'
+    assert result['message_filter']['counts']=={'keep':553,'digest':42,'duplicate':24}
+    assert result['message_filter']['threshold_percent']==80
+    assert result['message_filter']['window_minutes']==120
+    selected={r['source_id'] for r in result['messages']}
+    assert 'marketfeed:821550' in selected
+    assert 'marketfeed:1037241' not in selected
+    assert len(result['display_exclusions'])==66
+
+
+def test_frozen_filter_snapshot_tampering_fails_closed(monkeypatch):
+    original=Path.read_bytes
+    def changed(path):
+        raw=original(path)
+        return raw+b' ' if path.name=='message_filters.json' else raw
+    monkeypatch.setattr(Path,'read_bytes',changed)
+    with pytest.raises(ValueError,match='filter snapshot changed'):
+        query()

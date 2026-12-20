@@ -1,0 +1,192 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 45,
+  "word_budgets": [
+    {
+      "id": "us-crypto-enforcement-venue-risk",
+      "name": "US enforcement suits on crypto venues",
+      "narrative_words": 195,
+      "observed_strength_words": 97,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "spot-btc-etf-filing-expectations",
+      "name": "Spot Bitcoin ETF filing expectations",
+      "narrative_words": 183,
+      "observed_strength_words": 60,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "traditional-banking-distress-bid",
+      "name": "Traditional bank distress distrust bid",
+      "narrative_words": 194,
+      "observed_strength_words": 56,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "crypto-sector-infrastructure-stress",
+      "name": "Crypto sector infrastructure stress",
+      "narrative_words": 189,
+      "observed_strength_words": 52,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "macro-financial-conditions",
+      "name": "Macro financing conditions",
+      "narrative_words": 184,
+      "observed_strength_words": 34,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "onchain-network-activity",
+      "name": "Bitcoin on chain activity",
+      "narrative_words": 192,
+      "observed_strength_words": 64,
+      "over180": true,
+      "evidence_limits_words": 9
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "macro-financial-conditions",
+              "name": "Macro financing conditions"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "macro-financial-conditions",
+              "name": "Macro financing conditions"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-filing-expectations",
+              "name": "Spot Bitcoin ETF filing expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 2,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [
+            {
+              "id": "onchain-network-activity",
+              "name": "Bitcoin on chain activity"
+            }
+          ],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "macro-financial-conditions",
+              "name": "Macro financing conditions"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 2,
+      "failed": 2,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "f94f71b786092564ab7f90907a4f7bb61dcd0c1e509b490dce12146510cd05dd",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

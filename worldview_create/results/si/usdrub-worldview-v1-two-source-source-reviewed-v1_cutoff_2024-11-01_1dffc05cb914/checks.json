@@ -1,0 +1,132 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 40,
+  "word_budgets": [
+    {
+      "id": "exporter-fx-supply-mandate",
+      "name": "Exporter FX sales: mandate thresholds and tax-period conversion",
+      "narrative_words": 387,
+      "observed_strength_words": 131,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "import-private-fx-demand",
+      "name": "Import and private FX demand",
+      "narrative_words": 276,
+      "observed_strength_words": 152,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "sanction-settlement-fx-supply",
+      "name": "Sanctions settlement friction and FX supply shortage",
+      "narrative_words": 182,
+      "observed_strength_words": 113,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "venue-official-rate-restructuring",
+      "name": "Exchange halt and USD/RUB price-formation shift",
+      "narrative_words": 183,
+      "observed_strength_words": 70,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "official-budget-fx-operations",
+      "name": "Minfin–CBR budget-rule FX operations",
+      "narrative_words": 266,
+      "observed_strength_words": 157,
+      "over180": true,
+      "evidence_limits_words": 9
+    },
+    {
+      "id": "cbr-rates-ruble-demand",
+      "name": "CBR key rate and ruble demand",
+      "narrative_words": 161,
+      "observed_strength_words": 80,
+      "over180": false,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "global-usd-fx-leg",
+      "name": "Global USD and world FX dynamics",
+      "narrative_words": 159,
+      "observed_strength_words": 87,
+      "over180": false,
+      "evidence_limits_words": 12
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "official-budget-fx-operations",
+              "name": "Minfin–CBR budget-rule FX operations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "exporter-fx-supply-mandate",
+              "name": "Exporter FX sales: mandate thresholds and tax-period conversion"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "8bcc044f571474af93d4987b20e96e97dde339b9102a5a21c1caec73847daaec",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

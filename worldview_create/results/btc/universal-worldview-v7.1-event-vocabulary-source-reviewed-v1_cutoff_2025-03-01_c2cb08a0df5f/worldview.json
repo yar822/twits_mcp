@@ -1,0 +1,2308 @@
+{
+  "version": "universal-worldview-v7.1-event-vocabulary-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v7.1-event-vocabulary",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2024-09-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-03-01T00:00:00Z",
+  "available_at_utc": "2026-12-06T15:54:08.406557+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "b6f7a6d982fa251c96cdb3912d1e41d14eca6813e16386d180d0dddce6e51663",
+  "grouping_review": {
+    "audit_sha256": "c22b61b194f59aec49e8b2205a49339263015e6f4c94f323d8bd9c7bd6b731b1",
+    "review_sha256": "00038c48faa2c372a0684b8c448dedf1315d114e36aa6e0b57f89cc35dfe87f4"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_v71_gold_aligned_series_20261206_v1\\2025-03-01\\run",
+    "protocol_sha256": "ff19a0422eca8a15360d664d14949faf82a57f69f53b24d80d670186e4c11589",
+    "raw_refinement_sha256": "637a24946b3c25ca4b5d871bdde7c632602eb2b1d0340a68423ca8da3ec11572",
+    "raw_audit_sha256": "c22b61b194f59aec49e8b2205a49339263015e6f4c94f323d8bd9c7bd6b731b1",
+    "refinement_subdirectory": "local_continuation_review_v1",
+    "review_spec_sha256": "6f98476ba45896fb058fc904c008d984d536635335326785f99776e24fa14b0f",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "8bf2be0ef26ccdb269d2cd486bb7d8720b9759971bb6f8ac7399ca8f0879a964",
+    "source_identity_map_sha256": "907d4ce7694cee5bddb64f53cd7d5823109e9a2ac03df97e2f60c32d028a36c6",
+    "compression_review_sha256": "a5fcbfe54d7f6bad157101f3e744b767e492450ca081a52a4f54e23b656a6a8e",
+    "upstream_dependencies_sha256": "eac24a211bc5e38a1d022ac7085a2ad4ca098fdd52f8e4245a99e2bb4708c3e1",
+    "dependency_accounting_sha256": "1f3bbba4db4ff7260b383724e11765b3c002bcd0292ad97b7fea0f6ee8fdcf36"
+  },
+  "result": {
+    "summary": "Eleven conditional BTCUSD mechanisms from supplied originals: US election/policy repricing; sovereign reserve policy and dispositions; SEC posture; spot-ETF flows; leveraged-long liquidations; corporate treasury buying; Fed/inflation data; tech-led risk-off; war-headline rotation; infrastructure distress; memecoin contagion. Product approvals retained as qualified dependency; proposal-stage and no-response items documented as gaps.",
+    "topics": [
+      {
+        "id": "us-election-crypto-policy",
+        "name": "US election and crypto-policy expectations (Trump trade)",
+        "scope": "BTCUSD; US political events shifting expected crypto policy (election odds/results, candidate pledges, debates, administration signals and personnel).",
+        "subtopics": [
+          "Pre-election odds, pledges and debate reactions",
+          "Election-night results cascade and records",
+          "Post-election 'Trump trade' surge incl. Korean retail frenzy",
+          "Profit-taking and election-anxiety reversals",
+          "Policy comments that fizzle; senator hints",
+          "Personnel signals (Treasury pick)"
+        ],
+        "mechanism": "US political-probability repricing. Rising odds or confirmation of a crypto-friendly administration shift expected regulatory burden and sector access; BTC demand and risk appetite rise. Election-night snapshots — +1.6% at $70,256, above $71K, then +10% to a fresh record above $74K and $75,000 — are differing windows of one episode. Post-election records ($80K, near $90K, $100K, $105,023; ~$1.4T crypto-market jump) were attributed to anticipated friendly policies. A Harris crypto-framework pledge also produced a two-week high: direction follows policy expectations, not party. Reversal paths: profit-taking on Trump bets, election-volatility anxiety, a fizzled comment near $100K, post-debate losses. Attribution is shared with ETF-inflow and reserve narratives. Reaction strength: strong reported positive cluster, with overlapping snapshots rather than an independently counted sample; representative +10% election-night record; reversals unmeasured; sign follows policy-expectation direction.",
+        "positive_change": {
+          "scenario": "Crypto-friendly odds, outcome, pledges or comments strengthen",
+          "effect": "BTC reprices upward; records and multi-percent moves in window",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Adverse debate outcome, election anxiety, profit-taking on Trump bets, fizzling comments",
+          "effect": "Gains given up; skids or stalls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Personnel and policy-comment news continues; record levels do not imply all news is priced.",
+        "ambiguity": "Records share attribution with ETF inflows, reserve hopes and retail frenzy.",
+        "evidence_limits": "Many same-episode election-night headlines; magnitudes are few snapshots; attribution is reported, not verified causality; senator-comment content unspecified.",
+        "observed_strength": [
+          {
+            "event": "Election-night results cascade",
+            "reported_response": "+1.6% at $70,256; above $71K and over $72,000 on early results; jumps 10% to fresh record above $74K; record $75,000; extends as North Carolina called",
+            "limits": "same episode, differing snapshots; not independent returns",
+            "evidence_ids": [
+              24801,
+              24796,
+              24756,
+              24666,
+              24685,
+              24749,
+              24789,
+              25200
+            ]
+          },
+          {
+            "event": "Pre-election expectations and debate",
+            "reported_response": "+1.2% at $68,445 on rising Trump expectations; +4.4% to $70,070 as voters head to polls; two-week high after Harris crypto-framework pledge; climb-then-fall two weeks out; losses after Harris-Trump debate",
+            "limits": "small moves; debate attribution via crypto stocks tracking BTC",
+            "evidence_ids": [
+              20339,
+              24336,
+              14152,
+              1849,
+              17341
+            ]
+          },
+          {
+            "event": "Post-election Trump-trade surge",
+            "reported_response": "tops $80K; closes in on $90K; 'extreme greed' Korea above $90,000; ~$1.4T crypto-market jump since victory; records $99,830/$105,023; 141% yearly increase much post-election per note",
+            "limits": "levels and market metrics, not isolated BTC returns; attribution shared with ETF inflows and reserve hopes",
+            "evidence_ids": [
+              26967,
+              27638,
+              27813,
+              39123,
+              43706,
+              39106,
+              25350,
+              27442,
+              27690,
+              24660,
+              16686
+            ]
+          },
+          {
+            "event": "Reversals: profit-taking, anxiety, fizzled comment",
+            "reported_response": "BTC skids as traders take profits on Trump bets (bonds bid); gives up gains on election-volatility anxiety; grapples with $100K as Trump crypto-positive comment fizzles",
+            "limits": "unmeasured",
+            "evidence_ids": [
+              23925,
+              24595,
+              42840
+            ]
+          },
+          {
+            "event": "Senator 'big things are coming' comment",
+            "reported_response": "BTC spikes higher",
+            "limits": "unmeasured; comment content unspecified",
+            "evidence_ids": [
+              58721
+            ]
+          },
+          {
+            "event": "Single-source claim that Lutnick was confirmed Treasury Secretary",
+            "reported_response": "none reported; single-source claim of confirmation; earlier September quote ties BTC inclusion to upside",
+            "limits": "no BTC reaction; source claim without verified status",
+            "evidence_ids": [
+              31456
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "TRUMP",
+                "DONALD TRUMP",
+                "ТРАМП",
+                "ТРАМПА",
+                "ТРАМПОМ",
+                "HARRIS",
+                "KAMALA HARRIS",
+                "ХАРРИС",
+                "КАМАЛА ХАРРИС",
+                "BIDEN",
+                "БАЙДЕН",
+                "БАЙДЕНА"
+              ],
+              [
+                "ELECTION",
+                "ELECTIONS",
+                "ВЫБОРЫ",
+                "ВЫБОРОВ",
+                "ВЫБОРАХ",
+                "ELECTION NIGHT",
+                "ELECTION RESULTS",
+                "РЕЗУЛЬТАТЫ ВЫБОРОВ",
+                "PRESIDENTIAL DEBATE",
+                "DEBATE",
+                "ДЕБАТЫ",
+                "ДЕБАТ",
+                "POLLS",
+                "ОПРОСЫ",
+                "VOTE",
+                "VOTES",
+                "ГОЛОСОВАНИЕ",
+                "BALLOT",
+                "EXIT POLL"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "TRUMP",
+                "ТРАМП",
+                "ТРАМПА",
+                "WHITE HOUSE",
+                "БЕЛЫЙ ДОМ",
+                "ADMINISTRATION",
+                "АДМИНИСТРАЦИЯ",
+                "LUTNICK",
+                "ЛУТНИК",
+                "TREASURY SECRETARY",
+                "МИНИСТР ФИНАНСОВ"
+              ],
+              [
+                "CRYPTO",
+                "КРИПТО",
+                "CRYPTOCURRENCY",
+                "КРИПТОВАЛЮТА",
+                "КРИПТОВАЛЮТЫ",
+                "BITCOIN",
+                "БИТКОИН",
+                "BTC",
+                "DIGITAL ASSETS",
+                "ЦИФРОВЫЕ АКТИВЫ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SENATOR",
+                "SEN.",
+                "СЕНАТОР",
+                "СЕНАТОРА"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "BIG THINGS ARE COMING"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "TRUMP TRADE",
+                "TRUMP TRADES",
+                "TRUMP-TRADE",
+                "CRYPTO SUPERPOWER",
+                "BITCOIN SUPERPOWER",
+                "BIDEN WAR ON BITCOIN",
+                "ENDS BIDEN WAR"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          24801,
+          25350,
+          39123
+        ]
+      },
+      {
+        "id": "sovereign-btc-reserve-policy",
+        "name": "Sovereign and public-sector Bitcoin reserve policy",
+        "scope": "BTCUSD; government/public-sector BTC holding policy: reserve proposals, executive orders, official comments, legal/tax recognition, public-fund allocations, constraints and seized-coin dispositions.",
+        "subtopics": [
+          "US federal reserve proposals, EOs and official comments (stockpile EO, sovereign-wealth-fund EO, Sacks feasibility, Lummis gold-sale bill, advisory council, prediction-market odds)",
+          "US state strategic-reserve bills",
+          "Foreign governments and central banks (Czech CNB, Brazil, Russia property law, Davos, Syria, El Salvador/IMF)",
+          "Public pension and SWF allocations (Michigan, Mubadala)",
+          "Jurisdictional legal/tax treatment of BTC holdings (Czech exemption, Italy tax hike)",
+          "Official counter-signals (Fed authority, ECB appetite, IMF constraints)",
+          "Seized-coin dispositions (DOJ Silk Road clearance, Bitfinex in-kind restitution)"
+        ],
+        "mechanism": "Government BTC-holding policy. Reserve proposals, laws, executive orders and official suggestions raise expected public-sector absorption: BTC topped $106,000 (record) after Trump suggested a US strategic Bitcoin reserve, was higher on the January23 crypto EO (framework plus consideration of a digital-asset stockpile), distinct from any later Bitcoin-reserve order and rallied on the sovereign-wealth-fund EO. Constraints work oppositely: Powell said the Fed is not allowed to own Bitcoin and is not seeking a law change — BTC fell 4.87% to $101,236; ECB officials voice no appetite; IMF-linked conditions scaled back El Salvador's program. Supply side: DOJ cleared to sell 69,000 seized BTC ($6.5B); 120,000 hacked BTC slated for in-kind restitution — authorizations, not executed sales. Bills, studies and odds remain pre-execution; stalling or denial reverses the lift. Reaction strength: attributed record plus a reported -4.87% decline on the same Fed day that another report quotes -3.6% over3–4hours; these overlap and do not isolate ownership-policy effects. Most signals have no reported response. Public-fund ETF holdings are exposure disclosures rather than verified direct government spot purchases; other demand can offset an expected disposal overhang.",
+        "positive_change": {
+          "scenario": "Reserve/stockpile proposals, EOs or official suggestions advance",
+          "effect": "Expected public-sector demand lifts BTC; attributed records",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Officials deny authority or appetite; IMF binds; authorizations emerge",
+          "effect": "BTC falls; one -4.87% episode; overhang expectations",
+          "basis": "supported"
+        },
+        "business_as_usual": "Reserve policy stays at proposal/study stage; neither execution nor abandonment is established.",
+        "ambiguity": "Records share attribution with the policy rally; odds are gauges; El Salvador signals conflict (scale-back vs continued buying).",
+        "evidence_limits": "Mostly proposals without observed responses; one quantified negative; record levels shared with the policy rally; foreign items unmeasured.",
+        "observed_strength": [
+          {
+            "event": "Trump strategic-reserve suggestion",
+            "reported_response": "BTC tops $106,000 record; 'Santa Claus mode'; $110,000 discussed",
+            "limits": "level, not return; shared with policy rally",
+            "evidence_ids": [
+              43974,
+              44085,
+              43706
+            ]
+          },
+          {
+            "event": "Crypto EO and sovereign-wealth-fund EO",
+            "reported_response": "BTC higher on the crypto EO (framework plus national digital-asset stockpile); rallies on the sovereign-wealth-fund EO",
+            "limits": "unmeasured",
+            "evidence_ids": [
+              58898,
+              63641
+            ]
+          },
+          {
+            "event": "Powell: Fed not allowed to own Bitcoin",
+            "reported_response": "BTC down 4.87% to $101,236",
+            "limits": "overlaps the same day's broad Fed-comment window (BTC -3.6%); not an isolated effect",
+            "evidence_ids": [
+              45506,
+              45598
+            ]
+          },
+          {
+            "event": "Foreign/state/official signals",
+            "reported_response": "none reported across Sacks feasibility statements, Czech CNB weighing billions, Lummis Fed-gold bill, PA/TX/Brazil/Russia bills, Putin property law, Davos interest, ECB no-appetite, odds 60–65%",
+            "limits": "proposal/study stage; no responses",
+            "evidence_ids": [
+              64270,
+              64275,
+              61295,
+              29487,
+              29235,
+              43393,
+              55669,
+              36212,
+              57804,
+              45083,
+              42846,
+              56075,
+              32663,
+              43886,
+              64180,
+              57652,
+              58920,
+              71626,
+              25101,
+              53740,
+              36298,
+              41784,
+              55401
+            ]
+          },
+          {
+            "event": "Seized-coin dispositions",
+            "reported_response": "none reported; DOJ cleared to sell 69,000 BTC ($6.5B); 120,000 BTC slated for in-kind restitution; incoming administration reportedly vowed not to sell",
+            "limits": "authorizations and custody stages, not executed sales",
+            "evidence_ids": [
+              52166,
+              52167,
+              54937,
+              54942
+            ]
+          },
+          {
+            "event": "El Salvador / IMF",
+            "reported_response": "none reported; scale-back to seal a $1.3B IMF deal vs continued, possibly accelerated buying; Chivo wallet to be sold or discontinued",
+            "limits": "conflicting signals; no responses",
+            "evidence_ids": [
+              40599,
+              46277,
+              46273,
+              9736,
+              9914
+            ]
+          },
+          {
+            "event": "Public funds and legal/tax treatment",
+            "reported_response": "none reported; Michigan pension gains BTC exposure; Mubadala discloses $436M of BTC ETFs; Czech capital-gains exemption; Italy tax hike to 42%",
+            "limits": "disclosures without responses",
+            "evidence_ids": [
+              24517,
+              69936,
+              33165,
+              66541,
+              39711,
+              15152
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "STRATEGIC BITCOIN RESERVE",
+                "BITCOIN RESERVE",
+                "NATIONAL DIGITAL ASSET STOCKPILE",
+                "DIGITAL ASSET STOCKPILE",
+                "BITCOIN STOCKPILE",
+                "БИТКОИН-РЕЗЕРВ",
+                "РЕЗЕРВ БИТКОИНА",
+                "СТРАТЕГИЧЕСКИЙ БИТКОИН-РЕЗЕРВ",
+                "ГОСУДАРСТВЕННЫЙ БИТКОИН-РЕЗЕРВ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "STRATEGIC RESERVE",
+                "СТРАТЕГИЧЕСКИЙ РЕЗЕРВ",
+                "SOVEREIGN WEALTH FUND",
+                "СУВЕРЕННЫЙ ФОНД",
+                "СУВЕРЕННЫЙ ФОНД БЛАГОСОСТОЯНИЯ",
+                "RESERVE ASSET",
+                "РЕЗЕРВНЫЙ АКТИВ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "DIGITAL ASSETS",
+                "ЦИФРОВЫЕ АКТИВЫ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "LUMMIS",
+                "ЛАММИС",
+                "SACKS",
+                "САКС",
+                "PUTIN",
+                "ПУТИН",
+                "ПУТИНА",
+                "TREASURY",
+                "КАЗНАЧЕЙСТВО",
+                "SENATOR",
+                "СЕНАТОР"
+              ],
+              [
+                "RESERVE",
+                "РЕЗЕРВ",
+                "RESERVES",
+                "РЕЗЕРВЫ",
+                "GOLD",
+                "ЗОЛОТО",
+                "ЗОЛОТА",
+                "STOCKPILE",
+                "BUY BITCOIN",
+                "КУПИТЬ БИТКОИН"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BITCOIN RESERVE",
+                "BITCOIN STOCKPILE"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "FED",
+                "FEDERAL RESERVE",
+                "ФРС",
+                "ФЕДЕРАЛЬНАЯ РЕЗЕРВНАЯ СИСТЕМА",
+                "POWELL",
+                "ПАУЭЛЛ",
+                "ECB",
+                "ЕЦБ",
+                "WUNSCH",
+                "ВУНШ",
+                "IMF",
+                "МВФ",
+                "EL SALVADOR",
+                "САЛЬВАДОР"
+              ],
+              [
+                "BITCOIN",
+                "БИТКОИН",
+                "BTC",
+                "CRYPTO",
+                "КРИПТО",
+                "RESERVES",
+                "РЕЗЕРВЫ",
+                "OWN",
+                "ВЛАДЕТЬ",
+                "HOLDING",
+                "SCALE BACK"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BITCOIN RESERVE",
+                "BITCOIN STOCKPILE"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "DOJ",
+                "DEPARTMENT OF JUSTICE",
+                "МИНИСТЕРСТВО ЮСТИЦИИ",
+                "SILK ROAD",
+                "ШЕЛКОВЫЙ ПУТЬ",
+                "BITFINEX",
+                "БИТФИНЕКС"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CZECH NATIONAL BANK",
+                "ЧЕШСКИЙ НАЦИОНАЛЬНЫЙ БАНК",
+                "CZECH",
+                "ЧЕХИЯ",
+                "ЧЕШСКОЙ",
+                "MICHIGAN RETIREMENT",
+                "MUBADALA",
+                "ABU DHABI",
+                "АБУ-ДАБИ",
+                "BRAZIL",
+                "БРАЗИЛИЯ",
+                "BRAZILIAN",
+                "БРАЗИЛЬСКИЙ",
+                "RUSSIA",
+                "РОССИЯ",
+                "РОССИИ",
+                "DUMA",
+                "ДУМА",
+                "SYRIA",
+                "СИРИЯ",
+                "TEXAS",
+                "ТЕХАС",
+                "PENNSYLVANIA",
+                "ПЕНСИЛЬВАНИЯ",
+                "DAVOS",
+                "ДАВОС"
+              ],
+              [
+                "BITCOIN",
+                "БИТКОИН",
+                "BTC",
+                "RESERVE",
+                "РЕЗЕРВ",
+                "CRYPTO",
+                "КРИПТО"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BITCOIN RESERVE",
+                "BITCOIN STOCKPILE"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "POLYMARKET",
+                "ПОЛИМАРКЕТ",
+                "KALSHI",
+                "КАЛШИ"
+              ],
+              [
+                "RESERVE",
+                "РЕЗЕРВ",
+                "ODDS",
+                "ШАНСЫ",
+                "BITCOIN",
+                "БИТКОИН"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BITCOIN RESERVE",
+                "BITCOIN STOCKPILE"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CAPITAL GAINS TAX",
+                "НАЛОГ НА ПРИБЫЛЬ",
+                "НАЛОГ НА КАПИТАЛ",
+                "TAX",
+                "НАЛОГ",
+                "НАЛОГИ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          43974,
+          45506,
+          63641
+        ]
+      },
+      {
+        "id": "us-sec-enforcement-posture",
+        "name": "US SEC enforcement posture and leadership",
+        "scope": "BTCUSD; US securities-regulation posture: enforcement actions/aims, leadership transitions, and regulator-linked news shocks.",
+        "subtopics": [
+          "SEC enforcement aims and actions (slump attribution; Coinbase dismissal)",
+          "Leadership transitions (Gensler exit, Atkins nomination)",
+          "Regulator-linked news shocks (accused SEC X-account hack; FBI arrest)"
+        ],
+        "mechanism": "US securities-regulation posture. Enforcement escalation raises the expected regulatory burden and risk premium: BTC slumped below $60,000 as the SEC 'took aim' again. Expected relief works oppositely: BTC neared record highs as Trump nominated crypto-friendly Atkins to replace Gensler; Gensler's stepping-down coincided with (not attributed to) an all-time-high day; the Coinbase enforcement dismissal drew no reported response. A retrospective arrest report accuses a man of hacking the SEC's X account and causing a Bitcoin value spike; this is a reported accusation, not a proven causal finding or a new arrest-day price move. The post's content and any reversal were not reported — a retrace if regulatory news proves false is inferred. Leadership news co-occurs with the policy rally (shared attribution); rails probes (Tether) transmit via infrastructure confidence. Reversal: renewed enforcement or leadership disappointment re-widens the premium. Reaction strength: attributed slump, near-record and spike unmeasured; sign follows the expected burden.",
+        "positive_change": {
+          "scenario": "Crypto-friendly leadership nominated or marquee enforcement dismissed",
+          "effect": "Expected regulatory relief may support BTC (Atkins nomination near-record report); the historical hack accusation is a separate reliability example, not confirmed regulatory relief.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "SEC enforcement escalates or 'takes aim' at crypto",
+          "effect": "BTC slumps (below $60K episode)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Leadership transition and the enforcement docket remain in flux; announcements precede execution.",
+        "ambiguity": "Leadership co-occurrences unattributed; hack-spike content and reversal unreported; relief direction inferred from regime-change framing.",
+        "evidence_limits": "Few attributed episodes; sizes unreported; hack report retrospective; co-occurrences lack causal attribution; no-price items do not establish quiet trading.",
+        "observed_strength": [
+          {
+            "event": "SEC takes aim again",
+            "reported_response": "BTC slumps below $60,000",
+            "limits": "unmeasured",
+            "evidence_ids": [
+              12926
+            ]
+          },
+          {
+            "event": "Atkins nominated to replace Gensler as SEC chair",
+            "reported_response": "BTC nears record high",
+            "limits": "unmeasured; shared with policy rally",
+            "evidence_ids": [
+              38677
+            ]
+          },
+          {
+            "event": "Gensler stepping-down announcement",
+            "reported_response": "announced on a day BTC hit an all-time high; no causal attribution",
+            "limits": "co-occurrence only",
+            "evidence_ids": [
+              32666,
+              29244
+            ]
+          },
+          {
+            "event": "SEC X-account hack (FBI arrest report)",
+            "reported_response": "Arrest report accuses a man of hacking the SEC X account and causing a Bitcoin value spike. Post content and any reversal are unreported; no arrest-day BTC response is given.",
+            "limits": "unmeasured; retrospective report",
+            "evidence_ids": [
+              15985
+            ]
+          },
+          {
+            "event": "SEC dismisses Coinbase enforcement action",
+            "reported_response": "none reported",
+            "limits": "no BTC response in item",
+            "evidence_ids": [
+              76580
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "SEC",
+                "U.S. SEC",
+                "SEC'S",
+                "GENSLER",
+                "ГЕНСЛЕР",
+                "ГЕНСЛЕРА",
+                "ATKINS",
+                "ЭТКИНС",
+                "АТКИНС",
+                "SEC CHAIR"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "CHAIR",
+                "ПРЕДСЕДАТЕЛЬ",
+                "ENFORCEMENT",
+                "ENFORCEMENT ACTION",
+                "ПРИНУДИТЕЛЬНЫЕ МЕРЫ",
+                "TAKES AIM",
+                "STEPPING DOWN",
+                "ОТСТАВКА",
+                "ОТСТАВКУ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "COINBASE",
+                "КОИНБЕЙС"
+              ],
+              [
+                "ENFORCEMENT",
+                "DISMISSAL",
+                "DISMISSES",
+                "LAWSUIT",
+                "ИСК",
+                "ДЕЛО",
+                "ПРЕКРАЩЕНИЕ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "HACK",
+                "HACKED",
+                "HACKER",
+                "ВЗЛОМ",
+                "ВЗЛОМАЛИ",
+                "ХАКЕР",
+                "ХАКЕРА"
+              ],
+              [
+                "SEC",
+                "SEC'S",
+                "U.S. SEC",
+                "ВЗЛОМ АККАУНТА SEC"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          12926,
+          38677,
+          15985
+        ]
+      },
+      {
+        "id": "spot-btc-etf-flows",
+        "name": "Spot Bitcoin ETF net flows and institutional demand",
+        "scope": "BTCUSD; spot BTC ETF share flows, issuer behavior and institutional distribution (US-listed funds incl. BlackRock/IBIT, GBTC, ARKB).",
+        "subtopics": [
+          "Net inflow regimes (record IBIT days, monthly totals, no-offsetting-GBTC)",
+          "Issuer outflows and dip-buying (ARKB selling burst vs IBIT buying sprees)",
+          "Flow-price feedback and contrary observations",
+          "On-chain exchange-inflow collapse (holder behavior)",
+          "Institutional distribution (model portfolios, allocation guidance) and holdings concentration"
+        ],
+        "mechanism": "Spot-ETF flow channel. Net creations and inflow regimes coincided with rallies: BTC surged past $70,000 'buoyed by' inflows (with election speculation); a 'revived ETF boom' carried a record $1.1B IBIT day; $90K came with inflows 'off the charts'. Net share purchases are associated with primary-market BTC demand, but secondary trades need not create units or match spot purchases, and causality runs both ways: 'almost no inflows when price is low or dropping, surging when high'; $2.4B weekly inflows coincided with BTC down. A source-described ARKB selling burst accompanied a tumble and an IBIT inflow; it interprets IBIT buying as an offset, without measuring spot execution or absorbed forced supply; analysts warn of outflow waves in selloffs. Distribution expansion (model portfolios, allocation advice) grows prospective demand. Qualified upstream context — BTC product approvals and derivatives-market expansion: If approvals and listings broaden access, hedging and distribution, ETF-based BTC demand and market liquidity can deepen, supporting the parent flow channel; alternatively, new leveraged or structured wrappers could concentrate volatility and transmit shocks faster; the net price direction is not established. Reported basis (reported link): SEC approved NYSE/Cboe/Nasdaq options on spot BTC ETFs; IBIT options began trading (headline: $2B day one, shifting BTC's market structure); Cboe launched cash-settled options; CME's Bitcoin Friday futures became its most successful crypto product launch with options planned; new wrappers launched, filed or approved (protected ETF suites, Canada/Europe ETPs, joint BTC/ETH ETF, HKEX index series); industry watchers tie options to a more robust spot-ETF ecosystem with enhanced liquidity and price discovery. Limits: Price impact is forecast (game-changer framing, liquidity expectations); day-one volumes, launch rankings and AUM are product metrics, not BTC returns; no attributed BTC price response observed for these events; an institutional SPV described as weeks away is unconfirmed. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: boosts attributed, shared with election/policy narratives; BTC returns unmeasured; flow amounts are not returns.",
+        "positive_change": {
+          "scenario": "Persistent net creations, distribution expansion, issuer dip-buying",
+          "effect": "Upward pressure during inflow regimes (attributed boosts)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Redemptions, issuer selling bursts, forecast outflow waves in selloffs",
+          "effect": "Downward pressure or a weaker demand cushion",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Daily creations/redemptions and distribution changes continue; flow regimes persist or reverse without implying constant prices.",
+        "ambiguity": "Flow-price endogeneity; attribution shared with election/policy narratives; dip-buying overlaps the liquidation amplifier.",
+        "evidence_limits": "Flow quantities are not returns; contrary flow-up/price-down observed; few isolated causal estimates.",
+        "observed_strength": [
+          {
+            "event": "Inflow-regime rallies",
+            "reported_response": "BTC surged past $70,000 for the first time since June, buoyed by ETF inflows and election speculation; 'revived ETF boom' with record $1.1B IBIT day, ~$350M/day over 20 days, $35B AUM; $90K with inflows off the charts",
+            "limits": "attribution shared with election; magnitudes are flows/AUM, not returns",
+            "evidence_ids": [
+              20618,
+              27771,
+              28439
+            ]
+          },
+          {
+            "event": "Contrary flow/price divergence",
+            "reported_response": "$2.4B ETF inflows in the past week and Bitcoin is down; almost no inflows when price is low or dropping, surging when high and rising",
+            "limits": "documents endogeneity",
+            "evidence_ids": [
+              18437,
+              39103,
+              39104
+            ]
+          },
+          {
+            "event": "Issuer selling burst vs dip-buying",
+            "reported_response": "BTC tumbled amid an odd selling burst by ARKB while BlackRock added $317MM to IBIT",
+            "limits": "tumble attribution shared; amounts are fund flows, not verified spot absorption",
+            "evidence_ids": [
+              18938
+            ]
+          },
+          {
+            "event": "On-chain holder behavior alongside inflows",
+            "reported_response": "ETF inflows hit $20B (10x gold ETFs); BTC exchange inflows dropped over 95.93% in 48h; source interprets holders as opting to hold",
+            "limits": "source's interpretation",
+            "evidence_ids": [
+              17152,
+              23312
+            ]
+          },
+          {
+            "event": "Recurring inflow reports, concentration, distribution",
+            "reported_response": "none attributed; inflows back with no offsetting GBTC outflows; ~$1bn BTC inflows second straight day; October $5.4B monthly; BlackRock holds 369,643 BTC (~1.76% of supply in 10 months); model-portfolio addition; up-to-2% allocation advice",
+            "limits": "flows/holdings/AUM are not returns; no price responses in these items",
+            "evidence_ids": [
+              7122,
+              51167,
+              13323,
+              77138,
+              77139,
+              42722,
+              42844,
+              39443,
+              21133,
+              17122,
+              16820,
+              26575,
+              28838,
+              43283,
+              45177,
+              58131,
+              62711
+            ]
+          },
+          {
+            "event": "Standard Chartered note",
+            "reported_response": "large ETF+MSTR buying since the election at average price $88,700; BTC fell 1.3% to $92,500 after a record $99,830; $125K/$200K targets",
+            "limits": "the fall is not attributed to the note; targets are forecasts",
+            "evidence_ids": [
+              34418
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "BITCOIN ETF",
+                "BITCOIN ETFS",
+                "SPOT BITCOIN ETF",
+                "SPOT-BITCOIN ETFS",
+                "IBIT",
+                "GBTC",
+                "ARKB",
+                "БИТКОИН-ETF"
+              ],
+              [
+                "INFLOW",
+                "INFLOWS",
+                "OUTFLOW",
+                "OUTFLOWS",
+                "ПРИТОК",
+                "ПРИТОКИ",
+                "ОТТОК",
+                "ОТТОКИ",
+                "FLOWS",
+                "ПОТОКИ",
+                "CREATION",
+                "CREATIONS",
+                "REDEMPTION",
+                "REDEMPTIONS"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО"
+              ],
+              [
+                "ETF",
+                "ETFS",
+                "INFLOW",
+                "INFLOWS",
+                "OUTFLOW",
+                "OUTFLOWS",
+                "ПРИТОКИ",
+                "ОТТОКИ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BLACKROCK",
+                "БЛЭКРОК",
+                "BLACK ROCK",
+                "LARRY FINK",
+                "ЛАРРИ ФИНК",
+                "IBIT"
+              ],
+              [
+                "BUY",
+                "BUYS",
+                "BOUGHT",
+                "BUYING",
+                "КУПИЛ",
+                "ПОКУПАЕТ",
+                "INFLOWS",
+                "ПРИТОКИ",
+                "HOLDINGS",
+                "HOLDING"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН"
+              ],
+              [
+                "EXCHANGE INFLOWS",
+                "EXCHANGE OUTFLOWS",
+                "ПРИТОКИ НА БИРЖИ",
+                "ОТТОКИ С БИРЖ",
+                "ОНЧЕЙН",
+                "ON-CHAIN"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BLACKROCK",
+                "БЛЭКРОК",
+                "MODEL PORTFOLIO",
+                "MODEL-PORTFOLIO"
+              ],
+              [
+                "ETF",
+                "ETFS",
+                "IBIT",
+                "ALLOCATION",
+                "РАСПРЕДЕЛЕНИЕ АКТИВОВ",
+                "RECOMMENDS",
+                "РЕКОМЕНДУЕТ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SEC",
+                "U.S. SEC"
+              ],
+              [
+                "APPROVES",
+                "APPROVAL",
+                "OPTIONS",
+                "ETF OPTIONS",
+                "SPOT BITCOIN ETF",
+                "ETF",
+                "ОДОБРЯЕТ",
+                "ОДОБРЕНИЕ",
+                "ОПЦИИ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "IBIT",
+                "GBTC",
+                "ARKB",
+                "BITCOIN ETF",
+                "BITCOIN ETFS"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NASDAQ",
+                "CBOE",
+                "CME GROUP",
+                "CME",
+                "HKEX",
+                "НАСДАК",
+                "ЧИКАГСКАЯ ТОВАРНАЯ БИРЖА"
+              ],
+              [
+                "OPTIONS",
+                "FUTURES",
+                "FRIDAY FUTURES",
+                "LAUNCH",
+                "LAUNCHES",
+                "LIST",
+                "LISTS",
+                "LISTING",
+                "INDEX SERIES",
+                "IN-KIND REDEMPTIONS",
+                "ОПЦИИ",
+                "ФЬЮЧЕРСЫ",
+                "ЗАПУСК",
+                "ЛИСТИНГ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "IBIT",
+                "GBTC",
+                "ARKB",
+                "BITCOIN ETF",
+                "BITCOIN ETFS"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CALAMOS",
+                "TRUMP MEDIA",
+                "BLACKROCK",
+                "BITWISE"
+              ],
+              [
+                "ETF",
+                "ETP",
+                "ETF SUITE",
+                "LAUNCH",
+                "LIST",
+                "LISTS",
+                "FILES",
+                "EXCHANGE-TRADED PRODUCT",
+                "ЗАПУСК",
+                "ЛИСТИНГ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "IBIT",
+                "GBTC",
+                "ARKB",
+                "BITCOIN ETF",
+                "BITCOIN ETFS"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          20618,
+          27771,
+          18437
+        ]
+      },
+      {
+        "id": "leveraged-long-liquidations",
+        "name": "Reported leveraged-long liquidations and sell-program claims",
+        "scope": "BTCUSD; intraday forced-selling amplification and ETF absorption, conditional on initiating shocks originating in other processes.",
+        "subtopics": [
+          "HFT/algo sell-ignition claims triggering levered-long stop-outs (source allegations)",
+          "Spoofing claims (unverified source framing)",
+          "ETF dip-buying absorption; rinse-and-repeat cycles"
+        ],
+        "mechanism": "Intraday forced-selling amplifier, conditional on initiating shocks from other processes (macro data, tech selloffs, war headlines, issuer selling bursts). Sell momentum attributed by the source to HFT/algo programs coincides with BTC slides and claimed stop-outs of leveraged longs — allegations, not verified microstructure; the pattern does not identify the initiating cause or prove remaining forced supply. The same source interprets IBIT/ETF inflows ($734M, $596M, $437M, ~$500M reports) as offsetting the declines; these do not verify proprietary buying, execution timing or how much forced supply was absorbed. Repeated same-source descriptions are not independent corroboration. Potential stabilization: if forced selling subsides or bids absorb it, pressure may ease; neither exhaustion nor absorption is established by these reports; rebuilt leverage recreates vulnerability. Spoofing framings remain unverified claims. Reaction strength: attributed slides unmeasured; absorption amounts are flows, not returns; strength conditional on prevailing leverage and the initiating shock's size.",
+        "positive_change": {
+          "scenario": "ETF absorption of forced selling during shakeouts",
+          "effect": "Slides cushioned or stabilized",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Sell ignition coinciding with levered-long stop-outs",
+          "effect": "The source attributes slides to sell programs and long stop-outs; the mechanism could amplify a separate shock, but HFT/spoofing and exact causal sequence are unverified.",
+          "basis": "supported"
+        },
+        "business_as_usual": "The claimed recurring pattern and evolving leverage state imply neither unchanged volatility nor an inactive channel.",
+        "ambiguity": "Initiating shocks come from other processes; spoofing claims unverified; single source family; episodes may be same-day repeats.",
+        "evidence_limits": "No measured returns; manipulation claims unverified; initiating shocks unidentified; one source family.",
+        "observed_strength": [
+          {
+            "event": "Recurring sell-ignition claims",
+            "reported_response": "Bitcoin slides; ETFs buy half a billion; 'rinse, repeat'",
+            "limits": "unmeasured; source's attribution and allegations, not verified microstructure",
+            "evidence_ids": [
+              48525,
+              48623
+            ]
+          },
+          {
+            "event": "Spoofing-claim episode",
+            "reported_response": "BTC slides; BlackRock buys $734M on the lows; HFT algos claimed to spoof others into selling",
+            "limits": "manipulation claim unverified; amount is a fund flow",
+            "evidence_ids": [
+              44995
+            ]
+          },
+          {
+            "event": "Rout absorption episodes",
+            "reported_response": "during yesterday's rout IBIT bought $596M; 'mauled' with $437M bought after the slam; $80M BTC bought after an 'HFT-orchestrated dump'; IBIT daily flows +$751.6M",
+            "limits": "unmeasured; amounts are flows; same pattern across days; same-source family",
+            "evidence_ids": [
+              52012,
+              45814,
+              48782,
+              39443
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "HFT",
+                "HFTS",
+                "ALGO",
+                "ALGOS",
+                "HFT ALGOS"
+              ],
+              [
+                "SELL",
+                "SELLING",
+                "DUMP",
+                "DUMPS",
+                "IGNITION",
+                "ПРОДАЖА",
+                "СБРОС",
+                "STOP OUT",
+                "STOP-OUT",
+                "LIQUIDATION",
+                "LIQUIDATIONS",
+                "ЛИКВИДАЦИЯ",
+                "ЛИКВИДАЦИИ",
+                "MOMENTUM",
+                "МОМЕНТУМ",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bliquidat(?:e|es|ed|ion|ions)\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "LEVERED",
+                "LEVERAGED",
+                "ЛЕВЕРИДЖ",
+                "LONGS"
+              ],
+              [
+                "STOP",
+                "STOP-OUT",
+                "STOPPED OUT",
+                "LIQUIDATION",
+                "ЛИКВИДАЦИЯ",
+                "FORCED",
+                "ПРИНУДИТЕЛЬНО",
+                "MARGIN",
+                "МАРЖА",
+                "LIQUIDATED",
+                "LIQUIDATIONS",
+                "STOPPED OUT"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SPOOF",
+                "SPOOFING",
+                "SPOOFED",
+                "СПУФИНГ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "RINSE",
+                "RINSE. REPEAT",
+                "RINSE AND REPEAT"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "IBIT",
+                "GBTC",
+                "ARKB"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          48525,
+          44995,
+          52012
+        ]
+      },
+      {
+        "id": "corporate-treasury-btc-accumulation",
+        "name": "Corporate treasury Bitcoin accumulation programs",
+        "scope": "BTCUSD; announced corporate spot-BTC purchases, securities-financed purchase programs and adoption proposals (MicroStrategy/Strategy, MARA, Riot, Metaplanet and proposed adopters).",
+        "subtopics": [
+          "Executed corporate purchases (MicroStrategy/Strategy, MARA, Riot, Metaplanet)",
+          "Securities-financed purchase programs ($42B plan, convertibles, ATM issuance)",
+          "Analyst catalyst attribution and its bounds",
+          "Adoption proposals (Microsoft, GameStop, Amazon, Rumble, SOS, others)",
+          "MSTR equity reflexivity (top-100 market cap, Nasdaq-100 inclusion watch)",
+          "Tax and pause risks"
+        ],
+        "mechanism": "Corporate balance-sheet accumulation. Financed programs report repeated BTC purchases that may absorb offers: MicroStrategy bought roughly $17.5B over two months, plus MARA, Riot, Metaplanet and others. An analyst calls the purchases 'catalysts for price action' while noting they were not enough to clear $100K — a bounded effect. Financing plans ($42B program, upsized notes) signal future demand; adoption proposals (Microsoft item opposed by its board, GameStop considering) widen the prospective buyer base. Equity responses (GME +6.7% premarket; MSTR +9% premarket; Nasdaq-100 inclusion watch) are share-price channels, not BTC returns. Risk paths: a disclosed potential federal tax on unrealized gains and a reported buying pause would strain the buyer or reduce prospective buying — disclosure-based, not executed outflows. Purchases coincide with the post-election rally (shared attribution). Resumed funding and actual purchases could restore demand, while ETF outflows or other selling may offset it. Reaction strength: qualitative catalyst attribution only; isolated BTC return unmeasured.",
+        "positive_change": {
+          "scenario": "Programs execute; new corporates propose adoption",
+          "effect": "Supply absorption and sentiment support (bounded)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Buying pauses, tax strain, financing retreat",
+          "effect": "Persistent bid weakens or buyer is strained",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Purchase cadence and financing continue while tax and pause risks stay unresolved; holdings growth does not imply price invariance.",
+        "ambiguity": "Shared attribution with the post-election rally; catalyst claim is one analyst's; equity/index effects are not BTC channels.",
+        "evidence_limits": "One qualitative attribution; purchases are flows; equity responses are not BTC returns; tax risk is a disclosure.",
+        "observed_strength": [
+          {
+            "event": "Analyst attribution of MicroStrategy purchases",
+            "reported_response": "purchases are catalysts for price action but not enough to send BTC over $100K; $10B bought in one month",
+            "limits": "qualitative; explicitly bounded",
+            "evidence_ids": [
+              33823
+            ]
+          },
+          {
+            "event": "Executed purchase announcements",
+            "reported_response": "none isolated; 27,200 BTC/$2.03B; 55,500 BTC/$5.4B (avg ~$97,862); $4.6B in a week; $17.5B over two months; $209M eighth straight week (avg ~$98,000); 10.1K/$1.1B (avg $105,596); 7,633/$742.4M; MARA $615M; Riot 5,117/$510M and ~667/$67.5M",
+            "limits": "flow quantities and levels, not returns",
+            "evidence_ids": [
+              27302,
+              27307,
+              27434,
+              33785,
+              33787,
+              30531,
+              31763,
+              45262,
+              49041,
+              59964,
+              66956,
+              35555,
+              43293,
+              44027,
+              2334,
+              40624,
+              43992,
+              50761,
+              57444,
+              7622
+            ]
+          },
+          {
+            "event": "Financing programs",
+            "reported_response": "none isolated; $42B three-year plan; convertible notes upsized $1.75B→$2.6B; Riot $500M/$594.4M notes; $563M; $2B convertible",
+            "limits": "signaling only; no BTC responses",
+            "evidence_ids": [
+              21878,
+              21883,
+              21930,
+              31792,
+              30778,
+              40602,
+              44057,
+              63347,
+              71804,
+              33747,
+              22743
+            ]
+          },
+          {
+            "event": "Tax and pause risks",
+            "reported_response": "potential federal income tax on $18B unrealized gains (billions from next year); pause in aggressive buying with analyst takes",
+            "limits": "disclosure-based risk; no observed response",
+            "evidence_ids": [
+              59369,
+              63744
+            ]
+          },
+          {
+            "event": "Adoption proposals and equity responses",
+            "reported_response": "GME +6.7% premarket on considering Bitcoin; MSTR +9% premarket on purchases; Microsoft board recommends against; Nasdaq-100 inclusion watch; top-100 market cap",
+            "limits": "equity responses are not BTC returns; proposals are pre-adoption",
+            "evidence_ids": [
+              69754,
+              27310,
+              19285,
+              40310,
+              43333,
+              31763,
+              69426,
+              69423,
+              35122,
+              34038,
+              39141,
+              30534,
+              54697,
+              60451
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "MICROSTRATEGY",
+                "MSTR",
+                "$MSTR",
+                "STRATEGY",
+                "МИКРОСТРАТЕГИ",
+                "METAPLANET",
+                "МЕТАПЛАНЕТ",
+                "MARA",
+                "RIOT",
+                "RIOT PLATFORMS",
+                "GAMESTOP",
+                "GME",
+                "RUMBLE",
+                "SOS",
+                "WKSP",
+                "COSM",
+                "AMAZON"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "BOUGHT",
+                "BUYS",
+                "BUY",
+                "ACQUIRE",
+                "ACQUIRES",
+                "ACQUIRED",
+                "PURCHASE",
+                "PURCHASES",
+                "PURCHASED",
+                "ПОКУПКА",
+                "КУПИЛ",
+                "ПРИОБРЕЛ",
+                "INVEST",
+                "INVESTING",
+                "INVESTMENT",
+                "CONSIDERING",
+                "РАССМАТРИВАЕТ",
+                "ИНВЕСТИЦИИ",
+                "ИНВЕСТИРОВАТЬ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "MSTR",
+                "MICROSTRATEGY",
+                "METAPLANET"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CONVERTIBLE",
+                "NOTES",
+                "OFFERING",
+                "ATM SALES",
+                "DEBT",
+                "ОБЛИГАЦИИ",
+                "ОБЛИГАЦИЙ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "MICROSTRATEGY",
+                "MSTR",
+                "METAPLANET",
+                "RIOT"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "TREASURY",
+                "BALANCE SHEET",
+                "RESERVE ASSET"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NASDAQ-100",
+                "NASDAQ 100",
+                "MARKET CAP",
+                "РЫНОЧНАЯ КАПИТАЛИЗАЦИЯ",
+                "TOP 100"
+              ],
+              [
+                "MICROSTRATEGY",
+                "MSTR",
+                "STRATEGY",
+                "МИКРОСТРАТЕГИ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "MICROSTRATEGY",
+                "MSTR"
+              ],
+              [
+                "TAX",
+                "TAXES",
+                "НАЛОГ",
+                "НАЛОГИ",
+                "IRS",
+                "UNREALIZED",
+                "НЕРЕАЛИЗОВАННАЯ ПРИБЫЛЬ"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          33823,
+          59369,
+          45262
+        ]
+      },
+      {
+        "id": "fed-rates-inflation-data",
+        "name": "Fed rate path and US inflation data",
+        "scope": "BTCUSD; US monetary-policy decisions/guidance and inflation releases transmitted via financing conditions and risk appetite.",
+        "subtopics": [
+          "Fed rate decisions and guidance (first cut in four years, 50bps, whipsaw)",
+          "US inflation surprises (hot CPI, dollar and yields)",
+          "Broad Fed-comment cross-asset episodes",
+          "Within-release bounce-back observation"
+        ],
+        "mechanism": "Macro financing conditions. Fed easing supports risk appetite and financing: BTC whipsawed around the first cut in four years and rose 6% in the following 24 hours — two-way repricing within one event. Inflation surprises reprice the cut path: hotter-than-forecast CPI lifted the dollar and yields and knocked BTC 2.3% to a one-week low, framed as weighing on risky assets via cut prospects; a later report on the same release described gold and Bitcoin bouncing back — a within-episode recovery, not a separate event. A broad Fed-comment episode took BTC -3.6% over 3–4 hours alongside equities and gold, overlapping the Fed Bitcoin-ownership day (not isolated). Reversal: dovish surprises or falling yields restore the bid. Reaction strength: mixed, event-quantified (+6%, -2.3%, -3.6%); sign conditional on surprise direction and positioning.",
+        "positive_change": {
+          "scenario": "Dovish Fed surprise or rate cuts",
+          "effect": "BTC up (+6% in 24h after the cut)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hot inflation or hawkish Fed comments",
+          "effect": "BTC down (-2.3% CPI; -3.6% broad episode)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Data releases and Fed communications continue on schedule; sensitivity is event-dependent, not a standing beta.",
+        "ambiguity": "The -3.6% attribution is unspecified Fed comments, cross-asset, same-day overlap; the bounce is a later window of one CPI release.",
+        "evidence_limits": "Few quantified events; co-movement with equities/dollar not decomposed; one within-episode bounce.",
+        "observed_strength": [
+          {
+            "event": "First Fed cut in four years (50bps)",
+            "reported_response": "BTC whipsaws after the decision; +6% in the 24 hours since the cut",
+            "limits": "one event, two windows",
+            "evidence_ids": [
+              3222,
+              3456
+            ]
+          },
+          {
+            "event": "Hot January CPI",
+            "reported_response": "BTC falls 2.3% to a one-week low of $94,121 vs $96,517 before data; inflation 3.0% y/y, 0.5% m/m vs 2.9%/0.3% expected; dollar and yields rise",
+            "limits": "single event; co-movement not decomposed",
+            "evidence_ids": [
+              68289
+            ]
+          },
+          {
+            "event": "Same-release bounce",
+            "reported_response": "stocks and bonds slammed as rate-cut hopes evaporate; gold and Bitcoin bounce back",
+            "limits": "same CPI release, later window; within-episode recovery, not an independent episode",
+            "evidence_ids": [
+              68635
+            ]
+          },
+          {
+            "event": "Broad Fed-comment episode",
+            "reported_response": "BTC -3.6% over 3–4 hours alongside S&P -3.2%, NASDAQ -3.44%, gold -1.88%, AUDUSD -1.46%",
+            "limits": "overlaps the Powell Bitcoin-ownership day (-4.87%); shared attribution, not isolated",
+            "evidence_ids": [
+              45598,
+              45506
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "FED",
+                "FEDERAL RESERVE",
+                "ФРС",
+                "ФЕДЕРАЛЬНАЯ РЕЗЕРВНАЯ СИСТЕМА",
+                "POWELL",
+                "ПАУЭЛЛ",
+                "FOMC"
+              ],
+              [
+                "RATE CUT",
+                "RATE CUTS",
+                "INTEREST RATE",
+                "INTEREST RATES",
+                "CUT",
+                "CUTS",
+                "POLICY",
+                "GUIDANCE",
+                "СТАВКА",
+                "СТАВКИ",
+                "СТАВОК",
+                "СТАВКУ",
+                "СНИЖЕНИЕ СТАВКИ",
+                "СНИЖЕНИЕ СТАВОК",
+                {
+                  "kind": "regex",
+                  "pattern": "\\brates?\\b",
+                  "field": "original"
+                },
+                "RATE DECISION",
+                "HOLDS",
+                "HOLD",
+                "POLICY RATE",
+                "KEY RATE",
+                "КЛЮЧЕВУЮ СТАВКУ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CPI",
+                "INFLATION",
+                "ИНФЛЯЦИЯ",
+                "ИНФЛЯЦИИ",
+                "CPI DATA",
+                "ИНФЛЯЦИОННЫЕ ДАННЫЕ",
+                "PCE",
+                "PAYROLLS",
+                "NONFARM PAYROLLS",
+                "NFP",
+                "JOBS REPORT",
+                "JOBS DATA",
+                "EMPLOYMENT"
+              ],
+              [
+                "HOT",
+                "HIGHER",
+                "SURGE",
+                "SURGING",
+                "DATA",
+                "ДАННЫЕ",
+                "REPORT",
+                "ОТЧЕТ",
+                "ВЫШЕ",
+                "РОСТ",
+                "EXPECTED",
+                "ОЖИДАНИЯ",
+                "FORECAST"
+              ],
+              [
+                "US",
+                "U.S.",
+                "UNITED STATES",
+                "FED",
+                "США",
+                "ФРС",
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          3456,
+          68289,
+          45598
+        ]
+      },
+      {
+        "id": "tech-led-risk-off-deleveraging",
+        "name": "Big-tech selloff contagion and crypto derivatives de-risking",
+        "scope": "BTCUSD; equity-led risk-off shocks (AI/tech repricing) and associated crypto derivatives deleveraging.",
+        "subtopics": [
+          "AI/tech-led equity shock (DeepSeek, NVIDIA crash)",
+          "CME futures de-risking (negative basis, record open-interest decline)"
+        ],
+        "mechanism": "Equity-led risk-off contagion with crypto derivatives deleveraging. A tech/AI repricing (DeepSeek) sparked cross-market chaos — a 'bloodbath' in big-tech, Bitcoin and oil; the NVIDIA crash's ripple effects had CME traders rapidly de-risking: the BTC futures basis turned negative for the first time since August 2023 and notional open interest posted its largest-ever daily decline (17,225 BTC) — positioning metrics consistent with de-risking, not proof of forced spot selling; such deleveraging may amplify a separate shock. The trigger is exogenous to BTC; the proposed transmission runs through shared risk positioning and possible derivatives unwinds, not BTC fundamentals. Reversal: equity stabilization or improved risk appetite; basis normalization may help, while open-interest recovery can rebuild leverage rather than uniformly reduce risk; persistent pressure requires renewed equity weakness. Reaction strength: qualitative BTC decline ('bloodbath'), return unmeasured; basis sign and OI decline are quantified positioning metrics, not spot returns; strength conditional on the initiating equity shock.",
+        "positive_change": {
+          "scenario": "Tech stabilization with basis/OI normalization",
+          "effect": "Recovery of crypto risk positioning",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Tech-led equity shock with derivatives de-risking",
+          "effect": "BTC declines with deleveraging amplification",
+          "basis": "supported"
+        },
+        "business_as_usual": "Derivatives positioning and basis evolve continuously; no standing tech-contagion state between shocks.",
+        "ambiguity": "Single shock pair; BTC return unmeasured; OI/basis are derivatives metrics; CME de-risking may coincide with other pressures.",
+        "evidence_limits": "One episode pair; spot return unmeasured; quantified items are positioning metrics, not returns.",
+        "observed_strength": [
+          {
+            "event": "DeepSeek shock across markets",
+            "reported_response": "bloodbath in big-tech, Bitcoin and black gold; chaos across markets",
+            "limits": "qualitative; BTC return unmeasured",
+            "evidence_ids": [
+              60184
+            ]
+          },
+          {
+            "event": "NVIDIA crash ripple / CME de-risking",
+            "reported_response": "CME traders rapidly de-risking; BTC futures basis fell to negative for the first time since August 2023; notional OI largest daily decline ever of 17,225 BTC",
+            "limits": "derivatives positioning metrics, not spot returns",
+            "evidence_ids": [
+              60538
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "DEEPSEEK",
+                "ДЕПСИК",
+                "ДИПСИК",
+                "NVIDIA",
+                "NVDA",
+                "ЭНВИДИА",
+                "НВИДИА"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "MARKETS",
+                "РЫНКИ",
+                "CHAOS",
+                "ХАОС",
+                "BLOODBATH",
+                "CRASH",
+                "КРАХ",
+                "BIG TECH",
+                "BIG-TECH"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CME",
+                "CME GROUP",
+                "ЧИКАГСКАЯ ТОВАРНАЯ БИРЖА"
+              ],
+              [
+                "BASIS",
+                "OPEN INTEREST",
+                "NOTIONAL OI",
+                "OI",
+                "DE-RISKING",
+                "DERISKING",
+                "DE-RISK",
+                "ДЕ-РИСКИНГ",
+                "FUTURES",
+                "ФЬЮЧЕРСЫ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BIG TECH",
+                "BIG-TECH",
+                "КРУПНЫЕ ТЕХКОМПАНИИ",
+                "TECH"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "BLOOD",
+                "SLAM",
+                "SELLOFF",
+                "ПРОДАЖА"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          60184,
+          60538
+        ]
+      },
+      {
+        "id": "war-headline-haven-rotation",
+        "name": "War headlines and cross-asset haven rotation",
+        "scope": "BTCUSD; geopolitical conflict/peace headlines and associated gold/bond/oil rotation.",
+        "subtopics": [
+          "Middle East escalation headlines and strikes (missiles, dockworkers)",
+          "Gold-vs-crypto pair-trade framing",
+          "Iran explosion footage and denial dumps",
+          "Repeated false-escalation batches",
+          "Ceasefire-rumor drops (sign instability)"
+        ],
+        "mechanism": "Geopolitical headline rotation. War-escalation headlines trigger risk-off with explicit cross-asset pairing: strikes (missiles, dockworkers) sent oil, gold and bonds up while big-tech and Bitcoin were 'battered'; a 'buy gold/sell crypto' war pair-trade framing recurred; BTC 'instadumps' on Iran explosion footage and 'dumps more' on denial of an attack — headline-reactive in both confirmation states; repeated 'imminent war' batches still coincided with dumps. Competing path: BTC also dropped on Ukraine-Russia ceasefire rumors — the sign is not a stable haven/risk mapping. Confirmed de-escalation would be expected to restore risk appetite, but that direction was not observed. Reaction strength: reported declines across war headlines, magnitude unmeasured; repeated source framing is not independent confirmation; opposing gold bid documented; the ceasefire-rumor drop complicates direction.",
+        "positive_change": {
+          "scenario": "Confirmed de-escalation restoring risk appetite",
+          "effect": "Expected recovery; not observed — the ceasefire-rumor episode fell instead",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "War-escalation headlines or strikes",
+          "effect": "BTC dumps/battered with gold and bonds bid",
+          "basis": "supported"
+        },
+        "business_as_usual": "The Middle East headline cycle continues; repeated alarms occurred without confirmed escalation; no assumption of an inactive channel.",
+        "ambiguity": "The ceasefire drop contradicts a simple haven mapping; attribution is headline-level; pair-trade framing is the source's; no causal link given for the ceasefire drop.",
+        "evidence_limits": "Attributed dumps without sizes; repeated same-theme headlines; no verified escalation outcomes; ceasefire episode unexplained.",
+        "observed_strength": [
+          {
+            "event": "Strikes (missiles and dockworkers)",
+            "reported_response": "oil, gold and bonds surge; big-tech and Bitcoin battered",
+            "limits": "unmeasured",
+            "evidence_ids": [
+              8591
+            ]
+          },
+          {
+            "event": "War pair-trade framing",
+            "reported_response": "gold pumps, Bitcoin dumps; buy gold/sell crypto on WW3 activated again",
+            "limits": "source's pair-trade framing; unmeasured",
+            "evidence_ids": [
+              9031
+            ]
+          },
+          {
+            "event": "Iran explosion footage and denial",
+            "reported_response": "BTC instadumps on footage; dumps more on denial of an attack on Iran",
+            "limits": "unmeasured; headline-reactive both ways; no confirmed attack",
+            "evidence_ids": [
+              11146
+            ]
+          },
+          {
+            "event": "Repeated 'imminent war' batches",
+            "reported_response": "BTC dumps; 'pricing in 8 of the last 0 escalations'",
+            "limits": "unmeasured; sarcastic phrase, not a counted sample",
+            "evidence_ids": [
+              12944
+            ]
+          },
+          {
+            "event": "War rumors vs ceasefire rumors",
+            "reported_response": "BTC drops on Iran-Israel war rumors (before) and on Ukraine-Russia ceasefire rumors (now)",
+            "limits": "unmeasured; sign instability; one comparative item",
+            "evidence_ids": [
+              65652,
+              66441
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "WAR",
+                "ВОЙНА",
+                "ВОЙНЫ",
+                "ВОЙНЕ",
+                "WW3",
+                "МИРОВАЯ ВОЙНА",
+                "MIDDLE EAST",
+                "БЛИЖНИЙ ВОСТОК",
+                "IRAN",
+                "ИРАН",
+                "ИРАНА",
+                "ISRAEL",
+                "ИЗРАИЛЬ",
+                "ИЗРАИЛЯ",
+                "UKRAINE",
+                "УКРАИНА",
+                "УКРАИНЫ",
+                "CEASEFIRE",
+                "ПЕРЕМИРИЕ",
+                "MISSILE",
+                "MISSILES",
+                "РАКЕТЫ",
+                "ESCALATION",
+                "ЭСКАЛАЦИЯ",
+                "STRIKE",
+                "STRIKES",
+                "УДАРЫ",
+                "DOCKWORKERS"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "GOLD",
+                "ЗОЛОТО",
+                "ЗОЛОТА",
+                "DUMP",
+                "DUMPS",
+                "СБРОС",
+                "BATTERED",
+                "MARKETS",
+                "РЫНКИ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "PAIR TRADE",
+                "BUY GOLD/SELL CRYPTO",
+                "GOLD PUMPS",
+                "WAR PAIR TRADE"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BUY GOLD/SELL CRYPTO",
+                "WAR PAIR TRADE"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          9031,
+          11146,
+          65652
+        ]
+      },
+      {
+        "id": "crypto-infrastructure-distress",
+        "name": "Crypto market infrastructure distress (hacks, probes, protocol liabilities)",
+        "scope": "BTCUSD; distress at core crypto market infrastructure: exchange hacks, probes of market rails, protocol liabilities, platform wind-downs.",
+        "subtopics": [
+          "Exchange hack (Bybit $1.4B) with attribution and laundering follow-up",
+          "Stablecoin-issuer probe (Tether/FBI report)",
+          "Protocol liabilities (Thorchain)",
+          "Exchange wind-down (DMM Bitcoin)"
+        ],
+        "mechanism": "Infrastructure distress shocks. A confirmed massive exchange hack ($1.4B at Bybit) undermined confidence in market plumbing — Bitcoin and Ether 'tumble' (attributed; the stolen dollar value is incident scale, not a BTC return). Follow-on: North Korean actors converted some stolen assets to Bitcoin across thousands of addresses, with further laundering and eventual fiat conversion expected — a prospective, unmeasured flow, distinct from executed BTC-to-fiat sales. A report that the FBI is investigating Tether made BTC fall — enforcement risk transmitted via the dominant stablecoin rail (report stage). Protocol distress (Thorchain's ~$200M of reported unpayable BTC/ETH-denominated liabilities) and an exchange wind-down (DMM Bitcoin) are latent forced-flow risks without observed responses. Reversal: containment, asset recovery or restored confidence; attribution may be shared with concurrent weakness. Reaction strength: two attributed falls, unmeasured; other distress items have no reported BTC response, which does not establish a quiet market.",
+        "positive_change": {
+          "scenario": "Containment, asset recovery, restored confidence",
+          "effect": "Stabilization; not observed in window",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Exchange hacks, probes of market rails, protocol defaults",
+          "effect": "BTC tumbles/falls; prospective laundering flow",
+          "basis": "supported"
+        },
+        "business_as_usual": "Laundering processes, wind-downs and regulatory processes proceed over time; infrastructure operates between shocks.",
+        "ambiguity": "Tumble attribution may be shared with broader selloff; laundering timing/size unknown; Tether item is a report; Thorchain resolution unknown.",
+        "evidence_limits": "Two attributed falls, unmeasured; remaining items have no reported responses; laundering pressure is prospective only.",
+        "observed_strength": [
+          {
+            "event": "Bybit hack confirmation",
+            "reported_response": "Bitcoin and Ether tumble as Bybit confirms a massive $1.4B hack",
+            "limits": "unmeasured; stolen value is incident scale, not a BTC return",
+            "evidence_ids": [
+              73429
+            ]
+          },
+          {
+            "event": "DPRK attribution and laundering follow-up",
+            "reported_response": "TraderTraitor actors converted some stolen assets to Bitcoin across thousands of addresses; further laundering and eventual fiat conversion expected",
+            "limits": "prospective flow; distinct from executed BTC-to-fiat sales; no price response reported",
+            "evidence_ids": [
+              77014
+            ]
+          },
+          {
+            "event": "Report of FBI investigating Tether",
+            "reported_response": "Bitcoin falls",
+            "limits": "unmeasured; report stage",
+            "evidence_ids": [
+              19716
+            ]
+          },
+          {
+            "event": "Thorchain liabilities and DMM wind-down",
+            "reported_response": "none reported; ~$200M BTC/ETH-denominated liabilities reported unpayable; DMM Bitcoin to shut down and sell assets; FSA improvement order; NK theft allegation",
+            "limits": "latent risks; no responses",
+            "evidence_ids": [
+              59531,
+              36561,
+              5961,
+              47759
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "HACK",
+                "HACKED",
+                "HACKER",
+                "ВЗЛОМ",
+                "ВЗЛОМАЛИ",
+                "ХАКЕР",
+                "ХАКЕРА",
+                "BYBIT",
+                "БАЙБИТ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "ETHER",
+                "ETH",
+                "ЭФИР",
+                "CRYPTO",
+                "КРИПТО",
+                "EXCHANGE",
+                "БИРЖА",
+                "TUMBLE",
+                "TUMBLES",
+                "КРАЖА",
+                "HACK",
+                "HACKED",
+                "BREACH"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "BYBIT",
+                "THORCHAIN",
+                "DMM BITCOIN"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "TETHER",
+                "ТЕЗЕР",
+                "FBI",
+                "ФБР"
+              ],
+              [
+                "INVESTIGATION",
+                "INVESTIGATING",
+                "INVESTIGATE",
+                "PROBE",
+                "РАССЛЕДОВАНИЕ",
+                "РАССЛЕДОВАНИИ",
+                "BITCOIN",
+                "БИТКОИН"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "CRYPTOCURRENCY",
+                "КРИПТО",
+                "TETHER"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "THORCHAIN",
+                "ТОРЧЕЙН",
+                "DMM BITCOIN",
+                "DMM"
+              ],
+              [
+                "LIABILITIES",
+                "ОБЯЗАТЕЛЬСТВА",
+                "SHUT DOWN",
+                "ЗАКРЫВАЕТСЯ",
+                "ЗАКРЫТИЕ",
+                "SELL ASSETS",
+                "ПРОДАЖА АКТИВОВ",
+                "CANNOT AFFORD"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NORTH KOREA",
+                "СЕВЕРНАЯ КОРЕЯ",
+                "LAUNDERING",
+                "ОТМЫВАНИЕ",
+                "LAUNDERED",
+                "TRADERTRAITOR"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "STOLEN",
+                "КРАЖА",
+                "HACK",
+                "ВЗЛОМ"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          73429,
+          19716,
+          77014
+        ]
+      },
+      {
+        "id": "memecoin-market-contagion",
+        "name": "Memecoin episodes and crypto-market contagion",
+        "scope": "BTCUSD; memecoin launches and distress spilling into the broader crypto market.",
+        "subtopics": [
+          "Trump memecoin launch (buying fever, then market disruption)",
+          "Solana meme-coin-driven selloff"
+        ],
+        "mechanism": "Memecoin spillover, two-sided. Memecoin mania lifted BTC — fresh record highs as the Trump meme coin 'sparked buying fever'; the same launch then 'briefly disrupted crypto markets' and BTC 'retreated from its record high' — liquidity rotation/disruption, with the coin framed as signaling potential support for crypto-friendly policies (policy-expectation overlay). Separately, distress in Solana's meme coin 'partly drove' a broader selloff in which BTC hit a three-month low below $90,000 (analyst attribution; further-decline and ETF-outflow forecasts are hypothetical). The event class carries both signs: fever (up) and disruption/rotation (down); a fading frenzy cuts both the fever bid and the disruption drag. Reaction strength: both signs attributed, unmeasured; the sub-$90K break is a level, not a return.",
+        "positive_change": {
+          "scenario": "Memecoin frenzy spillover",
+          "effect": "BTC record highs (fever episode)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Launch disruption or meme-coin distress",
+          "effect": "BTC retreat; participation in broader selloff",
+          "basis": "supported"
+        },
+        "business_as_usual": "Memecoin cycles persist; BTC linkage varies by episode; no permanent spillover direction.",
+        "ambiguity": "Trump-policy overlay; Solana attribution is an analyst's 'partly'; the same launch produced opposite reported effects on different days.",
+        "evidence_limits": "Two episodes; unmeasured moves; analyst attribution; opposite effects in separate reports about one launch; no isolated response window.",
+        "observed_strength": [
+          {
+            "event": "Trump memecoin launch",
+            "reported_response": "BTC at fresh record highs as the coin sparks buying fever; then BTC retreated from its record high after the launch, which briefly disrupted crypto markets; initial $15B market cap; mixed reactions",
+            "limits": "two reports, opposite directions; unmeasured",
+            "evidence_ids": [
+              56692,
+              56946
+            ]
+          },
+          {
+            "event": "Solana meme-coin-driven selloff",
+            "reported_response": "BTC hit a three-month low below $90,000 in a broader selloff partly driven by Solana's meme coin; analyst sees a potential 10% near-term decline to the low $80Ks; ETFs likely facing bigger outflows; a drop in Treasury yields could eventually lift",
+            "limits": "analyst attribution 'partly'; level not a return; forecasts hypothetical",
+            "evidence_ids": [
+              74835
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "MEMECOIN",
+                "MEME COIN",
+                "MEME COINS",
+                "МЕМКОИН",
+                "МЕМ-КОИН",
+                "МЕМКОИНА",
+                "МЕМКОИНЫ"
+              ],
+              [
+                "BITCOIN",
+                "BTC",
+                "БИТКОИН",
+                "CRYPTO",
+                "КРИПТО",
+                "MARKETS",
+                "РЫНКИ",
+                "LAUNCH",
+                "ЗАПУСК",
+                "DISRUPT",
+                "FEVER"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SOLANA",
+                "СОЛАНА",
+                "SOL"
+              ],
+              [
+                "MEME COIN",
+                "MEMECOIN",
+                "МЕМКОИН",
+                "MELTDOWN",
+                "SELLOFF",
+                "ПРОДАЖА"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          56692,
+          56946,
+          74835
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Satoshi Nakamoto name-reveal news: BTC little changed — muted identity shock without a distinct economic channel (9870).",
+      "Whale wallet transfer (Tesla $225M to unknown wallets): a transfer is not a verified disposal; no price response (14823).",
+      "BTC-DeFi (BTCfi) buildout (Lombard/Binance Labs, Chainlink/Spiderchain, Morpho/Coinbase BTC-backed loans): developments without observed BTC responses (15265, 19686, 56170, 55474).",
+      "ETF custodian additions after an FBI warning (21Shares): no observed response (2062).",
+      "Retail adoption infrastructure (Brazil Bitcoin ATM proliferation): adoption metric without a price response (39198).",
+      "Landmark individual tax case (ordered key disclosure, $124M): no observed response; jurisdictional tax treatment covered within the sovereign card (52004).",
+      "SolvBTC scrutiny of BTC-derivatives transparency and liquidity: concerns without an observed response (55637).",
+      "Generic multi-factor price explainers without a single attributable process (14235).",
+      "BTC-collateralized dollar lending platform (Cantor/Tether): proposal/forecast stage; no observed BTC response (33429, 33942)."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

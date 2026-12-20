@@ -1,0 +1,31 @@
+{
+  "version": "btc-background-asset-v2",
+  "instrument": "BTCUSD",
+  "asset_name": "Bitcoin priced in US dollars (BTC-USD)",
+  "asset_aliases": [
+    "Bitcoin",
+    "BTC",
+    "XBT",
+    "BTC/USD",
+    "BTCUSD",
+    "XBT/USD",
+    "XBTUSD",
+    "BTC/USDT",
+    "BTCUSDT",
+    "биткоин",
+    "биткойн"
+  ],
+  "evidence_reference_pattern": "\\b(?:bitcoin|BTC|XBT|BTCUSD|XBTUSD|BTCUSDT|XBTUSDT|BTCUSDC)\\b|\\b(?:BTC|XBT)\\s*[/_-]\\s*(?:USD|USDT|USDC)\\b|битко[ий]н\\w*",
+  "profile": [
+    "Target: Bitcoin priced in USD. Judge evidence about BTC itself, not a related equity, fund ticker, altcoin, generic crypto trend or the presence of a Bitcoin-branded company/source name. Related funds and companies can supply evidence only when the original text explicitly connects the reported fact to Bitcoin. Preserve the actual actor, affected asset, beneficiary, action status and benchmark; do not add facts from familiarity with the entity.",
+    "Explained BTC price response: identify what Bitcoin did and the particular catalyst the source says caused or supported that move. A named policy decision, actual release outcome, specific agreement, material flow, exchange incident or reported BTC purchase/sale can qualify. Macro tailwinds, US macro weakness, risk-off, bullish momentum, a weaker dollar or rising yields alone do not identify a catalyst. A nearby BTC price quotation does not turn an analyst forecast or possible future rebalancing into an explanation of the observed move. If no separate qualifying fact exists, exclude. Preserve source attribution as a reported explanation, not independently proven causality.",
+    "Concrete BTC facts without a reported price move: retain material completed BTC purchases/sales, measured aggregate net investment flows, consequential funding/collateral changes, substantial market-liquidity deterioration, material network/custody disruption, and implemented or firmly committed access changes. State the actual BTC quantity, value, market breadth or economic consequence when reported. Explain the transmission conditionally; do not invent a BTC price response or assume a fixed direction.",
+    "BTC materiality must be supported by reported scale, breadth or a consequential BTC-specific financing/access mechanism. Apply the same standard to purchases and sales. Do not invent a dollar cutoff or call a transaction trivial merely because the overall BTC market is large. Conversely, a familiar large company, fund or platform does not make every action material. A debt-driven BTC disposal or concrete collateral constraint can reveal an important financing-to-supply mechanism; if consequential scale or BTC linkage is unresolved, use uncertain rather than assert a material forced sale or dismiss it automatically. Clearly immaterial events are excluded.",
+    "Bitcoin fund flows: distinguish measured net inflows/outflows or primary creations/redemptions from secondary-market turnover, gross transactions, AUM, price appreciation and custody balances. An individual investor buying/selling fund shares does not by itself prove a primary redemption or a matching spot-BTC purchase/sale. Retain material aggregate net-flow evidence with its reported period and attribution. Do not turn crypto-wide or mixed-asset amounts into Bitcoin amounts, and do not infer net flows from the word purchased alone.",
+    "BTC treasury and reserves: distinguish incremental purchases/disposals from holdings disclosures, mark-to-market gains/losses and an unchanged intention to hold. A declining valuation, old stockpile or unchanged no-sale stance alone is not a new supply/demand development. Zero purchases over a week does not establish a material withdrawal of demand without a reported change in the buying program or a meaningful comparison. A genuinely new material commitment not to sell may qualify, but preserve whether it changes policy. Equity fundraising, board permission, purchase hints or an unspecified future reserve do not establish completed or funded BTC buying.",
+    "BTC regulatory and product status: an ETF application, review extension, proposal or announced intention to develop a product is not approval, launch or actual market access. Without a qualifying observed BTC response, potentially material unapproved or unresolved initiatives are uncertain; routine procedural updates with no meaningful change are excluded. Material approvals, actual launches, binding restrictions or firm commitments with clear scope may qualify without a price reaction. A product for a few clients or first merchant acceptance is not automatically a material BTC demand change; require supported scale or consequential market scope.",
+    "BTC supply and mining: ordinary wallet movement, exchange deposits, custody relocation and government seizure transfers are not verified sales. Miner cost/AUM/asset-valuation reports alone do not demonstrate changed BTC issuance or available selling supply. Mining costs do not mechanically change protocol issuance. A former miner bankruptcy or asset auction requires evidence of consequential current BTC exposure, output, holdings, funding or disposals; do not invent a forced-sale channel from the company label.",
+    "BTC market stress: material measured BTC depth/liquidity deterioration, exchange withdrawal freezes, collateral-rule changes and demonstrated ongoing forced flows can qualify. A liquidation tally may be an effect/amplifier of the BTC move; do not reverse it into the initiating cause. Unspecified manipulation accusations amid a price swing do not establish why BTC moved. Preserve rumors as rumors and reports as reports; do not assert confirmation or sale execution merely from wording proximity.",
+    "Apply both admission routes to the entire original source. Forecast-led reports can qualify when they separately establish a concrete material BTC fact or a clearly attributed observed BTC response. Related BTC flow figures and consequences within one event are not automatically a digest. If the reason cannot name the qualifying catalyst/action/measurement and explain its BTC connection without adding facts, choose exclude or uncertain according to the shared rules, not include."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "gold-v23": {
+    "policy": {
+      "asset": "gold",
+      "worldview_family": "light-worldview-v2.5.15",
+      "recent": "worldview-keywords-and-background",
+      "background_version": "v4"
+    },
+    "workflow_sha256": "fac7edcb11c5749ed9941f22be2fc274d7a0c07414e25970fb58dbd17ffc7bfc",
+    "recipe_sha256": "ff86c8a7afdd4b6042c6a5d29fe6b98279e67efc4f55725fddfe86bbfd722303"
+  },
+  "btc-v8": {
+    "policy": {
+      "asset": "btc",
+      "worldview_family": "universal-worldview-v2",
+      "recent": "high",
+      "parent_dataset": "btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1",
+      "background_version": "v4"
+    },
+    "recipe_sha256": "ad0010ad6dfe5f725104f2b8a34f3b942682090f5cab3ace947562a68a3eaa17"
+  },
+  "mx-bgh-v2": {
+    "policy": {
+      "asset": "mx",
+      "worldview_family": "universal-worldview-v6.3-simple",
+      "recent": "high",
+      "parent_dataset": "mx_judge_dated_series_20261206_v1",
+      "background_version": "v4"
+    },
+    "recipe_sha256": "fbfa59005ff0dba031290c4ed0f52dde10d69ae424ff0f3f460fbc21aeeeafbd"
+  },
+  "brent-sol-v1": {
+    "policy": {
+      "asset": "oil",
+      "worldview_family": "oil-brent-worldview-v2-marketfeed",
+      "recent": "high",
+      "configuration_version": "oil-judge-v1-worldv2-glm53-low",
+      "background_version": "v1"
+    },
+    "workflow_sha256": "f16faa604970766dc82534890065f9c44855c744541db01bf0d25b6cb45e78e5",
+    "recipe_sha256": "49638088af8a6a96a2cb34b1ed1cbe924a803ade20b318093bf514b13a307d2b"
+  },
+  "nasdaq-sol-v1": {
+    "policy": {
+      "asset": "ndx",
+      "worldview_family": "nq-worldview-v1-marketfeed",
+      "recent": "high",
+      "configuration_version": "nq-judge-v11-worldv1-glm53-low",
+      "background_version": "v1"
+    },
+    "workflow_sha256": "41b9d9b615a35b6034ae53004160f571a720ec9f1eb5be1064f0ce6cc0e5d465",
+    "recipe_sha256": "098d789ebede00150a8924045b059ff85f82ce154149e416ff75c4460540c38c"
+  },
+  "usdrub-sol-hm-v1": {
+    "policy": {
+      "asset": "si",
+      "worldview_family": "usdrub-worldview-v1-two-source",
+      "recent": "high-and-medium",
+      "configuration_version": "si-judge-v11-worldv1-glm53-low",
+      "background_version": "v4"
+    },
+    "workflow_sha256": "5748b6be011ba5d9cf2e97a98272f87fa7cc423c1d0045c3842b7c3c69d79ca0",
+    "recipe_sha256": "7ecd1589245b433a226162279016acdde9e2e0e2b4ed0c0816b37b4e6422feaf"
+  },
+  "btc-worldv71-v1": {
+    "policy": {
+      "asset": "btc",
+      "worldview_family": "universal-worldview-v7.1-event-vocabulary",
+      "recent": "high",
+      "background_version": "v4",
+      "configuration_version": "btc-judge-v1-worldv71-glm53-low",
+      "worldview_id": "btc/universal-worldview-v7.1-event-vocabulary-source-reviewed-v1_cutoff_2024-07-01_b144eb5484c1"
+    },
+    "recipe_sha256": "5e6a2911705320d3ef95371e2a5204a116eace2c9f570245bd9cb171edacb713",
+    "workflow_sha256": "6acf875d34a7d2ca5906dfb288838c71a9d817e61f7350ed60d68837bd02a349",
+    "native_background_baseline": {
+      "btc_judge_background_v4": {
+        "path": "worldview_create/background_versions/v4-btc-v12-20230101-20261203-r1/publication.json",
+        "sha256": "407b9e916f8828ba99c0a84b2552707faf4939f4d9832b07165259c852d4e64d",
+        "snapshot": "copy"
+      }
+    }
+  },
+  "mx-judge14-v1": {
+    "policy": {
+      "asset": "mx",
+      "worldview_family": "universal-worldview-v6.3-simple",
+      "recent": "high",
+      "background_version": "v4",
+      "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+      "worldview_id": "mx/universal-worldview-v6.3-simple-source-reviewed-max-v1_cutoff_2025-10-20_5fc783b87700"
+    },
+    "recipe_sha256": "edaa9f1e9d4941f4a3545afa1016f89c92bb83fb62bb9935fbcddee6153c2137",
+    "workflow_sha256": "c89fccb830b4d293b52992eb93583bc28f6fa17688ac549e5677309b3c231081",
+    "native_background_baseline": {
+      "mx_judge_bg_markettwits": {
+        "path": "worldview_create/background_versions/v4-mx-v3-c4-tagsv6-20230101-20261204-r2/markettwits/publication.json",
+        "sha256": "42322a63fb61b0dcc88135b7e4f22b7b1e3dfc39b0e1ca5da2dac08f9c9d21cb",
+        "snapshot": "copy"
+      },
+      "mx_judge_bg_marketfeed": {
+        "path": "worldview_create/background_versions/v4-mx-v3-c4-tagsv6-20230101-20261204-r2/marketfeed/publication.json",
+        "sha256": "088a4b4e805c07cf49e1c1d69bd05264824c494ffaae1f33e8e1863e767ff7fb",
+        "snapshot": "copy"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "asset-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-nq-marketfeed-20261208-r1",
+  "instrument": "NQ1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-07T20:14:26.000001Z",
+    "cutoff_exclusive_utc": "2026-12-07T20:14:26.000001Z"
+  },
+  "published_at_utc": "2026-12-08T06:52:54.785560Z",
+  "coverage_note": "Frozen locally cached MarketFeed candidates through the exclusive cutoff. The final day is partial.",
+  "run_id": "marketfeed_response_v2prompt_v3retrieval_added8_20261208_v1",
+  "pipeline_version": "universal-background-runner-v1.4-selected-terminal-client",
+  "summary": {
+    "path": "worldview_create/background_versions/v4-nq-marketfeed-20261208-r1/summary.json",
+    "sha256": "2537dac82ad82d98b99d8379f0e3e3c41c5ba61913083995cfefc2f85ee7333e"
+  },
+  "decisions": {
+    "path": "worldview_create/background_versions/v4-nq-marketfeed-20261208-r1/decisions.jsonl",
+    "sha256": "3ede27f8dbcb55ce91e5bbda70fde73d5fb9e1897cf8d50daabe21fc93ab436b"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v1",
+    "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+    "build_id": "marketfeed_from20230101_reconciliation_20261202_v1",
+    "counts": {
+      "input": 1626,
+      "eligible": 1626,
+      "excluded": 0
+    },
+    "digest_version": "marketfeed-digest-v2-structure",
+    "threshold_percent": 80.0,
+    "window_minutes": 120,
+    "deduplication_enabled": true
+  }
+}

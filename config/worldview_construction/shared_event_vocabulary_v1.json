@@ -1,0 +1,377 @@
+{
+  "version": "shared-event-vocabulary-v1",
+  "schema_version": "shared-event-vocabulary-catalogue-v1",
+  "status": "offline_candidate",
+  "matcher_version": "shared-typed-keyword-matcher-v2",
+  "normalizer_policy": "conservative-v3",
+  "purpose": "Retrieval recommendations only; no economic evidence, asset relevance, reaction strength or topic quota.",
+  "entries": [
+    {
+      "id": "inflation_releases",
+      "label": "Inflation releases and revisions",
+      "keyword_rules": [
+        [
+          [
+            "CPI",
+            "PCE",
+            "PPI",
+            "consumer price index",
+            "producer price index",
+            "core inflation",
+            "индекс потребительских цен",
+            "инфляция"
+          ],
+          [
+            "actual",
+            "expected",
+            "forecast",
+            "data",
+            "report",
+            "release",
+            "print",
+            "inflation",
+            "факт",
+            "прогноз",
+            "данные",
+            "выросла",
+            "снизилась",
+            "est",
+            "prev"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US CPI ACTUAL 3.3% EXPECTED 3.4%",
+        "US CORE PCE DATA RELEASED",
+        "Инфляция: факт 5%, прогноз 4%",
+        "US CPI (M/M): 0.0% (EST 0.1%; PREV 0.3%)"
+      ],
+      "negative_examples": [
+        "A company raises its product prices",
+        "A utility increases its electricity tariff"
+      ]
+    },
+    {
+      "id": "employment_releases",
+      "label": "Employment releases and labour-market revisions",
+      "keyword_rules": [
+        [
+          [
+            "NFP",
+            "nonfarm payrolls",
+            "non-farm payrolls",
+            "non farm payrolls",
+            "US payrolls",
+            "U.S. payrolls",
+            "US jobs report",
+            "jobless claims",
+            "initial claims",
+            "заявки на пособие по безработице"
+          ]
+        ],
+        [
+          [
+            "payrolls",
+            "employment report",
+            "unemployment rate",
+            "уровень безработицы"
+          ],
+          [
+            "US",
+            "U.S.",
+            "United States",
+            "Fed",
+            "США"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NON FARM PAYROLLS ACTUAL 272K EXPECTED 185K",
+        "US UNEMPLOYMENT RATE ACTUAL 4.0%",
+        "US INITIAL CLAIMS RISE"
+      ],
+      "negative_examples": [
+        "A company changes its payroll provider",
+        "A company adds 20 jobs"
+      ]
+    },
+    {
+      "id": "central_bank_policy",
+      "label": "Central-bank decisions, guidance and projections",
+      "keyword_rules": [
+        [
+          [
+            "Fed",
+            "Federal Reserve",
+            "FOMC",
+            "Powell",
+            "BoJ",
+            "Bank of Japan",
+            "ECB",
+            "European Central Bank",
+            "CBR",
+            "Bank of Russia",
+            "ФРС",
+            "Банк России",
+            "ЦБ РФ",
+            "Банк Японии",
+            "ЕЦБ"
+          ],
+          [
+            {
+              "kind": "regex",
+              "pattern": "\\brates?\\b",
+              "field": "original"
+            },
+            "interest rate",
+            "policy target range",
+            "policy target",
+            "policy rate",
+            "projections",
+            "dot plot",
+            "guidance",
+            "hawkish",
+            "dovish",
+            "easing",
+            "tightening",
+            "inflation",
+            "median view",
+            "ставка",
+            "ставки",
+            "ставку",
+            "ставок",
+            "прогноз",
+            "денежно-кредитная политика",
+            "инфляция"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "BOJ RATE DECISION ACTUAL 0.5%",
+        "FED OFFICIALS MEDIAN VIEW OF THE FED FUNDS RATE AT END-2024 5.1%",
+        "FED: REDUCE POLICY TARGET RANGE WHEN INFLATION CONFIDENCE IMPROVES",
+        "Банк России повысил ставку"
+      ],
+      "negative_examples": [
+        "A local bank changes its interest rate",
+        "A company hires a Fed veteran",
+        "Powell joins a charity dinner"
+      ]
+    },
+    {
+      "id": "sovereign_yield_repricing",
+      "label": "Sovereign yields and policy-rate repricing",
+      "keyword_rules": [
+        [
+          [
+            "Treasury",
+            "Treasuries",
+            "U.S. Treasury",
+            "US Treasury",
+            "Bund",
+            "JGB",
+            "ОФЗ",
+            "гособлигации"
+          ],
+          [
+            "yield",
+            "yields",
+            "доходность",
+            "доходности"
+          ]
+        ],
+        [
+          [
+            "Fed",
+            "FOMC",
+            "US",
+            "U.S."
+          ],
+          [
+            "rate futures",
+            "rate cut",
+            "rate-cut",
+            "rate hike",
+            "rate-hike",
+            "rate expectations",
+            "rate projections",
+            "ставки"
+          ],
+          [
+            "bets",
+            "expectations",
+            "pricing",
+            "reprice",
+            "repricing",
+            "futures",
+            "odds",
+            "timing",
+            "ожидания"
+          ]
+        ],
+        [
+          [
+            "rate cut expectations",
+            "rate-cut expectations"
+          ],
+          [
+            "jobs report",
+            "inflation",
+            "futures",
+            "traders",
+            "markets"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "YIELD ON 10-YR U.S. TREASURY NOTE TURNS HIGHER",
+        "US SHORT-TERM RATE FUTURES RISE AS TRADERS FIRM FED RATE CUT BETS",
+        "Доходности ОФЗ выросли",
+        "RATE CUT EXPECTATIONS HOLD EVEN AS JOBS REPORT COMES IN HOTTER"
+      ],
+      "negative_examples": [
+        "A company improves its manufacturing yield",
+        "A company adds bitcoin to its treasury"
+      ]
+    },
+    {
+      "id": "trade_policy",
+      "label": "Trade tariffs, restrictions, negotiations and resolution",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Trump",
+              "White House",
+              "US",
+              "U.S.",
+              "United States",
+              "China",
+              "Beijing",
+              "EU",
+              "Mexico",
+              "Canada",
+              "Colombia",
+              "США",
+              "Китай",
+              "Трамп"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "trade war",
+              "trade deal",
+              "trade agreement",
+              "trade negotiations",
+              "trade truce",
+              "import duties",
+              "export restrictions",
+              "пошлины",
+              "торговая война",
+              "торговое соглашение"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "electricity tariff",
+                "utility tariff",
+                "mobile tariff",
+                "тариф на электричество",
+                "тарифный план"
+              ]
+            ],
+            [
+              [
+                "tariff plan",
+                "тарифный план"
+              ],
+              [
+                "mobile",
+                "telecom",
+                "operator",
+                "мобильный",
+                "оператор"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "import duties",
+                "import tariffs",
+                "export tariffs",
+                "trade war",
+                "trade agreement",
+                "пошлины"
+              ]
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "TRUMP: TARIFFS ON MEXICO AND CANADA GO INTO EFFECT MARCH 4",
+        "US AND CHINA DELAY TARIFFS AFTER TRADE TALKS",
+        "США отменили пошлины на импорт",
+        "TRUMP'S TARIFF PLANS INCLUDE TARIFFS ON THE EU"
+      ],
+      "negative_examples": [
+        "A US utility increases its electricity tariff",
+        "US mobile operator changes its tariff plan"
+      ]
+    },
+    {
+      "id": "equity_technology_risk",
+      "label": "Equity and technology risk developments",
+      "keyword_rules": [
+        [
+          [
+            "DeepSeek",
+            "Nvidia",
+            "NVDA",
+            "Nasdaq",
+            "S&P 500",
+            "equity futures",
+            "stock futures",
+            "AI stocks",
+            "акции технологических компаний"
+          ],
+          [
+            "panic",
+            "selloff",
+            "sell-off",
+            "sell off",
+            "rout",
+            "plunge",
+            "plunges",
+            "falls",
+            "fall",
+            "crash",
+            "drops",
+            "jump",
+            "jumps",
+            "rally",
+            "rallies",
+            "surge",
+            "surges",
+            "risk",
+            "cost",
+            "concerns",
+            "падение",
+            "обвал",
+            "растут"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NVIDIA FALLS AS DEEPSEEK SPARKS AI STOCK SELL-OFF",
+        "US STOCK FUTURES JUMP",
+        "DeepSeek AI cost concerns spark panic"
+      ],
+      "negative_examples": [
+        "Nvidia announces an employee picnic",
+        "A school introduces an AI course"
+      ]
+    }
+  ]
+}

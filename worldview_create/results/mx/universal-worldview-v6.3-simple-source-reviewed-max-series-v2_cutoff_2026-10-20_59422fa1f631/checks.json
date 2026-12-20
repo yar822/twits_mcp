@@ -1,0 +1,428 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "9e9d011d95540d24f4854b6efe8da46aa814537809f83461a22f07a5751e7692",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "dividend-drag"
+      ],
+      "actual_topics": [
+        "dividend-drag"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "dividend-drag"
+      ],
+      "actual_topics": [
+        "dividend-drag"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "dividend-drag"
+      ],
+      "actual_topics": [
+        "dividend-drag"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "depth_0",
+      "text": "Индекс Мосбиржи падает: спекулянтов почти не осталось.",
+      "required_topics": [
+        "flows-microstructure"
+      ],
+      "actual_topics": [
+        "flows-microstructure"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "depth_1",
+      "text": "Russian equities: dip buyers return.",
+      "required_topics": [
+        "flows-microstructure"
+      ],
+      "actual_topics": [
+        "flows-microstructure"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "depth_2",
+      "text": "Russian equities: market depth deteriorates.",
+      "required_topics": [
+        "flows-microstructure"
+      ],
+      "actual_topics": [
+        "flows-microstructure"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "refinery_0",
+      "text": "IMOEX растет на новостях о возобновлении переработки нефти на Московском НПЗ.",
+      "required_topics": [
+        "oil-ruble"
+      ],
+      "actual_topics": [
+        "oil-ruble"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "refinery_1",
+      "text": "Russian equities rise on Moscow refinery restart.",
+      "required_topics": [
+        "oil-ruble"
+      ],
+      "actual_topics": [
+        "oil-ruble"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "refinery_2",
+      "text": "Russian equities decline on Moscow refinery outage.",
+      "required_topics": [
+        "oil-ruble"
+      ],
+      "actual_topics": [
+        "oil-ruble"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "cb-rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "cb-rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 14,
+  "all_selected_originals": [
+    {
+      "source_id": 102114,
+      "origin_source_id": "markettwits:368164",
+      "source_text_sha256": "2fa5a3f7b9bda7013fc7c7175fabfded7240bb639a039631cf6279c4e841084f",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 102578,
+      "origin_source_id": "markettwits:368685",
+      "source_text_sha256": "d24d546b6975ec952557d701fe3cb8a258374977c3f947bf65a7d9614884733d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 102999,
+      "origin_source_id": "markettwits:369149",
+      "source_text_sha256": "49d38a486bbc1c7a0bcf770c72e5a42c6affc0dc16b4c060c0ef53e764ee261d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 105159,
+      "origin_source_id": "markettwits:371503",
+      "source_text_sha256": "1d4705559965ecd490692a5a0955321c5cf8c3862615ae0422ab1f4a6037da35",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation",
+        "dividend-drag"
+      ]
+    },
+    {
+      "source_id": 105319,
+      "origin_source_id": "markettwits:371676",
+      "source_text_sha256": "7abf2b5c8ade35f60b317257567d5ab4099949f585208b25145fb3d688333b78",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 106267,
+      "origin_source_id": "markettwits:372714",
+      "source_text_sha256": "6326918f49b8c66dfaa61dc0505c9b9f3a7d08c6eb1393cbc72169ecf4acd572",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 106308,
+      "origin_source_id": "markettwits:372761",
+      "source_text_sha256": "61c689c72712180b52a107b9adfa1ff62427c29df0d8bcf5cb6678efca5caa1d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 107108,
+      "origin_source_id": "markettwits:373623",
+      "source_text_sha256": "e61a0e68b0ab07c993fbb1f69d465217924edf9a050568e7991561d23481cc7e",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 107468,
+      "origin_source_id": "markettwits:374014",
+      "source_text_sha256": "cee36268db3bd9d1692d2eb2bbcb9034ee7836880ac3199c1f5ea82a73ca1565",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 108382,
+      "origin_source_id": "markettwits:375014",
+      "source_text_sha256": "980849356e62a2a894a68f7675cf0b823d864591793750b7f1f38049e9887c9b",
+      "candidate": true,
+      "topic_ids": [
+        "flows-microstructure"
+      ]
+    },
+    {
+      "source_id": 108804,
+      "origin_source_id": "markettwits:375481",
+      "source_text_sha256": "16763fd5291996bcb23268ce35392bb974f370af2a3b36d7ce41a1e9c92b7562",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 108870,
+      "origin_source_id": "markettwits:375548",
+      "source_text_sha256": "9d8118662c6855dbc55e688f71e1270d8cc5b964317c515345d634b0b7366e54",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 108896,
+      "origin_source_id": "markettwits:375575",
+      "source_text_sha256": "884ddd962afff1471177adb33ab88b845c47416b03481d4b47b57a2e766b187e",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 108971,
+      "origin_source_id": "markettwits:375663",
+      "source_text_sha256": "2c97c57757aaa0ad061d29492cc7d9993f92ea575d419d6409818c9cabfcad92",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 110003,
+      "origin_source_id": "markettwits:376794",
+      "source_text_sha256": "d595fcaccd38664dcaa6f9a990bb09bb63457b2aa0b0ba2cd7baa67749a3d23e",
+      "candidate": true,
+      "topic_ids": [
+        "dividend-drag"
+      ]
+    },
+    {
+      "source_id": 110089,
+      "origin_source_id": "markettwits:376889",
+      "source_text_sha256": "d50642d9db59827a2c81d9d3fdb38bd95e3a3463a5443ee1b2610f0ca6794813",
+      "candidate": true,
+      "topic_ids": [
+        "oil-ruble"
+      ]
+    },
+    {
+      "source_id": 110262,
+      "origin_source_id": "markettwits:377072",
+      "source_text_sha256": "cec94a2041cf86591fd71bc2baeece25a082e4f0342bd2c66fdbb03814f75f69",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 110455,
+      "origin_source_id": "markettwits:377281",
+      "source_text_sha256": "7470bfbdac6e025b7a4690730e7443c5e3ecdc8460dcb3d91376d000957cf717",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 110615,
+      "origin_source_id": "markettwits:377458",
+      "source_text_sha256": "c4b554a2c813b20c87d6bffbdd5ad1365e9ea9bf1447c6837fd33d41b6c88bed",
+      "candidate": true,
+      "topic_ids": [
+        "dividend-drag"
+      ]
+    },
+    {
+      "source_id": 111472,
+      "origin_source_id": "markettwits:378427",
+      "source_text_sha256": "34fc5ea1d7b6a13ae9e495d2315d054854f49f35c0ad8cad00565760857c6f20",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 112958,
+      "origin_source_id": "markettwits:380105",
+      "source_text_sha256": "ec7fb1b0e97d777dd9fc4018db53ad46671a5d85b95167460ed5e7fdde1d86f8",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 113250,
+      "origin_source_id": "markettwits:380443",
+      "source_text_sha256": "e21496b896d0130d9dc227b4715e570a489ed68fae088635b95a2f2330421b29",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 113576,
+      "origin_source_id": "markettwits:380812",
+      "source_text_sha256": "741234f2ea1eda589741688c01beb84d1e52fab9bffcd69c82a0415d42b5f35b",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 113869,
+      "origin_source_id": "markettwits:381153",
+      "source_text_sha256": "8f06b2b345c7a9e7ec4b999b943d4ea73c3359dfa3e068a1c0045e0173ee302d",
+      "candidate": true,
+      "topic_ids": [
+        "flows-microstructure"
+      ]
+    },
+    {
+      "source_id": 114362,
+      "origin_source_id": "markettwits:381737",
+      "source_text_sha256": "8b22fb2d64c7f3f1a30bfa770dbaed8c511c6f5c897a39e4f4af58434718b3c7",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 116334,
+      "origin_source_id": "markettwits:383950",
+      "source_text_sha256": "ac97b7435d9e372e45ce8c51574e68219b635ada56badd1fd8037d716435f511",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 119066,
+      "origin_source_id": "markettwits:386903",
+      "source_text_sha256": "4525a177e2c8bffd10c4821723abafada7c84831e9f9338ac29c7c4003ba8abd",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 119272,
+      "origin_source_id": "markettwits:387127",
+      "source_text_sha256": "d875ad99c4bfbf94feb178c7423b6d6a2a82525e8b0567d55729874d91428447",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 119618,
+      "origin_source_id": "markettwits:387503",
+      "source_text_sha256": "267b6ed169b2d6c796cbc671704213b21b0d808a603560ae3ae674a9e718ac16",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 119970,
+      "origin_source_id": "markettwits:387879",
+      "source_text_sha256": "044dcb5b126b98aeaa399acfbd83d01461c08d04ac6a642dc65d7105b70a8348",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    },
+    {
+      "source_id": 121230,
+      "origin_source_id": "markettwits:389278",
+      "source_text_sha256": "9ce3491eab195c8c831fd3c90dc5b426939c6a13b3957eebb1349bdda1f063ff",
+      "candidate": true,
+      "topic_ids": [
+        "geopol-escalation"
+      ]
+    }
+  ],
+  "candidate_packet_count": 34,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation.",
+  "final_qualification_only": true,
+  "economic_topics_and_retrieval_unchanged": true
+}

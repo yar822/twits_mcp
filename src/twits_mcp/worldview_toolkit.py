@@ -78,11 +78,45 @@ def _background_versions(project, asset, channels):
             scope = (instrument, channel, channel_id)
             default = background.default_version(index, scope)
             versions = [base, *saved] if scope == gold_scope else [base]
+            if scope in background.ASSET_SCOPES and background.publication_entry(index, scope):
+                entry = background.publication_entry(index, scope)
+                descriptor, summary = background.read_metadata(entry['snapshot'], project=project)
+                if ((descriptor['instrument'], descriptor['channel'], descriptor['channel_id']) != scope
+                        or descriptor['revision'] != entry['active_revision']):
+                    raise ValueError('Background registry binding mismatch')
+                versions = [base, {
+                    'version': 'v4', 'snapshot_id': descriptor['revision'], 'status': descriptor['status'],
+                    'created_at_utc': summary.get('created_at_utc'),
+                    'published_at_utc': descriptor['published_at_utc'],
+                    'coverage': {**descriptor['scope'],
+                        'observed_through_exclusive_utc': descriptor.get('observed_through_exclusive_utc'),
+                        'note': descriptor.get('coverage_note')},
+                    'pipeline': {'method': 'cached_llm_evidence_selection', 'prompt_version': summary['prompt'],
+                        'asset_profile_version': summary.get('asset_profile_version'),
+                        'runner_version': descriptor['pipeline_version'],
+                        'candidate_filter': summary['candidate_preparation'],
+                        'digest_policy': descriptor['message_filter']['digest_version'],
+                        'backend': summary['backend'], 'model': summary['model'], 'reasoning': summary['reasoning']},
+                    'counts': {'candidates': summary['candidate_count'], 'selected': summary['counts'].get('include', 0)},
+                }]
             output.append({'asset': key, 'instrument': instrument, 'channel': channel,
                 'default_version': default, 'versions': [
                     {**row, 'is_default': row['version'] == default,
                      'read_args': {'instrument': instrument, 'channel': channel, 'version': row['version']}}
                     for row in versions]})
+    for instrument, scopes in background.MULTISOURCE_SCOPES.items():
+        sources = [r for r in output if r['instrument'] == instrument and r['default_version'] == 'v4']
+        if len(sources) != len(scopes):
+            continue
+        versions = [next(v for v in r['versions'] if v['version']=='v4') for r in sources]
+        if len({v['snapshot_id'] for v in versions}) != 1:
+            raise ValueError(f'{instrument} source revisions differ')
+        merged = {**versions[0], 'counts':{
+            key:sum(v['counts'][key] for v in versions) for key in ('candidates','selected')},
+            'coverage':{'by_source':{r['channel']:v['coverage'] for r,v in zip(sources,versions)}},
+            'read_args':{'instrument':instrument,'channel':'all','version':'v4'}}
+        output.append({'asset':sources[0]['asset'],'instrument':instrument,'channel':'all',
+                       'default_version':'v4','versions':[merged]})
     return {'read_tool': 'get_asset_background', 'requires': ['start', 'end', 'as_of'], 'assets': output}
 
 

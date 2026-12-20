@@ -1,0 +1,683 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 55,
+  "word_budgets": [
+    {
+      "id": "us-russia-talks-relief",
+      "name": "US–Russia summit and talks expectations",
+      "narrative_words": 482,
+      "observed_strength_words": 248,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "sanctions-threat-relief-states",
+      "name": "Sanctions threat and announcement states",
+      "narrative_words": 395,
+      "observed_strength_words": 115,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "cbr-rate-cut-path",
+      "name": "CBR rate cuts and easing expectations",
+      "narrative_words": 368,
+      "observed_strength_words": 115,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "conversion-supply-overhang",
+      "name": "Conversion supply overhang",
+      "narrative_words": 254,
+      "observed_strength_words": 73,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "ex-dividend-index-mechanics",
+      "name": "Ex-dividend index mechanics",
+      "narrative_words": 227,
+      "observed_strength_words": 54,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "oil-ruble-exporter-channel",
+      "name": "Oil and ruble exporter channel",
+      "narrative_words": 280,
+      "observed_strength_words": 54,
+      "over180": true,
+      "evidence_limits_words": 16
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "text": "Trump and Putin plan a summit on Ukraine.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Ukraine ceasefire talks with Russia resumed.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Putin met the king of Malaysia at a cultural reception.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "EU announces new sanctions on Russia.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "sanctions-threat-relief-states",
+              "name": "Sanctions threat and announcement states"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US announces sanctions on Iran.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "ЦБ РФ снизил ключевую ставку.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-cut-path",
+              "name": "CBR rate cuts and easing expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US GDP growth accelerated.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Sberbank ex-dividend date weighed on Russian equities.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "ex-dividend-index-mechanics",
+              "name": "Ex-dividend index mechanics"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "A US furniture company announced a dividend.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Обмен замороженных активов может создать навес российских акций.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "conversion-supply-overhang",
+              "name": "Conversion supply overhang"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Россия обсуждает повышение НДС.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "sanctions-threat-relief-states",
+              "name": "Sanctions threat and announcement states"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The currency market was quiet in Brazil.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "A broker reports margin calls on Russian equity shorts.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Brent oil prices fell sharply.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The ruble strengthened against the dollar.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The US central bank regulator announces a rate cut.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "A US company shares trade ex-dividend today.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "American depositary receipt conversion begins.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US brokers report margin calls on short positions.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Drone strikes hit Russian airbases.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Trump announces a golf club renovation.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Россия: переговоры в Стамбуле запланированы.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Russia: depository receipts conversion begins.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "conversion-supply-overhang",
+              "name": "Conversion supply overhang"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "CBR cuts rates.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-cut-path",
+              "name": "CBR rate cuts and easing expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Bank of Russia discusses meeting the target.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Россия: выручка выросла до 90 млрд рублей.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "рубль остается очень крепким.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Доллар может держаться в диапазоне 85-86 рублей; вернуться к 100 рублям за доллар было бы хорошо.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 28,
+      "failed": 0,
+      "not_run": 0,
+      "total": 28
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "text": "Трамп и Путин готовят саммит по Украине.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Переговоры России и Украины о прекращении огня возобновились.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Путин встретился с королем Малайзии на культурном приеме.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "ЕС объявил новые санкции против России.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "sanctions-threat-relief-states",
+              "name": "Sanctions threat and announcement states"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Bank of Russia cuts the key rate.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-cut-path",
+              "name": "CBR rate cuts and easing expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Japan central bank announces a rate cut.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Промышленное производство Бразилии выросло.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Дивидендная отсечка Сбера давит на индекс Мосбиржи.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "ex-dividend-index-mechanics",
+              "name": "Ex-dividend index mechanics"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Russian brokers discuss exchanges of frozen assets and type-C shares.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "conversion-supply-overhang",
+              "name": "Conversion supply overhang"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Russia plans a VAT increase.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "sanctions-threat-relief-states",
+              "name": "Sanctions threat and announcement states"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The UK announces a VAT increase.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US mutual funds see inflows into US equities.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Российские брокеры зафиксировали маржин-коллы в шортах акций РФ.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Нефть Brent резко подешевела.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Курс рубля резко укрепился.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "ЦБ Японии снизил ставку.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The server cutoff switch was replaced.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US brokers exchange frozen foreign securities.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "US equity fund inflows accelerated.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Дроны атаковали авиабазы на территории РФ.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Путин: саммит на Аляске запланирован.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "us-russia-talks-relief",
+              "name": "US–Russia summit and talks expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Russia: depositary receipt conversion begins.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "conversion-supply-overhang",
+              "name": "Conversion supply overhang"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Россия: автоконвертация депозитарных расписок началась.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "conversion-supply-overhang",
+              "name": "Conversion supply overhang"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "ЦБ РФ повысил ставки.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-cut-path",
+              "name": "CBR rate cuts and easing expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Прибыль компании составила 20 млрд рублей.",
+          "expected_match": false,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "The ruble strengthened against the dollar.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "USD/RUB is falling.",
+          "expected_match": true,
+          "event_class": "bilingual_typed_rule_control",
+          "matched_topics": [
+            {
+              "id": "oil-ruble-exporter-channel",
+              "name": "Oil and ruble exporter channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 27,
+      "failed": 0,
+      "not_run": 0,
+      "total": 27
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "490ccc90f64b06f6049dcf14ce3549ec01adbb7ba356fc9b44500d7470d3bf8b",
+  "suite_sha256": "9e75b1833e05158be057ca11ad05e71ac983824f1736d82023b5d26daa957d86"
+}

@@ -1,0 +1,1257 @@
+{
+  "version": "gold-light-worldview-v2.5.14-source-reviewed-v2",
+  "prompt_version": "light-worldview-v2.5.14",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2026-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-03T05:16:59.096663Z",
+  "harness": "worldview-construction-runner-v1.16-mechanism-grouping",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "source_payload_sha256": "f73846e4a131869e8d112876861437194604ebb59e28a2b5b9e1ddbd06df5f67",
+  "application": "retrospective_source_bounded",
+  "grouping_review": {
+    "audit_sha256": "d1d9b844eb513a1fcd1763e1e4e1dfadc63c65566da3f0c2eda3eaf28882967a",
+    "review_sha256": "049da1bac1d33155eac6afe33bd611681de25522d77ae719306d47a18dce28c1"
+  },
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_14_20261020_glm_max_r2_20261203_v1/recoveries/construct_128k_v1",
+    "protocol_sha256": "68d4a91d1c744739eaf04ac6ab74f73e3460b2a41ce11585865728d226eee9f0",
+    "raw_refinement_sha256": "a08daf893caaa535cb2a050fdb9fd53094a0298a1bdbac707b62963c920cab62",
+    "raw_audit_sha256": "1ce83c36c26f166c01a9ab9ab60d380370cf6d4770035b0435f6add4f959fc28",
+    "review_spec_sha256": "e4dcca27165c2b4cce7ce43fe3d63d339af97ad20ee1b56f27c36562a80039ca",
+    "preserved_parent_runs": [
+      "research/worldview_construction/gold/gold_light_worldview_v2_5_14_20261020_glm_max_r2_20261203_v1"
+    ],
+    "effective_output_tokens": 128000
+  },
+  "result": {
+    "summary": "Retained: US rate-path repricing from data and Fed policy; conflict-driven energy disruption via oil, inflation and rate expectations; safe-haven demand and its unwind; Treasury buybacks and debasement hedging; gold positioning, flows and cross-asset liquidation. Central-bank and Asian demand, duties, trading rules, supply and custody flows lack standalone qualifying reactions and are recorded as gaps.",
+    "topics": [
+      {
+        "id": "us_rate_path_expectations",
+        "name": "US rate-path repricing from data and Fed policy",
+        "scope": "US inflation, labor and activity data, FOMC decisions and votes, and Fed communication that reprice the expected policy path, Treasury yields and the dollar, changing the opportunity cost of non-yielding Gold.",
+        "subtopics": [
+          "inflation releases (CPI/PPI/PCE)",
+          "labor data (payrolls, claims, openings)",
+          "activity and sentiment data",
+          "FOMC decisions, votes and guidance",
+          "Fed speeches read against fears",
+          "hike/cut odds repricing"
+        ],
+        "mechanism": "US data and Fed decisions or communication can reprice expected policy. Softer inflation or weaker labor data can reduce expected rates and yields, with a softer dollar adding Gold support; hawkish repricing can reverse those paths. A decision and its guidance can differ, and remarks may be read relative to prior fears. Conflict-driven energy inflation can reinforce or offset the same rate channel. Opposite data or guidance can weaken an existing repricing. Reaction strength: materially two-sided in the reports. Gold rose over 2% on a weak-payrolls day, spot settled up 1.3% after softer CPI, and Gold fell 1.4% after hotter inflation lifted yields and the dollar. These are reported marks, not isolated announcement effects; geopolitics and currency changes share attribution, and benchmark/window differences limit comparison.",
+        "positive_change": {
+          "scenario": "Softer-than-expected inflation or jobs data, dovish guidance, or Fed rhetoric judged less hawkish than feared",
+          "effect": "Hike expectations fade; yields and the dollar ease; Gold can rise",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hot inflation, strong jobs data, or hawkish Fed guidance lifts expected policy rates",
+          "effect": "Yields and the dollar firm; Gold can fall",
+          "basis": "supported"
+        },
+        "business_as_usual": "Data releases and policy communication continue; unchanged policy can still accompany guidance that alters expectations.",
+        "ambiguity": "Rhetoric is judged relative to fears; conflict-driven oil inflation shares the rate leg; yield and dollar legs can diverge.",
+        "evidence_limits": "Reactions often jointly attributed to Middle East oil inflation; marks and windows vary; no return forecast implied.",
+        "observed_strength": [
+          {
+            "event": "Weak June nonfarm payrolls (57,000); short-term yields fell, dollar weakened broadly",
+            "reported_response": "Gold rose over 2%",
+            "limits": "Easing geopolitical concerns also cited; benchmark unspecified; one episode across reports",
+            "evidence_ids": [
+              989744,
+              989779
+            ]
+          },
+          {
+            "event": "Softer-than-expected US CPI",
+            "reported_response": "Spot Gold settled 1.3% higher at $4,054.88/oz",
+            "limits": "Fed chair cautioned against reading one report; focus shifted to PPI/PCE",
+            "evidence_ids": [
+              997201
+            ]
+          },
+          {
+            "event": "Fed Chair Warsh remarks",
+            "reported_response": "Spot Gold last up nearly 2% at $4,086.09/oz",
+            "limits": "Reported last mark; measurement interval unstated; separate commentary reads the remarks as less hawkish than feared.",
+            "evidence_ids": [
+              988783,
+              989016
+            ]
+          },
+          {
+            "event": "Fed held rates despite Middle East inflation risks; 9-3 vote",
+            "reported_response": "Gold climbed as much as 0.8% to touch $4,100/oz",
+            "limits": "Reported maximum move; measurement interval unstated; dissent indicates differing policy views, not an isolated decision surprise.",
+            "evidence_ids": [
+              1008003
+            ]
+          },
+          {
+            "event": "Hotter-than-expected US inflation lifted the dollar and Treasury yields",
+            "reported_response": "Gold fell 1.4% to $4,590/oz after a three-month high",
+            "limits": "Benchmark unspecified",
+            "evidence_ids": [
+              1025603
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "CPI",
+              "PPI",
+              "PCE",
+              "core inflation",
+              "inflation data",
+              "inflation report",
+              "inflation figures",
+              "inflation print",
+              "inflation reading",
+              "consumer price index",
+              "producer price index",
+              "consumer prices",
+              "producer prices",
+              "inflation surprise",
+              "hotter-than-expected inflation",
+              "softer-than-expected inflation",
+              "tame inflation",
+              "hot inflation",
+              "soft inflation",
+              "inflation risks",
+              "inflation concerns",
+              "inflation fears",
+              "inflation expectations"
+            ]
+          ],
+          [
+            [
+              "consumer prices",
+              "producer prices",
+              "CPI",
+              "PPI",
+              "PCE",
+              "inflation data",
+              "inflation report",
+              "inflation figures",
+              "payrolls",
+              "jobs report",
+              "jobs data",
+              "nonfarm payrolls",
+              "jobless claims",
+              "job openings",
+              "unemployment",
+              "retail sales",
+              "consumer sentiment",
+              "economic data"
+            ],
+            [
+              "less than forecast",
+              "more than forecast",
+              "than expected",
+              "than anticipated",
+              "softer than expected",
+              "hotter than expected",
+              "weaker than expected",
+              "stronger than expected",
+              "below estimates",
+              "above estimates",
+              "below all estimates",
+              "beat forecasts",
+              "miss forecasts",
+              "beat expectations",
+              "miss expectations",
+              "surprised",
+              "unexpectedly"
+            ]
+          ],
+          [
+            [
+              "nonfarm payrolls",
+              "payrolls",
+              "jobs report",
+              "jobs data",
+              "NFP",
+              "job openings",
+              "jobless claims",
+              "unemployment rate",
+              "labor market data",
+              "labor-market data",
+              "employment data",
+              "employment report",
+              "payroll report",
+              "jobs figures",
+              "weak jobs data",
+              "strong jobs data",
+              "labor data"
+            ]
+          ],
+          [
+            [
+              "FOMC",
+              "Fed decision",
+              "Fed holds rates",
+              "rate decision",
+              "interest rate decision",
+              "policy decision",
+              "policy meeting",
+              "rate hike",
+              "rate hikes",
+              "rate cut",
+              "rate cuts",
+              "rate increase",
+              "rates unchanged",
+              "leaves rates unchanged",
+              "holds rates steady",
+              "cuts rates",
+              "hikes rates",
+              "raises rates",
+              "lowers rates",
+              "cuts interest rates",
+              "raises interest rates",
+              "Fed cuts",
+              "Fed hikes",
+              "Fed raises",
+              "Fed lowers",
+              "Fed holds",
+              "Federal Reserve meeting",
+              "central bank decision",
+              "rate hold"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Fed chair",
+              "Fed vice chair",
+              "policymakers",
+              "central bank",
+              "Warsh",
+              "Jefferson",
+              "Williams"
+            ],
+            [
+              "says",
+              "signals",
+              "warns",
+              "expects",
+              "speech",
+              "comments",
+              "remarks",
+              "testimony",
+              "minutes",
+              "dot plot",
+              "Jackson Hole",
+              "tone",
+              "hawkish",
+              "dovish",
+              "guidance",
+              "cautions",
+              "vows",
+              "rhetoric"
+            ]
+          ],
+          [
+            [
+              "hike bets",
+              "cut bets",
+              "hike odds",
+              "cut odds",
+              "rate-hike bets",
+              "rate-cut bets",
+              "rate expectations",
+              "rate hike expectations",
+              "rate cut expectations",
+              "hike expectations",
+              "cut expectations",
+              "rate path",
+              "rate outlook",
+              "fed funds futures",
+              "policy expectations",
+              "rate repricing",
+              "priced in a hike",
+              "priced in a cut",
+              "odds of a hike",
+              "odds of a rate",
+              "chances of a hike",
+              "expect a rate hike",
+              "expect a rate cut",
+              "first rate cut",
+              "next rate hike",
+              "higher for longer",
+              "patient on rates",
+              "easing cycle",
+              "tightening cycle"
+            ]
+          ],
+          [
+            [
+              "hawkish",
+              "dovish",
+              "less hawkish than feared",
+              "more hawkish than expected",
+              "policy stance",
+              "policy guidance"
+            ],
+            [
+              "gold",
+              "bullion",
+              "Fed",
+              "Federal Reserve",
+              "yields",
+              "dollar",
+              "rates",
+              "inflation",
+              "Warsh"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "precious metal",
+              "precious metals"
+            ],
+            [
+              "Treasury yields",
+              "US yields",
+              "yields",
+              "US dollar",
+              "dollar",
+              "greenback",
+              "rates",
+              "rate expectations",
+              "opportunity cost",
+              "non-yielding"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          989779,
+          997201,
+          1025603
+        ]
+      },
+      {
+        "id": "conflict_energy_oil_inflation",
+        "name": "Conflict-driven energy disruption and oil-inflation transmission",
+        "scope": "Conflict or attacks affecting energy supply - shipping chokepoints (Strait of Hormuz observed), energy infrastructure, tankers and exports - transmitted to Gold through oil prices, inflation expectations and expected Fed rates. Observed episodes center on the US-Iran conflict.",
+        "subtopics": [
+          "Hormuz and chokepoint escalation",
+          "strikes, threats and stalled talks",
+          "ceasefires and peace progress",
+          "conflict-driven oil swings",
+          "inflation-to-rate pass-through",
+          "haven offset within episodes"
+        ],
+        "mechanism": "Conflict-driven threats to energy supply can raise oil and inflation concerns, firm expected rates and pressure non-yielding Gold. Reopening or diplomatic progress can ease that pressure. Escalation can also increase haven demand, while de-escalation can unwind it; the paths need not reverse together. Renewed attacks or failed talks can weaken relief, with duration unmeasured. Reaction strength: materially two-sided. Gold fell nearly 2% in a report combining a threat to intensify conflict, Brent above $100 and hike pricing; it rose more than 3% on Hormuz-deal hopes alongside lower oil and a softer dollar. Canceled strikes accompanied a 3.4% gain, but the rate intermediate was unstated. A separate halt-to-attacks report put spot down 1.8% on reduced haven demand. Shared episodes do not isolate either channel; ETF support and differing windows add uncertainty.",
+        "positive_change": {
+          "scenario": "Ceasefire or peace-deal progress, held-off strikes, or reopening prospects cut oil and inflation risk",
+          "effect": "Rate expectations, yields and the dollar ease; Gold can rise",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Renewed attacks, threats, or stalled talks lift oil and inflation expectations",
+          "effect": "Rate expectations, yields and the dollar firm; Gold can fall",
+          "basis": "supported"
+        },
+        "business_as_usual": "Conflict, energy constraints and diplomacy continue; new facts may change expected supply risk and rates.",
+        "ambiguity": "Escalation can trigger haven buying (opposite sign); de-escalation can unwind havens; Fed news shares the rate leg; attribution frequently joint.",
+        "evidence_limits": "Conflict, oil and Fed attribution frequently joint; windows and marks vary; some episodes lack size; one de-escalation fell.",
+        "observed_strength": [
+          {
+            "event": "US-Iran talks uncertainty ahead of a ceasefire deadline; warning of renewed military action",
+            "reported_response": "Gold fell the most in over two weeks, dropping as much as 2.6%",
+            "limits": "'As much as' intraday; sentiment attribution; no oil/rates intermediate reported",
+            "evidence_ids": [
+              941205
+            ]
+          },
+          {
+            "event": "Trump threatened to intensify the conflict after Houthi attacks on two Saudi oil tankers; Brent above $100, September hike fully priced",
+            "reported_response": "Gold fell nearly 2% to about $4,050/oz",
+            "limits": "Threat, not executed US strikes; dollar and rate pricing joint; Treasuries lower",
+            "evidence_ids": [
+              1003967
+            ]
+          },
+          {
+            "event": "Trump canceled planned strikes on Iran and signalled a potential diplomatic agreement",
+            "reported_response": "Gold surged 3.4%, its biggest gain in more than two months",
+            "limits": "Single-report attribution; the rate intermediate is unstated and its contribution unmeasured.",
+            "evidence_ids": [
+              974789
+            ]
+          },
+          {
+            "event": "Hormuz reopening deal hopes; dollar weakened, oil declined, one hike priced by year-end",
+            "reported_response": "Gold gained more than 3% to around $4,230/oz, third straight day",
+            "limits": "Joint with rate repricing and China ETF-inflow support",
+            "evidence_ids": [
+              1012925
+            ]
+          },
+          {
+            "event": "Hormuz progress in the prior session; single hike priced by year-end",
+            "reported_response": "Gold jumped 4.1% (biggest rise since Feb 3), then held around $4,260/oz",
+            "limits": "Size is prior-session; rate repricing joint",
+            "evidence_ids": [
+              1013236
+            ]
+          },
+          {
+            "event": "US and Iran agreed to halt attacks and resume peace talks",
+            "reported_response": "Spot Gold closed down 1.8% at $4,016.97/oz on reduced safe-haven demand",
+            "limits": "Contrary sign versus the rates leg; shared episode with the haven card",
+            "evidence_ids": [
+              987242
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Hormuz",
+              "Strait of Hormuz"
+            ]
+          ],
+          [
+            [
+              "Iran",
+              "Iranian",
+              "US-Iran",
+              "U.S.-Iran",
+              "Tehran"
+            ],
+            [
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "strikes",
+              "attacks",
+              "talks",
+              "negotiations",
+              "peace deal",
+              "peace talks",
+              "war",
+              "military action",
+              "conflict",
+              "nuclear deal",
+              "deadline",
+              "missile",
+              "drone",
+              "threat"
+            ]
+          ],
+          [
+            [
+              "Middle East",
+              "Mideast",
+              "Middle-East",
+              "Gulf"
+            ],
+            [
+              "tensions",
+              "conflict",
+              "war",
+              "escalation",
+              "escalate",
+              "strikes",
+              "attacks",
+              "ceasefire",
+              "truce",
+              "peace talks",
+              "military",
+              "missile"
+            ]
+          ],
+          [
+            [
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "peace deal",
+              "peace talks",
+              "interim agreement",
+              "negotiations",
+              "talks"
+            ],
+            [
+              "extended",
+              "extension",
+              "deadline",
+              "progress",
+              "agreement",
+              "halt",
+              "paused",
+              "collapse",
+              "renewed",
+              "fragile",
+              "breakdown",
+              "stalled",
+              "stall",
+              "resume",
+              "hold off",
+              "held off",
+              "halting"
+            ]
+          ],
+          [
+            [
+              "energy infrastructure",
+              "energy grid",
+              "power grid",
+              "energy facilities",
+              "oil facilities",
+              "refinery",
+              "refineries",
+              "pipeline",
+              "pipelines",
+              "oil tankers",
+              "tankers",
+              "energy supply",
+              "energy disruption",
+              "energy shock",
+              "oil supply",
+              "crude supply",
+              "export disruption",
+              "energy flows"
+            ],
+            [
+              "strikes",
+              "attacks",
+              "attack",
+              "hit",
+              "hits",
+              "destroyed",
+              "targeted",
+              "war",
+              "conflict",
+              "missile",
+              "drone",
+              "threat",
+              "shelling",
+              "sabotage",
+              "blocked",
+              "reopened"
+            ]
+          ],
+          [
+            [
+              "oil prices",
+              "crude oil",
+              "Brent",
+              "WTI",
+              "energy prices",
+              "oil surge",
+              "oil spike",
+              "oil rally",
+              "oil drop",
+              "oil decline",
+              "oil rises",
+              "oil falls",
+              "crude surge",
+              "crude spike",
+              "oil higher",
+              "oil lower",
+              "energy costs"
+            ],
+            [
+              "inflation",
+              "inflation expectations",
+              "rate",
+              "rates",
+              "Fed",
+              "gold",
+              "bullion",
+              "yields",
+              "dollar",
+              "hike",
+              "rate-hike"
+            ]
+          ],
+          [
+            [
+              "Trump",
+              "President Trump",
+              "US president",
+              "U.S. president",
+              "Washington"
+            ],
+            [
+              "Iran",
+              "Hormuz",
+              "strikes",
+              "ceasefire",
+              "military",
+              "Middle East",
+              "attacks",
+              "nuclear",
+              "tankers",
+              "war",
+              "missile"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "Middle East",
+              "Mideast",
+              "Iran",
+              "Hormuz",
+              "oil",
+              "energy",
+              "war",
+              "escalation",
+              "tensions",
+              "strikes",
+              "conflict",
+              "ceasefire"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          939564,
+          974789,
+          1012925
+        ]
+      },
+      {
+        "id": "safe_haven_flows",
+        "name": "Safe-haven demand for Gold",
+        "scope": "Stress-driven haven allocation to Gold - geopolitical conflict, fragile truces, sovereign-fiscal and financial-system stress - and the unwind of that demand as stress eases.",
+        "subtopics": [
+          "conflict-tension haven inflows",
+          "fragile-truce bid",
+          "unwind on de-escalation",
+          "fiscal and financial-system stress",
+          "competition with rate and liquidation channels"
+        ],
+        "mechanism": "Conflict, fragile truces or sovereign-fiscal worries can raise demand for Gold as a haven. Credible resolution can unwind that demand; renewed stress can rebuild it. A similar haven response to other financial stress is an inferred extension here, with no supplied bank-funding episode. Energy-driven inflation and higher yields can oppose haven demand; cash-raising sales during stress can also pressure Gold. Reaction strength: a material unwind example, with smaller or unquantified gains. Spot closed down 1.8% when attacks halted and reduced haven demand was cited; Gold rose 0.5% in a separate report combining France fiscal concerns with lower US yields. Other reports described haven-related rises or competing inflation-related declines without sizes. Their signs and overlap do not establish an isolated haven sensitivity or a stable dominance ranking.",
+        "positive_change": {
+          "scenario": "Escalating conflict, truce fragility, or sovereign-fiscal stress raises haven allocation",
+          "effect": "Gold can rise or hold a bid",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Credible de-escalation or resolved stress unwinds haven demand",
+          "effect": "Gold can fall",
+          "basis": "supported"
+        },
+        "business_as_usual": "Ongoing uncertainty may maintain haven interest; its contribution alongside yields, currency moves and selling remains uncertain.",
+        "ambiguity": "Conflict episodes run the oil-inflation-rate channel with opposite sign; hawkish rates can outweigh haven bids; cross-asset stress can force liquidation instead.",
+        "evidence_limits": "Observed triggers limited to conflict, truce fragility and France fiscal; most attributions lack size and benchmark; one sized unwind.",
+        "observed_strength": [
+          {
+            "event": "US-Iran halt of attacks and resumed peace talks",
+            "reported_response": "Spot Gold closed down 1.8% at $4,016.97/oz on reduced safe-haven demand",
+            "limits": "Shared episode; oil/rates leg pointed elsewhere; unwind attribution",
+            "evidence_ids": [
+              987242
+            ]
+          },
+          {
+            "event": "Mideast tensions reported spurring safe-haven flows",
+            "reported_response": "One report says Gold rises on haven flows; another says Gold edges down with persistent conflict and inflation worries.",
+            "limits": "Magnitude and benchmarks unstated; reports describe competing channels, not a measured common haven response window.",
+            "evidence_ids": [
+              963980,
+              964581
+            ]
+          },
+          {
+            "event": "Israel-Lebanon conditional ceasefire",
+            "reported_response": "Gold rose on safe-haven demand as investors assessed the fragile truce",
+            "limits": "No size; unusual attribution - truce sustaining haven demand",
+            "evidence_ids": [
+              969633
+            ]
+          },
+          {
+            "event": "France fiscal-outlook concerns; US yields retreated from 2002-level highs",
+            "reported_response": "Gold rose 0.5% to $4,178.10/oz",
+            "limits": "Joint with US yield retreat and Fed comments",
+            "evidence_ids": [
+              1050558
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "safe-haven demand",
+              "safe haven flows",
+              "safe-haven flows",
+              "haven demand",
+              "haven buying",
+              "haven flows",
+              "flight to safety",
+              "flight to quality",
+              "safe-haven assets",
+              "haven bid",
+              "safe haven",
+              "safe-haven",
+              "haven appeal",
+              "safe-haven buying",
+              "safe havens"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "geopolitical tensions",
+              "Mideast tensions",
+              "Middle East tensions",
+              "regional conflict",
+              "conflict escalation",
+              "escalation",
+              "escalate",
+              "war fears",
+              "war",
+              "military action",
+              "strikes",
+              "attacks",
+              "truce",
+              "fragile truce",
+              "tensions rise",
+              "tensions"
+            ]
+          ],
+          [
+            [
+              "reduced safe-haven",
+              "haven unwind",
+              "safe-haven demand ebbs",
+              "haven demand fades",
+              "easing tensions",
+              "tensions ease",
+              "peace hopes",
+              "risk appetite returns",
+              "de-escalation",
+              "deescalation",
+              "flight from safety",
+              "haven demand recedes",
+              "unwind of haven"
+            ]
+          ],
+          [
+            [
+              "fiscal outlook",
+              "fiscal worries",
+              "fiscal concerns",
+              "fiscal stress",
+              "sovereign stress",
+              "sovereign risk",
+              "debt crisis",
+              "budget crisis",
+              "fiscal fears",
+              "government debt concerns"
+            ],
+            [
+              "gold",
+              "bullion",
+              "haven",
+              "safe haven",
+              "yields",
+              "bonds",
+              "debasement"
+            ]
+          ],
+          [
+            [
+              "bank",
+              "banks",
+              "regional bank",
+              "lender",
+              "lenders",
+              "financial system",
+              "credit markets",
+              "depositor",
+              "depositors",
+              "financial institution"
+            ],
+            [
+              "funding stress",
+              "stress",
+              "deposit withdrawals",
+              "deposit outflows",
+              "withdrawals",
+              "strain",
+              "troubled",
+              "rescue",
+              "bailout",
+              "contagion",
+              "runs",
+              "solvency"
+            ]
+          ],
+          [
+            [
+              "risk-off",
+              "risk aversion",
+              "market stress",
+              "market turmoil",
+              "market selloff",
+              "market sell-off",
+              "global markets",
+              "market rout",
+              "equity selloff",
+              "stocks tumble",
+              "shares plunge",
+              "investors flee",
+              "panic selling"
+            ],
+            [
+              "gold",
+              "bullion",
+              "safe haven",
+              "haven",
+              "markets",
+              "assets",
+              "flows",
+              "buying"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          987242,
+          963980,
+          969633
+        ]
+      },
+      {
+        "id": "us_fiscal_debasement",
+        "name": "US Treasury buybacks, fiscal burden and debasement hedging",
+        "scope": "US Treasury long-dated buyback operations and expansion signals, debt-burden and fiscal-stability concerns including funding demand, and associated debasement-trade demand for Gold via long yields and the dollar.",
+        "subtopics": [
+          "buyback operations and expansion",
+          "debt-burden and fiscal-stability concerns",
+          "debasement-trade demand",
+          "auction and funding stress",
+          "crowded-long amplification risk"
+        ],
+        "mechanism": "Expanded Treasury long-dated buybacks can support Gold alongside lower long yields and a softer dollar. This debt-operation path differs from Fed-rate repricing; a separate fiscal-confidence or debasement contribution is inferred rather than isolated. Reduced support, hawkish monetary news or dollar strength could offset it. Weak funding demand is a prospective, inferred counterpath: higher yields and fiscal concern could pull Gold in different directions; no auction response is calibrated here. Reaction strength: material upside in one buyback sequence. Gold reportedly rose 3.6% alongside doubled buybacks, lower 30-year yields and a softer dollar. A later nearly 8% past-week gain also cited ETF inflows and fiscal concerns. The overlapping windows are not independent operation effects; an earlier projected weekly gain was incomplete, and subsequent rate-related declines do not measure a buyback reversal.",
+        "positive_change": {
+          "scenario": "Expanded buybacks coincide with lower long yields or a softer dollar.",
+          "effect": "Gold could receive opportunity-cost or currency support, while other drivers may offset it; the separate fiscal-confidence contribution is unisolated.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Buyback wind-down or disappointment, or funding stress re-steepens yields",
+          "effect": "Gold can retrace; crowded longs may amplify the decline",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Buyback operations and fiscal debate continue; announcements and implementation differ, and monetary or currency conditions can alter support.",
+        "ambiguity": "Rate-path news can overwhelm fiscal support; announcement differs from execution; weak funding has two-sided sign; crowded longs may amplify reversals.",
+        "evidence_limits": "One overlapping buyback sequence; yield/dollar and ETF attribution joint; fiscal-confidence step inferred; no auction reaction or independent operation effect measured.",
+        "observed_strength": [
+          {
+            "event": "US Treasury doubled long-dated buybacks to at least $4bn per operation",
+            "reported_response": "Gold surged 3.6% toward $4,500/oz; 30-year yields down near 9bp; dollar lower",
+            "limits": "Reported3.6% alongside buybacks, lower yields and USD; benchmark and measured announcement-response interval unstated.",
+            "evidence_ids": [
+              1021366
+            ]
+          },
+          {
+            "event": "Unexpected buyback ramp underscored debt-burden concerns; Bessent prepared to expand",
+            "reported_response": "Bullion around $4,530/oz, poised to end the week more than 3% higher",
+            "limits": "In-progress weekly window; liquidity-injection framing joint",
+            "evidence_ids": [
+              1022234
+            ]
+          },
+          {
+            "event": "Falling yields after buybacks, softer dollar, fiscal-stability concerns; ETFs added more than 28 tons",
+            "reported_response": "Gold closed at $4,657/oz, nearly 8% in the past week, briefly near $4,700",
+            "limits": "'Past week' window; multiple co-drivers; no single operation isolated",
+            "evidence_ids": [
+              1024856
+            ]
+          },
+          {
+            "event": "Warsh's hawkish stance after the buyback rally",
+            "reported_response": "Gold found support after a 3% selloff",
+            "limits": "Approximate size; rate-channel reversal",
+            "evidence_ids": [
+              1027915
+            ]
+          },
+          {
+            "event": "Hot US inflation lifted the dollar and yields after a three-month high",
+            "reported_response": "Gold fell 1.4% to $4,590/oz",
+            "limits": "Rates-channel reversal; benchmark unspecified",
+            "evidence_ids": [
+              1025603
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Treasury buyback",
+              "Treasury buybacks",
+              "bond buyback",
+              "bond buybacks",
+              "debt buyback",
+              "debt buybacks",
+              "buyback operations",
+              "buyback announcement",
+              "buyback ramp",
+              "long-dated buybacks",
+              "buyback expansion",
+              "expands buybacks",
+              "doubles buybacks",
+              "liquidity injection",
+              "debt operations",
+              "official bond support"
+            ]
+          ],
+          [
+            [
+              "debasement trade",
+              "debasement",
+              "currency debasement",
+              "dollar debasement",
+              "debase trade",
+              "debasement hedging",
+              "hedge against debasement",
+              "dollar-hedge demand"
+            ]
+          ],
+          [
+            [
+              "Bessent",
+              "Treasury Secretary",
+              "US Treasury",
+              "U.S. Treasury",
+              "Treasury Department"
+            ],
+            [
+              "buyback",
+              "buybacks",
+              "gold",
+              "bullion",
+              "yields",
+              "dollar",
+              "debt",
+              "bonds",
+              "auction",
+              "says",
+              "prepared",
+              "cap",
+              "buyback program"
+            ]
+          ],
+          [
+            [
+              "fiscal burden",
+              "debt burden",
+              "fiscal stability",
+              "fiscal concerns",
+              "fiscal worries",
+              "fiscal deficit",
+              "debt sustainability",
+              "debt outlook",
+              "US debt",
+              "national debt",
+              "Treasury issuance",
+              "yield cap",
+              "30-year yield",
+              "long bond",
+              "long-dated debt",
+              "term premium",
+              "debt ceiling",
+              "bond market stress"
+            ],
+            [
+              "gold",
+              "bullion",
+              "dollar",
+              "yields",
+              "Treasury",
+              "buyback",
+              "debt",
+              "concerns",
+              "reserves"
+            ]
+          ],
+          [
+            [
+              "Treasury auction",
+              "bond auction",
+              "Treasury sale",
+              "debt auction",
+              "auction results",
+              "note auction",
+              "bond sale",
+              "debt sale",
+              "Treasury offering"
+            ],
+            [
+              "weak demand",
+              "soft demand",
+              "poor demand",
+              "sluggish demand",
+              "weak results",
+              "weak sale",
+              "tailed",
+              "draws weak",
+              "faces weak demand",
+              "lackluster demand"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          1021366,
+          1022234,
+          1024856
+        ]
+      },
+      {
+        "id": "cross_asset_stress_liquidation",
+        "name": "Cross-asset selling and positioning risk",
+        "scope": "Cross-asset selloffs transmitted through loss-covering Gold sales, with positioning as a possible amplifier and fund-flow measurements as context; indicators do not establish an unwind.",
+        "subtopics": [
+          "loss-covering liquidation in risk-off",
+          "cross-asset spillover",
+          "fund and ETF flow swings",
+          "record net-long positioning",
+          "crowding warnings and sentiment"
+        ],
+        "mechanism": "Cross-asset losses can prompt investors to sell Gold to cover losses elsewhere, pressuring its price despite haven demand. Concentrated positioning could amplify an adverse move if positions unwind; indicators and changes in net bets do not establish actual selling. Fund-flow figures can qualify demand conditions without measuring their price effect. Risk-asset stabilization or dip-buying may offset selling. Reaction strength: material broad-stress losses with thin liquidation-specific measurement. One report explicitly attributed Gold selling to loss coverage as it fell below $4,100, a level rather than a quantified return. A separate broad-pressure report put Gold down 2.4% with Hormuz/oil concerns, without identifying liquidation. The latter is not a forced-selling sensitivity estimate. Attribution, response windows and whether selling outweighs haven buying remain uncertain.",
+        "positive_change": {
+          "scenario": "Risk-asset stabilization removes loss-covering selling and dip-buyers return",
+          "effect": "Gold can stabilize or recoup losses",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Cross-asset losses prompt investors to sell Gold to cover losses elsewhere.",
+          "effect": "Gold can fall despite haven associations; crowded longs may amplify",
+          "basis": "supported"
+        },
+        "business_as_usual": "Positioning and financing conditions persist; concentrated exposure indicates risk without establishing transactions or a future unwind.",
+        "ambiguity": "The same stress may trigger haven buying instead (opposite sign); surveys and indicators are not executed flows; attribution joint with rates and the dollar.",
+        "evidence_limits": "Few observations; sizes missing or jointly attributed; one uncertain-source cross-asset drop; no realized unwind observed.",
+        "observed_strength": [
+          {
+            "event": "Tech-led global market selloff triggered liquidation; investors sold bullion to cover losses",
+            "reported_response": "Gold fell below $4,100/oz, extending its decline",
+            "limits": "No size; stronger dollar and hike expectations also cited",
+            "evidence_ids": [
+              983411
+            ]
+          },
+          {
+            "event": "Pressure spread across assets as investors weighed sustained Hormuz disruption deepening the equity headwind",
+            "reported_response": "Gold down 2.4% to $4,330/oz; bitcoin -2%, ether -2.4%",
+            "limits": "Uncertain-collection source; cross-asset attribution; liquidation not identified",
+            "evidence_ids": [
+              1029550
+            ]
+          },
+          {
+            "event": "Speculators' record positioning",
+            "reported_response": "Net gold futures bets surged a record $22.2bn, biggest increase in over a decade; no price response reported",
+            "limits": "Positioning change, not an exposure total or a reaction",
+            "evidence_ids": [
+              1023915
+            ]
+          },
+          {
+            "event": "BofA flow and crowding note",
+            "reported_response": "Gold funds attracted $6.3bn last week, largest inflow since January; Bull & Bear indicator at 9.3",
+            "limits": "Broad positioning indicator, not gold-only concentration; strategist view; no price response attributed",
+            "evidence_ids": [
+              1019709
+            ]
+          },
+          {
+            "event": "Escalating Middle East conflict with higher oil",
+            "reported_response": "Gold held above $4,120/oz as dip-buying offset inflation concerns",
+            "limits": "Offset during a decline; competing attribution; not a liquidation episode",
+            "evidence_ids": [
+              1003002
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "liquidation",
+              "liquidate",
+              "liquidated",
+              "forced selling",
+              "forced sellers",
+              "margin call",
+              "margin calls",
+              "profit-taking",
+              "profit taking",
+              "cover losses",
+              "covering losses",
+              "raising cash",
+              "position unwind",
+              "unwinding",
+              "unwind"
+            ],
+            [
+              "gold",
+              "bullion",
+              "futures",
+              "positions",
+              "holdings",
+              "assets",
+              "markets",
+              "selling",
+              "traders"
+            ]
+          ],
+          [
+            [
+              "net long",
+              "net-long",
+              "net futures bets",
+              "speculators",
+              "speculative positioning",
+              "bullish positions",
+              "bullish bets",
+              "long positions",
+              "net positions",
+              "CFTC",
+              "managed money",
+              "hedge funds",
+              "leveraged longs",
+              "leveraged funds",
+              "positioning",
+              "all-in"
+            ],
+            [
+              "gold",
+              "bullion",
+              "futures",
+              "bets",
+              "positions",
+              "longs"
+            ]
+          ],
+          [
+            [
+              "crowding",
+              "crowded trade",
+              "crowded longs",
+              "excessively bullish",
+              "Bull & Bear",
+              "sentiment indicator",
+              "investor positioning",
+              "record longs",
+              "record positioning",
+              "bullish crowding",
+              "speculative fervor"
+            ],
+            [
+              "gold",
+              "bullion",
+              "long",
+              "funds",
+              "trades",
+              "bets",
+              "positioning"
+            ]
+          ],
+          [
+            [
+              "selloff",
+              "sell-off",
+              "market selloff",
+              "stock selloff",
+              "equity selloff",
+              "tech selloff",
+              "tech-led selloff",
+              "chipmaker selloff",
+              "global selloff",
+              "cross-asset",
+              "stocks tumble",
+              "shares plunge",
+              "market rout",
+              "risk assets fall",
+              "risk-off rout"
+            ],
+            [
+              "gold",
+              "bullion",
+              "liquidation",
+              "selling",
+              "cover losses",
+              "falls",
+              "drops",
+              "declines"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "gold-backed",
+              "gold ETF",
+              "precious metals",
+              "precious-metal"
+            ],
+            [
+              "ETF inflows",
+              "ETF outflows",
+              "ETF flows",
+              "ETF buying",
+              "fund inflows",
+              "fund outflows",
+              "fund flows",
+              "funds attract",
+              "funds see outflows",
+              "inflows",
+              "outflows",
+              "inflow",
+              "outflow",
+              "net inflows",
+              "net outflows",
+              "investment inflows",
+              "investment flows",
+              "added tons",
+              "tonnes of inflows",
+              "holdings rise",
+              "holdings fall",
+              "flows"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          983411,
+          1029550,
+          1023915
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Central-bank and official demand: monthly adds (China ~20t July; 21-23 month streaks), Bank of Korea's $250mn GLD stake, reserve-share milestones, ECB gold receivables swings and survey intentions map a conditional official-demand path, but reports show no standalone global Gold price reaction - holdings, tonnage and valuation are not price responses, and support is only qualitative and jointly attributed. Evidence: 951867, 967876, 1016763, 1017552, 981249, 992852, 999145.",
+      "Chinese/Asian retail and ETF demand: 14-session gold-ETF inflow streaks (>$1bn) and record China imports (~163t May) appear only as secondary, jointly attributed support inside moves attributed to rates, oil or fiscal factors; 'edges higher on physical demand' lacks size. Evidence: 1014893, 982060, 1014103, 1001301.",
+      "India import duties and curbs: duty rises drove a local price surge, record local discounts above $200/oz and further import curbs - local-premia mechanics, not an established global USD Gold response. Evidence: 956016, 958075, 956603.",
+      "Trading access, margin and market-structure rules: CME 24/7 gold futures, HKEX incentives, Hong Kong clearing/delivery links and tax breaks, Singapore vaulting and removal of the 5% investment cap, SHFE margin/price-limit changes, China retail precious-metals curbs and paper-gold termination, new gold futures/perps listings, tokenized-gold frameworks, sanctions and licensing changes - conditional cost/access/capacity paths as stated, mostly announcements or proposals, with no reported global price reactions. Evidence: 974777, 976595, 987735, 984581, 1010222, 1006069, 1030335, 1023918.",
+      "Mine production and supply disruptions: South Africa production swings, China production and consumption, the Chatree plant interruption and deposit discoveries carry no reported price transmission. Evidence: 956443, 995469, 953340, 1035131.",
+      "Physical relocations and cross-border flows: record Russian gold shipments to Hong Kong, record Japanese gold exports, the Dutch relocation to London (total holdings unchanged), Venezuela/BoE gold disputes and Russia's announced daily FX-and-gold purchases are custody and flow facts without global price responses. Evidence: 1032669, 964238, 1030076, 990100.",
+      "Non-rate dollar catalysts: yen intervention left Gold steady near $4,630 (a steady mark, not a measured gain), offset by inflation risks - a single muted observation. Evidence: 947947.",
+      "Fed-independence and audit concerns, and Tether gold holdings: cited qualitatively as supportive inside joint attribution, or reported as holdings facts; no standalone reactions. Evidence: 990866, 966279, 1009855.",
+      "Trade-policy and tariff transmission: no supplied Gold evidence exists; no mechanism was created and related diagnostics stay unmatched. Absence of coverage is not proof of no effect."
+    ]
+  }
+}

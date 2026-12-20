@@ -1,0 +1,834 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2025-12-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-06-20T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:31:42.311553+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "95de170bf606528d19b944f534533c31a41e114a304012af1881433bebfe7fbf",
+  "grouping_review": {
+    "audit_sha256": "1e1532a91b0ee08be8f76056b0d4d5d063d9a3ed4da7c2280b81fe6f9e991a67",
+    "review_sha256": "076f5d31203ab8fd8e6c6b5e4171064616293fadb3309cdd0b5a64e88eec4151"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2026-06-20\\run",
+    "protocol_sha256": "0a2d30300f3262d86f10bc163796f6b73c52b15daa9dc32ba46c2a59826b08b9",
+    "raw_refinement_sha256": "63825c99223ff7e28f4d0e724711492dab84e8ff024cf0c5b3fcd310aa148e15",
+    "raw_audit_sha256": "1e1532a91b0ee08be8f76056b0d4d5d063d9a3ed4da7c2280b81fe6f9e991a67",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "0bd65be342c8b1b03a0ef1c1725fd888f5b0b32bd3da6d2c0158657154354841",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "07bee56d594951188358d526c44619288a3b51a10e216fddbd3c8816d0bc702e",
+    "source_identity_map_sha256": "83f9058dafbc9938c84270fe93bdb50643f89505fc70cdc839000b6687a3db27",
+    "compression_review_sha256": "b1f5b1569c9e97326e375d1e8d5ca6c141afe24168e63587a5433f9ca74e4366",
+    "upstream_dependencies_sha256": "4acb800801ab625d7a2b16bf1bac376dc2998eb75b88330b3365d90ec240b8ba",
+    "dependency_accounting_sha256": "9a4f2d9effcd3b144f2559cae8b27381861ebc8d228f81fe03ed83b6117f65f8"
+  },
+  "result": {
+    "summary": "Four drivers appear across 26 headlines: Iran conflict and oil supply, mega-cap rotation, Nvidia and chip leadership, and resilient US growth with easing inflation. Distinct market marks matter more than headline count because several repeat or overlap. Two Fed-related dependencies have no separate calibrated response.",
+    "topics": [
+      {
+        "id": "iran-oil-geopolitical-risk",
+        "name": "Iran-conflict oil and peace transmission",
+        "scope": "NQ futures and NDX cash moves attributed to Iran-conflict escalation, de-escalation or oil-price changes; co-cited co-moves are context only.",
+        "subtopics": [
+          "war-driven oil surge or spike",
+          "crude surge; oil gains, dip or easing",
+          "ceasefire agreement",
+          "report-stage peace proposal",
+          "peace-talks optimism streak",
+          "Hormuz reopening deal",
+          "intraday Mideast-driven reversal",
+          "geopolitical cap on record extension"
+        ],
+        "mechanism": "Iran-related escalation and shipping disruption can raise oil, inflation fears and the equity risk premium. Ceasefire progress or resumed Hormuz flows can reverse those pressures. Strong earnings or economic data can offset the effect. Reaction strength: two-sided and large in several reported sessions. Nasdaq-100 futures fell 2% on a war-driven oil spike and rose 2% on an Iran ceasefire agreement. NDX gained 3.1% on the Hormuz reopening agreement and 2.5% in a related peace-deal report.",
+        "positive_change": {
+          "scenario": "Ceasefire, peace deal or Hormuz reopening; oil declines or eases",
+          "effect": "Nasdaq-100 futures and NDX cash rise as energy-supply and inflation fears recede",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Conflict escalation, war-driven oil spike or crude surge",
+          "effect": "Nasdaq-100 futures and NDX cash fall on energy-cost and inflation fears",
+          "basis": "supported"
+        },
+        "business_as_usual": "Ongoing tensions with stable oil capped, not reversed, one record-high extension; a steady conflict state implies neither unchanged prices nor an inactive channel.",
+        "ambiguity": "Some peace rallies shared attribution with bank earnings or resilient data; diplomacy may move futures via sentiment or only via oil; one session reversed intraday.",
+        "evidence_limits": "Many episodes but several are same-session duplicates or successive marks; futures marks lack cash confirmation; some headlines say only 'Nasdaq futures'; cause of some crude surges unstated.",
+        "observed_strength": [
+          {
+            "event": "War-driven oil surge/spike (three same-episode headlines)",
+            "reported_response": "Nasdaq 100 futures -2%",
+            "limits": "duplicate pre-market marks; no cash confirmation",
+            "evidence_ids": [
+              42685,
+              42695,
+              42697
+            ]
+          },
+          {
+            "event": "Crude surges over 3%",
+            "reported_response": "Nasdaq futures -0.9% (S&P futures -0.7%)",
+            "limits": "duplicate headline; cause of surge unstated there",
+            "evidence_ids": [
+              56613,
+              56624
+            ]
+          },
+          {
+            "event": "US crude rises 3.1%",
+            "reported_response": "Nasdaq futures -0.3% (S&P eminis -0.2%)",
+            "limits": "possibly the same oil move at a later mark; not independent",
+            "evidence_ids": [
+              57384
+            ]
+          },
+          {
+            "event": "Oil extends gains",
+            "reported_response": "Nasdaq futures -0.2%",
+            "limits": "small futures mark",
+            "evidence_ids": [
+              49819
+            ]
+          },
+          {
+            "event": "Iran war ceasefire agreement",
+            "reported_response": "Nasdaq 100 futures +2%",
+            "limits": "futures mark; no cash confirmation in window; related peace-arc marks tracked separately",
+            "evidence_ids": [
+              62128
+            ]
+          },
+          {
+            "event": "Report: Iran sent latest US peace proposal",
+            "reported_response": "Nasdaq futures erased losses; S&P/Dow futures extended gains",
+            "limits": "report-stage, unconfirmed; magnitude unmeasured",
+            "evidence_ids": [
+              76820
+            ]
+          },
+          {
+            "event": "Potential US-Iran peace talks optimism",
+            "reported_response": "NDX +1.8%, longest winning streak since 2021 (S&P +1.2%)",
+            "limits": "sentiment attribution; multi-day streak context",
+            "evidence_ids": [
+              66685
+            ]
+          },
+          {
+            "event": "US-Iran peace efforts plus bank earnings",
+            "reported_response": "NDX +1.4% at record highs (S&P +0.8%)",
+            "limits": "attribution shared with BofA/Morgan Stanley earnings, a competing positive without isolated contribution",
+            "evidence_ids": [
+              67556
+            ]
+          },
+          {
+            "event": "US-Iran agreement to reopen Strait of Hormuz",
+            "reported_response": "NDX +3.1% (S&P +1.7%; Dow record; oil below $81)",
+            "limits": "cash session; oil co-move noted",
+            "evidence_ids": [
+              101127
+            ]
+          },
+          {
+            "event": "US-Iran peace deal; Hormuz confidence",
+            "reported_response": "NDX +2.5% (S&P +1.1%)",
+            "limits": "related but distinct report from the prior Hormuz rally mark",
+            "evidence_ids": [
+              103584
+            ]
+          },
+          {
+            "event": "Easing oil prices lifted risk sentiment",
+            "reported_response": "NDX +1.2%, second session of gains (S&P +0.7%)",
+            "limits": "multi-day context",
+            "evidence_ids": [
+              58864
+            ]
+          },
+          {
+            "event": "Oil decline / oil dips",
+            "reported_response": "Nasdaq futures +0.3% (S&P +0.2%); +0.4% on the dip",
+            "limits": "futures marks; one uncertain advisory class",
+            "evidence_ids": [
+              77613,
+              44434
+            ]
+          },
+          {
+            "event": "Mideast-tension losses, late rebound",
+            "reported_response": "NDX slightly higher at close (S&P +0.1%) after earlier losses",
+            "limits": "intraday reversal; NDX size unmeasured",
+            "evidence_ids": [
+              59641
+            ]
+          },
+          {
+            "event": "Record-high extension capped by oil/geopolitics",
+            "reported_response": "NDX extended record highs, upside capped",
+            "limits": "NDX return unmeasured; measured moves are out-of-scope Asian indices",
+            "evidence_ids": [
+              82206
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Iran",
+                "Iranian",
+                "U.S.-Iran",
+                "US-Iran",
+                "U.S.–Iran",
+                "US–Iran",
+                "Tehran",
+                "Hormuz",
+                "Strait of Hormuz",
+                "Иран",
+                "Ирана",
+                "Ирану",
+                "Ираном",
+                "иранский",
+                "иранская",
+                "иранские",
+                "иранских",
+                "иранского",
+                "Тегеран",
+                "Тегерана",
+                "Хормуз",
+                "Ормузский пролив",
+                "пролив Хормуз"
+              ],
+              [
+                "war",
+                "ceasefire",
+                "peace",
+                "conflict",
+                "attack",
+                "strikes",
+                "agreement",
+                "deal",
+                "proposal",
+                "talks",
+                "truce",
+                "reopen",
+                "война",
+                "войны",
+                "войну",
+                "войной",
+                "военные действия",
+                "перемирие",
+                "прекращение огня",
+                "мирные переговоры",
+                "мирное соглашение",
+                "мирный договор",
+                "мирные усилия",
+                "конфликт",
+                "удары",
+                "соглашение",
+                "сделка",
+                "предложение",
+                "переговоры"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "oil",
+                "crude",
+                "WTI",
+                "Brent",
+                "barrel",
+                "нефть",
+                "нефти",
+                "нефтью",
+                "нефтяной",
+                "нефтяных",
+                "сырая нефть",
+                "цены на нефть",
+                "баррель"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bsurges?\\b|\\bspikes?\\b|\\bspiked\\b|\\brises?\\b|\\braised\\b|\\bjumps?\\b|\\bclimbs?\\b|\\bgains?\\b|\\bextends?\\b|\\bdips?\\b|\\bdeclines?\\b|\\bdeclined\\b|\\bfalls?\\b|\\bfell\\b|\\bdrops?\\b|\\bdropped\\b|\\bease\\b|\\beases\\b|\\beased\\b|\\beasing\\b|\\bslips?\\b",
+                  "field": "original"
+                },
+                "рост цен на нефть",
+                "падение цен на нефть",
+                "снижение цен на нефть",
+                "подорожание нефти",
+                "удорожание нефти",
+                "нефть подорожала",
+                "нефть подешевела"
+              ],
+              [
+                "Nasdaq",
+                "NASDAQ",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "Nasdaq futures",
+                "NQ",
+                "NQ futures",
+                "NDX",
+                "индекс Nasdaq",
+                "фьючерсы на Nasdaq"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Middle East",
+                "Mideast",
+                "Ближний Восток",
+                "ближневосточный",
+                "ближневосточные",
+                "geopolitical",
+                "геополитический",
+                "геополитической",
+                "геополитические"
+              ],
+              [
+                "tension",
+                "tensions",
+                "uncertainty",
+                "conflict",
+                "war",
+                "risk sentiment",
+                "напряженность",
+                "напряженности",
+                "неопределенность",
+                "неопределенности",
+                "конфликт",
+                "война",
+                "аппетит к риску"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          42685,
+          62128,
+          101127
+        ]
+      },
+      {
+        "id": "megacap-rotation-rate-path",
+        "name": "Megacap-tech rotation on rate-cut repricing",
+        "scope": "NDX/Nasdaq futures response to Fed rate-cut path repricing expressed as megacap-to-cyclicals rotation; small-cap outperformance is the signature, not the target.",
+        "subtopics": [
+          "delayed rate-cut path pricing",
+          "rotation into cyclicals and small caps",
+          "richly valued megacap drag",
+          "breadth divergence (index down, most shares up)",
+          "explicit rate/yield repricing marks"
+        ],
+        "mechanism": "Delayed Fed-cut expectations can contribute to rotation from expensive technology stocks into smaller, cyclical companies, especially when growth appears steady. Lower yields or strong mega-cap earnings can reverse the relative move. Qualified upstream context — Federal Reserve rate-cut path expectations: Delayed easing can add pressure on tech valuations relative to cyclical stocks. Earlier easing can reduce that relative pressure. Reported basis (reported link): Investors priced a delayed path for Fed rate cuts alongside steady growth and high earnings expectations (11196). Limits: The rate path is jointly cited with growth and earnings expectations; its isolated contribution, the actual cut path and any Fed-event NQ/NDX response are unreported. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: negative in one likely shared rotation episode. NDX fell 1.1% even as most shares gained. The accompanying Russell 2000 outperformance supports the rotation interpretation, while the independent rates contribution is unknown.",
+        "positive_change": {
+          "scenario": "Earlier Fed rate-cut pricing or renewed megacap leadership",
+          "effect": "Rotation reverses; NDX recovers and outperforms small caps",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Delayed rate-cut path priced against steady growth and high earnings expectations",
+          "effect": "Rotation drags NDX down and versus small caps while most shares gain",
+          "basis": "supported"
+        },
+        "business_as_usual": "Steady growth with unchanged rate-cut expectations leaves the style tilt unsettled; the rotation's persistence beyond the reported episode is unmeasured.",
+        "ambiguity": "The rate path is one of three jointly cited drivers; the two reports likely cover one session; whether the drag reflects valuation or positioning is unresolved.",
+        "evidence_limits": "One episode, likely double-reported across a global recap and an Asia preview; -1.1% NDX plus qualitative 'worst drop in a month'; drivers jointly cited; no flow sizes.",
+        "observed_strength": [
+          {
+            "event": "Rotation out of richly valued technology (Asia preview of the Wall Street session)",
+            "reported_response": "NDX -1.1%; S&P 500 lower despite gains in most shares",
+            "limits": "possibly same session as the global recap; no futures quote",
+            "evidence_ids": [
+              11251
+            ]
+          },
+          {
+            "event": "Megacap-to-cyclicals rotation; delayed Fed cut path priced",
+            "reported_response": "NDX worst drop in a month; Russell 2000 outperformed a ninth straight session",
+            "limits": "qualitative size, no percent; drivers jointly cited",
+            "evidence_ids": [
+              11196
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "rotation",
+                "rotate",
+                "rotated",
+                "rotating",
+                "ротация"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "technology stocks",
+                "small caps",
+                "Russell 2000",
+                "Nasdaq-100",
+                "NDX"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "delayed",
+                "delay",
+                "earlier",
+                "sooner",
+                "repricing",
+                "priced"
+              ],
+              [
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "ФРС"
+              ],
+              [
+                "rate cuts",
+                "rate cut",
+                "easing",
+                "снижение ставки"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "Treasury yields",
+                "Treasury yield",
+                "10-year yield",
+                "доходность казначейских"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Federal Reserve",
+                "Fed",
+                "FOMC",
+                "ФРС",
+                "Федрезерв",
+                "Федеральная резервная система"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "rate-cut",
+                "rate path",
+                "снижение ставки"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          11196,
+          11251
+        ]
+      },
+      {
+        "id": "nvidia-semis-index-concentration",
+        "name": "NVIDIA and semiconductor concentration channel",
+        "scope": "Nasdaq-100 response to NVIDIA, chipmaker/AI-cluster and technology-leadership moves via index weighting; single stocks are intermediates, not the target.",
+        "subtopics": [
+          "NVIDIA forecast surprise",
+          "after-hours dip into next-session futures",
+          "AI/chip dip-buying rebound",
+          "pre-event chip de-risking (Fed decision ahead)",
+          "broad technology leadership"
+        ],
+        "mechanism": "Nvidia and chip-sector earnings or guidance can move the index through constituent weights and peer sentiment. Geopolitics and rate expectations can outweigh chip leadership. Disappointing forecasts, renewed selling or loss of dip-buying can reverse the effect. Qualified upstream context — Federal Reserve policy decision anticipation: Investors can cut chip exposure ahead of a Fed decision. The decision or its guidance could lift or deepen that pressure. Reported basis (reported link): The original described a tech-led selloff as investors reduced chip exposure ahead of the Fed policy decision. Limits: The decision itself and any post-decision index response are unreported; whether the de-risking reflected rate fears or hedging is unresolved. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: two-sided. NDX rose 1.7% on an Nvidia forecast and 1.6% on a chip rebound. Unspecified Nasdaq futures fell 0.4% as Nvidia weakened after hours. NDX fell nearly 2% as traders reduced chip exposure ahead of a Fed decision.",
+        "positive_change": {
+          "scenario": "Strong NVIDIA forecast, AI/chip dip-buying or broad technology leadership",
+          "effect": "NDX and Nasdaq futures rise through the index's tech weighting",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "NVIDIA after-hours dip, AI-cluster selloff or pre-event chip de-risking",
+          "effect": "Nasdaq futures and NDX fall through the same weighting",
+          "basis": "supported"
+        },
+        "business_as_usual": "When the chip cluster is quiet, geopolitical and macro channels dominate reported index moves; concentration is a conditional amplifier, not a standalone market state.",
+        "ambiguity": "Pre-Fed de-risking may overlap the rotation selloff window (timing unverified); after-hours moves are unconfirmed in cash; tech-led futures gains lack a named trigger.",
+        "evidence_limits": "Five episodes across cash and futures; constituent attribution stated but index weights unquantified; after-hours moves unconfirmed in cash; selloff timing relations unverified.",
+        "observed_strength": [
+          {
+            "event": "NVIDIA forecast",
+            "reported_response": "NDX +1.7% to session high (S&P +1.5%)",
+            "limits": "cash session; reported session-high mark, not an isolated announcement return; single-constituent attribution",
+            "evidence_ids": [
+              47994
+            ]
+          },
+          {
+            "event": "NVIDIA dips after the bell",
+            "reported_response": "Nasdaq futures -0.4% (S&P futures -0.3%)",
+            "limits": "after-hours transmission; unqualified 'Nasdaq futures'",
+            "evidence_ids": [
+              87445
+            ]
+          },
+          {
+            "event": "Chipmaker dip-buying rebound (NVIDIA, Micron)",
+            "reported_response": "NDX +1.6% after the prior week's selloff",
+            "limits": "rebound attribution; multi-day context; do not infer full reversal of the prior move",
+            "evidence_ids": [
+              96834
+            ]
+          },
+          {
+            "event": "Chip exposure reduced ahead of Fed decision",
+            "reported_response": "NDX fell nearly 2% in tech-led selloff (Asia preview)",
+            "limits": "positioning before a decision, not an observed decision effect; timing vs rotation episode unverified",
+            "evidence_ids": [
+              101970
+            ]
+          },
+          {
+            "event": "Strength in technology stocks",
+            "reported_response": "Nasdaq futures +1.4% (S&P futures +0.8%)",
+            "limits": "trigger unspecified beyond tech leadership; futures mark",
+            "evidence_ids": [
+              102956
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Nvidia",
+                "NVIDIA",
+                "NVDA",
+                "Micron",
+                "Нвидиа",
+                "Энвидиа",
+                "Микрон"
+              ],
+              [
+                "Nasdaq",
+                "NASDAQ",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "Nasdaq futures",
+                "NQ",
+                "NQ futures",
+                "NQ1!",
+                "NDX",
+                "индекс Nasdaq",
+                "фьючерсы на Nasdaq"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "chipmaker",
+                "chipmakers",
+                "chip stocks",
+                "chip shares",
+                "semiconductor",
+                "semiconductors",
+                "semis",
+                "chip",
+                "chips",
+                "AI-related stocks",
+                "AI stocks",
+                "AI names",
+                "производители чипов",
+                "производители микросхем",
+                "чипмейкеры",
+                "чипмейкеров",
+                "полупроводники",
+                "полупроводниковые акции",
+                "полупроводниковые компании",
+                "чипы",
+                "чипов",
+                "акции ИИ",
+                "акции компаний ИИ",
+                "акции искусственного интеллекта"
+              ],
+              [
+                "led",
+                "lead",
+                "leads",
+                "leading",
+                "rebound",
+                "rebounds",
+                "rebounded",
+                "rally",
+                "rallies",
+                "rallied",
+                "gains",
+                "gained",
+                "rose",
+                "fall",
+                "falls",
+                "fell",
+                "drop",
+                "drops",
+                "dropped",
+                "selloff",
+                "sell-off",
+                "dip",
+                "dips",
+                "buying the dip",
+                "bought the dip",
+                "exposure",
+                "привели",
+                "лидировали",
+                "лидеры",
+                "отскок",
+                "отыграли",
+                "росли",
+                "выросли",
+                "падали",
+                "упали",
+                "просадка",
+                "продажи",
+                "покупка на снижении",
+                "покупали на снижении",
+                "экспозиция"
+              ],
+              [
+                "Nasdaq",
+                "NASDAQ",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "Nasdaq futures",
+                "NQ",
+                "NQ futures",
+                "NQ1!",
+                "NDX",
+                "индекс Nasdaq",
+                "фьючерсы на Nasdaq"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "technology stocks",
+                "tech stocks",
+                "tech-led",
+                "technology-led",
+                "strength in technology",
+                "технологические акции",
+                "акции технологических компаний",
+                "технологический сектор",
+                "сектор технологий"
+              ],
+              [
+                "Nasdaq",
+                "NASDAQ",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "Nasdaq futures",
+                "NQ",
+                "NQ futures",
+                "NQ1!",
+                "NDX",
+                "индекс Nasdaq",
+                "фьючерсы на Nasdaq"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "tech giants",
+                "Nvidia",
+                "semiconductors"
+              ],
+              [
+                "guidance",
+                "earnings",
+                "outlook",
+                "forecast"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Federal Reserve",
+                "Fed",
+                "FOMC",
+                "ФРС",
+                "Федрезерв",
+                "Федеральная резервная система"
+              ],
+              [
+                "policy decision",
+                "FOMC decision",
+                "rate decision",
+                "policy meeting",
+                "решение ФРС",
+                "заседание ФРС"
+              ],
+              [
+                "chipmakers",
+                "chip exposure",
+                "chip stocks",
+                "semiconductors",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "tech stocks",
+                "полупроводники"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          47994,
+          87445,
+          101970
+        ]
+      },
+      {
+        "id": "us-macro-data-growth-inflation",
+        "name": "Resilient-growth, easing-inflation data rally",
+        "scope": "NDX/Nasdaq futures response to the US growth-and-inflation data mix; forecasts and non-data drivers excluded.",
+        "subtopics": [
+          "resilient growth with easing inflation",
+          "dormant co-present geopolitical channel"
+        ],
+        "mechanism": "Resilient growth can support earnings while moderating inflation can ease expected rate pressure. Growth may instead keep rates high, while unusually weak demand could offset lower yields. Hotter inflation or weaker growth can reverse this mix. Reaction strength: positive in one report. NDX rose 1.5% after data described as resilient growth and easing inflation. The release identity and policy-path change were unreported.",
+        "positive_change": {
+          "scenario": "Data show resilient growth with easing inflation",
+          "effect": "NDX rallies on the improved rates-and-earnings mix",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Inflation re-accelerates or growth cracks",
+          "effect": "NDX would fall as the mix worsens",
+          "basis": "inferred"
+        },
+        "business_as_usual": "No baseline data state is reported; with a single episode, persistence of the data-driven tailwind is unmeasured.",
+        "ambiguity": "Resilience could also imply higher-for-longer rates — an offsetting path not reported as binding; dominance between data and other channels rests on one session.",
+        "evidence_limits": "Single episode; release unnamed; yields unreported; co-present geopolitical context noted; no opposing-direction observation in window.",
+        "observed_strength": [
+          {
+            "event": "Resilient economy and easing inflation data",
+            "reported_response": "NDX +1.5% (S&P +0.8%)",
+            "limits": "single episode; oil near $75 and Mideast tensions co-present",
+            "evidence_ids": [
+              40087
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "data",
+                "data showed",
+                "inflation",
+                "inflation pressures",
+                "данные",
+                "инфляция"
+              ],
+              [
+                "resilient",
+                "resilience",
+                "easing",
+                "eased",
+                "growth",
+                "устойчивая экономика",
+                "замедление инфляции"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "US stocks",
+                "США"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          40087
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "No actual Federal Reserve policy decision or named data release (CPI, payrolls) is reported; only priced expectations and pre-decision positioning, so outcome reactions are unobserved.",
+      "Futures observations are pre-open or intraday headline marks without contract, roll or cash-confirmation detail; several say only 'Nasdaq futures'.",
+      "The rotation episode's persistence, small-cap return spread and flow sizes are unmeasured, and its two reports likely describe one session.",
+      "The crude-surge headlines do not state a cause, and their timing relative to the war-driven oil spike is unresolved.",
+      "The NDX record-high extension lacks a measured return; the oil/geopolitical cap on it is qualitative.",
+      "Bank of America and Morgan Stanley earnings are only co-cited with shared attribution; no separate index bridge supports an earnings mechanism in this window."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

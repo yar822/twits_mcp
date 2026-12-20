@@ -1,0 +1,124 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 33,
+  "word_budgets": [
+    {
+      "id": "fed-rate-path-repricing",
+      "name": "Fed rate-cut expectations repricing",
+      "narrative_words": 331,
+      "observed_strength_words": 233,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "us-china-trade-rhetoric",
+      "name": "Trump China trade rhetoric",
+      "narrative_words": 232,
+      "observed_strength_words": 61,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "government-shutdown-funding",
+      "name": "Government shutdown and funding legislation",
+      "narrative_words": 235,
+      "observed_strength_words": 112,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "ai-sector-momentum",
+      "name": "AI sector momentum",
+      "narrative_words": 213,
+      "observed_strength_words": 57,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "megacap-tech-rotation",
+      "name": "Megacap tech rotation and unwind",
+      "narrative_words": 328,
+      "observed_strength_words": 130,
+      "over180": true,
+      "evidence_limits_words": 21
+    },
+    {
+      "id": "ndx-constituent-earnings",
+      "name": "NDX constituent earnings transmission",
+      "narrative_words": 193,
+      "observed_strength_words": 44,
+      "over180": true,
+      "evidence_limits_words": 19
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-path-repricing",
+              "name": "Fed rate-cut expectations repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "ndx-constituent-earnings",
+              "name": "NDX constituent earnings transmission"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "e90d25a2d29454e38b96e95d115037dfaccebc3988e9fabd0f630bc961e8d78f",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

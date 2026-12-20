@@ -1,0 +1,13 @@
+{
+  "version": "oil-marketfeed-explained-response-candidates-v1",
+  "asset": "oil",
+  "instrument": "BRN1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "oil_move_and_driver_cue",
+      "pattern": "(?s)\\A(?=.*(?:\\b(?:oil|crude|brent|wti|west texas intermediate|brn1|br1|cl1|usoil|ukoil|нефт\\w*)\\b))(?=.*(?:\\b(?:ris(?:e[sn]?|ing)|rose|fall(?:s|ing)?|fell|gain\\w*|drop\\w*|rall\\w*|slid\\w*|slip\\w*|jump\\w*|surge\\w*|climb\\w*|plung\\w*|tuml\\w*|tumbl\\w*|declin\\w*|sink\\w*|sank|soar\\w*|recover\\w*|rebound\\w*|retreat\\w*|advanc\\w*|eas(?:e[sd]?|ing)|lower|higher|weaken\\w*|strengthen\\w*|down|up|пад\\w*|упа\\w*|рост\\w*|раст\\w*|вырос\\w*|сниз\\w*|подорож\\w*|подешев\\w*|отскоч\\w*)\\b|[+−-]\\s*\\d+(?:[.,]\\d+)?\\s*%))(?=.*(?:\\b(?:on|as|after|amid|following|because|due to|thanks to|driv\\w*|fuel\\w*|spark\\w*|prompt\\w*|boost\\w*|lift\\w*|send\\w*|sent|weigh\\w*|pressure\\w*|attribut\\w*|trigger\\w*|push\\w*|support\\w*|reflect\\w*|over|by|with|despite|после|из-за|на фоне|благодаря|вслед за|под давлением|причин\\w*|поддерж\\w*)\\b))"
+    }
+  ]
+}

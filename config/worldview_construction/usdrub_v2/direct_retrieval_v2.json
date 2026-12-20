@@ -1,0 +1,243 @@
+{
+  "version": "usdrub-direct-retrieval-v2-scoped-price-and-identity",
+  "asset": "si",
+  "direct_asset_retrieval": {
+    "version": "usdrub-direct-mention-v2",
+    "asset": "si",
+    "scope": "Private candidate admission for USD/RUB, SI and Russian ruble FX. Interpret the actual benchmark from the original.",
+    "keyword_rules": [
+      {
+        "include": [
+          [
+            "USD/RUB",
+            "USDRUB",
+            "USD-RUB",
+            "USDRUB_TOM",
+            "SI1!",
+            "рублей за доллар",
+            "курс доллара"
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            "курс рубля",
+            "российский рубль",
+            "Russian ruble",
+            "Russian rouble"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "цифровой рубль",
+              "цифрового рубля",
+              "цифровом рубле",
+              "цифровых рублях",
+              "цифровой российский рубль",
+              "цифрового российского рубля",
+              "цифровом российском рубле",
+              "digital ruble",
+              "digital rouble",
+              "digital Russian ruble",
+              "digital Russian rouble",
+              "CBDC"
+            ]
+          ]
+        ],
+        "unless": [
+          [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара"
+            ]
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            "ruble",
+            "rouble",
+            "рубль",
+            "рубля",
+            "рублю",
+            "рублем",
+            "рублём"
+          ],
+          [
+            "dollar",
+            "USD",
+            "доллар",
+            "валюта",
+            "валюты",
+            "курс",
+            "ослаб",
+            "укрепление"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "цифровой рубль",
+              "цифрового рубля",
+              "цифровом рубле",
+              "цифровых рублях",
+              "цифровой российский рубль",
+              "цифрового российского рубля",
+              "цифровом российском рубле",
+              "digital ruble",
+              "digital rouble",
+              "digital Russian ruble",
+              "digital Russian rouble",
+              "CBDC"
+            ]
+          ]
+        ],
+        "unless": [
+          [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара"
+            ]
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            {
+              "kind": "regex",
+              "pattern": "\\b(?:рубль|ruble|rouble)\\b",
+              "field": "original"
+            }
+          ],
+          [
+            "падение",
+            "падением",
+            "падает",
+            "упал",
+            "упала",
+            "снижение",
+            "снизился",
+            "обвал",
+            "обвалился",
+            "ослабление",
+            "ослаб",
+            "ослабел",
+            "ослабевает",
+            "укрепление",
+            "укрепился",
+            "укрепляется",
+            "вырос",
+            "выросла",
+            "рост",
+            "подорожал",
+            "подешевел",
+            "rises",
+            "falls",
+            "slumps",
+            "plunges",
+            "weakens",
+            "strengthens"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "цифровой рубль",
+              "цифрового рубля",
+              "цифровом рубле",
+              "цифровых рублях",
+              "цифровой российский рубль",
+              "цифрового российского рубля",
+              "цифровом российском рубле",
+              "digital ruble",
+              "digital rouble",
+              "digital Russian ruble",
+              "digital Russian rouble",
+              "CBDC"
+            ]
+          ]
+        ],
+        "unless": [
+          [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара"
+            ]
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            "падение рубля",
+            "обвал рубля",
+            "ослабление рубля",
+            "укрепление рубля",
+            "рост рубля",
+            "слабый рубль",
+            "сильный рубль",
+            "weak ruble",
+            "strong ruble",
+            "weak rouble",
+            "strong rouble",
+            "ruble slump",
+            "ruble plunge",
+            "ruble selloff",
+            "rouble slump",
+            "rouble selloff"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "цифровой рубль",
+              "цифрового рубля",
+              "цифровом рубле",
+              "цифровых рублях",
+              "цифровой российский рубль",
+              "цифрового российского рубля",
+              "цифровом российском рубле",
+              "digital ruble",
+              "digital rouble",
+              "digital Russian ruble",
+              "digital Russian rouble",
+              "CBDC"
+            ]
+          ]
+        ],
+        "unless": [
+          [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "mx-direct-admission-v1-normalized",
+  "asset": "mx",
+  "normalizer_id": "ru-en-search-normalization-v1:f130b8255e36958b1d01691907a05255459e7afe39e314e5440868b21ed8067c",
+  "direct_asset_retrieval": {
+    "asset": "mx",
+    "purpose": "Candidate admission only; no direction or grade.",
+    "keyword_rules": [
+      [
+        [
+          "IMOEX",
+          "MX1!",
+          "MOEX Russia Index",
+          "Russian stock market index",
+          "Russian equities",
+          "Russian stocks",
+          "Russian equity market",
+          "российские акции",
+          "рынок акций РФ"
+        ]
+      ],
+      [
+        [
+          "индекс"
+        ],
+        [
+          "Мосбиржа",
+          "Московская биржа",
+          "ММВБ"
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 46,
+  "word_budgets": [
+    {
+      "id": "dat-corporate-treasury-flows",
+      "name": "Corporate treasury (DAT) accumulation and forced-selling risk",
+      "narrative_words": 563,
+      "observed_strength_words": 191,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "spot-etf-flows",
+      "name": "Spot Bitcoin ETF flow-driven demand and distribution",
+      "narrative_words": 334,
+      "observed_strength_words": 199,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "macro-rates-risk-sentiment",
+      "name": "US macro, Fed policy and broad risk sentiment",
+      "narrative_words": 439,
+      "observed_strength_words": 170,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "iran-geopolitical-risk",
+      "name": "US-Iran conflict escalation and de-escalation cycle",
+      "narrative_words": 470,
+      "observed_strength_words": 179,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "state-supply-seizure-reserve",
+      "name": "State-held supply: seizure speculation and reserve policy",
+      "narrative_words": 360,
+      "observed_strength_words": 126,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "leverage-liquidation-deleveraging",
+      "name": "Leverage, liquidations and derivatives liquidity",
+      "narrative_words": 367,
+      "observed_strength_words": 180,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "onchain-whale-accumulation-reserves",
+      "name": "Whale accumulation and exchange reserve drawdown",
+      "narrative_words": 327,
+      "observed_strength_words": 165,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "regulatory-access-product-launches",
+      "name": "US crypto regulation and institutional access expansion",
+      "narrative_words": 358,
+      "observed_strength_words": 184,
+      "over180": true,
+      "evidence_limits_words": 17
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "btc_etf_flows",
+          "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+          "expected_match": true,
+          "event_class": "btc_etf_flows",
+          "matched_topics": [
+            {
+              "id": "spot-etf-flows",
+              "name": "Spot Bitcoin ETF flow-driven demand and distribution"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "btc_etf_decision",
+          "text": "SEC APPROVES SPOT BITCOIN ETF",
+          "expected_match": true,
+          "event_class": "btc_etf_decision",
+          "matched_topics": [
+            {
+              "id": "regulatory-access-product-launches",
+              "name": "US crypto regulation and institutional access expansion"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "fed_upstream",
+          "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+          "expected_match": true,
+          "event_class": "fed_upstream",
+          "matched_topics": [
+            {
+              "id": "macro-rates-risk-sentiment",
+              "name": "US macro, Fed policy and broad risk sentiment"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "company_rate_negative",
+          "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+          "expected_match": false,
+          "event_class": "company_rate_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gold_fund_negative",
+          "text": "GOLD ETFS RECEIVE NET INFLOWS",
+          "expected_match": false,
+          "event_class": "gold_fund_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "not_run": 0,
+      "total": 5
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "fomc_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+          "expected_match": true,
+          "event_class": "fomc_guidance",
+          "matched_topics": [
+            {
+              "id": "macro-rates-risk-sentiment",
+              "name": "US macro, Fed policy and broad risk sentiment"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gbtc_outflows",
+          "text": "GBTC REPORTS NET OUTFLOWS",
+          "expected_match": true,
+          "event_class": "gbtc_outflows",
+          "matched_topics": [
+            {
+              "id": "spot-etf-flows",
+              "name": "Spot Bitcoin ETF flow-driven demand and distribution"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "issuer_without_btc",
+          "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+          "expected_match": false,
+          "event_class": "issuer_without_btc",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "unrelated_tech",
+          "text": "A SCHOOL INTRODUCES AN AI COURSE",
+          "expected_match": false,
+          "event_class": "unrelated_tech",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "a87bf85b7c3908ff30f47769bb6fabb4a59891e5ef4b8bf9ffb82a0abd46547d",
+  "suite_sha256": "ccaf407b6d564dcde2a2c82711475f08bdbf9354187c8901f13db929c52f6334"
+}

@@ -1,0 +1,229 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "4a90f80fdb2b735d2d06838c013f38421589c5beb57d074cad918f7928430f25",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "monetary-macro-drag"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "monetary-macro-drag"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 6,
+  "all_selected_originals": [
+    {
+      "source_id": 104348,
+      "origin_source_id": "markettwits:352735",
+      "source_text_sha256": "4cc412409ceddc6a32878114ea5acaab79967196133c7de1534f5583edb9d58b",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 104650,
+      "origin_source_id": "markettwits:353083",
+      "source_text_sha256": "9af597ab4ba6077278ff6b13bc3de6b41c4ac1192d3653c4d1d0aeb95f676f62",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines",
+        "monetary-macro-drag"
+      ]
+    },
+    {
+      "source_id": 105186,
+      "origin_source_id": "markettwits:353686",
+      "source_text_sha256": "cc514ae95dcf5ce96239c404612342e769afbe3a5656083859daa06c7c1efeac",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    },
+    {
+      "source_id": 105463,
+      "origin_source_id": "markettwits:353995",
+      "source_text_sha256": "e45a57c39bf5083433b67287249aa28f76aed0a61f83329fb0c70b2087bba5fd",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    },
+    {
+      "source_id": 106209,
+      "origin_source_id": "markettwits:354798",
+      "source_text_sha256": "1bd3eef634dc370db069f09292702d643a7ddff8cdede776b0babc888b231140",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 107252,
+      "origin_source_id": "markettwits:355923",
+      "source_text_sha256": "1b704fd74fe1826fe3b3475d8b949747583e96d417daa27ec8f2b38d4be318a7",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 107540,
+      "origin_source_id": "markettwits:356237",
+      "source_text_sha256": "e62857633c63ffdc1f33801eb463571ef3afb1abd347fda342a5b3a5f97ed23c",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    },
+    {
+      "source_id": 109281,
+      "origin_source_id": "markettwits:358174",
+      "source_text_sha256": "01abb8b9bc56d6039c97c8d7170b4f5bdf1b005cf6d4c274002749469a6d1cde",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 110985,
+      "origin_source_id": "markettwits:360076",
+      "source_text_sha256": "5aa8a8ac89fce3ba8b318482c141540af7227ea629a312b66cd4e3ab7ba431c0",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 115287,
+      "origin_source_id": "markettwits:364780",
+      "source_text_sha256": "7a1e536d53c6c134676dcfdde191cdae647cd73ffb0cfba61e9caa8554172e6d",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    },
+    {
+      "source_id": 116344,
+      "origin_source_id": "markettwits:365916",
+      "source_text_sha256": "f75d66af2690c9e044d8d14aa85828f64b612a5aa04f6f80d10a94c8a3d420ac",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 118419,
+      "origin_source_id": "markettwits:368164",
+      "source_text_sha256": "2fa5a3f7b9bda7013fc7c7175fabfded7240bb639a039631cf6279c4e841084f",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 118883,
+      "origin_source_id": "markettwits:368685",
+      "source_text_sha256": "d24d546b6975ec952557d701fe3cb8a258374977c3f947bf65a7d9614884733d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 119304,
+      "origin_source_id": "markettwits:369149",
+      "source_text_sha256": "49d38a486bbc1c7a0bcf770c72e5a42c6affc0dc16b4c060c0ef53e764ee261d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 121464,
+      "origin_source_id": "markettwits:371503",
+      "source_text_sha256": "1d4705559965ecd490692a5a0955321c5cf8c3862615ae0422ab1f4a6037da35",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    },
+    {
+      "source_id": 121624,
+      "origin_source_id": "markettwits:371676",
+      "source_text_sha256": "7abf2b5c8ade35f60b317257567d5ab4099949f585208b25145fb3d688333b78",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 122572,
+      "origin_source_id": "markettwits:372714",
+      "source_text_sha256": "6326918f49b8c66dfaa61dc0505c9b9f3a7d08c6eb1393cbc72169ecf4acd572",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 122613,
+      "origin_source_id": "markettwits:372761",
+      "source_text_sha256": "61c689c72712180b52a107b9adfa1ff62427c29df0d8bcf5cb6678efca5caa1d",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 123413,
+      "origin_source_id": "markettwits:373623",
+      "source_text_sha256": "e61a0e68b0ab07c993fbb1f69d465217924edf9a050568e7991561d23481cc7e",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 123773,
+      "origin_source_id": "markettwits:374014",
+      "source_text_sha256": "cee36268db3bd9d1692d2eb2bbcb9034ee7836880ac3199c1f5ea82a73ca1565",
+      "candidate": true,
+      "topic_ids": [
+        "war-peace-headlines"
+      ]
+    }
+  ],
+  "candidate_packet_count": 21,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

@@ -1,5 +1,17 @@
 # Telegram history downloads and coverage
 
+2026-12-02 UTC — Historical filter readiness restored after2023/early2024backfill: all724848MarketFeed rows reconciled under unchanged policy,135875newhistorical→121693eligible,queue/fences0;sharedreader/liveMCP agree. Supersedes earlier pending-reconciliation notes for this prefix. [Audit](../../research/filters/marketfeed_from20230101_reconciliation_20261202_v1/verification.json).
+
+
+2026-12-02 UTC — Completion supersedes earlier restart blocker: user restarted MCP, live floor2023verified.112056raw2023messages downloaded in53weeklychunks;allcounts match DB,365days nonempty. Continuous cache from2023-01-01 through2026-12-02T15:11:57Z,quick_checkOK,gaps/fences0. Historical inserts leave filterreconciliation_required; raw completion is separate from eligible-input readiness. No models/publication/services managed. [Audit](../../research/downloads/marketfeed_from_20230101_20261202_v1/completion_audit.json).
+
+
+2026-12-02 UTC — User requested MarketFeed from2023-01-01. Live MCP floor was2024-01-01; config.yaml now selects2023 for MarketFeed only, awaiting user restart (source settings load once).23819rawJan–Apr2024messages saved, continuous2024coverage;2023stillmissing. Resume finite saved run after restart; do not start a parallel Telegram client. Historical ingestion queues filter reconciliation; reader eligibility is not ready merely because raw download completed. [Checkpoint](../../research/downloads/marketfeed_from_20230101_20261202_v1/README.md).
+
+
+2026-12-02 UTC — Historical Apr2024–Feb2025 audit:112062raw rows exactly returned in113MCPcursor pages,0missing/duplicates;45weekly actual datetime counts match fetched totals. No pagecap loss.497absent sequential IDs,maxgap2 remain unverified (deleted/non-text/service/inaccessible possible); cached coverage is not independent Telegram re-enumeration. Mixed fractional-end vs second-precision Z SQL comparison can omit final-second rows from preview/count:522727 is stored but omitted at2024-09-08T23:59:59.999999Z; midnight broad scope unaffected. Use second-precision bounds pending a tested reader fix; do not erase coverage or open another Telegram session to force a rescan. [Audit](../../research/mcp_checks/marketfeed_20240422_20250228_completeness_20261202_v1/REPORT.md).
+
+
 2026-11-14T10:42:12Z — Filtered MCP reads include duplicate_count from already processed reprints across the full channel. Optional as_of is an inclusive publication cutoff for counts and follows cursor pages. [Guide](../../docs/mcp_filtered_messages.md).
 
 2026-11-04T21:58:51.280108+00:00 — MCP get_messages/search_messages now have optionalfiltered=true (rawfalse default): shared SQL eligibility before pagination/counts, readiness/hash verification, policy/build/result-bound cursors. Download hooks stillrefreshflagsfirst. asset_twits temporarilyunregistered; snapshots/internalreaderspreserved.117tests, actual183->142sample,0modelcalls; usermustrestartMCPtoloadnewserver, notperformed. [Guide](../../docs/mcp_filtered_messages.md).
@@ -48,3 +60,9 @@ These additions require a manual MCP restart; they do not rescan covered ranges.
 Verified run: 1 March 2025–27 October 2026 05:49:24 UTC; 31 missing chunks,
 177,956 added, 452,621 total, no gaps. Three cached samples fetched zero.
 [Report and evidence](../../research/mcp_checks/marketfeed_backfill_20261027/REPORT.md).
+
+
+2026-12-04T07:52:46.884994+00:00 — MarketTwits history_start now2023(config.yaml; user-restartedMCPverified). Completed existing-MCP missing-range traversal Jan1,2023–Dec1,2026inclusive:167,518rawtexts/52,003netadded/149weeklychunks; full-scope cached MCPcount matchesSQL,fetched0,gaps/fences0,quick_checkOK. No alternatecollector/service started. Old MarketTwits operationalflagsstale after historical inserts; separate content-onlyv4export is complete but not installed asshared-masterpolicy. Coveredoldrangeswerenotforciblyre-enumerated. [Downloadaudit](../../research/downloads/markettwits_20230101_20261201_20261204_v1/completion_audit.json), [filteredexport](../../research/filters/markettwits_20230101_20261201_20261204_v1/REPORT.md).
+
+
+2026-12-04T08:29:48.278029+00:00 — MarketTwitsflagreadinessrestored under content-only policy afterhistoricalbackfill.167,518masterrowsmatchreviewedexport;150,136eligible/17,382excluded,nodedup,currentstate/queue0/fences0. UserrestartedMCP;livefilteredget/search/pagination/ad337512checks pass. This supersedes priorMTstale/export-only boundary. DownloadsnowdispatchqueuedMTrows to the content-only producer (`markettwits_filter_pipeline_v1`); MFprocessingunchanged. [Evidence](../../research/filters/markettwits_install_20261204_v1/REPORT.md).

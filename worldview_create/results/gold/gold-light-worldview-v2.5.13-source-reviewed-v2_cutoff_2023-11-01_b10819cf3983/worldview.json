@@ -1,0 +1,778 @@
+{
+  "version": "gold-light-worldview-v2.5.13-source-reviewed-v2",
+  "prompt_version": "light-worldview-v2.5.13",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2023-05-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-11-01T00:00:00Z",
+  "available_at_utc": "2026-12-02T21:31:46.449170Z",
+  "harness": "worldview-construction-runner-v1.14-background-v4",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "source_payload_sha256": "783fdb6a30b629bf57145a15710fc954328eaa8f617fbcda9f07054e6fd525b4",
+  "application": "retrospective_source_bounded",
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20231101_max_r2_20261202_v1",
+    "protocol_sha256": "802375c54bb9206dfe89335de503f1e4ac90fb73917604285a9ed2c65b28d6d6",
+    "raw_refinement_sha256": "b08bc6d559483fc0776bd5af9c1c69868f7416189d8bd1ce700e0a78c01a499e",
+    "review_spec_sha256": "eaf2ce6df6b2eaf5be58a44cf0b365ea437c55c13b338dbbac50690761fb663b",
+    "recovery_artifacts": {
+      "rejected_rate_continuation_v1/plan.json": "24f58a999b123049d93c54eaf7cdaab749cb2b8ee643b9c596f222c88b1489b9",
+      "rejected_rate_continuation_v1/state.json": "d0072e96df9763530d49e767fbcfb2f17719a1b67edc37ab7c763870116b2a3a"
+    }
+  },
+  "result": {
+    "summary": "Two drivers show clear USD gold reactions in supplied reports: US rate expectations transmitted through Treasury yields and the dollar (repeated, two-way), and geopolitical haven demand (one conflict shock). Central-bank buying, fund flows, physical demand and local premia, import rules, supply and sanctions events are source-supported mechanisms without observed global price reactions; recorded as coverage gaps.",
+    "topics": [
+      {
+        "id": "us_rates_yields_dollar",
+        "name": "US policy-rate expectations, Treasury yields and the dollar",
+        "scope": "USD gold response to expected US policy rates via Treasury yields and the dollar: Fed decisions and guidance, minutes, Fed speakers, US inflation and labor data, and non-US policy shifts moving dollar crosses. Excludes haven demand and physical or local-market channels.",
+        "subtopics": [
+          "Fed decision vs accompanying guidance",
+          "Fed minutes and speaker comments",
+          "US CPI, payrolls, JOLTS, jobless claims",
+          "Non-US policy via the dollar cross"
+        ],
+        "mechanism": "Fed guidance, minutes and US data can reprice expected rates. Higher yields raise Gold's opportunity cost, while a firmer dollar can reinforce downward pressure; dovish repricing can reverse both paths. A hold may still be hawkish if guidance raises the expected peak. An ECB hike signal coincided with Gold paring losses, but its currency transmission is inferred. Haven demand can offset rate pressure. Reaction strength: two-sided, with limited comparable magnitudes. Spot fell $10 after an NFP beat and reached a three-week high of $1,934.39 as the dollar fell after JOLTS. After a Fed decision it pared gains and was last up 0.6%; that mark does not measure the decision's effect. Other reports showed Gold below $1,900 or set for its worst week in 4.5 months, rather than a quantified completed return. CPI and JOLTS surprise directions, several benchmarks and response windows were unstated. Shared yields/dollar catalysts and potentially overlapping reports limit attribution; duration is unknown.",
+        "positive_change": {
+          "scenario": "Soft US inflation or jobs data, or dovish Fed guidance/minutes, lowers the expected peak rate and hike odds.",
+          "effect": "Yields and the dollar soften, cutting gold's opportunity cost and supporting spot gold; partial if one leg alone. Transmission legs observed; the soft-data trigger is inferred.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Hawkish minutes, hawkish speaker comments or consensus-beating jobs/inflation data raise the expected peak rate.",
+          "effect": "Yields and the dollar rise together, pressuring spot gold via opportunity cost and a costlier USD price abroad.",
+          "basis": "supported"
+        },
+        "business_as_usual": "A hold with data-dependent guidance keeps hike odds repricing as data arrive; continuation implies neither unchanged gold prices nor a dormant channel.",
+        "ambiguity": "Haven shocks can bid gold despite hawkish rates; non-US tightening weakens the dollar while raising global yields; moves are jointly attributed to data, yields and the dollar, so no channel's dominance is established; single-leg persistence unknown.",
+        "evidence_limits": "Joint attribution to data, yields and dollar; mostly single-session or weekly windows; spot benchmark; ECB cross path and soft-data sign inferred; magnitudes sparse and mixed.",
+        "observed_strength": [
+          {
+            "event": "FOMC holds policy unchanged but signals a higher peak rate, short-lived pause; matched hawkish-Fed weekly summary",
+            "reported_response": "Gold shifted into reverse as yields and the US dollar mounted a comeback; set for worst week in 4-1/2 months",
+            "limits": "Session and weekly reports likely overlap one episode; jointly attributed; 'set for' marks an expected, not completed, week; no percentage",
+            "evidence_ids": [
+              417112,
+              420051
+            ]
+          },
+          {
+            "event": "Fed minutes suggest more interest rate hikes",
+            "reported_response": "Gold price fell below $1,900",
+            "limits": "Level milestone, not a measured return; no window given",
+            "evidence_ids": [
+              432707
+            ]
+          },
+          {
+            "event": "Consensus-beating nonfarm payrolls",
+            "reported_response": "Spot gold slid by $10; Fed swaps priced higher odds of another hike this year",
+            "limits": "Dollar-denominated size, no precise window; swaps repricing is context, not measured causality",
+            "evidence_ids": [
+              448252
+            ]
+          },
+          {
+            "event": "US August CPI release",
+            "reported_response": "DXY went up shortly and spot gold dropped after the release",
+            "limits": "Surprise direction not stated; immediate move; no size",
+            "evidence_ids": [
+              440438
+            ]
+          },
+          {
+            "event": "JOLTS data release",
+            "reported_response": "Spot gold jumped to a 3-week high of $1,934.39 as the dollar fell",
+            "limits": "Reading/surprise unstated; level, not a return; attributed to the dollar; single print",
+            "evidence_ids": [
+              435723
+            ]
+          },
+          {
+            "event": "Fed decision",
+            "reported_response": "Spot gold pared gains after the decision, last up 0.6%",
+            "limits": "Last mark, not a decision return; intraday fade alongside a net gain; catalysts not isolated",
+            "evidence_ids": [
+              442620
+            ]
+          },
+          {
+            "event": "ECB President Lagarde says a July rate hike is likely",
+            "reported_response": "Gold pared losses",
+            "limits": "No euro/dollar or yield move reported; cross transmission inferred; paring losses need not be a positive session return",
+            "evidence_ids": [
+              417743
+            ]
+          },
+          {
+            "event": "Bullard comments",
+            "reported_response": "Comments weighed on gold prices while overall market sentiment remained cautious",
+            "limits": "Stance not specified; debt-ceiling backdrop confounds; no magnitude",
+            "evidence_ids": [
+              409062
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "FOMC meeting",
+              "Fed meeting",
+              "Fed decision",
+              "rate decision"
+            ],
+            [
+              "rate hike",
+              "rate hikes",
+              "peak rate",
+              "higher peak",
+              "policy rate",
+              "interest rate",
+              "interest rates",
+              "rates",
+              "pause",
+              "hold",
+              "holds",
+              "decision",
+              "hawkish",
+              "dovish",
+              "tightening",
+              "easing",
+              "rate cut",
+              "rate cuts",
+              "guidance",
+              "minutes",
+              "policy setting",
+              "rate path",
+              "policy path",
+              "rate outlook",
+              "inflation risks"
+            ]
+          ],
+          [
+            [
+              "Fed chair",
+              "Fed chairman",
+              "Powell",
+              "Jerome Powell",
+              "Fed governor",
+              "Fed policymaker",
+              "Fed official",
+              "Fed president",
+              "regional Fed president",
+              "FOMC member",
+              "FOMC voter",
+              "St. Louis Fed",
+              "Bullard"
+            ],
+            [
+              "says",
+              "said",
+              "warns",
+              "warned",
+              "signals",
+              "signalled",
+              "comments",
+              "remarks",
+              "speech",
+              "testimony",
+              "notes",
+              "vows",
+              "suggests",
+              "sees",
+              "indicates",
+              "weighing on",
+              "hawkish",
+              "dovish"
+            ]
+          ],
+          [
+            [
+              "US CPI",
+              "U.S. CPI",
+              "CPI",
+              "consumer prices",
+              "consumer price index",
+              "inflation data",
+              "inflation report",
+              "inflation reading",
+              "US inflation",
+              "PCE",
+              "core inflation",
+              "inflation figures"
+            ],
+            [
+              "beats",
+              "beat",
+              "misses",
+              "miss",
+              "tops",
+              "undershoots",
+              "overshoots",
+              "consensus",
+              "forecast",
+              "forecasts",
+              "expectations",
+              "estimates",
+              "above expectations",
+              "below expectations",
+              "above forecast",
+              "below forecast",
+              "less than forecast",
+              "more than forecast",
+              "stronger",
+              "weaker",
+              "hotter",
+              "cooler",
+              "higher",
+              "lower",
+              "surprise",
+              "surprises",
+              "unexpected",
+              "comes in",
+              "prints",
+              "released",
+              "rises",
+              "falls"
+            ]
+          ],
+          [
+            [
+              "NFP",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "jobs report",
+              "payrolls",
+              "employment report",
+              "jobs data",
+              "jobless claims",
+              "initial jobless claims",
+              "unemployment claims",
+              "unemployment rate",
+              "labor market",
+              "labour market",
+              "hiring",
+              "job growth",
+              "job gains"
+            ],
+            [
+              "consensus",
+              "beats",
+              "beat",
+              "misses",
+              "miss",
+              "tops",
+              "strong",
+              "stronger",
+              "weak",
+              "weaker",
+              "surprise",
+              "surprises",
+              "unexpected",
+              "jumps",
+              "slumps",
+              "rises",
+              "rise",
+              "rose",
+              "falls",
+              "fall",
+              "fell",
+              "cools",
+              "cooled",
+              "accelerates",
+              "slows",
+              "weakens",
+              "strengthens",
+              "above forecast",
+              "below forecast",
+              "above expectations",
+              "below expectations",
+              "forecast",
+              "forecasts",
+              "expectations",
+              "estimates"
+            ]
+          ],
+          [
+            [
+              "JOLTS",
+              "JOLTS data",
+              "JOLTS report",
+              "US JOLTS",
+              "job openings",
+              "job openings report"
+            ]
+          ],
+          [
+            [
+              "US economic data",
+              "U.S. economic data",
+              "US data",
+              "American economic data",
+              "US economic releases"
+            ],
+            [
+              "strong",
+              "stronger",
+              "weak",
+              "weaker",
+              "beats",
+              "beat",
+              "misses",
+              "miss",
+              "surprise",
+              "surprises",
+              "unexpected",
+              "above forecast",
+              "below forecast",
+              "above expectations",
+              "below expectations",
+              "cools",
+              "cooled",
+              "accelerates",
+              "slows",
+              "weakens",
+              "strengthens"
+            ]
+          ],
+          [
+            [
+              "Treasury yields",
+              "US yields",
+              "Treasury yield",
+              "US Treasury yields",
+              "10-year Treasury",
+              "10-year yield",
+              "2-year yield",
+              "benchmark yield",
+              "real yields",
+              "government bond yields",
+              "T-note",
+              "Treasury note"
+            ],
+            [
+              "rise",
+              "rises",
+              "rising",
+              "rose",
+              "higher",
+              "surge",
+              "surging",
+              "jump",
+              "jumps",
+              "climb",
+              "soar",
+              "blast higher",
+              "spike",
+              "fall",
+              "falls",
+              "falling",
+              "fell",
+              "lower",
+              "drop",
+              "drops",
+              "slide",
+              "slip",
+              "slump",
+              "ease"
+            ]
+          ],
+          [
+            [
+              "dollar",
+              "US dollar",
+              "DXY",
+              "dollar index",
+              "greenback",
+              "USD"
+            ],
+            [
+              "strengthens",
+              "weakens",
+              "falls",
+              "fell",
+              "rises",
+              "rose",
+              "higher",
+              "lower",
+              "jumps",
+              "slumps",
+              "softens",
+              "firms",
+              "rallies",
+              "drops",
+              "surges",
+              "eases",
+              "climbs",
+              "appreciates",
+              "depreciates",
+              "mounts comeback",
+              "slips",
+              "went up",
+              "up",
+              "down"
+            ]
+          ],
+          [
+            [
+              "ECB",
+              "European Central Bank",
+              "Lagarde",
+              "Bank of Japan",
+              "BOJ",
+              "Bank of England",
+              "BOE",
+              "Bank of Canada",
+              "Reserve Bank of Australia",
+              "Swiss National Bank"
+            ],
+            [
+              "rate hike",
+              "rate hikes",
+              "hike",
+              "hikes",
+              "rate cut",
+              "rate cuts",
+              "hawkish",
+              "dovish",
+              "tightening",
+              "easing",
+              "policy rate",
+              "rates",
+              "rate path",
+              "raises rates",
+              "cuts rates",
+              "lifts rates",
+              "policy decision",
+              "rate decision",
+              "policy meeting"
+            ]
+          ],
+          [
+            [
+              "rate expectations",
+              "rate-cut bets",
+              "rate cut bets",
+              "rate hike odds",
+              "hiking odds",
+              "Fed swaps",
+              "rate repricing",
+              "rate bets",
+              "rate cut odds",
+              "peak rate expectations",
+              "pricing in",
+              "priced in",
+              "higher odds"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "Fed chair"
+            ],
+            [
+              "rate",
+              "rates",
+              "policy rate",
+              "monetary policy",
+              "easing",
+              "tightening",
+              "guidance",
+              "inflation risks"
+            ]
+          ],
+          [
+            [
+              "US",
+              "U.S.",
+              "United States",
+              "American"
+            ],
+            [
+              "CPI",
+              "consumer price index",
+              "consumer prices",
+              "PCE",
+              "personal consumption expenditures",
+              "PPI",
+              "producer price index",
+              "producer prices",
+              "payrolls",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "NFP",
+              "jobless claims",
+              "employment report",
+              "jobs report",
+              "retail sales"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          417112,
+          448252,
+          435723
+        ]
+      },
+      {
+        "id": "geopolitical_haven",
+        "name": "Geopolitical shocks and safe-haven gold demand",
+        "scope": "USD gold response to sudden armed-conflict escalation and broad risk-off triggers through safe-haven demand; a demand channel distinct from rate expectations. Excludes conflict-driven supply disruptions, sanctions changes and local-market premia.",
+        "subtopics": [
+          "Armed-conflict escalation and flight to safety",
+          "Risk-off episodes across equities, bonds and gold",
+          "De-escalation and haven-bid unwind"
+        ],
+        "mechanism": "Armed attacks or escalation can increase uncertainty and haven demand, supporting Gold. De-escalation could unwind that support, an inferred reversal here. Energy disruption could raise inflation and expected rates, while dollar strength could offset haven demand; neither offset was measured in this episode. Reaction strength: one positive, unquantified reopening observation. Gold began higher after the Hamas attack on Israel, alongside T-note futures and oil while equity futures were pressured. The report attributes the move to flight to safety but does not identify Gold's precise benchmark, magnitude or duration. The other assets' co-moves are not independent Gold evidence. No de-escalation response or typical future move is calibrated.",
+        "positive_change": {
+          "scenario": "A new or broadening armed conflict, or another sharp risk-off trigger, raises safe-haven demand.",
+          "effect": "Rotation out of equities into gold supports USD gold, especially if yields fall simultaneously; persistence depends on further escalation.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "De-escalation, ceasefire or fading of the geopolitical premium behind haven buying.",
+          "effect": "Haven bid unwinds and gold can give back gains; with hawkish rates, the rate channel may reassert downward pressure.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Underlying conflicts persist without fresh escalation; the channel stays available, which implies neither unchanged gold prices nor an inactive channel.",
+        "ambiguity": "Haven demand competes with the rate channel; the episode's oil rise could feed inflation and rate expectations (inferred), offsetting the bid; attribution shared across Treasuries, oil and gold.",
+        "evidence_limits": "Single observed episode; reopening-level direction only; no size, persistence or explicit benchmark; flight-to-safety attribution shared across assets; de-escalation path inferred.",
+        "observed_strength": [
+          {
+            "event": "Deadly multi-front Hamas attack on Israel",
+            "reported_response": "US equity futures pressured at the reopen while T-note futures, gold and oil began higher, attributed to flight to safety and geopolitical concerns",
+            "limits": "Opening snapshot; no magnitude, instrument, window or persistence; multi-asset joint attribution; other assets' moves do not independently confirm the gold channel",
+            "evidence_ids": [
+              448653
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Israel",
+              "Israeli",
+              "Hamas",
+              "Gaza",
+              "Palestinian",
+              "Palestinians",
+              "Middle East",
+              "Iran",
+              "Lebanon",
+              "Hezbollah",
+              "West Bank"
+            ],
+            [
+              "attack",
+              "attacks",
+              "strikes",
+              "strike",
+              "war",
+              "conflict",
+              "clashes",
+              "offensive",
+              "violence",
+              "deadly",
+              "invasion",
+              "militants",
+              "missile",
+              "missiles",
+              "rocket",
+              "rockets",
+              "airstrike",
+              "airstrikes",
+              "shelling",
+              "bombing",
+              "escalation",
+              "escalates"
+            ]
+          ],
+          [
+            [
+              "Russia",
+              "Russian",
+              "Ukraine",
+              "Ukrainian",
+              "Putin",
+              "Kremlin",
+              "Moscow",
+              "Kyiv",
+              "Zelensky"
+            ],
+            [
+              "attack",
+              "attacks",
+              "strikes",
+              "strike",
+              "war",
+              "conflict",
+              "invasion",
+              "invades",
+              "offensive",
+              "shelling",
+              "missile",
+              "missiles",
+              "airstrike",
+              "airstrikes",
+              "drone strike",
+              "drone attacks",
+              "bombing",
+              "escalation",
+              "escalates",
+              "deadly",
+              "damaged",
+              "damages",
+              "destroys",
+              "hits",
+              "targets",
+              "kills",
+              "casualties"
+            ]
+          ],
+          [
+            [
+              "war breaks out",
+              "outbreak of war",
+              "armed conflict",
+              "military conflict",
+              "military offensive",
+              "invasion",
+              "missile attack",
+              "drone attack",
+              "airstrike",
+              "cross-border attack",
+              "terror attack",
+              "terrorist attack",
+              "deadly attack",
+              "multi-front attack",
+              "military strike",
+              "military escalation",
+              "escalation of conflict",
+              "war escalates",
+              "conflict escalates",
+              "fighting escalates",
+              "clashes erupt",
+              "act of war",
+              "declares war",
+              "declaration of war"
+            ]
+          ],
+          [
+            [
+              "geopolitical",
+              "geopolitics"
+            ],
+            [
+              "tensions",
+              "concerns",
+              "risk",
+              "shock",
+              "escalation",
+              "crisis",
+              "conflict",
+              "turmoil",
+              "premium",
+              "jitters",
+              "uncertainty"
+            ]
+          ],
+          [
+            [
+              "flight to safety",
+              "flight-to-safety",
+              "safe-haven",
+              "safe haven",
+              "haven demand",
+              "haven buying",
+              "haven bid",
+              "risk-off",
+              "risk off",
+              "risk aversion",
+              "flight to quality",
+              "flight-to-quality",
+              "seek safety",
+              "flee to safety",
+              "investors seek safety",
+              "safe-haven demand"
+            ]
+          ],
+          [
+            [
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "peace talks",
+              "peace deal",
+              "peace agreement",
+              "de-escalation",
+              "deescalation",
+              "hostilities end",
+              "war ends",
+              "conflict ends",
+              "end of war"
+            ]
+          ],
+          [
+            [
+              "Russia",
+              "Russian",
+              "Ukraine",
+              "Ukrainian",
+              "Israel",
+              "Israeli",
+              "Iran",
+              "Iranian",
+              "Middle East",
+              "military",
+              "armed conflict",
+              "war"
+            ],
+            [
+              "attack",
+              "attacks",
+              "attacked",
+              "strike",
+              "strikes",
+              "struck",
+              "missile",
+              "missiles",
+              "drone",
+              "drones",
+              "retaliation",
+              "escalation",
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "peace negotiations"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          448653
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Central-bank reserve accumulation: China added gold for an 11th straight month through September (monthly rises of roughly 0.26-0.93 mln oz to 70.46 mln oz); Russia added 3.11 tonnes in May; a WGC survey (24% of central banks intend to increase holdings) and the Bank of Korea's contrary dollar-liquidity preference qualify the diversification mechanism. Only tonnage and reserve valuation reported; no global USD gold price reaction, so omitted as standalone. IDs 403633, 431062, 448458, 416092, 411662, 414048, plus 403635, 414677, 422770, 422767, 430626, 430627, 438620, 438797.",
+      "Fund flows: weekly EPFR gold-fund flows (e.g. +$1.3 bln inflow, largest since April 2022; cumulative $7.5 bln outflow over 10 weeks, longest streak since November 2022) reported without any gold price reaction. Executed fund flows, not positioning surveys; no unwind dynamics or forced selling reported. Omitted. IDs 405853, 430229, 403313, plus 408439, 420157, 421605, 428235, 448161, 451209, 453981, 456303.",
+      "Physical demand and local premia: Asia hubs flipped to discounts as Chinese and Indian demand slowed; India April imports fell 45% y/y to 16 tonnes; China H1 consumption +16.4% y/y, jewelry +14.8%; Japanese retail buying on inflation worries; Costco gold bars selling out within hours. Local premium/discount and tonnage do not establish a global price response, and reports show demand responding to price. Omitted. IDs 415595, 415640, 406891, 427023, 445189, 437993, 438008, 402166.",
+      "Import rules and market access: Chinese gold futures at a record roughly $120/oz premium to international prices amid currency defense; temporary gold import curbs lifted as the renminbi recovered; Turkey to enforce a raw-gold import quota. Access and arbitrage mechanisms are plausible, but premia are local and no global reaction reported. Omitted. IDs 441084, 444780, 441530, 430622.",
+      "Supply-side geopolitics and sanctions: Niger's post-coup leaders suspended uranium and gold exports to France; the US suspended some sanctions on Venezuela's oil, gas and gold sectors. Announced status preserved; no observed global gold price reaction. Omitted. IDs 428805, 453257.",
+      "Mine output and shipments: Newcrest quarterly output fell on maintenance shutdowns; China H1 mine production 178.6 tonnes (+3.9 y/y); Swiss gold exports +34% m/m in May and -2.4% m/m in July; HK net exports to the mainland 34.76 tonnes in September. No observed global reaction. Omitted. IDs 452250, 427023, 418743, 433727, 455775.",
+      "Other unreacted items: Zimbabwe used almost 140 kg of gold to back the first sale of its digital money; Tether's attestation added explicit gold-holdings categories. Holdings, custody and backing statements are not price responses. Omitted. IDs 405937, 404900.",
+      "Trade-policy transmission (tariff threats, new trade terms): no supplied source links trade policy to USD gold and no mechanism or reaction evidence exists; no topic created and related retrieval diagnostics intentionally remain unmatched.",
+      "US fiscal, funding and bank-stress channels (government shutdown delaying employment data, weak Treasury auction demand, regional-bank funding stress): no supplied evidence; diagnostics unmatched."
+    ]
+  }
+}

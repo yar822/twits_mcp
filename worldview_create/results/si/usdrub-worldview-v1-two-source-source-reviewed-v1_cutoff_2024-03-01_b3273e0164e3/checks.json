@@ -1,0 +1,124 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 44,
+  "word_budgets": [
+    {
+      "id": "official-fx-operations-cbr-minfin",
+      "name": "Official FX market operations (CBR sales, MinFin budget rule)",
+      "narrative_words": 350,
+      "observed_strength_words": 174,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "mandatory-export-revenue-sale",
+      "name": "Mandatory export FX-revenue sale and repatriation (presidential decree)",
+      "narrative_words": 430,
+      "observed_strength_words": 108,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "import-demand-export-proceeds",
+      "name": "Private FX demand and export proceeds",
+      "narrative_words": 527,
+      "observed_strength_words": 112,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "tax-period-conversion-cycle",
+      "name": "Tax-period FX conversion cycle and seasonality",
+      "narrative_words": 237,
+      "observed_strength_words": 124,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "cbr-policy-rate-path",
+      "name": "CBR policy-rate path and tightening-cycle signals",
+      "narrative_words": 256,
+      "observed_strength_words": 72,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "speculative-pressure-ruble-levels",
+      "name": "Speculative pressure and level-driven amplification",
+      "narrative_words": 239,
+      "observed_strength_words": 127,
+      "over180": true,
+      "evidence_limits_words": 14
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "official-fx-operations-cbr-minfin",
+              "name": "Official FX market operations (CBR sales, MinFin budget rule)"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "import-demand-export-proceeds",
+              "name": "Private FX demand and export proceeds"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "939f844f34883222791af7660d11fe46c9bb3546cb571cd9016acf7c4a226faa",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

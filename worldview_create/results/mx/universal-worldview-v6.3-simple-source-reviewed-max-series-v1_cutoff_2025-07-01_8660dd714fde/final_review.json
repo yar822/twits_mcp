@@ -1,0 +1,42 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:25.219055+00:00",
+  "accepted_sha256": "a078aaa5ea0e01c3c4786f2dfc9405cc8c1ce3667df53ee7388f2e5b63dbb6bf",
+  "diagnostics_sha256": "bc4f1b5e599688c3d848f6cc0bfd7423b7eb9fb26f9d176560d8e6efe764ae9f",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "416da69a81f762d0bf7186f1489620c9ca3aaec024289773b34dd905cfeac0f8",
+  "source_corrections_sha256": "72b62c23c2367480e36673a2bf7f2f4b3de5dd1221e99455cb5bd4a452075ea6",
+  "native_reconciliation_sha256": "133d4147eacafd6c34148316d7831ad3db2be211d9a002a0dd808a397b0b7171",
+  "role_bindings": {
+    "tp_geopolitics_diplomacy": [
+      "ukraine-settlement-expectations"
+    ],
+    "tp_cbr_monetary_policy": [
+      "cbr-easing-liquidity-rotation"
+    ],
+    "tp_sanctions_expectations": [
+      "sanctions-desensitization"
+    ],
+    "tp_oil_exporter_headwind": [
+      "oil-conditional-passthrough"
+    ],
+    "tp_conversion_supply_overhang": [
+      "receipt-autoconversion-overhang"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_ex_dividend_adjustment"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

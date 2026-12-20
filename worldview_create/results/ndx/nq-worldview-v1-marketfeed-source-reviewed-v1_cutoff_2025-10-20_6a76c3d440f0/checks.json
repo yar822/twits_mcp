@@ -1,0 +1,124 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 36,
+  "word_budgets": [
+    {
+      "id": "us-china-trade-repricing",
+      "name": "US-China trade repricing",
+      "narrative_words": 266,
+      "observed_strength_words": 88,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "us-tariff-rulings-and-actions",
+      "name": "US tariff rulings and non-China tariff actions",
+      "narrative_words": 245,
+      "observed_strength_words": 66,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "fed-rate-path-repricing",
+      "name": "Fed rate-path repricing on data and guidance",
+      "narrative_words": 345,
+      "observed_strength_words": 159,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "fed-leadership-independence-pressure",
+      "name": "Political pressure on Fed leadership",
+      "narrative_words": 215,
+      "observed_strength_words": 56,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "ai-megacap-concentration",
+      "name": "AI mega-cap concentration",
+      "narrative_words": 211,
+      "observed_strength_words": 114,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "mideast-ceasefire-risk-relief",
+      "name": "Middle East ceasefire relief",
+      "narrative_words": 178,
+      "observed_strength_words": 39,
+      "over180": false,
+      "evidence_limits_words": 14
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-path-repricing",
+              "name": "Fed rate-path repricing on data and guidance"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "ai-megacap-concentration",
+              "name": "AI mega-cap concentration"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "f383c8aeae301a78992a9bc75c827a1f92994651c613a776da0b69ad2b51a67c",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

@@ -1,0 +1,30 @@
+{
+  "version": "mx-marketfeed-focused-casepack-v1",
+  "asset": "mx",
+  "instrument": "MX1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "direct_asset",
+      "pattern": "\\bIMOEX\\b|\\bMOEX\\b.{0,30}\\bindex\\b|\\bMoscow Exchange\\b.{0,30}\\bindex\\b|индекс.{0,25}Мосбирж|индекс.{0,25}Московск.{0,12}бирж|\\bMX1!?|\\bRussian\\s+(?:stock(?:\\s+market)?|equit(?:y|ies)|shares?)\\b|\\bMoscow\\s+(?:stocks?|equities)\\b"
+    },
+    {
+      "name": "russia_context",
+      "pattern": "\\bRussia\\w*|\\bRussians?\\b|\\bMoscow\\b|\\bKremlin\\b|\\bPutin\\b|\\bUkraine\\b|\\bUkrainian\\w*|\\bCBR\\b|\\bBank of Russia\\b|\\brubl?es?\\b|\\broubl\\w*|\\bGazprom\\b|\\bSber\\w*|\\bLukoil\\b|\\bRosneft\\b|\\bNovatek\\b|\\bNornickel\\b|\\bNorilsk\\b|\\bVTB\\b|\\bMOEX\\b|\\bRTS\\b|росси\\w*|Москв\\w*|Кремл\\w*|Путин\\w*|Украин\\w*|рубл\\w*|ЦБ\\s*РФ|Банк\\w*\\s+Росси\\w*|Газпром\\w*|Сбер\\w*|Лукойл\\w*|Роснефт\\w*|Новатэк\\w*|Норникел\\w*|ВТБ"
+    },
+    {
+      "name": "cross_market",
+      "pattern": "\\b(?:oil|Brent|WTI|OPEC|Federal Reserve|Fed|ECB|sanctions?|tariffs?)\\b|нефт\\w*|ОПЕК|ФРС|санкци\\w*|пошлин\\w*"
+    }
+  ],
+  "diagnostic_sample": {
+    "seed": "mx-background-universal-v1-20261203",
+    "total": 20,
+    "targets": {
+      "russia_context": 20
+    },
+    "purpose": "Exposed development casepack selected to cover actual rate cuts, unchanged rates, sanctions, gas supply, FX rules, issuer dividends, proposals and scheduled events. Not an out-of-sample or prevalence test."
+  },
+  "selected_records_resource": "mx_focused_originals"
+}

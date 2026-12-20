@@ -1,0 +1,132 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 44,
+  "word_budgets": [
+    {
+      "id": "exporter-fx-revenue-supply",
+      "name": "Exporter FX-revenue conversion supply",
+      "narrative_words": 628,
+      "observed_strength_words": 157,
+      "over180": true,
+      "evidence_limits_words": 23
+    },
+    {
+      "id": "import-private-fx-demand",
+      "name": "Import-driven and private FX demand",
+      "narrative_words": 365,
+      "observed_strength_words": 171,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "tax-period-conversion-cycle",
+      "name": "Monthly tax-period conversion cycle",
+      "narrative_words": 231,
+      "observed_strength_words": 159,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "official-fx-market-operations",
+      "name": "Official CBR/Minfin FX market operations",
+      "narrative_words": 256,
+      "observed_strength_words": 212,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "mandatory-fx-sales-capital-controls",
+      "name": "Mandatory FX-revenue sales and capital controls",
+      "narrative_words": 424,
+      "observed_strength_words": 210,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "speculative-ruble-positioning",
+      "name": "Speculative positioning and sentiment",
+      "narrative_words": 229,
+      "observed_strength_words": 168,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "cny-liquidity-market-structure",
+      "name": "CNY liquidity and market structure",
+      "narrative_words": 357,
+      "observed_strength_words": 128,
+      "over180": true,
+      "evidence_limits_words": 16
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "official-fx-market-operations",
+              "name": "Official CBR/Minfin FX market operations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "exporter-fx-revenue-supply",
+              "name": "Exporter FX-revenue conversion supply"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "6d54e96bb16b39f002983a886a5652f4aebe940deddd613ae8812b7cb9b00e46",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

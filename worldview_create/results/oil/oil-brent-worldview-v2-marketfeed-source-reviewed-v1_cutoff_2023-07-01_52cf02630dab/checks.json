@@ -1,0 +1,114 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 47,
+  "word_budgets": [
+    {
+      "id": "opec-supply-restraint-signals",
+      "name": "OPEC+ voluntary supply-restraint signals",
+      "narrative_words": 182,
+      "observed_strength_words": 107,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "us-inventory-surprise-reactions",
+      "name": "Weekly US crude and product inventory surprises",
+      "narrative_words": 166,
+      "observed_strength_words": 100,
+      "over180": false,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "us-macro-financial-transmission",
+      "name": "US macro data, Fed and dollar transmission to crude",
+      "narrative_words": 220,
+      "observed_strength_words": 182,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "oil-demand-growth-expectations",
+      "name": "Global oil demand-growth expectations",
+      "narrative_words": 324,
+      "observed_strength_words": 138,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "russia-instability-risk-premium",
+      "name": "Political risk to crude export availability",
+      "narrative_words": 181,
+      "observed_strength_words": 71,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "cold-weather-refinery-outages",
+      "name": "Refinery disruptions and product tightness",
+      "narrative_words": 154,
+      "observed_strength_words": 22,
+      "over180": false,
+      "evidence_limits_words": 12
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "vegetable_oil",
+          "text": "PALM OIL FUTURES RISE ON LOWER HARVEST ESTIMATES",
+          "event_class": "vegetable_oil",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "generic_bank",
+          "text": "BANK CUTS MORTGAGE RATES",
+          "event_class": "generic_bank",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "stock_only",
+          "text": "OIL PRODUCER SHARES RISE AFTER CEO APPOINTMENT",
+          "event_class": "stock_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gas_only",
+          "text": "LNG EXPORT TERMINAL REOPENS",
+          "event_class": "gas_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "7a108bbc697c58ff4d38dcc89ede3589a4941db5b9e2ee0f573c65fdc7259269",
+  "suite_sha256": "0ca8efa0a6934f2da3fee5eb00041509049b5109db7c21280c2297fbf0f19a28"
+}

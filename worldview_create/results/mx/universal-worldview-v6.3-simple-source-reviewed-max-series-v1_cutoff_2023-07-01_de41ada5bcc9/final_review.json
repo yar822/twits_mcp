@@ -1,0 +1,44 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:03.036510+00:00",
+  "accepted_sha256": "ac652061ff394a1c6bf9b1150eaf07a287c036dd00565fd74fd89eec4db9a2cb",
+  "diagnostics_sha256": "f4030941346bd25b832ff786bd7e23f19eb067b1495a431edbdc40a55d8c7084",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "34f6c62aad72d55b98b5eb24b4884f648249dc5cf5f07079a91ca97769456295",
+  "source_corrections_sha256": "1528a5df9819a06f24eb4757afad948dcbd212fd6b13f9111fff33b1afe28546",
+  "native_reconciliation_sha256": "b805175db4776fef412b74ae52b4978b66f8726b97bada29e774992e46e339a6",
+  "role_bindings": {
+    "tp_oil_exporter_headwind": [
+      "exporter-earnings-fx-oil"
+    ],
+    "tp_sanctions_expectations": [
+      "sanctions-digestion"
+    ],
+    "tp_geopolitics_diplomacy": [
+      "sanctions-digestion"
+    ],
+    "local_dividend_demand": [
+      "div-cash-inflow"
+    ],
+    "local_margin": [
+      "retail-thin-amplification"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_cbr_monetary_policy",
+    "tp_conversion_supply_overhang",
+    "tp_ex_dividend_adjustment"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

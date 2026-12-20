@@ -1,0 +1,1024 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2026-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-08T07:29:42.748396+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "4e963ab26442893e17d1a5ea2682271c3288d54b0b9499d2c76f3fce2a174d77",
+  "grouping_review": {
+    "audit_sha256": "282023973ce0346378d89f63a4194cd219b363f5037275f3d16ea958be7f09f8",
+    "review_sha256": "23f1ce6092e769c0a2a54f5bc309b3d74b229c5eeba09af24db27926bc52e8d7"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_20261208_v1\\preflight_20261020",
+    "protocol_sha256": "512325d7afd1d9a125ba373edd43c8299a3f60f25327c0c219178380ffa95093",
+    "raw_refinement_sha256": "9febd899085f5cc7dc95ebe15d7e32cf05f64bc80171e46eb426132ebae3feaa",
+    "raw_audit_sha256": "282023973ce0346378d89f63a4194cd219b363f5037275f3d16ea958be7f09f8",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "cfd9c4657a20f0b7f2c86dadad1d1a861e3f3da9aa11ca6fccf2ee2a0135fc6f",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "c795f2de7c9b746ec4de422a4db765e03b05de4a9704d83da69cfa592a21370b",
+    "source_identity_map_sha256": "4d98e0c287a912ed840819368faab34481660a7cc6cbd7478f745e84dd2ae001",
+    "compression_review_sha256": "57ff826f1bfe77e4b3878d7a43536da341170b5c612c65f3ed75b6c84284ece3",
+    "upstream_dependencies_sha256": "3e0dccae56ac5335a5d688902673ef164071d634aa674697a6ccfcab95b25d3e",
+    "dependency_accounting_sha256": "211d728098c6dd01cf2353105eabb37e4547242deb8f19f07f12f56928f6c549"
+  },
+  "result": {
+    "summary": "Three recurring Nasdaq-100 drivers appear in the MarketFeed evidence: the US–Iran conflict through oil and risk appetite, AI and semiconductor sentiment, and US inflation and Fed repricing. Reported gains and declines show that each channel can matter. Chip strength, oil relief and changing rate expectations can offset each other. Labor, consumer and fiscal news appear as context with uncalibrated Nasdaq-100 effects.",
+    "topics": [
+      {
+        "id": "us-iran-oil-risk",
+        "name": "US-Iran conflict and oil-driven inflation/risk channel",
+        "scope": "NQ1!/NDX responses attributed to US-Iran escalation or de-escalation, Middle East oil-supply events and associated oil price swings; instrument, contract and session preserved per observation.",
+        "subtopics": [
+          "Escalation: US-Iran strikes, blasts and explosion reports (Kharg Island), renewed fighting, ceasefire doubts",
+          "De-escalation: peace proposals and deals, Hormuz reopening, resumed talks, Iran-Oman shipping route, dropped shipping fee",
+          "Oil-supply events: Saudi pipeline shutdown after drone attacks, OPEC+ quota change",
+          "Intermediates: Brent/WTI swings, inflation fears, Fed hike repricing, Treasury yields, risk appetite"
+        ],
+        "mechanism": "US–Iran escalation or disruption to Hormuz shipping can lift crude, increase inflation and rate-hike expectations, and weaken risk appetite. Talks, reopening or restored flows can ease those pressures. Strong chip shares can cushion or reverse the index response even on strike days. Reaction strength: two-sided and sometimes large in reported sessions. NDX gained 3.1% and 2.5% in related Hormuz reopening and peace-deal reports and fell 1.9% in a fresh-strikes report that also cited weaker chips and hawkish Fed comments.",
+        "positive_change": {
+          "scenario": "Peace proposal or deal, Hormuz reopening, resumed talks, or supply relief cuts Brent/WTI",
+          "effect": "NQ rises as inflation-hike repricing and yields ease and risk appetite returns; chip strength can amplify",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Strikes, blasts, renewed fighting, pipeline shutdown or ceasefire collapse surges oil",
+          "effect": "NQ falls via inflation/Fed repricing and risk-off, unless semiconductor strength offsets",
+          "basis": "supported"
+        },
+        "business_as_usual": "Persistent Middle East uncertainty with oil reported from roughly $74 to $107 a barrel keeps an inflation risk premium priced; negotiations progress unevenly (shipping route agreed while a broader deal stayed uncertain); an ongoing state implies neither unchanged prices nor an inactive channel.",
+        "ambiguity": "Attribution often shared with chip sentiment and Fed communication; NDX diverged from oil on offset days (+0.3% with chips outperforming; -0.2% while semis gained 1.6%); two futures marks use 'Nasdaq futures' without an explicit 100 label; blast-report moves were unmeasured.",
+        "evidence_limits": "Single-session attributions across a scattered window; futures and cash marks mixed, two without an explicit 100 label; shared attribution with rates and chip channels; no continuous price path.",
+        "observed_strength": [
+          {
+            "event": "US-Iran agreement to reopen the Strait of Hormuz",
+            "reported_response": "NDX +3.1% (S&P 500 +1.7%, Dow record; oil below $81)",
+            "limits": "single session; multi-driver risk-appetite framing",
+            "evidence_ids": [
+              82307
+            ]
+          },
+          {
+            "event": "US-Iran peace deal; Hormuz expected to remain open",
+            "reported_response": "NDX +2.5%",
+            "limits": "related stage of the same conflict-relief story; energy-supply and inflation-relief framing",
+            "evidence_ids": [
+              84764
+            ]
+          },
+          {
+            "event": "Hormuz deal hopes",
+            "reported_response": "NDX +3.3%; chipmaker gauge biggest four-day rally since 2020; Brent below $80",
+            "limits": "shared attribution with chip rally",
+            "evidence_ids": [
+              10261
+            ]
+          },
+          {
+            "event": "Fresh US-Iran strikes; Brent above $83; ~50% July hike odds; 10-year 4.61%",
+            "reported_response": "NDX -1.9%; chipmakers extended declines",
+            "limits": "shared with hawkish Fed comments and chips",
+            "evidence_ids": [
+              98102
+            ]
+          },
+          {
+            "event": "Renewed US-Iran fighting; WTI +5.9% to $90.82",
+            "reported_response": "NDX -1.3% on a sharp chipmaker selloff",
+            "limits": "shared attribution",
+            "evidence_ids": [
+              24840
+            ]
+          },
+          {
+            "event": "Brent crude drops 5%",
+            "reported_response": "Nasdaq futures +1.4% (S&P futures +0.6%)",
+            "limits": "'Nasdaq futures' without an explicit 100 label",
+            "evidence_ids": [
+              4583
+            ]
+          },
+          {
+            "event": "Brent surges over 5%",
+            "reported_response": "Nasdaq futures -0.2%",
+            "limits": "small; 'Nasdaq futures' without an explicit 100 label",
+            "evidence_ids": [
+              94850
+            ]
+          },
+          {
+            "event": "Brent tops $101; 10-year yield 4.84%",
+            "reported_response": "NDX -0.3%; bonds fell",
+            "limits": "shared with the rates channel",
+            "evidence_ids": [
+              29290
+            ]
+          },
+          {
+            "event": "Blasts in Iran; Kharg Island explosion reports",
+            "reported_response": "S&P 500 and Nasdaq 100 extend drop; NDX extends losses",
+            "limits": "direction only; unmeasured",
+            "evidence_ids": [
+              24696,
+              28596
+            ]
+          },
+          {
+            "event": "Second straight day of US strikes; ceasefire may be over; October hike bets up",
+            "reported_response": "NDX +0.3% as chipmakers outperformed (S&P -0.3%)",
+            "limits": "offset day; divergence from broad market",
+            "evidence_ids": [
+              95670
+            ]
+          },
+          {
+            "event": "Brent settled near $91",
+            "reported_response": "NDX -0.2% while semiconductors gained 1.6%",
+            "limits": "partial chip offset; small size",
+            "evidence_ids": [
+              16939
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "US-Iran",
+                "U.S.-Iran",
+                "Iran",
+                "Иран",
+                "Ирана",
+                "Ирану",
+                "Ираном",
+                "Iranian",
+                "иранские",
+                "иранской",
+                "иранского",
+                "Тегеран",
+                "Tehran",
+                "Middle East",
+                "Ближний Восток"
+              ],
+              [
+                "strikes",
+                "strike",
+                "blasts",
+                "blast",
+                "explosions",
+                "explosion",
+                "fighting",
+                "attacks",
+                "attack",
+                "tensions",
+                "military",
+                "удары",
+                "удар",
+                "взрывы",
+                "взрыв",
+                "боевые действия",
+                "напряженность",
+                "напряжённость",
+                "напряженности",
+                "напряжённости",
+                "обострение",
+                "атаки",
+                "атака",
+                "обстрелы",
+                "обстрел",
+                "военные"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US-Iran",
+                "U.S.-Iran",
+                "Iran",
+                "Иран",
+                "Ирана",
+                "Strait of Hormuz",
+                "Hormuz",
+                "Ормузский пролив",
+                "Ормузского пролива",
+                "Ормуз",
+                "Тегеран",
+                "Tehran"
+              ],
+              [
+                "peace proposal",
+                "peace deal",
+                "peace talks",
+                "peace agreement",
+                "ceasefire",
+                "cease-fire",
+                "diplomacy",
+                "diplomatic",
+                "talks",
+                "negotiations",
+                "agreement",
+                "мирное предложение",
+                "мирное соглашение",
+                "мирная сделка",
+                "мирные переговоры",
+                "перемирие",
+                "перемирия",
+                "дипломатия",
+                "дипломатические",
+                "дипломатических",
+                "соглашение",
+                "соглашения",
+                "переговоры",
+                "переговоров",
+                "переговорам"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Strait of Hormuz",
+                "Hormuz",
+                "Ормузский пролив",
+                "Ормузского пролива",
+                "Ормузскому проливу",
+                "Ормузским проливом",
+                "Ормуз",
+                "пролив Хормуз"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "oil",
+                "oil prices",
+                "crude",
+                "crude oil",
+                "Brent",
+                "WTI",
+                "barrel",
+                "barrels",
+                "нефть",
+                "нефти",
+                "нефтью",
+                "цены на нефть",
+                "цена на нефть",
+                "нефтяные",
+                "нефтяных",
+                "сырая нефть"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "E-mini Nasdaq-100",
+                "Nasdaq futures",
+                "Насдак 100",
+                "фьючерсы на Насдак",
+                "S&P 500",
+                "US stocks",
+                "US equity futures",
+                "Wall Street",
+                "Federal Reserve",
+                "FOMC",
+                "акции США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "OPEC",
+                "OPEC+",
+                "ОПЕК",
+                "ОПЕК+",
+                "pipeline",
+                "нефтепровод",
+                "нефтепровода",
+                "drone attacks",
+                "Saudi Arabia",
+                "Саудовская Аравия",
+                "quota",
+                "квота",
+                "квоты"
+              ],
+              [
+                "oil",
+                "crude",
+                "Brent",
+                "WTI",
+                "OPEC",
+                "OPEC+",
+                "нефть",
+                "ОПЕК"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          82307,
+          98102,
+          10261
+        ]
+      },
+      {
+        "id": "ai-chip-sentiment-cycle",
+        "name": "AI-investment confidence and semiconductor cycle",
+        "scope": "NQ1!/NDX responses attributed to swings in AI investment confidence and semiconductor/AI-linked constituent news transmitted through tech share moves and index weight; single names require a stated index bridge.",
+        "subtopics": [
+          "AI capex/return doubt selloffs (overstretch, valuations, returns on spending; chip-competition reports including China)",
+          "Constituent catalysts: Micron outlook, Nvidia results and long-term outlook, Microsoft cloud and earnings, Meta forecast, Amazon earnings, Alphabet model delay and bond sale, OpenAI revenue-outlook reports, TSMC results, memory price-hike report",
+          "AI development slowdown calls",
+          "Dip-buying rebounds, correction thresholds, record runs",
+          "Earnings-season anticipation as AI trade test",
+          "Asian-session futures echoes of US sessions"
+        ],
+        "mechanism": "Earnings or guidance that raise confidence in AI spending and monetization can lift chipmakers and large Nasdaq-100 constituents. Weak forecasts, disappointing monetization, or worries about stretched valuations can reverse the move. Higher yields and rising oil can offset strong earnings, while chip weakness can outweigh oil relief. Reaction strength: two-sided and sometimes large. NDX fell 3.3% on concerns that the AI rally had become overstretched and gained 3.4% on a chip-led rebound. Nasdaq-100 futures rose 2.2% after Micron’s stronger outlook. Related Micron reports describe one episode.",
+        "positive_change": {
+          "scenario": "Strong AI-linked outlooks or earnings (Micron, Nvidia, Microsoft) and renewed AI optimism",
+          "effect": "Semiconductor and tech shares rally, lifting NQ through index weight and sentiment, at times overriding macro drags",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Doubts over AI spending returns, model delays, weak guidance, OpenAI revenue reports or AI-slowdown calls",
+          "effect": "Semiconductor-led selloff drags NQ lower; approaching correction thresholds can deepen selling",
+          "basis": "supported"
+        },
+        "business_as_usual": "AI remains the dominant market theme; Microsoft, Meta, Amazon and semiconductor earnings are repeatedly framed as the test of whether AI capex justifies valuations; strategists debate a healthy correction versus the rally's end; none of this implies unchanged prices.",
+        "ambiguity": "Attribution frequently shared with oil and rate channels; index moves reflect large-cap weight (Microsoft +16% alongside NDX +3.4%) as well as sentiment; after-hours and futures marks differ from cash sessions, and the OpenAI story flipped sign across venue and day (cash -1.4% then futures +0.9%); Asian echoes are not independent returns.",
+        "evidence_limits": "Many single-session attributions; several futures or after-hours marks; index-weight transmission asserted, not decomposed; two uncertain-class sources.",
+        "observed_strength": [
+          {
+            "event": "AI-rally overstretch concerns",
+            "reported_response": "NDX -3.3%; chipmakers about -8%; KOSPI in 10% correction",
+            "limits": "single session; global selloff context",
+            "evidence_ids": [
+              87293
+            ]
+          },
+          {
+            "event": "AI spending/returns questioned; higher Treasury yields",
+            "reported_response": "Nasdaq 100 futures -2.5% (S&P futures -1.3%)",
+            "limits": "shared with yields and financial-firm pressure; futures",
+            "evidence_ids": [
+              86898
+            ]
+          },
+          {
+            "event": "Micron strong outlook",
+            "reported_response": "Nasdaq 100 futures +2.2%; related reports near +2%",
+            "limits": "multiple reports of one episode; futures",
+            "evidence_ids": [
+              88083,
+              88127
+            ]
+          },
+          {
+            "event": "Nvidia long-term outlook (~70% FY2028 growth vs ~45% expected)",
+            "reported_response": "Nasdaq 100 futures +1.2%; Nvidia +4.2% after hours",
+            "limits": "futures and after-hours marks",
+            "evidence_ids": [
+              21634
+            ]
+          },
+          {
+            "event": "Semiconductor rebound; Microsoft +16% (~$450 bln added)",
+            "reported_response": "NDX +3.4%; semiconductor index biggest gain since April 2025",
+            "limits": "single-name concentration; company return not a quantified index contribution",
+            "evidence_ids": [
+              7518
+            ]
+          },
+          {
+            "event": "OpenAI revenue-outlook reports",
+            "reported_response": "NDX -1.4%; semiconductor index -3.4%",
+            "limits": "report-based trigger",
+            "evidence_ids": [
+              46151
+            ]
+          },
+          {
+            "event": "Next-session rebound on renewed OpenAI optimism; Brent below $103",
+            "reported_response": "Nasdaq 100 futures +0.9%",
+            "limits": "venue and direction differ from the prior cash decline; shared with oil decline",
+            "evidence_ids": [
+              46349
+            ]
+          },
+          {
+            "event": "Chip selloff; Alphabet -4.4% on model-delay reports",
+            "reported_response": "NDX -1.6%; chipmakers -4.3%",
+            "limits": "geopolitics and hawkish Fed co-cited",
+            "evidence_ids": [
+              100527
+            ]
+          },
+          {
+            "event": "Defensive turn after AI rally",
+            "reported_response": "semiconductor index -5%; NDX -1.7%",
+            "limits": "single session",
+            "evidence_ids": [
+              17480
+            ]
+          },
+          {
+            "event": "Chip gauge -5.3%; NDX in correction",
+            "reported_response": "NDX down 11% from record; Microsoft +8% and Meta -7% same session",
+            "limits": "drawdown level, not one daily return; mixed single names",
+            "evidence_ids": [
+              6774
+            ]
+          },
+          {
+            "event": "AI chip rebound amid US-Iran escalation",
+            "reported_response": "NDX +2%; AMD, Intel, Micron led",
+            "limits": "offset evidence versus the oil channel",
+            "evidence_ids": [
+              1683
+            ]
+          },
+          {
+            "event": "Chip weakness offset broader gains; oil fell on US-Iran diplomacy signs",
+            "reported_response": "NDX -0.3% (S&P 500 flat, Dow +0.5%)",
+            "limits": "mixed session; cross-channel offset",
+            "evidence_ids": [
+              5130
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bAI\\b",
+                  "field": "original"
+                },
+                "A.I.",
+                "artificial intelligence",
+                "ИИ",
+                "искусственный интеллект",
+                "искусственного интеллекта"
+              ],
+              [
+                "spending",
+                "investments",
+                "investment",
+                "invest",
+                "capex",
+                "capital expenditure",
+                "trade",
+                "valuation",
+                "valuations",
+                "returns",
+                "outlook",
+                "earnings",
+                "rally",
+                "rallies",
+                "selloff",
+                "sell-off",
+                "rebound",
+                "correction",
+                "boom",
+                "bubble",
+                "slowdown",
+                "development",
+                "monetization",
+                "price hikes",
+                "bought the dip",
+                "buying the dip",
+                "dip-buying",
+                "расходы",
+                "инвестиции",
+                "инвестиций",
+                "капитальные затраты",
+                "оценки",
+                "оценок",
+                "перспективы",
+                "прибыль",
+                "результаты",
+                "ралли",
+                "распродажа",
+                "коррекция",
+                "бум",
+                "пузырь",
+                "замедление",
+                "развитие",
+                "монетизация"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "chipmakers",
+                "chipmaker",
+                "chip",
+                "chips",
+                "chip stocks",
+                "semiconductor",
+                "semiconductors",
+                "полупроводники",
+                "полупроводников",
+                "полупроводниковые",
+                "чипы",
+                "чипов",
+                "чипмейкеры",
+                "производители чипов"
+              ],
+              [
+                "stocks",
+                "shares",
+                "index",
+                "gauge",
+                "rally",
+                "rallied",
+                "rebound",
+                "rebounded",
+                "selloff",
+                "sell-off",
+                "plunged",
+                "surged",
+                "fell",
+                "rose",
+                "gained",
+                "dropped",
+                "declined",
+                "climbed",
+                "lifted",
+                "акции",
+                "индекс",
+                "ралли",
+                "отскок",
+                "распродажа",
+                "упали",
+                "выросли",
+                "снизились",
+                "обвалились"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nvidia",
+                "NVIDIA",
+                "Micron",
+                "Microsoft",
+                "Meta",
+                "Amazon",
+                "OpenAI",
+                "Alphabet",
+                "TSMC",
+                "AMD",
+                "Intel",
+                "Marvell",
+                "Sandisk",
+                "Western Digital",
+                "SK Hynix",
+                "Samsung",
+                "Broadcom",
+                "Майкрософт",
+                "Мета",
+                "Амазон",
+                "Микрон",
+                "Самсунг",
+                "Интел"
+              ],
+              [
+                "outlook",
+                "forecast",
+                "forecasts",
+                "guidance",
+                "earnings",
+                "results",
+                "revenue",
+                "report",
+                "reported",
+                "surged",
+                "jumped",
+                "fell",
+                "dropped",
+                "rose",
+                "gained",
+                "dipped",
+                "slid",
+                "plunged",
+                "rallied",
+                "прогноз",
+                "прогнозы",
+                "отчет",
+                "отчёт",
+                "выручка",
+                "прибыль",
+                "результаты",
+                "выросли",
+                "упали"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "E-mini Nasdaq-100",
+                "Nasdaq futures",
+                "Насдак 100",
+                "фьючерсы на Насдак"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "mega cap",
+                "large cap tech",
+                "big tech",
+                "tech giants",
+                "технологические гиганты"
+              ],
+              [
+                "guidance",
+                "guidance cuts",
+                "earnings",
+                "outlook",
+                "sales forecast",
+                "отчетность",
+                "снизила прогноз"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          87293,
+          88083,
+          7518
+        ]
+      },
+      {
+        "id": "inflation-fed-rates",
+        "name": "US inflation data and Fed rate expectations",
+        "scope": "NQ1!/NDX responses attributed to US inflation releases, Fed communication and rate-hike expectations, with Treasury yields as the discount-rate intermediate; benchmark per observation.",
+        "subtopics": [
+          "CPI surprises: softer/tame versus hotter/stronger-than-expected (June, July)",
+          "Rate-hike probability repricing (July, September, October)",
+          "Fed communication: hawkish governors (Waller, Schmid, Logan), minutes with hike case, Warsh testimony focus, expected holds, Fed-independence support",
+          "Treasury yield intermediate (2-year 4.14%, 10-year 4.61%-5.24%, 30-year highest since 2002)",
+          "Positioning and pauses ahead of Fed decisions and payrolls"
+        ],
+        "mechanism": "US inflation surprises and Fed remarks can change the expected policy path and Treasury yields. Higher yields can weigh on rate-sensitive tech valuations. Softer inflation or dovish guidance can reverse the pressure. Persistent oil-driven inflation can sustain it, while earnings and chip strength can offset it. Qualified upstream context — US labor and consumer data: Resilient labor/consumer data can reinforce hawkish Fed pricing and higher yields (negative for NQ) while underpinning earnings expectations (positive); net direction unresolved; weak data would soften hike expectations. Reported basis (association): Jobless claims fell and retail sales rose modestly, supporting a stable-consumer view; Friday's payrolls report was expected to influence Fed rate expectations; that session Nasdaq 100 futures declined on tech weakness. Limits: No NQ/NDX move is attributed to these releases in the window; the payrolls-Fed influence is reported only as an expectation and the claims/sales-consumer link is associational; net NQ sign unresolved. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — Government spending and corporate borrowing pressure on long yields: Sustained higher long Treasury yields can raise discount rates on long-duration technology shares. Falling yields can ease that pressure. The cited session does not determine the Nasdaq-100 effect. Reported basis (reported link): Concerns over persistent inflation, government spending and rising corporate borrowing pushed the 30-year Treasury yield to its highest since 2002; stocks ended mixed to lower while the Nasdaq 100 gained 0.2%. Limits: Single episode; the session's small NDX gain was not attributed to the yield rise, so the equity sign under this driver is unresolved; distinct from CPI- and oil-driven yield moves. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: two-sided. NDX gained 1.1% after softer June CPI with yields falling, and lost 2% in a report that cited stronger inflation and renewed chip losses. These are reported market moves with overlapping drivers.",
+        "positive_change": {
+          "scenario": "Softer-than-expected CPI, dovish Fed shift or falling yields",
+          "effect": "Hike expectations and yields decline, easing discount-rate pressure; NQ rises, often with AI shares contributing",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hotter-than-expected inflation, hawkish Fed communication or rising yields",
+          "effect": "Hike expectations and yields rise, pressuring NQ valuations; declines often co-attributed with chip selloffs",
+          "basis": "supported"
+        },
+        "business_as_usual": "Markets price a Fed hold with a possible later hike; attention rotates among CPI, PPI, testimony, payrolls and earnings; oil around $80-$83 keeps inflation risks elevated; this state implies neither unchanged prices nor an inactive channel.",
+        "ambiguity": "Inflation episodes are co-attributed with semiconductor selloffs; yields also move on oil and fiscal-borrowing factors; on one yield-spike day NDX was slightly positive (+0.2%) while the S&P 500 and Dow fell, so the yield-NQ sign is not uniform.",
+        "evidence_limits": "Shared attribution with chips and oil; futures versus cash sessions; hike-probability levels are market pricing, not measured NQ sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Softer-than-expected June CPI; Hormuz shipping fee dropped",
+            "reported_response": "NDX +1.1%; Treasury yields fell",
+            "limits": "The headline linked equity gains and falling yields to CPI. It also reported the dropped shipping-fee plan, while US crude rose.",
+            "evidence_ids": [
+              98909
+            ]
+          },
+          {
+            "event": "Stronger-than-expected inflation; renewed semiconductor losses",
+            "reported_response": "NDX -2%",
+            "limits": "shared with semiconductors",
+            "evidence_ids": [
+              48898
+            ]
+          },
+          {
+            "event": "Tame July CPI, in line with expectations (core +0.2% m/m, 2.5% y/y)",
+            "reported_response": "NDX +0.7%; 10-year 4.67%; September hike odds below 50%",
+            "limits": "strong AI-related companies also credited",
+            "evidence_ids": [
+              14507
+            ]
+          },
+          {
+            "event": "Hotter-than-expected inflation with AI concerns",
+            "reported_response": "Nasdaq 100 futures -1.2% (S&P futures -0.6%)",
+            "limits": "shared with the AI channel; futures",
+            "evidence_ids": [
+              31388
+            ]
+          },
+          {
+            "event": "Moderating inflation; oil pullback",
+            "reported_response": "NDX +1.1%; September odds below 40% (Asian recap over 1%)",
+            "limits": "Two reports of the same episode. The Asian recap also credited hyperscaler spending for the prior Nasdaq-100 gain.",
+            "evidence_ids": [
+              15233,
+              15357
+            ]
+          },
+          {
+            "event": "10-year yield fell 5bp to 5.24%",
+            "reported_response": "NDX +0.3% recovery",
+            "limits": "oil +2.9% co-move; small size",
+            "evidence_ids": [
+              42392
+            ]
+          },
+          {
+            "event": "Chip exposure cut ahead of the Fed decision",
+            "reported_response": "NDX fell nearly 2%",
+            "limits": "positioning framing; shared",
+            "evidence_ids": [
+              83150
+            ]
+          },
+          {
+            "event": "30-year yield highest since 2002 on spending and borrowing concerns",
+            "reported_response": "NDX +0.2% while S&P 500 -0.2%, Dow -0.3%",
+            "limits": "contrary/quiet; not attributable to rates alone",
+            "evidence_ids": [
+              40719
+            ]
+          },
+          {
+            "event": "Waller hawkish comments; ~50% July hike odds; 10-year 4.61%",
+            "reported_response": "NDX -1.9%",
+            "limits": "shared with oil surge and chip declines",
+            "evidence_ids": [
+              98102
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "CPI",
+                "core CPI",
+                "PPI",
+                "core inflation",
+                "PCE",
+                "inflation",
+                "inflation data",
+                "consumer price index",
+                "ИПЦ",
+                "инфляция",
+                "инфляции",
+                "инфляцию",
+                "инфляцией",
+                "индекс потребительских цен",
+                "потребительских цен",
+                "потребительская инфляция",
+                "базовая инфляция"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "E-mini Nasdaq-100",
+                "Nasdaq futures",
+                "Насдак 100",
+                "фьючерсы на Насдак",
+                "S&P 500",
+                "US stocks",
+                "US equity futures",
+                "Wall Street",
+                "Federal Reserve",
+                "FOMC",
+                "акции США",
+                "US CPI",
+                "US PPI",
+                "US inflation",
+                "US consumer prices",
+                "Treasury yields",
+                "инфляция в США",
+                "ИПЦ США",
+                "ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "ФРС",
+                "Федеральная резервная система",
+                "Федеральный резерв",
+                "Федрезерв",
+                "Waller",
+                "Уоллер",
+                "Schmid",
+                "Шмид",
+                "Logan",
+                "Логан",
+                "Warsh",
+                "Уорш",
+                "Fed Chair"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\brates?\\b",
+                  "field": "original"
+                },
+                "rate hike",
+                "rate increase",
+                "rate cut",
+                "rate decision",
+                "interest rates",
+                "hike",
+                "raise",
+                "hold",
+                "minutes",
+                "testimony",
+                "decision",
+                "policymakers",
+                "officials",
+                "independence",
+                "повышение ставки",
+                "ставка",
+                "ставки",
+                "ставку",
+                "процентная ставка",
+                "протокол",
+                "протоколы",
+                "заседание",
+                "решение по ставке",
+                "независимость",
+                "председатель ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Treasury yield",
+                "Treasury yields",
+                "10-year yield",
+                "10-year Treasury",
+                "30-year yield",
+                "two-year yield",
+                "2-year yield",
+                "bond yields",
+                "yields",
+                "Treasuries",
+                "доходность казначейских",
+                "доходность Treasury",
+                "доходность гособлигаций",
+                "доходность облигаций США",
+                "доходность 10-летних",
+                "доходность 30-летних"
+              ],
+              [
+                "rose",
+                "fell",
+                "climbed",
+                "jumped",
+                "eased",
+                "declined",
+                "higher",
+                "lower",
+                "highest",
+                "multi-year highs",
+                "выросла",
+                "упала",
+                "снизилась",
+                "повысилась",
+                "достигла",
+                "максимум"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "jobless claims",
+                "nonfarm payrolls",
+                "payrolls",
+                "jobs report",
+                "retail sales",
+                "unemployment claims",
+                "заявки на пособия по безработице",
+                "число занятых",
+                "отчет по занятости",
+                "розничные продажи"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "E-mini Nasdaq-100",
+                "Nasdaq futures",
+                "Насдак 100",
+                "фьючерсы на Насдак",
+                "S&P 500",
+                "US stocks",
+                "US equity futures",
+                "Wall Street",
+                "Federal Reserve",
+                "FOMC",
+                "акции США",
+                "US jobless claims",
+                "US retail sales",
+                "US payrolls",
+                "nonfarm payrolls",
+                "U.S. initial jobless claims",
+                "Fed",
+                "ФРС",
+                "занятость в США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "government spending",
+                "corporate borrowing",
+                "fiscal",
+                "deficit",
+                "государственные расходы",
+                "корпоративные заимствования",
+                "бюджетный дефицит",
+                "дефицит бюджета"
+              ],
+              [
+                "Treasury yield",
+                "Treasury yields",
+                "US Treasuries",
+                "US Treasury",
+                "U.S. Treasury",
+                "30-year yield",
+                "long bond",
+                "доходность казначейских",
+                "доходность облигаций США"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          98909,
+          48898,
+          14507
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Bitcoin co-movement with NQ noted (slump halt alongside a rally; joint risk-off decline) with no supported causal direction.",
+      "Nonfarm payrolls outcome unobserved in the window; only anticipation context appears.",
+      "Fed decision outcome (widely expected hold) never isolated from chip-driven or mixed sessions.",
+      "French political unrest, euro weakness, US midterm election uncertainty and yen intervention appear only as unattributed background.",
+      "Korean leveraged-ETF curbs and KOSPI swings lack a supported independent NQ transmission.",
+      "No direct NQ1! quoted move for the fiscal/borrowing yield episode; NDX +0.2% was mixed and unattributed.",
+      "Several 'Nasdaq futures' marks (58000, 58793, 68625, 84136, 94850, 4583) lack an explicit 100 label, leaving the instrument ambiguous."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

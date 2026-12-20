@@ -1,0 +1,42 @@
+{
+  "created_at_utc": "2026-12-03T15:07:52.663709Z",
+  "available_at_utc": "2026-12-03T15:07:52.663709Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-04T00:00:00Z",
+    "cutoff_exclusive_utc": "2026-12-04T00:00:00Z"
+  },
+  "pending": 0,
+  "candidate_count": 6586,
+  "counts": {
+    "exclude": 4728,
+    "uncertain": 797,
+    "include": 1061
+  },
+  "prompt": "btc-background-selection-v1.2-draft",
+  "asset_profile_version": "btc-background-asset-v3",
+  "rendered_prompt_sha256": "d66933a721964dfa4923a9b87b47688a09176d61530bea9ad30b4c52738c40d6",
+  "candidate_preparation": "universal-background-candidates-v1.1-selected-casepack",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning": "low",
+  "files": {
+    "decisions.jsonl": "7b6ed7fc3740baebd014782106958b9a92f55a13547f58f4f2f6a6e0b7dcf248"
+  },
+  "lineage": {
+    "parent_protocol": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/run/protocol.json",
+      "sha256": "aa0599b8029fc3ff7db77e6a9ee9aa0b113684eedef65b8eeee9eba380c7a7bc"
+    },
+    "continuation_protocol": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/rate_rejection_continuation_v1/protocol.json",
+      "sha256": "8dc833859b5922a122fd268455fe1eee1b2f278e3bcf8479e3da12342b68fecd"
+    },
+    "completion": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/completion.json",
+      "sha256": "cd5e7ab6124434a876a12fc80e6ebfb7c1e98ae2f726082a30d0f011907ce28a"
+    },
+    "reused_judgments": 870,
+    "newly_judged": 5716
+  }
+}

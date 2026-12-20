@@ -1,0 +1,117 @@
+{
+  "fixture_note": "Synthetic wire fixture. Resource/configuration hashes are illustrative, not the installed recipe. Real preparation is tested against isolated SQL.",
+  "models": {
+    "asset_background": {
+      "backend": "zcode_cli",
+      "model": "GLM-5.3",
+      "reasoning": "low"
+    },
+    "worldview_creation": {
+      "backend": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium"
+    },
+    "worldview_judging": {
+      "backend": "codex_cli",
+      "model": "gpt-6.1-terra",
+      "reasoning": "low"
+    }
+  },
+  "requests": [
+    {
+      "schema_version": "external-job-v1",
+      "configuration_id": "windgate-gold-v1",
+      "request_id": "fixture-background",
+      "workflow": "asset_background",
+      "instrument": "gold",
+      "start_utc": "2025-07-02T00:00:00Z",
+      "end_exclusive_utc": "2026-01-03T00:00:00Z",
+      "evidence_cutoff_exclusive_utc": "2026-01-03T00:00:00Z",
+      "expected_configuration_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "input_bindings": {
+        "resources": {
+          "synthetic_fixture_resource": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      }
+    },
+    {
+      "schema_version": "external-job-v1",
+      "configuration_id": "windgate-gold-v1",
+      "request_id": "fixture-construction",
+      "workflow": "worldview_creation",
+      "instrument": "gold",
+      "start_utc": "2025-07-02T00:00:00Z",
+      "end_exclusive_utc": "2026-01-02T00:00:00Z",
+      "evidence_cutoff_exclusive_utc": "2026-01-02T00:00:00Z",
+      "expected_configuration_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "input_bindings": {
+        "resources": {
+          "synthetic_fixture_resource": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "background": {
+          "request_id": "fixture-background",
+          "request_sha256": "bc63a6532aedb17c6a0ba1298e783f738f8577b7681b227b2cd70fa077411c6b",
+          "outputs": {
+            "accepted_background": "c14d9714e6af9afa7cd88d5dda712a44b29bf5814ea3cc6197b0f1ad91f3cec3"
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "external-job-v1",
+      "configuration_id": "windgate-gold-v1",
+      "request_id": "fixture-judge",
+      "workflow": "worldview_judging",
+      "instrument": "gold",
+      "start_utc": "2026-01-02T00:00:00Z",
+      "end_exclusive_utc": "2026-01-03T00:00:00Z",
+      "evidence_cutoff_exclusive_utc": "2026-01-02T00:00:00Z",
+      "expected_configuration_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "input_bindings": {
+        "resources": {
+          "synthetic_fixture_resource": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "background": {
+          "request_id": "fixture-background",
+          "request_sha256": "bc63a6532aedb17c6a0ba1298e783f738f8577b7681b227b2cd70fa077411c6b",
+          "outputs": {
+            "accepted_background": "c14d9714e6af9afa7cd88d5dda712a44b29bf5814ea3cc6197b0f1ad91f3cec3"
+          }
+        },
+        "worldview": {
+          "request_id": "fixture-construction",
+          "request_sha256": "cfc44e6c240fafd8bf9bf93851d41d8277e560b84b875d98afd8a140cb81229c",
+          "outputs": {
+            "accepted_worldview": "23f981cf2d1e9ab6e9631cf18c24546175422ecfcd08bf5a5fba0a24b762fdcd",
+            "accepted_reference": "2eda757ef808aa924f7fc1ee5eaae448dd69bdc40a91678f942069dcdec32c1a",
+            "accepted_reference_manifest": "5582c30ae93976d219f9a3b7930ecb1847bced08e9cab0f7b92dd3099d3d01c3"
+          }
+        },
+        "sources": {
+          "path": "C:/fixture/headlines.jsonl",
+          "sha256": "25d40d9d121a315465aa1864b310e0af4cb3e87bcd136a0048a89864eb5aacda"
+        }
+      }
+    }
+  ],
+  "artifacts": {
+    "accepted_background": {
+      "path": "tests/fixtures/external_jobs_v1/accepted_background.json",
+      "sha256": "c14d9714e6af9afa7cd88d5dda712a44b29bf5814ea3cc6197b0f1ad91f3cec3"
+    },
+    "accepted_worldview": {
+      "path": "tests/fixtures/external_jobs_v1/accepted_worldview.json",
+      "sha256": "23f981cf2d1e9ab6e9631cf18c24546175422ecfcd08bf5a5fba0a24b762fdcd"
+    },
+    "accepted_reference": {
+      "path": "tests/fixtures/external_jobs_v1/accepted_reference.json",
+      "sha256": "2eda757ef808aa924f7fc1ee5eaae448dd69bdc40a91678f942069dcdec32c1a"
+    },
+    "accepted_reference_manifest": {
+      "path": "tests/fixtures/external_jobs_v1/accepted_reference_manifest.json",
+      "sha256": "5582c30ae93976d219f9a3b7930ecb1847bced08e9cab0f7b92dd3099d3d01c3"
+    }
+  },
+  "backup_enabled": false,
+  "publication_requested": false
+}

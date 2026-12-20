@@ -86,3 +86,8 @@ and `duplicate_count_status` explains why.
 The user must restart the existing MCP process to load the new tool signatures
 and removal of `asset_twits`. No service was started, stopped or restarted by this
 change. Clients may need to refresh their tool list after that restart.
+
+
+## MarketTwits content-only policy (December 4, 2026)
+
+MarketTwits filtered reads use accepted content-only v4 flags, with deduplication disabled. Metadata exposes content_policy/content_excluded, null fuzzy settings and duplicate_count_status=disabled; duplicate_count is null, not a measured zero. The same get_messages/search_messages options and cursor rules apply. See [the versioned loader and incremental workflow](shared_message_loader_v2.md). MarketFeed retains its existing digest and RapidFuzz policy. Restart existing MCP after the code update; archived/saved snapshots remain unchanged.

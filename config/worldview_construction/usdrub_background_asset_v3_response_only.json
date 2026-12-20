@@ -1,0 +1,20 @@
+{
+  "version": "usdrub-background-response-only-v3",
+  "instrument": "USDRUB",
+  "asset_name": "the US dollar / Russian ruble exchange rate (USD/RUB) or its directly identified futures",
+  "asset_aliases": [
+    "USD/RUB",
+    "USDRUB",
+    "Si",
+    "курс доллара к рублю",
+    "рублей за доллар",
+    "ruble against the US dollar"
+  ],
+  "evidence_reference_pattern": "(?:USD[ /_-]?RUB|\\bSI1!|\\b(?:ruble|rouble)\\b|рубл|руб\\./\\$|курс\\s+доллар)",
+  "profile": [
+    "Before including, identify how this source establishes USD/RUB for the observed move itself: the exchange rate is named, a reported rubles-per-dollar quote or directly identified USD/RUB futures price anchors the move, or nearby text explicitly connects that same observed move to the U.S. dollar. A forecast, hypothetical intervention trigger, unrelated past quote, or dollar mention in a separate passage cannot identify the benchmark of a generic observed ruble move. If an actual ruble move and an identifiable attributed catalyst are reported but the dollar leg of that move remains unresolved, use uncertain. If the source reports only a forecast or clearly covers another currency pair, exclude.",
+    "Preserve the benchmark actually reported: OTC, exchange-traded spot, official fixing, or futures, and the time/level if stated. A stronger ruble against the dollar means lower USD/RUB, while a weaker ruble means higher USD/RUB. Do not mix rate types or infer a move from one standalone quote.",
+    "Check the direction of causation. If ruble weakness explains a company's results, the results do not explain the ruble move. If an authority reacted to an exchange-rate move, its action is not the cause of the earlier move. Include intervention, export proceeds, import FX demand, taxes, rates or sanctions only where the original links a concrete development to the observed exchange-rate response.",
+    "For every include reason, state the source wording or figure that identifies the dollar leg of the observed move and distinguish any forecast. Identify spot, official fixing or futures when the original specifies it. Never supply a pair, price, market or event absent from the source."
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2023-09-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-03-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T07:27:07.433260+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "f698b887b80e5092085d0373ae943bb83fab076753cfcf6fd16143ae5b574ab5",
+  "grouping_review": {
+    "audit_sha256": "1709e25fabd314a73aa1091714a2e341d126c188d148ff5b64061ccc062fdcc2",
+    "review_sha256": "25155afd74e221667a1cd009e67b946a02ec1251b6329cf21a445f8fd1851e12"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_20261208_v1\\2024-03-01\\run",
+    "protocol_sha256": "fe813a382e8d7d602f9edc46d46df9a880819b425915b91cf7100c3dc00d6409",
+    "raw_refinement_sha256": "4c175b6f5952635f5f984a2e48f2fb97252a2263a208cd83c61dfb88ee125990",
+    "raw_audit_sha256": "1709e25fabd314a73aa1091714a2e341d126c188d148ff5b64061ccc062fdcc2",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "1ccd1eca4f36aebd62a9b1a395a679996e653243f67fbb025d6b5846baa6af7e",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "3f66ab35debca2ab87dc6103747d0739e99430e72b3278ddcfef708201c0b64a",
+    "source_identity_map_sha256": "996b09492085bed6e66c2b3fe4fb1bee5a4075e379762fc7c87462223c8a87d0",
+    "compression_review_sha256": "de31b278cd12be05426baf04c9164cf20dc89d87e149160ecca24c647b847458",
+    "upstream_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "dependency_accounting_sha256": "94b99bf1ce704f656b2895aa16b166da5ff18bfb2b0c500aa74835edf2f7ff0a"
+  },
+  "result": {
+    "summary": "Five headlines describe four distinct triggers: US mega-cap leadership, TSMC-led chip sentiment, ISM data, and Powell remarks. All linked responses were positive. Three headlines explicitly name the Nasdaq-100. Two refer to an unspecified Nasdaq futures contract. The sample gives little basis for estimating a typical move.",
+    "topics": [
+      {
+        "id": "us-megacap-tech-heavyweight-leadership",
+        "name": "US mega-cap heavyweight leadership",
+        "scope": "Nasdaq-100 cash and 'Nasdaq futures' moves attributed to US-listed mega-cap technology strength; futures contract as reported, unspecified.",
+        "subtopics": [
+          "'Tech giants' climb (NDX milestone)",
+          "Named Meta/Amazon surges",
+          "Index weighting and tech-peer read-across",
+          "Same-channel heavyweight reversal"
+        ],
+        "mechanism": "Large constituent gains can lift the Nasdaq-100 directly through their index weights and encourage gains in related stocks. Rates or broad risk aversion can offset those gains. Weak guidance or earnings from large constituents can reverse the move. Reaction strength: positive in two reports. Nasdaq futures gained 0.9% alongside Meta and Amazon, with the contract unspecified. The Nasdaq-100 reached a 22-month high as tech giants climbed, with no percentage given.",
+        "positive_change": {
+          "scenario": "Heavyweight surges or tech-giant climbs",
+          "effect": "Upward pressure on Nasdaq-100 benchmarks via concentration",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Same heavyweights slide on earnings/guidance",
+          "effect": "Downward pressure through the same weighting channel",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Channel live whenever heavyweights move; no assumption of unchanged prices.",
+        "ambiguity": "Milestone driver unnamed; +0.9% jointly attributed (Meta, Amazon) with S&P 500 futures co-moving; no decomposition.",
+        "evidence_limits": "Two headlines; the high is a level; futures contract/session unspecified; weighting inferred.",
+        "observed_strength": [
+          {
+            "event": "US market wrap: broad 'tech giants' climb",
+            "reported_response": "Nasdaq 100 reached a 22-month high as tech giants climbed; no percentage given",
+            "limits": "Milestone level, not a measured return; drivers unnamed; cash benchmark as labeled",
+            "evidence_ids": [
+              24329
+            ]
+          },
+          {
+            "event": "Meta and Amazon surge",
+            "reported_response": "Nasdaq futures up 0.9%; S&P 500 futures added 0.5%",
+            "limits": "Joint attribution to both names; instrument wording 'Nasdaq futures' as reported, contract/session unspecified; S&P 500 futures co-move shares the tape",
+            "evidence_ids": [
+              42377
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Meta",
+                "META",
+                "Meta Platforms",
+                "Facebook",
+                "Amazon",
+                "AMZN",
+                "tech giants",
+                "tech giant",
+                "technology giants",
+                "tech stocks",
+                "technology stocks",
+                "Big Tech",
+                "big tech",
+                "mega-cap tech",
+                "megacap tech",
+                "megacaps",
+                "Мета",
+                "Меты",
+                "Амазон",
+                "Амазона",
+                "Амазоном",
+                "гиганты технологий",
+                "технологические гиганты",
+                "технологические акции",
+                "акции технологических компаний",
+                "крупные технологические компании"
+              ],
+              [
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "NASDAQ-100",
+                "Nasdaq futures",
+                "NASDAQ FUTURES",
+                "Nasdaq Futures",
+                "NDX",
+                "NQ futures",
+                "NQ FUTURES",
+                "NQ1!",
+                "Насдак 100",
+                "Насдак-100",
+                "Насдак",
+                "Насдака",
+                "фьючерсы на Насдак",
+                "фьючерсы на индекс Насдак",
+                "индекс Насдак",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[- ]?100\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[ ]?futures\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Composite",
+                  "Композит",
+                  "QQQ"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Meta",
+                "META",
+                "Meta Platforms",
+                "Facebook",
+                "Amazon",
+                "AMZN",
+                "Мета",
+                "Меты",
+                "Амазон",
+                "Амазона",
+                "Амазоном"
+              ],
+              [
+                "surge",
+                "surges",
+                "surged",
+                "rally",
+                "rallies",
+                "rallied",
+                "jump",
+                "jumps",
+                "climb",
+                "climbs",
+                "gains",
+                "gained",
+                "earnings",
+                "guidance",
+                "results",
+                "falls",
+                "drops",
+                "slides",
+                "выросли",
+                "подскочили",
+                "отчет",
+                "отчетность",
+                "прогноз",
+                "снижаются",
+                "падают"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "E-mini Nasdaq-100",
+                "Nasdaq futures"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "mega cap",
+                "large cap tech",
+                "big tech",
+                "tech giants",
+                "технологические гиганты"
+              ],
+              [
+                "guidance",
+                "guidance cuts",
+                "earnings",
+                "sales forecast",
+                "outlook",
+                "снизила прогноз",
+                "повысила прогноз",
+                "отчетность"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          24329,
+          42377
+        ]
+      },
+      {
+        "id": "asia-chip-bellwether-tsmc-sentiment",
+        "name": "Asian-session TSMC chip sentiment",
+        "scope": "'Nasdaq futures' gains attributed to overseas TSMC chip-bellwether rallies, Asian session; non-constituent sentiment channel, contract unspecified.",
+        "subtopics": [
+          "TSMC rally (chip bellwether)",
+          "Overnight sentiment transmission to futures",
+          "Asian-equity shared attribution",
+          "Chip-cycle or regional risk-off reversal"
+        ],
+        "mechanism": "A TSMC rally can lift US semiconductor sentiment and Nasdaq futures through expectations for US chipmakers. Regional risk aversion, weaker chip-demand guidance or US-session news could offset or reverse that move. Reaction strength: positive and unquantified in one Asian-session report that linked gains in Asian equities and unspecified Nasdaq futures to TSMC.",
+        "positive_change": {
+          "scenario": "TSMC rallies strongly in Asia",
+          "effect": "Overnight upward pressure on Nasdaq futures via chip sentiment",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "TSMC weakens or guides chip demand lower",
+          "effect": "Overnight downward pressure through the same channel",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Chip-news channel stays live; a missing US-session mark implies neither continuation nor reversal.",
+        "ambiguity": "Shared attribution with Asian equities; non-constituent bridge inferred; size and contract unreported.",
+        "evidence_limits": "One headline; no size; Asian-session mark; sentiment bridge not decomposed.",
+        "observed_strength": [
+          {
+            "event": "Asia market wrap: TSMC rally",
+            "reported_response": "Asian stocks and Nasdaq futures gained as TSMC rallied; no size reported",
+            "limits": "Unmeasured, not muted; shared attribution with Asian equities; overnight Asian session; 'Nasdaq futures' contract unspecified",
+            "evidence_ids": [
+              38697
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "TSMC",
+                "TSM",
+                "Taiwan Semiconductor",
+                "Taiwan Semiconductor Manufacturing",
+                "Тайваньская полупроводниковая",
+                "Тайваньской полупроводниковой",
+                "Тайваньскую полупроводниковую",
+                "Тайваньского полупроводникового"
+              ],
+              [
+                "Nasdaq futures",
+                "NASDAQ FUTURES",
+                "Nasdaq Futures",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "NASDAQ-100",
+                "NDX",
+                "NQ futures",
+                "NQ FUTURES",
+                "NQ1!",
+                "Насдак",
+                "Насдака",
+                "Насдак 100",
+                "Насдак-100",
+                "фьючерсы на Насдак",
+                "фьючерсы на индекс Насдак",
+                "индекс Насдак",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[ ]?futures\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[- ]?100\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Composite",
+                  "Композит",
+                  "QQQ"
+                ]
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          38697
+        ]
+      },
+      {
+        "id": "us-ism-survey-data-repricing",
+        "name": "US ISM survey-data repricing",
+        "scope": "Named 'Nasdaq 100' cash moves attributed to US ISM survey releases.",
+        "subtopics": [
+          "ISM release extending gains",
+          "Growth/earnings versus rates channels (inferred)",
+          "S&P 500 co-extension, shared attribution",
+          "Next-release reversal"
+        ],
+        "mechanism": "An ISM release can change expectations for growth and earnings, while its implications for policy rates can offset the effect on valuations. A later report can reverse either repricing. Reaction strength: the Nasdaq-100 and S&P 500 extended session gains to 0.6% after one ISM release. The headline gave neither the survey result nor the change from just before the release.",
+        "positive_change": {
+          "scenario": "ISM release followed by gain extension (as reported)",
+          "effect": "Nasdaq 100 extended gains to 0.6%",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "ISM read as growth- or rates-negative",
+          "effect": "Downward pressure via earnings fears or rate repricing",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Scheduled ISM releases stay recurring triggers; no assumption of carried-over pricing.",
+        "ambiguity": "Reading and dominant channel unstated; 0.6% cumulative, jointly with S&P 500.",
+        "evidence_limits": "One headline; no reading value; release increment not isolated; session unspecified.",
+        "observed_strength": [
+          {
+            "event": "US ISM data release",
+            "reported_response": "S&P 500 and Nasdaq 100 extended gains to 0.6% after ISM data",
+            "limits": "0.6% is the cumulative extended session gain at that mark, not an isolated release increment; reading direction not stated; joint attribution with S&P 500",
+            "evidence_ids": [
+              34906
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "ISM",
+                "ISM data",
+                "ISM manufacturing",
+                "ISM services",
+                "ISM index",
+                "ISM report",
+                "ISM reading",
+                "ISM survey",
+                "ISM print",
+                "Institute for Supply Management",
+                "индекс ISM",
+                "ISM производство",
+                "ISM услуг",
+                "Институт управления поставками",
+                "индекс менеджеров по закупкам"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          34906
+        ]
+      },
+      {
+        "id": "fed-chair-powell-communication",
+        "name": "Fed Chair Powell communication repricing",
+        "scope": "Named 'Nasdaq 100' cash moves attributed to Powell's live addresses.",
+        "subtopics": [
+          "Live-session Powell address",
+          "Policy-path repricing (inferred)",
+          "Session-high surge",
+          "Hawkish follow-up reversal risk"
+        ],
+        "mechanism": "Powell’s remarks can change the expected policy path and yields, affecting valuations of rate-sensitive technology shares. Equity-specific news can dominate. A hawkish follow-up could unwind a rally driven by easier policy expectations. Reaction strength: the Nasdaq-100 rose 1.1% to a session high while Powell spoke in one report. The speech content and the move from its start are unknown.",
+        "positive_change": {
+          "scenario": "Live-session Powell address (as reported)",
+          "effect": "Nasdaq-100 cash surged 1.1%; policy channel inferred",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hawkish Fed-chair communication",
+          "effect": "Downward pressure via yields and discount-rate repricing",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Fed-chair speaking events stay live triggers; no assumption of unchanged pricing.",
+        "ambiguity": "Content and stance unreported; concurrent attribution; single intraday cash mark.",
+        "evidence_limits": "Single headline from an advisory 'uncertain' class; no speech text or baseline mark.",
+        "observed_strength": [
+          {
+            "event": "Powell audience address during live session",
+            "reported_response": "Nasdaq 100 achieved a session high, surging by 1.1% as Powell addressed the audience",
+            "limits": "Concurrent 'as' attribution, not an isolated speech return; speech content and stance not reported; single intraday cash mark; advisory 'uncertain' selection class",
+            "evidence_ids": [
+              18693
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Powell",
+                "Powell's",
+                "Jerome Powell",
+                "Джером Пауэлл",
+                "Пауэлл",
+                "Пауэлла",
+                "Пауэллу",
+                "Пауэллом",
+                "Пауэлле"
+              ],
+              [
+                "address",
+                "addresses",
+                "addressed",
+                "speech",
+                "speeches",
+                "remarks",
+                "testimony",
+                "testifies",
+                "speaks",
+                "speaking",
+                "spoke",
+                "press conference",
+                "comments",
+                "said",
+                "says",
+                "выступление",
+                "выступления",
+                "выступает",
+                "выступил",
+                "речь",
+                "заявил",
+                "заявляет",
+                "сказал",
+                "комментарии",
+                "пресс-конференция",
+                "обращается",
+                "обратился"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Powell",
+                "Jerome Powell",
+                "Джером Пауэлл",
+                "Пауэлл",
+                "Пауэлла"
+              ],
+              [
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq-100",
+                "NASDAQ-100",
+                "Nasdaq futures",
+                "NASDAQ FUTURES",
+                "NDX",
+                "NQ futures",
+                "NQ1!",
+                "Насдак",
+                "Насдака",
+                "Насдак 100",
+                "фьючерсы на Насдак",
+                "индекс Насдак",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[- ]?100\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[ ]?futures\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Composite",
+                  "Композит",
+                  "QQQ"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Fed Chair",
+                "Fed Chairman",
+                "Federal Reserve Chair",
+                "Federal Reserve Chairman",
+                "Chair of the Federal Reserve",
+                "председатель ФРС",
+                "глава ФРС",
+                "глава Федеральной резервной системы",
+                "председатель Федеральной резервной системы"
+              ],
+              [
+                "speech",
+                "address",
+                "addresses",
+                "remarks",
+                "testimony",
+                "testifies",
+                "speaks",
+                "press conference",
+                "comments",
+                "выступление",
+                "речь",
+                "заявил",
+                "пресс-конференция"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          18693
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Two reports say Nasdaq futures without identifying the contract.",
+      "All reported responses were positive. The window supplies no observed negative or muted outcomes, and no reaction size for TSMC or the 22-month-high report.",
+      "The ISM result, Powell’s speech stance and the precise trigger for the Meta/Amazon rally are unspecified.",
+      "No quantified response to CPI or Treasury yields appears in the supplied evidence."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

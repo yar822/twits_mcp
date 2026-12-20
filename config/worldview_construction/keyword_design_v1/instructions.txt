@@ -1,0 +1,69 @@
+KEYWORD CONSTRUCTION AND REVIEW — EVENT MEANING BEFORE WORD EXPANSION
+
+This changes retrieval design, not economic topic admission or price calibration.
+First identify the retained mechanism/dependency and its reported event classes.
+For each class distinguish: actor/asset identity, the object being changed, the
+action/state, necessary geography/venue, and possible wrong senses. Then write
+one or more OR branches. A longer word list is not proof of better coverage.
+
+Use the configured languages independently. Russian literals and stored search
+text share conservative v3: unambiguous dictionary forms may collapse, ambiguous
+or unknown forms remain. English noun plurals are conservative; verbs are not
+generally lemmatized. Normalization supplies neither synonyms nor translation.
+Generate FX/forex/foreign exchange/foreign currency and purchase/buy/buys/buying
+as separate reviewed aliases when relevant; do not assume one retrieves another.
+For Russian, check cases, ё/е, abbreviations, official full names, reporting verbs,
+nouns and passive wording against actual normalized and original forms.
+
+Use literals for meanings and short alias lists. Use explicit typed original-text
+regex only where a finite family is clearer or where surface spelling matters:
+{"kind":"regex","pattern":"\\bНабиуллин(?:а|ой|у|е)\\b","field":"original"}.
+Review every regex on original examples, including boundaries, near-name/suffix
+negatives and relevant capitalisation. Regex is case-insensitive, line-bound,
+never normalized and never inferred from a string. A stem-looking literal is
+not a prefix search. Avoid unrestricted stems and guessed endings. Prefer finite
+alternatives to [а-яё]{0,N} when wrong words would enter. Use only the bounded
+matcher subset; no wildcard dots, unbounded repeats, arbitrary lookarounds,
+captures, backreferences or inline flags. Correct JSON backslash escaping matters.
+
+Normalization can erase sense distinctions: рублей may normalize like рубль.
+Do not let corporate revenue stated in rubles become a currency-price report.
+Use an original-text predicate when grammatical form distinguishes an FX subject
+from an amount unit; combine it with actual price/FX wording and local wrong-sense
+exclusions. Test digital-ruble technology separately from exchange-rate news.
+Keep branch-local exclusions narrow. Another include/OR branch must not silently
+bypass a necessary scope or exclusion; test the union of ALL topic, dependency
+and direct-fallback routes as well as each branch separately.
+
+Every OR branch needs its own positive actor/asset/event scope. For upstream
+dependencies, keep a literal-only scope group and list all its alternatives in
+scope_terms; regex action families do not replace it. Bare ЦБ, Минфин, tariff or
+rate decision need appropriate actor/geography/object context. Full names can
+supply scope without a redundant target ticker. Avoid a rule that requires a
+Bitcoin/Gold/RUB mention for an independently scoped, supported upstream event.
+Do not manufacture historical support by adding a vocabulary pack.
+
+Cover activation AND competing/reversal states in both languages: increases and
+reductions, purchases and sales where applicable, hold/pause/resume, proposal,
+rejection/cancellation, implementation and correction. A denied proposal can be
+relevant; grammatical negation is not an automatic exclusion. Gross/net/daily/
+monthly wording identifies measurement, not importance. A number, quoted level,
+price reaction, asset name or bullish verb is not universally required for a
+qualified policy/flow dependency. One policy reported several times is one episode.
+
+Before acceptance, the local harness binds EVERY actual OR branch to an event
+class and its scope group. Each retained class has Russian and English activation,
+opposite/resolution and wrong-actor/wrong-sense controls; every branch has a positive
+control. Each actual regex has original-text positive and negative probes. Map
+review roles to actual model IDs rather than imposing a topic list or count.
+Record alias rationale, unresolved gaps and exact rules privately; public prose
+and the model output envelope remain unchanged.
+
+Replay complete frozen eligible headlines with stored normalized text plus originals.
+Review both newly admitted and removed/rerouted originals by exact ID/text hash.
+Inspect unmatched event-language candidates and existing matches for wrong senses,
+including cross-country comparisons, currency amounts, corporate prices and
+digital assets. Report language/channel counts and topic/direct/union routes.
+Keep development examples separate from held-out evaluation. A higher admission
+count is not recall, relevance, independent events or predictive accuracy. Later
+news may test vocabulary but must never become pre-cutoff causal evidence.

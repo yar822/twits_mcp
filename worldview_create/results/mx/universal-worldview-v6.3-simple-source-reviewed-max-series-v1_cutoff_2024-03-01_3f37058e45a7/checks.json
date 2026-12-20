@@ -1,0 +1,278 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "a2574f950a00c0fc9f97cd854adda009f1bfe36963e382f8b8753b563e7d4b01",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "dividend_cash_flows"
+      ],
+      "actual_topics": [
+        "dividend_cash_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "dividend_cash_flows"
+      ],
+      "actual_topics": [
+        "dividend_cash_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "dividend_cash_flows"
+      ],
+      "actual_topics": [
+        "dividend_cash_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "retail_0",
+      "text": "Индекс Мосбиржи: физики покупают.",
+      "required_topics": [
+        "retail_inflow_loop"
+      ],
+      "actual_topics": [
+        "retail_inflow_loop"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "retail_1",
+      "text": "Russian stocks rise as retail investors buy.",
+      "required_topics": [
+        "retail_inflow_loop"
+      ],
+      "actual_topics": [
+        "retail_inflow_loop"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "retail_2",
+      "text": "Russian stocks: retail investors sell.",
+      "required_topics": [
+        "retail_inflow_loop"
+      ],
+      "actual_topics": [
+        "retail_inflow_loop"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "external_0",
+      "text": "Российский рынок акций снижается из-за ухудшения внешних настроений.",
+      "required_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "actual_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "external_1",
+      "text": "Russian equities: global risk sentiment improves.",
+      "required_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "actual_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "external_2",
+      "text": "Russian equities: global risk sentiment deteriorates.",
+      "required_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "actual_topics": [
+        "external_sentiment_em_flows"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "cb_rate_cycle"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "cb_rate_cycle"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 10,
+  "all_selected_originals": [
+    {
+      "source_id": 49528,
+      "origin_source_id": "markettwits:255849",
+      "source_text_sha256": "ffa6e00973481ed74558758a9f057cff87cd78225221f23844d984896a36f6c9",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 51316,
+      "origin_source_id": "markettwits:257861",
+      "source_text_sha256": "4838fe5f318176b678000f37cf5f25fedba7383f615e58998b3a71e94d2e6620",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 52831,
+      "origin_source_id": "markettwits:259552",
+      "source_text_sha256": "66c815536a10aa4ebeb649dfe2a4e631bf21cb2c3a640c5d15847033ce3946bc",
+      "candidate": true,
+      "topic_ids": [
+        "external_sentiment_em_flows"
+      ]
+    },
+    {
+      "source_id": 57522,
+      "origin_source_id": "markettwits:264762",
+      "source_text_sha256": "281a51134d3f641838ba7bb62f29bac0aecee25526ce79acdeea5abbe5f3ebe2",
+      "candidate": true,
+      "topic_ids": [
+        "retail_inflow_loop"
+      ]
+    },
+    {
+      "source_id": 60412,
+      "origin_source_id": "markettwits:267972",
+      "source_text_sha256": "58c1c7ea983cef97f10445b96ebfc26a290a4eddfc4a1acb4620985f33ead592",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 61465,
+      "origin_source_id": "markettwits:269134",
+      "source_text_sha256": "eac3b342c80ad5b1d89b1861a1baa07bbf75b75818943af8f44fa12d2e1fdb1c",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_cash_flows"
+      ]
+    },
+    {
+      "source_id": 61534,
+      "origin_source_id": "markettwits:269207",
+      "source_text_sha256": "db3e6439308293785b77490c2dfb79ab48701a002bd1003c797ae662cffc3d58",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 63234,
+      "origin_source_id": "markettwits:271115",
+      "source_text_sha256": "629bee10a171939c56de047fa559a03eed3a07907b83c90aa221c28d2ab53713",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 65742,
+      "origin_source_id": "markettwits:273913",
+      "source_text_sha256": "e1d88c9cffa47bc0651d53fde6adfe4ae3b8394da15c89e718be27b03ef80e6e",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_cash_flows"
+      ]
+    },
+    {
+      "source_id": 67397,
+      "origin_source_id": "markettwits:275742",
+      "source_text_sha256": "9476600a4e0940756a6c0d00050e093261cf7cf4f7279bb6d83979a3e8c2f45f",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 67969,
+      "origin_source_id": "markettwits:276410",
+      "source_text_sha256": "a669ee54a32eb05f7b7b3d2cd3bea3bbbc31e836654fdeb295e4685f01affec2",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions_geopolitics_riskoff"
+      ]
+    },
+    {
+      "source_id": 68109,
+      "origin_source_id": "markettwits:276564",
+      "source_text_sha256": "bac9a55b711683c0238d1d186e7e8d4704ce8e89aee66c5feb2fef6968493ec5",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions_geopolitics_riskoff"
+      ]
+    }
+  ],
+  "candidate_packet_count": 12,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

@@ -38,6 +38,9 @@ def project(baseline):
     paths={v['path']for v in cfg['resources'].values()}
     paths.update(constructor.dependencies(ROOT,['worldview_create/construction_v15.py']))
     paths.add('src/twits_mcp/__init__.py')
+    # This fixture deliberately runs v15, whose bootstrap is a literal runtime
+    # dependency; the current selected construction version need not include it.
+    paths.add('worldview_create/construction_bootstrap_v15.py')
     for relative in paths:
         target=root/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/relative,target)
     target=root/'data/market_twits.sqlite3';target.parent.mkdir(exist_ok=True)

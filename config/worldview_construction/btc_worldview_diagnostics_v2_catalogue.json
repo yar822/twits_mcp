@@ -1,0 +1,63 @@
+{
+  "version": "btc-worldview-lexical-v2-catalogue-pilot",
+  "panels": {
+    "refinement": [
+      {
+        "case_id": "btc_etf_flows",
+        "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+        "expected_match": true,
+        "event_class": "btc_etf_flows"
+      },
+      {
+        "case_id": "btc_etf_decision",
+        "text": "SEC APPROVES SPOT BITCOIN ETF",
+        "expected_match": true,
+        "event_class": "btc_etf_decision"
+      },
+      {
+        "case_id": "fed_upstream",
+        "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+        "expected_match": true,
+        "event_class": "fed_upstream"
+      },
+      {
+        "case_id": "company_rate_negative",
+        "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+        "expected_match": false,
+        "event_class": "company_rate_negative"
+      },
+      {
+        "case_id": "gold_fund_negative",
+        "text": "GOLD ETFS RECEIVE NET INFLOWS",
+        "expected_match": false,
+        "event_class": "gold_fund_negative"
+      }
+    ],
+    "confirmation": [
+      {
+        "case_id": "fomc_guidance",
+        "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+        "expected_match": true,
+        "event_class": "fomc_guidance"
+      },
+      {
+        "case_id": "gbtc_outflows",
+        "text": "GBTC REPORTS NET OUTFLOWS",
+        "expected_match": true,
+        "event_class": "gbtc_outflows"
+      },
+      {
+        "case_id": "issuer_without_btc",
+        "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+        "expected_match": false,
+        "event_class": "issuer_without_btc"
+      },
+      {
+        "case_id": "unrelated_tech",
+        "text": "A SCHOOL INTRODUCES AN AI COURSE",
+        "expected_match": false,
+        "event_class": "unrelated_tech"
+      }
+    ]
+  }
+}

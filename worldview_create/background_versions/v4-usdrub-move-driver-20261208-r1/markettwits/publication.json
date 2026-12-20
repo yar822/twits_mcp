@@ -1,0 +1,43 @@
+{
+  "schema": "asset-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-usdrub-move-driver-20261208-r1",
+  "instrument": "USDRUB",
+  "channel": "markettwits",
+  "channel_id": -1001203560567,
+  "published_at_utc": "2026-12-08T20:24:14.792492Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-08T13:35:08.000001Z",
+    "cutoff_exclusive_utc": "2026-12-08T13:35:08.000001Z"
+  },
+  "observed_through_exclusive_utc": "2026-12-02T11:53:26.000001Z",
+  "coverage_note": "Frozen locally cached candidate inventory. Upstream history may be incomplete.",
+  "run_id": "usdrub_v6_move_driver_20261208_v1",
+  "pipeline_version": "usdrub-move-driver-v6-universal-runner-v1.4",
+  "summary": {
+    "path": "worldview_create/background_versions/v4-usdrub-move-driver-20261208-r1/markettwits/summary.json",
+    "sha256": "115a993a48473a609d9cea47ddd1227772062d8cc6a0f7fb9871b2e0f63fb1db"
+  },
+  "decisions": {
+    "path": "worldview_create/background_versions/v4-usdrub-move-driver-20261208-r1/markettwits/decisions.jsonl",
+    "sha256": "af732d66de46ec0c9e56037ccc72be91a1c02fdee31eca776978d9bd6592dba3"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v2-source-dispatch",
+    "policy_hash": "c17d5671b4fe98a1680cc25d1cc735262e2077fdf5ac84c6187cfb48e4454f85",
+    "build_id": "markettwits_keep_today_20261204_v1-active",
+    "digest_version": "markettwits-content-v4",
+    "deduplication_enabled": false
+  },
+  "lineage": {
+    "recalculation": {
+      "path": "research/background_selection/si/usdrub_v6_move_driver_20261208_v1/summary.json",
+      "sha256": "a5f1b66c6d429fd2318ed85427957f8c2046218f4b241be476948c582f1e1ab7"
+    },
+    "source_review": {
+      "path": "research/background_selection/si/usdrub_v6_move_driver_20261208_v1/source_review_overrides.json",
+      "sha256": "9b5c34b358c0d478139a8bd2e5694ed11ddedab97266152b24f275d569a624d4"
+    }
+  }
+}

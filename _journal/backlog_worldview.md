@@ -1,4 +1,78 @@
+## 2026-12-09T07:14:54Z — Completed: detailed keyword-construction/Russian/regex design improvement
+
+User goal: “review key words design for topic with more details…Improve the key words construction, pay attention to Russian and the use of reg exp”. Selected v2construction and mandatory keyword gate; frozen June20pilot prepared/verified, no new model calls.81tests,210labelled checks and9171original replay pass within stated scope. All46Background originals/12accepted artifacts and other instruments preserved. [Requirement audit](../research/worldview_construction/si/keyword_design_v2_20261209/COMPLETION_AUDIT.json) · [Report](../research/worldview_construction/si/keyword_design_v2_20261209/REPORT.txt).
+
+Existing publication-pin/datetime revision-preference task below remains open and separate; this completion does not activate a new dated v2worldview, alter old keyword bundles or resolve that guard. No new LLM construction is claimed.
+
+## 2026-12-09T06:34:03.814762+00:00 — Completed keyword repair; open June2026 USD/RUB revision preference
+
+Keyword task completed and8gained originals source-reviewed:4492eligible replay56→64admitted, no losses,23controls plus4492registered-rule checks. Exact corrected ID `si/usdrub-worldview-v1-two-source-source-reviewed-v1_cutoff_2026-06-20_307897277791` works. [Report](../research/worldview_construction/si/usdrub_20260620_keywords_v2_20261209/REPORT.txt).
+
+Open selection task: user-authorized corrected2026-06-20revision cannot become the dated preference under the existing shared publication integrity pin used byGold/BTC/MX/SI. Promotion explicitly rejected collateral changes; publication bytes unchanged. Same-family/date lookup is ambiguous between preserved parent990acea0ec40 and corrected307897277791; use exactID. Required fix is scoped publication integrity/preferences with untouched other assets/defaults/frozen judge bindings and immutable historical artifacts. No additional inference needed. Related earlier BTC preference limitation remains below.
+
+Representative recovered messages: MarketFeed990094 “RUSSIAN FINANCE MINISTRY: DAILY FX BUYS TO DROP TO5.4BILLION ROUBLES...DOWN FROM9.9”;990096 “RUSSIAN STATE NET FOREIGN EXCHANGE BUYS...4.82BILLION ROUBLES DAILY, DOWN FROM5.28BILLION IN JUNE”; MarketTwits376008 “РУБЛЬ закрывает месяц сильнейшим падением с2022г”. Complete originals/review: [gains](../research/worldview_construction/si/usdrub_20260620_keywords_v2_20261209/gained_source_reviews.json).
+
+## 2026-12-09T05:43:49Z — Completed: missing USD/RUB November 2023 worldview
+
+Supersedes task status in the05:12in-progress and December8held entries below. User-authorized fresh GLM-5.3Max construction/refinement completed against the original175sources with unchanged family/prompts. Seven topics/six dependencies source-reviewed and registered as `si/usdrub-worldview-v1-two-source-source-reviewed-v1_cutoff_2023-11-01_5c8eeb85e3f4`. Original incomplete delivery remains preserved, not reclassified. Eight routing controls,18policy tests and88series reader checks pass; all11cutoffs now accepted, other10snapshots unchanged. Explicit family lookup selects November1exactly. Existing SI-default/shared-pin limitation remains separate. [Current index](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/SERIES_RESULTS_v2.json) · [Report](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/REPORT_v2.txt).
+
+## 2026-12-09T05:12:30Z — In progress: November2023 USD/RUB recovery explicitly authorized
+
+The user requested “Please fix the 1 Nov 2023 world view”. One new GLM-5.3Max construction and planned refinement use the same frozen175sources/prompts with an isolated3600s request limit. Original unknown delivery and the previous hold remain preserved. Parent verification and18tests pass; new settings/authorization/executor frozen; construction running. Supersedes the prior task-level hold, without claiming the original delivery was reconciled. [Authorization](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/2023-11-01/AUTHORIZED_RECOVERY_20261209_v1.json).
+
+## 2026-12-08T22:13:00Z — Held: complete USD/RUB November 2023 worldview
+
+- Status: held partial delivery; no accepted snapshot for exclusive2023-11-01 under `usdrub-worldview-v1-two-source`.
+- Authorized scope: six-month two-source Background window `[2023-05-01,2023-11-01)`,175eligible originals,GLM-5.3Max,ZCode/PythonAPI/existingRelay. Frozen revision366/v30-v10.
+- Failure: HTTP200 stream reached1200s deadline while emitting incomplete construction JSON; no terminal completion or complete envelope. Preserve original stream, attempt budgets and hold; do not blindly resend.
+- Next requirement: reconcile original delivery or prepare an explicitly audited, bounded new-attempt/semantic-continuation protocol under the authorized backend, preserving the held parent. A larger timeout alone does not reconcile unknown delivery. Then complete source review, refinement, matching gates and immutable registration.
+- Verification: full envelope with valid original-ID grounding, no forecast/flow-as-return calibration, no lost reviewed-original routes, private keywords absent from all public modes, dated lookup selects the accepted exact hash.
+- [Delivery record](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/2023-11-01/DELIVERY_HOLD.json) · [Frozen series](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/FROZEN_SERIES.json).
+
 # Worldview backlog
+
+## 2026-12-06T16:05:21.552805+00:00 — Completed: four held BTC construction cutoffs; open dated-preference limitation
+
+Four held cutoffs built/refined/source-reviewed/registered withv7.1/GLM-5.3Max and isolated3600s continuation; original unknown-delivery requests preserved. Finalcounts11/7/8/9topics,1/1/3/4dependencies.36exposed lexical tests and88additional scope tests pass, including synthetic controls “GBTC REPORTS NET OUTFLOWS” and “SEC APPROVES SPOT BITCOIN ETF”; all actual selected-original routes preserved. [FinalIDs/status](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/series_manifest_v3_final.json) · [Report](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/REPORT_v3_final.txt).
+
+Open: scope publication preferences so correctedJune20/October20,2026revisions select by asset/as_of without exactID. Both native-v1 and corrected-v2 accepted bytes/manifests must remain immutable. Current global registry hash is pinned byGold/BTC/MX; promotion rejects collateral settings changes. No guard bypass, registry migration or other-instrument changes performed. ExactIDs work; date-only reads are explicitly ambiguous for those dates and intervals. Verification for a future fix: hash-bound preference for each corrected ID, untouched other assets/defaults/frozen judge bindings, all public detail modes private-keyword-free, preserve journals and old artifacts. This limitation does not require more LLM construction.
+
+## 2026-12-06T15:11:01.241121+00:00 — Four held BTC cutoffs explicitly reauthorized; longer-timeout continuations running
+
+User requested construction of the four Held-after-timeout dates:2025-03-01,2025-07-01,2026-06-20,2026-10-20. Exact hash-bound authorization receipt permits one new audited attempt perstage; original unknown-delivery requests remain preserved, not reclassified or erased. GLM-5.3Max, samev7.1prompt/body/v4Background and frozen source hashes. Isolated executorv5 permits3600s; selected global1200s defaults unchanged. Four fresh continuation settings snapshots compare equal to parent BTC configuration; actual override and prior request history sealed in plans. Existing sharedRelay owns admission, no capacity override or service action.
+
+First wrapperv1 stopped locally on a missing copied executor dependency before any request.json/APIcall; unused snapshots/local failure receipts preserved. Versioned wrapperv2 copies both dependencies, validates the complete bundle before dispatch and records use at transport entry.16targeted authorization/timeout/dependency/rate tests passed. Four request records now confirm3600s/max/128000cap. Source findings reuse the completed original-text review with10/12/12/12targeted examples; final source review/refinement and publication pending. [Authorization](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/authorized_held_new_attempts_20261206.json) · [Launcher](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/retry_held_authorized_v2_20261206.py).
+
+## 2026-12-06T12:55:06.249388+00:00 — Checkpoint: BTCv7.1series6new accepted;4uncertain delivery holds
+
+User-authorized Gold-aligned11cutoffs:6new built/source-reviewed/refined/registered,July2024reused; remaining2025-03-01,2025-07-01,2026-06-20,2026-10-20 have HTTP200streams with1200stimeouts, unknown delivery,zero final-answer content and no terminal completion. Preserve requests and do not replay blindly. All selected originals reviewed and frozen; no live jobs remain. Next: reconcile provider delivery or obtain explicit direction for a separately audited new attempt; complete planned refinement and source/keyword review before acceptance. Existing older BTCv2 snapshots do not fulfill missingv7.1dates. Shared publication hashpin also prevents explicit dated preferences across Gold/BTC/MX; safe registration keeps settings unchanged and unique same-family date lookups work. Verification criteria: exact accepted cutoff, complete review seals, scoped literal/regex controls and public keyword exclusion. [Series/status](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/series_manifest.json) · [Request receipts](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/delivery_reconciliation.json) · [Report](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/REPORT.txt).
+
+## 2026-12-06T11:44:41.342025+00:00 — In progress: BTC v7.1 series after MX GLM completion
+
+Authorization nowreceived for10newbuilds from the Gold-aligned plan; reuseJuly2024. MXdependencygate passed10/10completedHTTP200calls/alllaunchersreturned. Frozenpreparations/finite constructionsequence started; source review, refinement and acceptance remain. No further permissionneeded withinthisscope. [Run plan](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/series_plan.json) · [Gate receipt](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/mx_glm_gate_receipt.json). Earlierplan-only entrypreservedbelow.
+
+## 2026-12-06T11:33:43.973671+00:00 — Planned: align BTC v7.1 with all11 Gold cutoffs
+
+User request: “show what cutoff dates the gold world view is calculated and plan to calculate for same cutoff for BTC world views.” Gold v2.5.15 has11accepted dates; BTCv2 already hasall11, currentv7.1 onlyJuly1,2024. Plan10newv7.1 builds with GLM-5.3Max/ZCode, sixmonths percutoff, sharedcataloguev2/normalizerv3/typedmatcher, construction+source review+refinement and audited acceptance/registration. ReuseacceptedJuly2024; preservealloldartifacts andotherinstruments.20normalmodelcalls planned,0started; no settings/service changes. Verify sharedeligibility/frozen snapshots and source-supported mechanisms/strength, both-sided retrieval/asset scope and datedMCPreads. [Dates/windows/steps](../research/worldview_construction/btc/btc_v71_gold_aligned_series_plan_20261206_v1/PLAN.txt) · [Plan JSON](../research/worldview_construction/btc/btc_v71_gold_aligned_series_plan_20261206_v1/plan.json).
+
+## 2026-12-02T06:18:02Z — Open: separate targeted-feedback prevention runner
+
+Follow-on to durable external-headline-recovery-v1, not an active promotion.
+Current GLM-5.3 Low/backup-off runner2.18 repeats generic corrections; source1087635
+reported “IRAN THREATENS TO STRIKE AI DATA CENTERS IF THE US RESUMES THE WAR” and
+all3 corrections selected both `Geopolitical escalation and safe-haven flows`
+and its literal child `Equity and banking stress`. Local duplicate-child repair
+is now durable; original results/budgets remain unchanged.
+
+Required future version: apply approved local recovery before another request;
+for only unresolved IDs with remaining allowance, supply the exact validation
+error, rejected response and allowed literal values via the existing pure
+`topic_recovery_v1.correction_feedback`. Preserve selected model, frozen source/
+reference/prompt, cumulative budgets, seed/concurrency and shared Relay. Verify
+payload allowlists, local-first behavior, no accepted replay, rejection/unknown/
+protected holds and explicit opt-in preparation; do not activate or patch2.18.
+[Design](../docs/agent_windgate_headline_recovery.md),
+[candidate](../worldview_judge/topic_recovery_v1.py).
 
 ## 2026-11-02T00:12:38.977528Z — Completed: June continuation and full judging chain
 

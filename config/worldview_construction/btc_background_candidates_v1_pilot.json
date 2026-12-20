@@ -1,0 +1,26 @@
+{
+  "version": "btc-marketfeed-candidates-v1-pilot",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "direct_btc",
+      "pattern": "\\b(?:bitcoin|BTC|XBT|BTCUSD|XBTUSD|BTCUSDT|XBTUSDT|BTCUSDC)\\b|\\b(?:BTC|XBT)\\s*[/_-]\\s*(?:USD|USDT|USDC)\\b|битко[ий]н\\w*"
+    },
+    {
+      "name": "btc_products_issuers",
+      "pattern": "\\b(?:IBIT|FBTC|GBTC|ARKB|BITB|BTCO|BTCW|EZBC|MicroStrategy|MSTR)\\b|\\$(?:HODL|BRRR|MARA|RIOT|CLSK)\\b|\\b(?:Marathon Digital|Riot Platforms|CleanSpark)\\b"
+    }
+  ],
+  "diagnostic_sample": {
+    "seed": "btc-universal-marketfeed-v1-20261203",
+    "total": 300,
+    "targets": {
+      "direct_btc": 240,
+      "btc_products_issuers": 60
+    },
+    "purpose": "Deterministic development sample from BTC names/pairs and explicitly named BTC products/issuers only. No generic crypto, Fed, oil, tariff or geopolitical route, and no unrelated controls. Not an out-of-sample or population inclusion-rate estimate."
+  }
+}

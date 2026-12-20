@@ -1,0 +1,875 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2025-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:16:23.187252+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "03a0261570b2332a390c7873c408ee4d44e2a8d46a83bc60789c782a12709bff",
+  "grouping_review": {
+    "audit_sha256": "56ec30422d8defa1eecea7ed20e841832872eb67a325d9d1e69eedee85ea0947",
+    "review_sha256": "be91fb96c22f200f10daa24c0089579dd4d9c7405761d12f3d12be45f4c257c7"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2025-10-20\\run",
+    "protocol_sha256": "36c721262895a3a2563d2fa7d6900d38ebeb0003964d6e6ade5761f9299e1f6e",
+    "raw_refinement_sha256": "f383c8aeae301a78992a9bc75c827a1f92994651c613a776da0b69ad2b51a67c",
+    "raw_audit_sha256": "56ec30422d8defa1eecea7ed20e841832872eb67a325d9d1e69eedee85ea0947",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "1ef519799a4c803568cf20063e7251366ec801fcabb4b3f0a36185643eae3fd7",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "c7002ad3c7c0398c646ca753c14c203c2ad9157f862a4b609b52b05bc72f5d96",
+    "source_identity_map_sha256": "56fbecba3a722067a0925daddb3c27d7dad452131c47cd1e269938967972f755",
+    "compression_review_sha256": "65c45e878f243eb875739326cfa13a9c03ee35453d7ddd6f2626c70df84262ec",
+    "upstream_dependencies_sha256": "45ec9f612e93947f9ea3969403b78a45e468128ae06103812a622c4ccce59e31",
+    "dependency_accounting_sha256": "a63295746a5ed394650ba59e4eac7e93d0c1e752a3751afe7f165194917c14f9"
+  },
+  "result": {
+    "summary": "Six topics cover US–China trade, other US tariff actions, Fed repricing, Fed independence, AI-heavy tech leadership and Middle East ceasefire relief. Several reports share catalysts. Shutdown-related data delays are upstream context with no separate Nasdaq reaction.",
+    "topics": [
+      {
+        "id": "us-china-trade-repricing",
+        "name": "US-China trade repricing",
+        "scope": "NQ1! futures and NDX reactions to bilateral US-China tariff and rhetoric changes; excludes tariff court rulings and non-China tariff actions (separate topic) and constituent-only moves.",
+        "subtopics": [
+          "Geneva truce tariff cuts (125% to 10% for 90 days, both sides; 20% fentanyl tariff stays)",
+          "trade-talk headline extension (+2%, possible repeat of the truce move)",
+          "escalatory Trump comments on China (-0.8%)",
+          "clarifying comments; futures pared declines (no reported link to the earlier mark)",
+          "truce expiry and retaliation risk (reversal)"
+        ],
+        "mechanism": "US–China tariff talks, deals and retaliation can change expected costs, market access and risk appetite for large tech stocks. Easing can support valuations, while expiry or renewed retaliation can reverse it. Rates and company news can offset either move. Reaction strength: two-sided. Nasdaq-100 futures rose more than 3.5% on the temporary Geneva deal. The named Nasdaq-100 fell 0.8% after China comments in a separate report. The later generic futures headline shows declines narrowing without a measured size.",
+        "positive_change": {
+          "scenario": "Tariff de-escalation: truce, cuts, extension, or conciliatory US/China comments",
+          "effect": "Upward NQ pressure via reduced expected costs and risk-premium relief",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Escalation: retaliation, truce breakdown, or hostile leader comments",
+          "effect": "Downward NQ pressure; a later clarification report showed declines pared, size unmeasured",
+          "basis": "supported"
+        },
+        "business_as_usual": "Truce conditions hold (10% tariffs, 20% fentanyl tariff, continuing 90-day talks) with the channel active; no implication that prices have fully absorbed any state.",
+        "ambiguity": "Premarket/overnight futures marks; the +2% extension headline may repeat the Geneva move; one instrument (cash vs futures) unstated; co-moves with dollar, yields and mega-cap premarket gains imply shared macro relief.",
+        "evidence_limits": "Premarket and overnight futures marks; temporary 90-day truce; rhetoric episodes partly unmeasured; one instrument ambiguous; possible duplicate headline.",
+        "observed_strength": [
+          {
+            "event": "Geneva truce: US and China cut tariffs to 10% from 125% for 90 days",
+            "reported_response": "Nasdaq-100 futures jumped 3.5%+; Amazon, Apple, Tesla rose premarket; dollar and yields climbed",
+            "limits": "premark futures; temporary truce; shared macro relief",
+            "evidence_ids": [
+              12343
+            ]
+          },
+          {
+            "event": "US-China trade-talks headlines",
+            "reported_response": "Nasdaq 100 futures extended gain to 2%",
+            "limits": "possibly the same Geneva episode; uncertain selection class",
+            "evidence_ids": [
+              12119
+            ]
+          },
+          {
+            "event": "Escalatory Trump comments on China",
+            "reported_response": "Nasdaq 100 fell 0.8%",
+            "limits": "cash vs futures unstated",
+            "evidence_ids": [
+              116323
+            ]
+          },
+          {
+            "event": "Clarifying Trump comments on China",
+            "reported_response": "Nasdaq futures pared declines; Dow futures turned positive",
+            "limits": "size unmeasured; no reported link to the earlier 0.8% mark",
+            "evidence_ids": [
+              121375
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "US-China",
+                "U.S.-China",
+                "US China",
+                "United States and China",
+                "США и Китай",
+                "Китай и США"
+              ],
+              [
+                "trade",
+                "tariff",
+                "tariffs",
+                "trade talks",
+                "truce",
+                "retaliation",
+                "торговые переговоры",
+                "пошлины"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "China",
+                "Chinese",
+                "Beijing",
+                "Китай",
+                "КНР"
+              ],
+              [
+                "Trump",
+                "White House",
+                "Трамп"
+              ],
+              [
+                "tariffs",
+                "trade",
+                "comments",
+                "remarks",
+                "пошлины",
+                "заявление"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Geneva",
+                "Женева",
+                "Женеве"
+              ],
+              [
+                "tariff cuts",
+                "trade talks",
+                "tariffs",
+                "trade truce",
+                "пошлины"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          12343,
+          116323,
+          121375
+        ]
+      },
+      {
+        "id": "us-tariff-rulings-and-actions",
+        "name": "US tariff rulings and non-China tariff actions",
+        "scope": "NQ futures reactions to US tariff rulings (trade court) and non-China executive tariff decisions such as the EU deadline extension; excludes the bilateral China channel; the India crude proposal is a gap, not an activation.",
+        "subtopics": [
+          "US trade court blocks global tariffs (appeal-based reversal risk)",
+          "Nvidia co-attributed extension to +2% futures (shared attribution)",
+          "EU 50% tariff deadline extension to July 9 (unmeasured gain)"
+        ],
+        "mechanism": "A trade court block or deadline extension can lower near-term trade costs and disruption risk. An appeal that restores tariffs or actual imposition at the deadline can reverse the relief. Chip leadership and rate moves can offset or reinforce it. Reaction strength: positive in the reported episodes. Generic Nasdaq futures rose 1.7% on the court block. Nasdaq-100 futures extended gains to 2% in a related headline that also cited Nvidia. The EU tariff-delay rise was unquantified.",
+        "positive_change": {
+          "scenario": "Tariffs blocked, delayed, or withdrawn by court or executive action",
+          "effect": "Upward NQ futures pressure via eased cost and disruption expectations",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Reinstatement on appeal, imposed tariffs at the deadline, or new threats",
+          "effect": "Downward pressure via renewed cost and uncertainty burden",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Non-blocked tariffs remain in force and policy uncertainty persists; a pending appeal path and the July 9 deadline keep the channel live without implying unchanged prices.",
+        "ambiguity": "Ruling gain shared with Nvidia; the EU-delay gain is unmeasured; appeal outcome unknown; the India proposal is untested for NQ.",
+        "evidence_limits": "Three episodes; one shared attribution, one unmeasured; negative branch unobserved; ruling durability subject to appeal.",
+        "observed_strength": [
+          {
+            "event": "US trade court blocked Trump's global tariffs",
+            "reported_response": "Nasdaq futures up 1.7% with a broad rally",
+            "limits": "generic 'Nasdaq futures' label; single mark; shared macro relief",
+            "evidence_ids": [
+              22201
+            ]
+          },
+          {
+            "event": "Tariff ruling alongside Nvidia strength",
+            "reported_response": "Nasdaq 100 futures extended gain to 2%",
+            "limits": "attribution shared with Nvidia; not isolable",
+            "evidence_ids": [
+              22258
+            ]
+          },
+          {
+            "event": "Trump extended the 50% EU-tariff deadline to July 9",
+            "reported_response": "S&P 500 and Nasdaq 100 futures gained in early Asian trading",
+            "limits": "size unmeasured; negotiation-opening interpretation",
+            "evidence_ids": [
+              20418
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "TARIFF RULING",
+                "TARIFF RULINGS",
+                "TRADE COURT",
+                "US TRADE COURT",
+                "ТОРГОВЫЙ СУД",
+                "СУД ПО ТОРГОВЛЕ",
+                "СУД США ПО ТОРГОВЛЕ",
+                "РЕШЕНИЕ ПО ТАРИФАМ",
+                "ТАРИФНОЕ РЕШЕНИЕ",
+                "РЕШЕНИЕ СУДА ПО ТАРИФАМ",
+                "СУД ЗАБЛОКИРОВАЛ ТАРИФЫ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "EUROPEAN UNION",
+                "EU GOODS",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bЕС\\b",
+                  "field": "original"
+                },
+                "ЕВРОСОЮЗ",
+                "ЕВРОПЕЙСКИЙ СОЮЗ",
+                "ЕВРОПЕЙСКОГО СОЮЗА",
+                "ТОВАРЫ ИЗ ЕС",
+                "ТОВАРЫ ЕВРОСОЮЗА"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\btariffs?\\b",
+                  "field": "original"
+                },
+                "TARIFF",
+                "TARIFFS",
+                "DEADLINE",
+                "ТАРИФ",
+                "ТАРИФЫ",
+                "СРОК",
+                "ОТСРОЧКА",
+                "ПРОДЛИЛ СРОК"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          22201,
+          22258,
+          20418
+        ]
+      },
+      {
+        "id": "fed-rate-path-repricing",
+        "name": "Fed rate-path repricing on data and guidance",
+        "scope": "NQ futures and NDX cash reactions to US macro data releases and Fed communication shifting the expected policy path; government shutdown and delayed data are handled as a qualified dependency.",
+        "subtopics": [
+          "inflation releases (PPI above estimates)",
+          "activity surveys (ISM services; dual demand/inflation path)",
+          "labor data (weekly claims, private payrolls)",
+          "Powell/Jackson Hole guidance and pre-event positioning",
+          "unspecified better-than-expected data"
+        ],
+        "mechanism": "US data and Fed guidance can shift the expected policy rate. Higher expected rates can compress technology valuations, while stronger demand can support earnings. Weak demand can outweigh lower rates, and a later data surprise or clearer guidance can reverse the repricing. Qualified upstream context — US government shutdown and delayed official data: Delayed official data can increase uncertainty about Fed pricing. Funding progress or resumed publication can ease that uncertainty. Reported basis (reported link): Reports state the shutdown coincided with delayed economic and labor-market data; shutdown concerns weighed on sentiment while equities still posted modest gains and investors watched jobs reports and Fed comments. Limits: No separate market response to the shutdown or data delay is established. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: mixed, with quantified declines of 0.5% to 0.7% on hot producer prices, lower cut expectations or weak activity with sticky prices. Other sessions had unquantified gains.",
+        "positive_change": {
+          "scenario": "Data or guidance raising expected rate cuts or clarifying the easing path",
+          "effect": "Upward NQ pressure via a lower expected discount rate",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hot inflation, strong data, or guidance lacking easing signals",
+          "effect": "Downward pressure via a higher expected policy path; weak data is ambiguous (earnings fear vs cut support)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Mixed data and cautious officials keep easing-path uncertainty elevated; awaiting guidance is an active repricing state, not inactivity, and implies no unchanged prices.",
+        "ambiguity": "Dual channel on weak data (cut support vs earnings fear); the record-high data episode is unspecified; pre-Jackson Hole attribution is shared with Cook news; payrolls and mixed-gain episodes co-occur with the shutdown and delayed data.",
+        "evidence_limits": "Many small episodes; attribution sometimes shared or timing-based; positives partly qualitative; futures and cash benchmarks mixed.",
+        "observed_strength": [
+          {
+            "event": "PPI surpassed estimates",
+            "reported_response": "Nasdaq 100 futures dropped 0.5%",
+            "limits": "clean single-release futures attribution",
+            "evidence_ids": [
+              79881
+            ]
+          },
+          {
+            "event": "Stronger data; traders scaled back Fed cut expectations",
+            "reported_response": "Cash Nasdaq 100 fell 0.5%; Treasury yields rose",
+            "limits": "India-tariff oil mention unattributed to NDX",
+            "evidence_ids": [
+              84514
+            ]
+          },
+          {
+            "event": "ISM services at 50.1, jobs contract, prices paid at 2022 high",
+            "reported_response": "Cash Nasdaq 100 slipped 0.7%; September cut odds rose",
+            "limits": "dual demand/inflation channels; cut support did not prevent loss",
+            "evidence_ids": [
+              72870
+            ]
+          },
+          {
+            "event": "Powell gave no clear signals on further rate cuts",
+            "reported_response": "Cash Nasdaq 100 fell 0.7%; Magnificent 7 -1.5%; yields declined",
+            "limits": "big-tech conduit; contrary yield move",
+            "evidence_ids": [
+              105217
+            ]
+          },
+          {
+            "event": "Pre-Jackson Hole positioning; bonds favored over stocks",
+            "reported_response": "Cash Nasdaq 100 fell for a second day",
+            "limits": "shared with Cook news; unmeasured",
+            "evidence_ids": [
+              83726
+            ]
+          },
+          {
+            "event": "Private payrolls fueled cut expectations amid shutdown",
+            "reported_response": "Nasdaq 100 supported; fourth straight up session",
+            "limits": "qualitative; shutdown backdrop; tech and healthcare co-cited",
+            "evidence_ids": [
+              110700
+            ]
+          },
+          {
+            "event": "Weekly jobless claims data",
+            "reported_response": "Nasdaq futures slightly rose",
+            "limits": "timing-based attribution only",
+            "evidence_ids": [
+              92686
+            ]
+          },
+          {
+            "event": "Better-than-expected data (type unspecified)",
+            "reported_response": "Cash Nasdaq 100 and S&P 500 rose to fresh record highs",
+            "limits": "data type unspecified; milestone qualitative",
+            "evidence_ids": [
+              56916
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Fed",
+                "Federal Reserve",
+                "Powell",
+                "FOMC",
+                "ФРС",
+                "Пауэлл"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "easing",
+                "rate hike",
+                "guidance",
+                "Jackson Hole",
+                "cut odds",
+                "снижение ставки",
+                "ставки"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CPI",
+                "PPI",
+                "PCE",
+                "producer price index",
+                "inflation data",
+                "инфляция",
+                "ИПЦ"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Fed",
+                "Federal Reserve",
+                "Treasury yields",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "US stocks",
+                "США",
+                "ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "Nasdaq futures",
+                "NDX"
+              ],
+              [
+                "yields",
+                "interest rates",
+                "ISM",
+                "payrolls",
+                "jobless claims",
+                "economic data",
+                "better-than-expected data",
+                "better than expected data"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "government shutdown",
+                "US government shutdown",
+                "federal shutdown",
+                "delayed economic data",
+                "delayed data",
+                "delayed labor-market data",
+                "шатдаун",
+                "задержка экономических данных"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Congress",
+                "Senate",
+                "Fed",
+                "Treasuries",
+                "Wall Street",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "Насдак 100",
+                "США",
+                "ФРС"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          79881,
+          105217,
+          72870
+        ]
+      },
+      {
+        "id": "fed-leadership-independence-pressure",
+        "name": "Political pressure on Fed leadership",
+        "scope": "NQ futures reactions to statements about Fed leadership (chair removal threats or assurances; governor personnel pressure); distinct from the rate path's level.",
+        "subtopics": [
+          "assurance against firing Chair Powell (+2%+ futures)",
+          "calls for Governor Cook's resignation, declined (unmeasured, shared attribution)"
+        ],
+        "mechanism": "Threats to remove Fed leaders can raise policy-credibility risk. Reassurance can ease that risk, while renewed removal threats or a legal challenge could reverse the relief. Rate expectations and broad risk appetite can offset the effect. Reaction strength: positive in one clear report. Nasdaq-100 futures rose more than 2% after Trump said he would not fire Powell. Cook's personnel news came amid a tech-led decline and gives no separately attributed response.",
+        "positive_change": {
+          "scenario": "Assurance of Fed chair continuity or leadership stability",
+          "effect": "Upward NQ futures via removal of the independence-risk discount",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Renewed threats to remove the chair or leadership changes",
+          "effect": "Downward via a policy-uncertainty premium, though an easing-biased reading is a competing interpretation",
+          "basis": "inferred"
+        },
+        "business_as_usual": "No active leadership threat is reported beyond the covered episodes; the channel remains conditional rather than dormant, and rate-path repricing continues separately.",
+        "ambiguity": "The rebound episode shares a broad rally; the threat-episode direction is inferred; the Cook item has no isolated response and shares attribution with Jackson Hole positioning.",
+        "evidence_limits": "One clear episode (over 2%); negative branch inferred; governor sub-episode unmeasured with shared attribution.",
+        "observed_strength": [
+          {
+            "event": "Trump reassured he won't fire Fed Chair Powell",
+            "reported_response": "S&P 500 and Nasdaq 100 futures jumped over 2% in a strong rebound",
+            "limits": "part of a broad rebound; futures mark; no decomposition",
+            "evidence_ids": [
+              1305
+            ]
+          },
+          {
+            "event": "Calls for Fed Governor Cook's resignation; she affirmed remaining",
+            "reported_response": "No isolated response; cash Nasdaq 100 fell a second day amid pre-Jackson Hole rotation",
+            "limits": "shared attribution; unmeasured",
+            "evidence_ids": [
+              83726
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "FIRE POWELL",
+                "WON'T FIRE",
+                "WONT FIRE",
+                "FIRE",
+                "FIRED",
+                "FED CHAIR",
+                "FED CHAIRMAN",
+                "FEDERAL RESERVE CHAIR",
+                "NOMINATE",
+                "NOMINATES",
+                "NOMINATION",
+                "REPLACEMENT",
+                "УВОЛИТЬ ПАУЭЛЛА",
+                "УВОЛЬНЕНИЕ ПАУЭЛЛА",
+                "НЕ УВОЛИТ ПАУЭЛЛА",
+                "ОТСТАВКА ПАУЭЛЛА",
+                "ПРЕДСЕДАТЕЛЬ ФРС",
+                "ПРЕДСЕДАТЕЛЯ ФРС",
+                "ГЛАВА ФРС",
+                "ГЛАВЫ ФРС",
+                "НАЗНАЧЕНИЕ"
+              ],
+              [
+                "POWELL",
+                "ПАУЭЛЛ",
+                "ПАУЭЛЛА",
+                "ПАУЭЛЛОМ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "LISA COOK",
+                "FED GOVERNOR",
+                "GOVERNOR COOK",
+                "ЛИЗА КУК",
+                "ЛИЗЫ КУК",
+                "ЧЛЕН СОВЕТА УПРАВЛЯЮЩИХ ФРС",
+                "ЧЛЕН СОВЕТА ФРС"
+              ],
+              [
+                "RESIGN",
+                "RESIGNATION",
+                "REMAIN",
+                "ОТСТАВКА",
+                "ОСТАЕТСЯ",
+                "ОСТАНЕТСЯ",
+                "УХОД",
+                "ПРИЗВАЛИ К ОТСТАВКЕ"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          1305,
+          83726
+        ]
+      },
+      {
+        "id": "ai-megacap-concentration",
+        "name": "AI mega-cap concentration",
+        "scope": "NQ/NDX reactions to AI-sector developments transmitted through mega-cap tech weighting; breadth and divergences qualify; constituent moves require an index bridge.",
+        "subtopics": [
+          "AI deals and chipmaker rallies (AMD-OpenAI)",
+          "AI-driven gains to record highs",
+          "AI-rally fatigue",
+          "mega-cap basket +90bps holding markets up with poor breadth",
+          "Nvidia co-driven session (shared attribution with tariff ruling)"
+        ],
+        "mechanism": "AI deals, earnings and guidance can reprice chips and large tech stocks, with concentrated index weights amplifying leadership. Higher yields, fading enthusiasm or positive breadth outside tech can weaken or reverse the effect. Reaction strength: two-sided. NDX gained 0.8% on the AMD–OpenAI chip rally, gained 0.4% on another AI-led record session and fell 0.3% with AI fatigue and higher yields. The 90 bp quote was for a mega-cap basket.",
+        "positive_change": {
+          "scenario": "AI deals, upbeat sector guidance, or AI-leadership strength",
+          "effect": "Upward NQ via concentrated mega-cap weighting",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "AI-rally fatigue, AI-leader weakness, or disappointing guidance",
+          "effect": "Downward NQ, amplified by narrow leadership",
+          "basis": "supported"
+        },
+        "business_as_usual": "AI optimism persists alongside macro caution; concentration remains an ongoing structural state shaping sensitivity rather than a dormant channel.",
+        "ambiguity": "Yields rose during AI rallies (competing drag); US-listed Chinese tech diverged; Nvidia attribution is shared with the tariff ruling; Micron's guidance surge has no index bridge.",
+        "evidence_limits": "Modest sizes; concentration from a single intraday note; one shared attribution; record marks qualitative; divergence outside benchmark.",
+        "observed_strength": [
+          {
+            "event": "AMD-OpenAI deal fueled chipmaker rally",
+            "reported_response": "Cash Nasdaq 100 advanced 0.8%; 10-year yield up 4bp to 4.16%",
+            "limits": "competing rates drag; no isolated contribution",
+            "evidence_ids": [
+              113273
+            ]
+          },
+          {
+            "event": "AI-driven gains lifted US stocks to record highs",
+            "reported_response": "Cash Nasdaq 100 up 0.4%",
+            "limits": "macro risks co-cited (shutdown, delayed data, oil)",
+            "evidence_ids": [
+              111432
+            ]
+          },
+          {
+            "event": "AI-rally fatigue",
+            "reported_response": "Cash Nasdaq 100 dropped 0.3%; US-listed Chinese companies climbed 2.8%",
+            "limits": "Chinese tech divergence outside benchmark; yields rose",
+            "evidence_ids": [
+              105900
+            ]
+          },
+          {
+            "event": "GS intraday note on mega caps",
+            "reported_response": "Mega-cap basket (MSTMTMEG) +90bps holding markets up; NVDA, AMD, GOOG biggest NDX contributors; S&P breadth 130 up vs 370 down",
+            "limits": "basket quote, not an NDX return; single intraday note",
+            "evidence_ids": [
+              41774
+            ]
+          },
+          {
+            "event": "Nvidia strength with tariff ruling",
+            "reported_response": "Nasdaq 100 futures extended gain to 2%",
+            "limits": "shared attribution with the tariff ruling",
+            "evidence_ids": [
+              22258
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bAI\\b",
+                  "field": "original"
+                },
+                "ARTIFICIAL INTELLIGENCE",
+                "ARTIFICIAL-INTELLIGENCE",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bИИ\\b",
+                  "field": "original"
+                },
+                "ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ",
+                "ИСКУССТВЕННОГО ИНТЕЛЛЕКТА",
+                "ИСКУССТВЕННОМУ ИНТЕЛЛЕКТУ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CHIPMAKERS",
+                "CHIPMAKER",
+                "CHIPS",
+                "SEMICONDUCTOR",
+                "SEMICONDUCTORS",
+                "AMD",
+                "OPENAI",
+                "NVIDIA",
+                "NVDA",
+                "ADVANCED MICRO DEVICES",
+                "АМД",
+                "ЭНВИДИА",
+                "ЧИПЫ",
+                "ЧИП",
+                "ЧИПМЕЙКЕРЫ",
+                "ПОЛУПРОВОДНИКИ",
+                "ПОЛУПРОВОДНИКОВ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "MEGA CAP",
+                "MEGACAP",
+                "MEGA-CAP",
+                "MSTMTMEG",
+                "MAGNIFICENT 7",
+                "MAGNIFICENT",
+                "BREADTH",
+                "МЕГАКАПЫ",
+                "ВЕЛИКОЛЕПНАЯ СЕМЕРКА",
+                "ВЕЛИКОЛЕПНОЙ СЕМЕРКИ",
+                "ШИРИНА РЫНКА"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "AI RALLY",
+                "AI-DRIVEN RALLY",
+                "AI OPTIMISM",
+                "AI-DRIVEN",
+                "AI STOCKS",
+                "РАЛЛИ ИИ",
+                "ОПТИМИЗМ В ОТНОШЕНИИ ИИ"
+              ],
+              [
+                "FATIGUE",
+                "УСТАЛОСТЬ",
+                "ПРИЗНАКИ УСТАЛОСТИ",
+                "СИГНАЛЫ УСТАЛОСТИ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NASDAQ-100",
+                "NASDAQ 100",
+                "NASDAQ100",
+                "NDX",
+                "NQ FUTURES",
+                "NASDAQ FUTURES",
+                "NASDAQ 100 FUTURES",
+                "NASDAQ-100 FUTURES",
+                "ИНДЕКС NASDAQ 100",
+                "НАСДАК 100"
+              ],
+              [
+                "EARNINGS",
+                "GUIDANCE",
+                "RESULTS",
+                "REVENUE OUTLOOK",
+                "ОТЧЕТ",
+                "ПРОГНОЗ ВЫРУЧКИ",
+                "РЕЗУЛЬТАТЫ",
+                "ОТЧЕТОСТЬ"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          113273,
+          41774,
+          105900
+        ]
+      },
+      {
+        "id": "mideast-ceasefire-risk-relief",
+        "name": "Middle East ceasefire relief",
+        "scope": "NQ futures and Nasdaq 100 reactions to Iran-related ceasefire confirmations; cross-asset risk signals are confirmation, not independent returns.",
+        "subtopics": [
+          "Iranian official ceasefire confirmation (+0.7% futures)",
+          "ceasefire headline record high (qualitative milestone)",
+          "cross-asset risk-on signature (gold and oil down, bitcoin up)"
+        ],
+        "mechanism": "Middle East ceasefire progress can reduce the oil-supply risk premium and support equity risk appetite. Renewed strikes, supply disruptions or higher yields can reverse the relief. Reaction strength: positive in related reports. Generic Nasdaq futures rose 0.7% after Iranian ceasefire confirmation. Another headline linked a Nasdaq-100 record high to a ceasefire without giving a return.",
+        "positive_change": {
+          "scenario": "Ceasefire confirmation and durability",
+          "effect": "Upward NQ via risk-premium relief",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Ceasefire breakdown or renewed strikes",
+          "effect": "Downward via a re-imposed geopolitical premium",
+          "basis": "inferred"
+        },
+        "business_as_usual": "No follow-up on ceasefire durability appears in the window; calm is not confirmed as persistent, and no unchanged pricing is assumed.",
+        "ambiguity": "The record-high attribution is headline-driven; the two episodes may form one ceasefire cycle; the ceasefire's contribution to the record versus other drivers is not decomposed.",
+        "evidence_limits": "Two plausibly related episodes; one qualitative milestone; no negative observation in window; durability unresolved.",
+        "observed_strength": [
+          {
+            "event": "Iranian official confirmed ceasefire",
+            "reported_response": "Nasdaq futures rose 0.7%; S&P eminis up 0.5%",
+            "limits": "intraday futures mark; clear attribution",
+            "evidence_ids": [
+              40048
+            ]
+          },
+          {
+            "event": "Ceasefire headline",
+            "reported_response": "Nasdaq 100 sent to a record high; gold and oil dumped; bitcoin jumped",
+            "limits": "milestone qualitative; possibly the same ceasefire cycle",
+            "evidence_ids": [
+              40952
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Iran",
+                "Iranian",
+                "Middle East",
+                "Israel",
+                "Иран",
+                "Израиль"
+              ],
+              [
+                "ceasefire",
+                "cease-fire",
+                "strike",
+                "strikes",
+                "de-escalation",
+                "перемирие",
+                "удары"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ceasefire",
+                "cease-fire",
+                "перемирие"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "Nasdaq futures",
+                "NDX"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          40048,
+          40952
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Proposed US tariffs on India over Russian crude moved oil (84514) with no NQ attribution or index bridge; untested for NQ.",
+      "Falling oil amid OPEC+ supply concerns was co-cited as macro risk (111432); no NQ attribution or mechanism link supplied.",
+      "Micron's late surge on upbeat guidance (105217) is a single-stock move; no explicit NDX bridge supplied.",
+      "US government shutdown and delayed data are retained as a qualified dependency of Fed rate-path repricing; no isolated NQ response was attributed to them.",
+      "Ceasefire and tariff-court channels show no negative episodes in the window; reversal branches are inferred, not observed.",
+      "Asia-Pacific follow-through and US-listed Chinese tech moves (56916, 105900, 111432) sit outside the NQ/NDX benchmark and are context only.",
+      "Reviewed shared classes with no supported NQ mechanism in this window: positioning/liquidation, exchange trading rules, index rebalancing, China macro policy, financial-system stress, dollar FX policy and US fiscal risk."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

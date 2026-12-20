@@ -1,0 +1,24 @@
+{
+  "version": "usdrub-background-move-and-driver-v4",
+  "instrument": "USDRUB",
+  "asset_name": "USD/RUB and materially relevant Russian ruble FX market evidence",
+  "asset_aliases": [
+    "USD/RUB",
+    "USDRUB",
+    "Si",
+    "курс доллара",
+    "рублей за доллар",
+    "курс рубля",
+    "российский валютный рынок"
+  ],
+  "evidence_reference_pattern": "(?:USD[ /_-]?RUB|\\bSI1!|\\b(?:ruble|rouble)\\b|рубл|руб\\./\\$|курс\\s+доллар|валютн\\w*\\s+(?:выручк|рынк|интервенц))",
+  "profile": [
+    "Benchmark tags: usd_rub for an observed dollar/ruble move or a driver expressly scoped to that pair; broad_rub_fx for an observed general ruble or local major-currency move, or a broader Russian FX-market driver whose USD-specific effect is unreported; other_rub_pair for evidence scoped explicitly to another ruble cross or its market, when the source establishes a material shared Russian FX-market driver. A non-price outcome such as yuan turnover may coexist with a broader FX supply development: retain the actual turnover and describe any USD/RUB implication as conditional.",
+    "An identified actual move in the broad ruble or major local exchange rates can qualify as explained_move when it has a concrete driver. Use broad_rub_fx when the observed movement has no named dollar leg. A rise in major local foreign-currency rates is a price observation even when reported beside trading volume. Currency-volume changes by themselves are not exchange-rate movements.",
+    "Concrete driver evidence can include actual changes in exporter FX sales, importer or bank FX demand, export-receipt conversion, implemented or defined MinFin/CBR FX operations, settlement and trading access, liquidity, interventions, or a defined policy rule that changes those flows. Keep a specific authority statement about a defined expected policy-linked change with expected status if implementation is unreported. Exclude generic policy commentary, preference statements, mere forecasts of a level and global USD or oil reports without a source-grounded Russian FX link.",
+    "Preserve the actual venue and rate type when present: OTC, exchange-traded spot, official fixing or futures. For usd_rub, stronger ruble means lower USD/RUB. For broad_rub_fx, report the broader ruble or foreign-currency direction as stated. Never infer USD/RUB direction from yuan turnover, other pairs, or changing liquidity alone.",
+    "Distinguish a reported reduction in FX supply from reduced trading volume caused by that reduction. Do not equate settlement shares, ruble-denominated corporate earnings, large nominal amounts or FX trading turnover with material price pressure unless the source establishes the substantive driver or directly reports an explained exchange-rate move.",
+    "Benchmark check: if the source only says the ruble strengthened or weakened and does not specify the benchmark for that observed move, use broad_rub_fx. Do not assign usd_rub based on an FX-supply driver involving dollars, unrelated USD references, or the instrument being selected. For an explicitly identified yuan/ruble move, use other_rub_pair when the shared driver is established.",
+    "Status check for driver evidence: use expected for a named authority explaining what a prospective or conditional rule change would do, even if the statement is quoted directly. Use announced only when the source reports a concrete decision, adoption or formal operational commitment, and observed for a completed action or measured change."
+  ]
+}

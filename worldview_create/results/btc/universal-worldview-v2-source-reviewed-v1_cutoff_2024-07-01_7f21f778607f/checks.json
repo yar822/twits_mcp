@@ -1,0 +1,140 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 54,
+  "word_budgets": [
+    {
+      "id": "spot-btc-etf-decision-repricing",
+      "name": "Spot BTC ETF decision & launch repricing",
+      "narrative_words": 336,
+      "observed_strength_words": 274,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "spot-btc-etf-flow-transmission",
+      "name": "Spot BTC ETF net flow transmission",
+      "narrative_words": 389,
+      "observed_strength_words": 329,
+      "over180": true,
+      "evidence_limits_words": 26
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-flow-transmission",
+              "name": "Spot BTC ETF net flow transmission"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 4,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 2,
+      "failed": 2,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "d9b85de5d93ffe7f1a8f6f6329f65fe5146bed6d408f7386da900dbc83ff93ef",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

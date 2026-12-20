@@ -1,0 +1,108 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 31,
+  "word_budgets": [
+    {
+      "id": "nvidia-guidance-index-weight",
+      "name": "Mega-cap guidance shock via index weight",
+      "narrative_words": 247,
+      "observed_strength_words": 29,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "us-jobs-data-futures",
+      "name": "US jobs data — growth vs rates repricing",
+      "narrative_words": 230,
+      "observed_strength_words": 30,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "bank-deposit-backstop-risk-relief",
+      "name": "Bank-deposit backstop — risk relief",
+      "narrative_words": 201,
+      "observed_strength_words": 24,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "nq-ndx-yield-discount-channel",
+      "name": "Treasury-yield discount-rate channel — NQ/NDX",
+      "narrative_words": 239,
+      "observed_strength_words": 43,
+      "over180": true,
+      "evidence_limits_words": 17
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "nq-ndx-yield-discount-channel",
+              "name": "Treasury-yield discount-rate channel — NQ/NDX"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "nvidia-guidance-index-weight",
+              "name": "Mega-cap guidance shock via index weight"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "6c3925aaedb6b518ae8ff0a2e088407226ad737b57c98769f077ee7644438b4d",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

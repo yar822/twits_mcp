@@ -1,0 +1,65 @@
+{
+  "version": "mx-direct-admission-v5.1-equity-phrases",
+  "asset": "mx",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "direct_asset_retrieval": {
+    "asset": "mx",
+    "purpose": "Candidate admission only; no direction or grade.",
+    "keyword_rules": [
+      [
+        [
+          "IMOEX",
+          "MX1!",
+          "MOEX Russia Index",
+          "Russian stock market index",
+          "Russian equities",
+          "Russian stocks",
+          "Russian equity market",
+          "российские акции",
+          "рынок акций РФ",
+          "Russian stock market",
+          "Russian equity index",
+          "акции РФ",
+          "акции России",
+          "фондовый рынок России",
+          "фондовый рынок РФ",
+          "рынок российских акций"
+        ]
+      ],
+      {
+        "include": [
+          [
+            "MOEX equity index",
+            "MOEX stock index",
+            "MOEX stock market index",
+            "MOEX's equity index",
+            "Moscow Exchange equity index",
+            "Moscow Exchange stock index",
+            "индекс акций Мосбиржи",
+            "индекс акций Московской биржи",
+            "фондовый индекс Мосбиржи"
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            "индекс Мосбиржи",
+            "индекс ММВБ"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "индекс Мосбиржи государственных облигаций",
+              "индекс Мосбиржи гособлигаций",
+              "индекс Мосбиржи корпоративных облигаций"
+            ]
+          ]
+        ]
+      }
+    ],
+    "scope": "Strong equity-market aliases or phrases binding the exchange to an equity-index object. Exclusions remain local to the ambiguous Russian shorthand branch. Mixed legitimate equity/bond reports remain candidates; no grades."
+  },
+  "matcher_version": "shared-typed-keyword-matcher-v2"
+}

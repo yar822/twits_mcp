@@ -96,6 +96,78 @@
         "reasoning": "low",
         "output_contract": "light-seven-field-contract-v2.9.1-digest-v3"
       }
+    },
+    "btc": {
+      "btc-judge-v1-worldv71-glm53-low": {
+        "judge_version": "light-worldview-judge-btc-v1.0",
+        "worldview_construction_version": "universal-worldview-v7.1-event-vocabulary",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3"
+      }
+    },
+    "mx": {
+      "mx-judge-v13-worldv63max-glm53-low": {
+        "judge_version": "light-worldview-judge-mx-v1.3",
+        "worldview_construction_version": "universal-worldview-v6.3-simple",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "inherited_judge_versions": [
+          "light-worldview-judge-mx-v1.2"
+        ]
+      },
+      "mx-judge-v14-worldv63max-glm53-low": {
+        "judge_version": "light-worldview-judge-mx-v1.4",
+        "worldview_construction_version": "universal-worldview-v6.3-simple",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3"
+      }
+    },
+    "oil": {
+      "oil-judge-v1-worldv2-glm53-low": {
+        "judge_version": "light-worldview-judge-oil-v1.0",
+        "worldview_construction_version": "oil-brent-worldview-v2-marketfeed",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low"
+      }
+    },
+    "ndx": {
+      "nq-judge-v11-worldv1-glm53-low": {
+        "judge_version": "light-worldview-judge-nq-v1.1",
+        "worldview_construction_version": "nq-worldview-v1-marketfeed",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low"
+      },
+      "nq-judge-v11-with-v12-high-upgrades-glm53-low": {
+        "judge_version": "light-worldview-judge-nq-v1.2",
+        "worldview_construction_version": "nq-worldview-v1-marketfeed",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "inherited_judge_versions": [
+          "light-worldview-judge-nq-v1.1"
+        ]
+      }
+    },
+    "si": {
+      "si-judge-v11-worldv1-glm53-low": {
+        "judge_version": "light-worldview-judge-si-v1.1",
+        "worldview_construction_version": "usdrub-worldview-v1-two-source",
+        "output_contract": "light-seven-field-contract-v2.9.1-digest-v3",
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low"
+      }
     }
   },
   "datasets": {
@@ -189,6 +261,100 @@
         "manifest_sha256": "3e39644efff3af086e7b195c51ad1ecad5b74fa853e247af3230fb66d74267f0",
         "registered_at_utc": "2026-11-19T08:11:44.743655Z"
       }
+    },
+    "btc": {
+      "btc_judge_v1_worldv71_20240701_20241101_glm53low_20261205_mcp_v1": {
+        "configuration_version": "btc-judge-v1-worldv71-glm53-low",
+        "manifest_path": "worldview_output/btc_judge_v1_worldv71_20240701_20241101_glm53low_20261205_mcp_v1/manifest.json",
+        "manifest_sha256": "300316270f2c0b32b62a853c9b599332f697092fd9e2e4adaa362af56e464266",
+        "registered_at_utc": "2026-12-05T08:15:10.625761Z"
+      },
+      "btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_mcp_v1": {
+        "configuration_version": "btc-judge-v1-worldv71-glm53-low",
+        "manifest_path": "worldview_output/btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_mcp_v1/manifest.json",
+        "manifest_sha256": "3b335190860276e812e65287bf8882af9869188db40afbd4486848a49feda358",
+        "registered_at_utc": "2026-12-05T08:15:22.550288Z"
+      }
+    },
+    "mx": {
+      "mx_judge_v13_worldv63max_glm53low_20261205_main_anchor_v1": {
+        "configuration_version": "mx-judge-v13-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v13_worldv63max_glm53low_20261205_main_anchor_v1/manifest.json",
+        "manifest_sha256": "45560c7469ac35b2403ed4b064e2ae14ac587fc07b4e5b8ee9033b603b501c3a",
+        "registered_at_utc": "2026-12-05T13:23:37.627484Z"
+      },
+      "mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1": {
+        "configuration_version": "mx-judge-v13-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1/manifest.json",
+        "manifest_sha256": "dd46ed7065ecc39ac5467f84d80ec6c695fabdb19793ac2a358aed1cc26f618f",
+        "registered_at_utc": "2026-12-05T13:24:10.982504Z"
+      },
+      "mx_judge_v14_glm53low_20260323_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_20260323_mcp_v1/manifest.json",
+        "manifest_sha256": "c0fb62e5b2d35c11bba381452237c975709d102e43ae4ccb2e7a740063b2e206",
+        "registered_at_utc": "2026-12-08T06:03:39.762036Z"
+      },
+      "mx_judge_v14_glm53low_20260615_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_20260615_mcp_v1/manifest.json",
+        "manifest_sha256": "ead6b783738abe4023caca94e69944ad9e8807aa61d40d4e88ca4a6692b196b1",
+        "registered_at_utc": "2026-12-08T06:03:39.970304Z"
+      },
+      "mx_judge_v14_glm53low_20260727_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_20260727_mcp_v1/manifest.json",
+        "manifest_sha256": "5f3b8fff7d0d66a3cbdf6b2cce3c426d4dee04067ae5c8672e779d0f3898b31c",
+        "registered_at_utc": "2026-12-08T06:03:40.180145Z"
+      },
+      "mx_judge_v14_glm53low_20260803_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_20260803_mcp_v1/manifest.json",
+        "manifest_sha256": "51d80377d5ac1268b34b64e52d693d8ea5fc1b5554d48669407c67096237ec30",
+        "registered_at_utc": "2026-12-08T06:03:40.886997Z"
+      },
+      "mx_judge_v14_glm53low_20261012_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_20261012_mcp_v1/manifest.json",
+        "manifest_sha256": "6534da4e7e7dfcf43a07b11f019a8964c72dcdb58a7f75ee5c3f0b7caa74a96c",
+        "registered_at_utc": "2026-12-08T06:03:41.168787Z"
+      },
+      "mx_judge_v14_glm53low_aug24_mcp_v1": {
+        "configuration_version": "mx-judge-v14-worldv63max-glm53-low",
+        "manifest_path": "worldview_output/mx_judge_v14_glm53low_aug24_mcp_v1/manifest.json",
+        "manifest_sha256": "02ff6860ab7708d101d96d5ef6c4302d6808871a73bcdf22c67fe450538de6d6",
+        "registered_at_utc": "2026-12-08T06:03:41.372701Z"
+      }
+    },
+    "oil": {
+      "oil_judge_v1_worldv2_glm53low_20261208_mcp_v1": {
+        "configuration_version": "oil-judge-v1-worldv2-glm53-low",
+        "manifest_path": "worldview_output/oil_judge_v1_worldv2_glm53low_20261208_mcp_v1/manifest.json",
+        "manifest_sha256": "db44d3d5371a34e036bd74cd9f10d9b9aae8943989f504093e442aaabdfd2f8d",
+        "registered_at_utc": "2026-12-08T06:30:37.910126Z"
+      }
+    },
+    "ndx": {
+      "nq_judge_v11_all_cutoffs_glm53low_20261208_mcp_v1": {
+        "configuration_version": "nq-judge-v11-worldv1-glm53-low",
+        "manifest_path": "worldview_output/nq_judge_v11_all_cutoffs_glm53low_20261208_mcp_v1/manifest.json",
+        "manifest_sha256": "fc349ddb135ab1ea6dea17c532f7e68dd140daf180d6337e40f8699e3ca9bd72",
+        "registered_at_utc": "2026-12-08T15:33:51.850776Z"
+      },
+      "nq_judge_v11_with_v12_high_upgrades_20261209_mcp_v1": {
+        "configuration_version": "nq-judge-v11-with-v12-high-upgrades-glm53-low",
+        "manifest_path": "worldview_output/nq_judge_v11_with_v12_high_upgrades_20261209_mcp_v1/manifest.json",
+        "manifest_sha256": "faa4e8b9d218a74a5619cd95153bed2ccfe0352081c9eb7fb0cf93fd6cfd19b9",
+        "registered_at_utc": "2026-12-09T10:41:02.864919Z"
+      }
+    },
+    "si": {
+      "si_judge_v11_all_cutoffs_glm53low_20261209_mcp_v1": {
+        "configuration_version": "si-judge-v11-worldv1-glm53-low",
+        "manifest_path": "worldview_output/si_judge_v11_all_cutoffs_glm53low_20261209_mcp_v1/manifest.json",
+        "manifest_sha256": "647c105a333028103516fe9e4d8372c59fadcf21f74e16218000f265dd5cb72a",
+        "registered_at_utc": "2026-12-09T11:42:47.347890Z"
+      }
     }
   },
   "configuration_datasets": {
@@ -198,6 +364,22 @@
       "gold-judge299-world2510-glm53-sonnet55-low": "gold_judge299_with_judge2916_oct20_week_20261116_v1",
       "gold-judge2916-world2510-glm53-sonnet55-low": "gold_judge2916_world2510_20251010_20260220_20261116_v1",
       "gold-judge2916-world2513-glm53-sonnet55-low": "gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1"
+    },
+    "btc": {
+      "btc-judge-v1-worldv71-glm53-low": "btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_mcp_v1"
+    },
+    "mx": {
+      "mx-judge-v13-worldv63max-glm53-low": "mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1"
+    },
+    "oil": {
+      "oil-judge-v1-worldv2-glm53-low": "oil_judge_v1_worldv2_glm53low_20261208_mcp_v1"
+    },
+    "ndx": {
+      "nq-judge-v11-worldv1-glm53-low": "nq_judge_v11_all_cutoffs_glm53low_20261208_mcp_v1",
+      "nq-judge-v11-with-v12-high-upgrades-glm53-low": "nq_judge_v11_with_v12_high_upgrades_20261209_mcp_v1"
+    },
+    "si": {
+      "si-judge-v11-worldv1-glm53-low": "si_judge_v11_all_cutoffs_glm53low_20261209_mcp_v1"
     }
   },
   "current": {
@@ -206,6 +388,6 @@
       "manifest_sha256": "aa952365b4b06bcabe0c5d09c54aa784138bc6b36b8388c4a545938ea59d1ebe"
     }
   },
-  "revision": 17,
-  "updated_at_utc": "2026-11-19T08:11:44.743655Z"
+  "revision": 31,
+  "updated_at_utc": "2026-12-09T11:42:47.347915Z"
 }

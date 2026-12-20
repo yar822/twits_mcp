@@ -2,7 +2,66 @@
 
 ## Shared message eligibility for new preparations
 
-- Use [`twits_mcp.message_loader.load_messages`](src/twits_mcp/message_loader.py)
+- MCP search uses phrase-aware v4 through `search_normalization_registry_v2`,
+  `message_reader_v4` and `message_matching_v3`. Its stored word text is exactly
+  conservative v3; finite reviewed full-phrase families match original text.
+  Existing pinned workflows and `twits_mcp.search_normalization` retain v3;
+  do not silently migrate or edit their hash-pinned implementations. New v4
+  consumers use the versioned shared reader/matcher, never local morphology.
+  See `docs/shared_search_normalization_v4.md`. V1/v2 data is retired from the
+  live store; DB guards reject legacy writers. Keep frozen historical artifacts
+  and the small deletion audit intact. The standalone v1/v2 derived-data archive
+  was permanently deleted at user request; do not recreate it. New MX construction
+  selects v6.3-simple / compact runner1.1 (`simple_constructor_v1_1`, shared
+  `universal_inputs_v6` preparation and conservative v3). The 2025-10-20 simple
+  Low experiment and Max rebuild are source-reviewed and registered, with one
+  model call each. Current selected effort is Max; Medium is unsupported by this
+  endpoint. Public default remains v6.1 by explicit user
+  choice; v6.3 is available by exact ID or explicit construction version. The
+  stopped v6.2 Max run must not be blindly resumed/replayed. Private vocabulary
+  received an audited local review with branch-local exclusions and both-sided
+  original-news checks; do not describe all final rules as native model output.
+  For v6.1/v6.2 use the frozen keyword-guard acceptance wrapper, not its parent
+  source sealer alone. Simplified v6.3 uses compact source review, the deterministic
+  typed-schema projection and local topic/story-packet checks; no mandatory full
+  model refinement or model keyword generation. See `docs/mx_simple_worldview_v1.md`
+  and the latest MX knowledge note for run and validation links.
+  Do not point new preparations at retired normalizers or silently rebase frozen
+  runs. Component filenames such as `message_loader_v2` and
+  `message_search_store_v1` are independent of normalizer versions.
+
+- Existing v3-pinned preparation readers and retrieval consumers use the public
+  entry point `twits_mcp.message_reader.load_messages` (`load` is an alias).
+  Its default `normalized=True` joins stored search text to complete originals;
+  it delegates eligibility to the source-specific loaders described below and
+  never downloads or computes normalization. Pin `normalizer_id` and freeze
+  returned normalized inputs/provenance for new runs. `normalized=False` is the
+  explicit original-only compatibility representation. Do not add independent
+  lemma readers or local morphology transforms in consumers. V3-pinned literal
+  retrieval uses `message_matching_v1.compile_rules`/`retrieve_messages`, which
+  normalize phrases with the same version and preserve boolean/exclusion scope.
+  Existing frozen loaders/runners and regex-based profiles keep their original
+  behavior until an explicitly versioned migration; never rewrite regex syntax
+  as prose. Shared FTS is a disposable projection of `message_search_text`.
+  Duplicate filtering remains the accepted upstream policy exception. See
+  [shared reader](docs/shared_message_reader.md).
+
+- Existing v3-pinned typed-keyword workflows use `message_matching_v2` with conservative v3
+  literals and explicit `{kind:"regex",pattern:...,field:"original"}` terms.
+  Regex is never normalized: it matches original lines with fixed IGNORECASE.
+  The bounded subset, Boolean/exclusion semantics and actor scope must survive
+  compilation. Do not treat regex-looking strings as regex or infer a lossy FTS
+  prefilter. Matcher v2 is independent of the retired normalizer v2. Legacy
+  literal matcher v1 and frozen runs remain unchanged. See
+  [typed keyword matching](docs/shared_typed_keyword_matching.md).
+
+- For MarketTwits, use the versioned shared dispatcher
+  [`twits_mcp.message_loader_v2.load_messages`](src/twits_mcp/message_loader_v2.py).
+  It reads the same master flags and supports the accepted content-only policy;
+  it delegates other sources to the existing loader. Existing Gold/BTC frozen
+  resources and `message_loader.py` remain unchanged. See
+  [MarketTwits integration](docs/shared_message_loader_v2.md).
+- For other sources, use [`twits_mcp.message_loader.load_messages`](src/twits_mcp/message_loader.py)
   for new Background selection, worldview/context construction (`include` and
   `uncertain` evidence), and headline-judge input preparation. We created it
   because raw SQL and saved selections otherwise bypass the accepted digest and
@@ -11,6 +70,17 @@
 - `message_filters_current` owns eligibility/reasons. MarketFeed uses structural
   digest/aggregate exclusions, then RapidFuzz 80% / 120 minutes against earlier
   retained originals across the full channel. Other sources use their own policy.
+- MarketTwits uses `config/filter_markettwits.json` and
+  `markettwits_filter_pipeline_v1`: accepted calendar/ad tags,
+  promotions, calendars/reminders, price/chart-only and known noise formats.
+  Deduplication is disabled (`duplicate_decision='not_applied'`), with no general
+  length cutoff. `#обзор` and `#today` alone are not excluded (user reversals, 2026-12-04);
+  independent content exclusions still apply to review-tagged posts.
+  Legacy `digest_*` columns hold its content decisions/reasons.
+  Completed downloads process only queued new/changed/deleted IDs, including
+  late inserts, without rewriting unrelated history. Changed settings require
+  an audited policy migration. Do not use legacy global table-rebuild commands
+  after this source-policy schema extension; see the integration guide.
 - Successful MCP downloads/refreshes automatically queue new raw messages and
   update their flags after the range completes. Raw messages remain intact.
   Cached reads and saved Background snapshots do not refresh/download themselves.
@@ -29,6 +99,17 @@
 - Show only the running Relay release/PID and configured backends at MCP startup; omit the list of other installed releases. The user's earlier “latest version only” wording referred to this message, not deleting release files. Preserve prior releases under the existing audit/rollback rule below; the prior retention override was a misunderstanding and is revoked.
 
 ## Active workflow settings and run snapshots
+
+- Standing user instruction (2026-12-05): headline judging uses **20 headlines
+  per initial batch**, including MX. Never change this batch-size setting on
+  your own, including for pilots, quality fixes, grounding concerns or speed.
+  A different configured batch size requires an explicit user instruction.
+  Smaller actual requests are permitted only for an incomplete final batch
+  within a frozen week, the existing payload-byte limit, or the existing
+  unresolved-only technical recovery rounds; these do not change batch size20.
+  Address cross-headline contamination through prompt/evidence-boundary fixes
+  and testing; do not silently substitute one-headline requests. Preserve
+  frozen runs and use a new version/audited continuation for agreed changes.
 
 - Authorized jobs and job sequences may run unattended: prepare, start, resume and repair them without asking again. If a job gets stuck, diagnose and resolve it within the authorized scope, using an audited continuation when needed. An expired no-progress window may be renewed without another approval; record the reason and the previous/new window. Preserve completed results, held cases, consumed retry budgets and recovery history; never duplicate a live job or blindly replay uncertain deliveries. Older runbooks or monitor prompts requiring approval solely to renew a recovery window do not add a new approval requirement. Existing backend, publication and service-ownership rules still apply.
 

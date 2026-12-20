@@ -1,0 +1,22 @@
+{
+  "version": "mx-worldview-binding-v2-bilingual",
+  "asset_key": "mx",
+  "instrument": "MX1!",
+  "asset_name": "Russian equity index exposure (MX)",
+  "sources": [
+    {
+      "source": "markettwits",
+      "channel_id": -1001203560567,
+      "archive_path": "data/market_twits.sqlite3",
+      "message_source_resource": "mx_source_markettwits",
+      "background_resource": "mx_background_v4_markettwits"
+    },
+    {
+      "source": "marketfeed",
+      "channel_id": -1001263412188,
+      "archive_path": "data/market_twits.sqlite3",
+      "message_source_resource": "mx_source_marketfeed",
+      "background_resource": "mx_background_v4_marketfeed"
+    }
+  ]
+}

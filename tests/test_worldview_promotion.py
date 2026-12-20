@@ -154,6 +154,23 @@ def test_shared_pin_rejected_without_collateral_change(accepted):
     settings.load_active(project=root)
 
 
+def test_other_asset_registry_update_refreshes_single_pin_owner_only(accepted):
+    root, source = accepted
+    configure(root)
+    before = settings.load_active(project=root)
+    doc = s.read(source)
+    doc['asset'] = 'btc'
+    s.write(source, doc)
+    result = p.register_accepted('btc', source, project=root)
+    assert result['status'] == 'promoted'
+    after = settings.load_active(project=root)
+    assert after['instruments']['gold']['workflows'] == before['instruments']['gold']['workflows']
+    assert after['resources']['publication']['sha256'] == s.sha(root / p.PUBLICATION)
+    assert s.read(root / p.PUBLICATION)['default_construction_versions'] == {'btc': 'prompt-v1'}
+    events = [json.loads(line) for line in (root / settings.LOG).read_text().splitlines()]
+    assert events[-1]['instrument'] == 'gold'
+
+
 def test_concurrent_pointer_guard(accepted):
     root, source = accepted
     registered = p.register_accepted('gold', source, keep_default=True, project=root)

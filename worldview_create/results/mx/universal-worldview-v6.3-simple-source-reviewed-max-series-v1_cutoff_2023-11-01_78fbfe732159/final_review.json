@@ -1,0 +1,48 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:15.431452+00:00",
+  "accepted_sha256": "4a8b3955677c7d7c06f2e70a8589101c69e303258baa82375f032a22b56082ce",
+  "diagnostics_sha256": "8932d845f62e6ce11634e0879c8e491c98fc5c1b85216bd81288810c2bff8188",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "5b6ba83267c042952d11953a28bc47bb0d01329fb6269bfb013ce29bbb45cd7f",
+  "source_corrections_sha256": "77ac669bc03c2c2ee98bfa8e20dec7bb056d94ad04f2b59e713f4303ce341ed4",
+  "native_reconciliation_sha256": "3939ed4a97d4d071a03a809f487385ebcb470e2fb0831acd0c23ec4b01114a90",
+  "role_bindings": {
+    "tp_oil_exporter_headwind": [
+      "rub",
+      "oil_external"
+    ],
+    "tp_cbr_monetary_policy": [
+      "rates"
+    ],
+    "tp_geopolitics_diplomacy": [
+      "geopolitics"
+    ],
+    "local_dividend_demand": [
+      "dividends"
+    ],
+    "local_margin": [
+      "margin"
+    ],
+    "local_earnings": [
+      "earnings"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_sanctions_expectations",
+    "tp_conversion_supply_overhang",
+    "tp_ex_dividend_adjustment"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

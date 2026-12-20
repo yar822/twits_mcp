@@ -1,0 +1,69 @@
+{
+  "version": "btc-worldview-lexical-v1",
+  "panels": {
+    "refinement": [
+      {
+        "case_id": "rates",
+        "event_class": "rates",
+        "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+        "expected_match": true
+      },
+      {
+        "case_id": "guidance",
+        "event_class": "guidance",
+        "text": "FED EXPECTS RATES TO REMAIN HIGH",
+        "expected_match": true
+      },
+      {
+        "case_id": "funds",
+        "event_class": "funds",
+        "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+        "expected_match": true
+      },
+      {
+        "case_id": "disposals",
+        "event_class": "disposals",
+        "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+        "expected_match": true
+      },
+      {
+        "case_id": "rules",
+        "event_class": "rules",
+        "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+        "expected_match": true
+      },
+      {
+        "case_id": "identity",
+        "event_class": "identity",
+        "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+        "expected_match": false
+      }
+    ],
+    "confirmation": [
+      {
+        "case_id": "altcoin",
+        "event_class": "altcoin",
+        "text": "ETHEREUM NETWORK ACTIVITY RISES",
+        "expected_match": false
+      },
+      {
+        "case_id": "otherfund",
+        "event_class": "otherfund",
+        "text": "GOLD ETFS RECEIVE INFLOWS",
+        "expected_match": false
+      },
+      {
+        "case_id": "paraphrase",
+        "event_class": "paraphrase",
+        "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+        "expected_match": true
+      },
+      {
+        "case_id": "regulation",
+        "event_class": "regulation",
+        "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+        "expected_match": true
+      }
+    ]
+  }
+}

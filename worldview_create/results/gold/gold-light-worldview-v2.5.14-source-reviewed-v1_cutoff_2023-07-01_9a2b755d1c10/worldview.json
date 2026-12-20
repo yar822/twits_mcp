@@ -1,0 +1,370 @@
+{
+  "version": "gold-light-worldview-v2.5.14-source-reviewed-v1",
+  "prompt_version": "light-worldview-v2.5.14",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2023-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T04:43:57.467573Z",
+  "harness": "worldview-construction-runner-v1.16-mechanism-grouping",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "source_payload_sha256": "28ac322ba16cb33d618830aa64ef2ee8cc244c2982096ce4b415b150561fff5b",
+  "application": "retrospective_source_bounded",
+  "grouping_review": {
+    "audit_sha256": "e11674cb1c9d7f0b269e0623b60a653e7890a0eb3fea4098c13c6b0883dd2bc3",
+    "review_sha256": "ce1bba7cc26d4553cdb2ce05b1df1038e856bae96567e8a5ce4fa82339463595"
+  },
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_14_20230701_glm_max_r2_20261203_v1",
+    "protocol_sha256": "bc54f9972e8e1c1619033bb38788439deb61bc53efc32ee6483c61e41a8f86a3",
+    "raw_refinement_sha256": "0bbdc96fd3097490c06db702c36c9abe94b3156009d4755dbb9e9ac12a8ca73b",
+    "raw_audit_sha256": "fb673cb6e17b3763320d26f8a8febea34d30872b25d1029548082020183a6c2d",
+    "review_spec_sha256": "aaf62efc296809d7251e21a778c3c54bd6f79a1ec5e675f6275a8a458c2f81ed",
+    "preserved_parent_runs": [],
+    "effective_output_tokens": 65536
+  },
+  "result": {
+    "summary": "One material USD-gold driver is supported: expected policy rates transmitted through Treasury yields and the dollar, spanning Fed decisions and guidance, speeches, US data versus expectations, and ECB guidance via the euro/dollar cross. Central-bank reserve accumulation, fund flows, Asian physical demand, market rules and gold-backed schemes show no reported global price reaction and are recorded as gaps.",
+    "topics": [
+      {
+        "id": "us_rate_path_dollar",
+        "name": "Policy rate expectations, yields and the dollar",
+        "scope": "USD-denominated gold price responses to changes in expected US and euro-area policy rates: Fed decisions and guidance, Fed speeches, US inflation, labour and growth data versus expectations, and ECB guidance working through the euro/dollar cross. Spot XAU is the only benchmark named in the sources; excludes non-rate dollar catalysts, official reserve holdings, physical or local premia, and fund flows.",
+        "subtopics": [
+          "Fed decisions and peak-rate/pause guidance",
+          "Fed speeches (chair and officials)",
+          "US inflation, labour and growth data versus expectations",
+          "ECB guidance via the euro/dollar cross",
+          "Yield opportunity-cost leg vs dollar leg"
+        ],
+        "mechanism": "Fed decisions, guidance, speeches and US data can reprice expected policy. Higher yields raise Gold's opportunity cost; associated dollar strength can add pressure, while dovish repricing can reverse both paths. A hold with higher-peak guidance coincided with Gold reversing as yields and the dollar recovered; the guidance effect is unisolated. ECB hike guidance accompanied Gold paring losses, with euro/dollar transmission inferred. Possible haven demand could offset rate pressure, but debt-ceiling caution alone establishes no haven flows. Reaction strength: two-sided and sparsely quantified. Spot was last up 0.8% as Powell spoke and jumped 0.8% after CPI as the dollar slipped. Powell's stance, the CPI surprise direction and response windows were unstated. Other reports described a reversal, an anticipated worst week in 4.5 months, and breakdown risk; the latter two establish neither a completed weekly result nor an actual breakdown. Contributions and duration are unmeasured.",
+        "positive_change": {
+          "scenario": "Softer-than-expected US inflation or dovish Fed guidance extends the expected pause or brings rate cuts closer.",
+          "effect": "Expected short rates and Treasury yields fall and the dollar can soften, so USD gold could rise; the dollar leg is observed after a CPI-day dollar slip, while the dovish-yield leg is inferred from the hawkish mirror. Persistence depends on follow-through repricing, and no future size is implied.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Strong US data or Fed guidance lifts the expected peak rate and shortens the expected pause.",
+          "effect": "Higher yields and a firmer dollar could pressure Gold; whether that pressure persists depends on subsequent repricing and competing demand.",
+          "basis": "supported"
+        },
+        "business_as_usual": "A held stance with guidance and data matching expectations leaves the priced rate path without a new impulse from this channel, while an ongoing run of hawkish repricing keeps yield-and-dollar pressure on gold. Continuation establishes neither unchanged prices nor an inactive channel; new guidance or data within an unchanged stance can still reprice.",
+        "ambiguity": "Each move mixes the yield leg and the dollar leg, jointly credited and not decomposable. ECB hawkishness can lift gold through a softer dollar while foreign yields rise — the cross transmission is inferred. Debt-ceiling caution was cited only as context, without establishing fiscal-haven flows. The weekly decline was expected rather than completed, one breakdown report was risk framing, and several reports give no size or benchmark.",
+        "evidence_limits": "Windows and some benchmarks unstated; yields/dollar contributions unisolated; Powell stance and CPI surprise unknown; ECB currency link inferred; weekly decline anticipated rather than completed.",
+        "observed_strength": [
+          {
+            "event": "Fed Chair Powell speaking",
+            "reported_response": "Spot gold XAU= rises, last up 0.8%",
+            "limits": "Reported last mark; Powell stance and measurement window unstated; timing association does not isolate a remark effect.",
+            "evidence_ids": [
+              373617
+            ]
+          },
+          {
+            "event": "US CPI data release",
+            "reported_response": "Spot gold jumps 0.8% as the dollar slips",
+            "limits": "CPI surprise direction and response window unstated; accompanying dollar movement does not isolate its contribution.",
+            "evidence_ids": [
+              375967
+            ]
+          },
+          {
+            "event": "Fed holds policy unchanged, signals higher peak rate, pause could be short-lived",
+            "reported_response": "Gold prices shift into reverse as yields and US dollar mount comeback",
+            "limits": "No size; yields and dollar jointly credited; guidance not isolated from decision; benchmark unstated",
+            "evidence_ids": [
+              417112
+            ]
+          },
+          {
+            "event": "Hawkish Fed week (mid-June)",
+            "reported_response": "Gold set for worst week in 4-1/2 months",
+            "limits": "Expected at report time, not a completed result; weekly window; magnitude and benchmark unreported",
+            "evidence_ids": [
+              420051
+            ]
+          },
+          {
+            "event": "Strong US data; Treasury yields blast higher",
+            "reported_response": "Gold prices teeter on brink of breakdown",
+            "limits": "Risk framing, not an actual breakdown; size, window and benchmark unstated; independence from other hawkish reports unknown.",
+            "evidence_ids": [
+              421535
+            ]
+          },
+          {
+            "event": "ECB President Lagarde says ECB rate hike likely in July",
+            "reported_response": "Gold pares losses",
+            "limits": "No size or benchmark; euro/dollar transmission inferred, not stated",
+            "evidence_ids": [
+              417743
+            ]
+          },
+          {
+            "event": "Fed's Bullard comments",
+            "reported_response": "Weighing on gold prices; overall market sentiment remains cautious",
+            "limits": "No size, benchmark or window; debt-ceiling backdrop confounds; retweeted commentary",
+            "evidence_ids": [
+              409062
+            ]
+          },
+          {
+            "event": "US economic data weakens case for Fed pause",
+            "reported_response": "Gold prices turn lower",
+            "limits": "No size, benchmark or window; retweeted vendor commentary; uncertain-collection source",
+            "evidence_ids": [
+              401478
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Fed's",
+              "FOMC meeting",
+              "US central bank",
+              "Fed chair",
+              "Fed governor",
+              "Fed official",
+              "Fed officials",
+              "Fed policymaker",
+              "policymakers",
+              "policymaker",
+              "regional Fed president",
+              "Powell",
+              "Bullard",
+              "Lagarde",
+              "ECB",
+              "European Central Bank",
+              "central bank officials"
+            ],
+            [
+              "rate decision",
+              "policy decision",
+              "policy meeting",
+              "rate hike",
+              "rate cut",
+              "rate increase",
+              "rate reduction",
+              "rate rise",
+              "rate path",
+              "rate outlook",
+              "cuts rates",
+              "cut rates",
+              "hikes rates",
+              "hiked rates",
+              "raise rates",
+              "raises rates",
+              "lifts rates",
+              "lowers rates",
+              "holds rates",
+              "hold rates steady",
+              "holds policy",
+              "holds policy setting",
+              "leaves rates unchanged",
+              "leaves policy unchanged",
+              "stands pat",
+              "slashes rates",
+              "cuts interest rates",
+              "raises interest rates",
+              "basis-point hike",
+              "basis-point cut",
+              "point hike",
+              "point cut",
+              "peak rate",
+              "higher peak",
+              "higher for longer",
+              "rates to remain high",
+              "keep rates high",
+              "remain high",
+              "restrictive policy",
+              "policy pause",
+              "Fed pause",
+              "pause rate hikes",
+              "resumes rate hikes",
+              "hawkish",
+              "dovish",
+              "dot plot",
+              "rate projections",
+              "policy guidance",
+              "signals",
+              "tightening",
+              "easing",
+              "monetary policy",
+              "says",
+              "said",
+              "comments",
+              "remarks",
+              "speech",
+              "speaks",
+              "speaking",
+              "testimony"
+            ]
+          ],
+          [
+            [
+              "US CPI",
+              "CPI",
+              "consumer prices",
+              "consumer inflation",
+              "core CPI",
+              "core inflation",
+              "PCE",
+              "inflation data",
+              "inflation rate",
+              "payrolls",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "jobs report",
+              "jobless claims",
+              "initial claims",
+              "unemployment claims",
+              "employment data",
+              "employment report",
+              "retail sales",
+              "growth data",
+              "GDP",
+              "US data",
+              "US economic data",
+              "economic data"
+            ],
+            [
+              "above forecast",
+              "below forecast",
+              "less than forecast",
+              "more than forecast",
+              "beats forecast",
+              "misses forecast",
+              "beats expectations",
+              "misses expectations",
+              "above expectations",
+              "below expectations",
+              "above consensus",
+              "below consensus",
+              "stronger than expected",
+              "weaker than expected",
+              "hotter than expected",
+              "cooler than expected",
+              "comes in above",
+              "comes in below",
+              "surprise",
+              "surprises",
+              "strong",
+              "weak",
+              "weaker",
+              "stronger",
+              "weakens",
+              "strengthens"
+            ]
+          ],
+          [
+            [
+              "CPI rises",
+              "CPI falls",
+              "CPI jumps",
+              "CPI drops",
+              "CPI accelerates",
+              "CPI slows",
+              "inflation slows",
+              "inflation accelerates",
+              "inflation cools",
+              "inflation picks up",
+              "inflation eases",
+              "inflation quickens",
+              "inflation surges",
+              "inflation rises",
+              "inflation falls",
+              "consumer prices rise",
+              "consumer prices fall",
+              "consumer prices jump",
+              "payrolls rise",
+              "payrolls fall",
+              "payrolls beat",
+              "payrolls miss",
+              "jobs growth slows",
+              "jobs growth accelerates",
+              "jobless claims rise",
+              "jobless claims fall",
+              "jobs report shows",
+              "economic data beats",
+              "economic data misses"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "gold price",
+              "gold prices",
+              "spot gold",
+              "XAU",
+              "bullion",
+              "gold futures"
+            ],
+            [
+              "hawkish",
+              "dovish",
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Powell",
+              "Bullard",
+              "Lagarde",
+              "ECB",
+              "European Central Bank",
+              "rate hike",
+              "rate cut",
+              "rate decision",
+              "peak rate",
+              "Fed pause",
+              "rate expectations",
+              "rate path",
+              "rate outlook",
+              "Treasury yields",
+              "Treasury yield",
+              "benchmark yields",
+              "yields",
+              "dollar slips",
+              "dollar softens",
+              "dollar strengthens",
+              "dollar rises",
+              "dollar falls",
+              "as the dollar",
+              "as yields",
+              "CPI",
+              "inflation data",
+              "pares losses",
+              "turns lower",
+              "turns higher",
+              "shifts into reverse",
+              "mount comeback",
+              "blast higher",
+              "weighing on"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          373617,
+          375967,
+          417112
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Official reserve demand: China's gold reserves rose for a seventh consecutive month (PBOC/SAFE), Russia's finance ministry resumed market gold/FX purchases for the wealth fund and restructured it toward yuan, rubles and gold (selling euros), and a WGC survey showed 24% of central banks intending to add gold, while the Bank of Korea preferred dollar liquidity. The conditional structural-demand path exists, but no supplied report ties any of these to a global USD gold price reaction; tonnage, valuation or stated intentions alone are not reaction evidence. IDs 373301, 382333, 394063, 403633, 414677, 414694, 364850, 374504, 374506, 373021, 416092, 411662, 414048.",
+      "Gold fund flows: BofA/EPFR weekly gold-fund flows ranged from roughly $1.5bn outflows to a $1.3bn inflow (largest since April 2022) with no attached price response; flows are measured amounts, not returns, and no crowding, positioning-survey or forced-selling episode was reported. IDs 365906, 368134, 370009, 372410, 386694, 396168, 398686, 400970, 403313, 405853, 408439, 420157, 421605, 374937, 377311, 383762.",
+      "Asian physical demand and local premia: China 2022/1Q consumption and production, India April imports -45% y/y, HK-to-mainland net exports, Swiss exports +34% m/m and dealer discounts at top hubs were reported without any global price reaction; local premia/discounts and tonnage alone do not establish one. IDs 367579, 399337, 406891, 389909, 418743, 415595, 415640, 415690, 402166.",
+      "Physical market rules: Turkey's temporary gold import suspension, the Turkish central bank's spread-widening request for gold/FX transactions, and a reported Indian plan to cut import duty are local or merely proposed measures with no reported global price response. IDs 375829, 376733, 368479.",
+      "Gold-backed money schemes: Zimbabwe's gold-backed digital token (about 140kg backing its first sale) and US gold-standard proposals drew no reported market response; proposed versus realized use must be kept distinct. IDs 405937, 398954, 393531, 396022.",
+      "Integrity and incident items: the SGE elevated-risk warning, the Perth Mint diluted-gold report and its refutation, a CAR gold-mine attack, an airport gold theft and Tether's gold-holdings disclosure lack any reported gold price reaction. IDs 387333, 382805, 387248, 398479, 404900.",
+      "Debt-ceiling backdrop appears only as context alongside Fed remarks; no standalone debt-ceiling episode with a gold response is supplied.",
+      "An uncertain-collection report of gold turning lower as US data weakened the case for a Fed pause (ID 401478) is used as a qualitative observation inside the retained rate-path topic, not as a separate driver.",
+      "Retrieval diagnostics for trade tariffs/terms, armed conflict and ceasefire diplomacy, gold fund inflows, PBOC reserve increases, shutdown-delayed official data, Treasury auction demand and bank funding stress correspond to mechanisms with no supplied gold-reaction evidence; no topics or keyword rules were created for them, so those classes remain unmatched by design."
+    ]
+  }
+}

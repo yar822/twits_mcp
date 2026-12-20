@@ -131,3 +131,35 @@ by a provider Retry-After. The gate database records the probe intent and outcom
 The recovery request uses a fixed prompt and the same key as the blocked
 request. Normal admission resumes after successful verification. Existing
 jobs use their checkpoints to reconcile delivery and resume eligible work.
+
+Caller-selected model effort is documented in [the effort client guide](relay_efforts_v1.md).
+
+## Renewed Z.ai quota
+
+Relay 1.10.0 extends automatic protected-stop recovery to HTTP429/code1308
+and1310 on the configured Z.ai key. An eligible queued admission checks the
+five-hour and weekly quota windows. Both must report positive remaining quota
+before one shared GLM probe is sent. Quota-only checks occupy a reserved
+recovery lease; the model probe becomes an active request only after the
+quota check and a fresh stop-identity check.
+
+A completed model response clears the exact unchanged stop. Failed, malformed
+or uncertain results keep it. Empty quota windows delay the next check until
+their reported reset, with a five-minute minimum between attempts. Other
+protected stops retain their existing handling. Both quota and probe outcomes
+are recorded in the gate database. A draining Relay does not start a new probe.
+
+The frozen MX runner already waits on Relay's `waiting_recovery` response.
+For the authorized dated series, after the manual MCP restart run:
+
+```powershell
+python -m worldview_judge.quota_resume_v1 worldview_judge/results/mx/mx_judge_dated_series_20261206_v1
+```
+
+This finite supervisor waits for shared admission, resumes existing frozen
+checkpoints and skips exported segments. It records any expired progress-window
+renewal in checkpoint metadata and `quota_resume_history.jsonl`, preserving
+source statuses, accepted results, holds and request budgets. Stop markers and
+OS owner locks are honored. After all exports complete it invokes the existing
+local series assembler. The prepared recovery record is
+`quota_recovery_preparation_20261207_v1.json` in the series directory.

@@ -1,0 +1,20 @@
+{
+  "version": "usdrub-background-response-only-v1",
+  "instrument": "USDRUB",
+  "asset_name": "the US dollar / Russian ruble exchange rate (USD/RUB) or its directly identified futures",
+  "asset_aliases": [
+    "USD/RUB",
+    "USDRUB",
+    "Si",
+    "курс доллара к рублю",
+    "рублей за доллар",
+    "ruble against the US dollar"
+  ],
+  "evidence_reference_pattern": "(?:USD[ /_-]?RUB|\\bSI1!|\\b(?:ruble|rouble)\\b|рубл|руб\\./\\$|курс\\s+доллар)",
+  "profile": [
+    "Require an actual move or explicitly explained stability or pressure in USD/RUB or its directly identified futures. Use contingent/uncertain when a source explains a ruble move and attribution but the USD quote is unresolved. A ruble-only explanation, an FX tag, or a quote in CNY/RUB or EUR/RUB cannot establish the USD/RUB target by itself.",
+    "Preserve the benchmark actually reported: OTC, exchange-traded spot, official fixing, or futures, and the time/level if stated. A stronger ruble against the dollar means lower USD/RUB, while a weaker ruble means higher USD/RUB. Do not mix rate types or infer a move from one standalone quote.",
+    "Check the direction of causation. If ruble weakness explains a company's results, the results do not explain the ruble move. If an authority reacted to an exchange-rate move, its action is not the cause of the earlier move. Include intervention, export proceeds, import FX demand, taxes, rates or sanctions only where the original links a concrete development to the observed exchange-rate response.",
+    "For an include reason, identify whether this is USD/RUB spot, an official fixing or USD/RUB futures when known, and distinguish source attribution from forecast. Never supply a pair, price, market or event absent from the source."
+  ]
+}

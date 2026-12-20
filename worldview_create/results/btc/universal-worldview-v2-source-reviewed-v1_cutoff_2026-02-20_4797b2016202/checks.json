@@ -1,0 +1,237 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 59,
+  "word_budgets": [
+    {
+      "id": "spot-etf-net-flows",
+      "name": "Spot ETF/ETP net flows",
+      "narrative_words": 358,
+      "observed_strength_words": 140,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "equity-financed-treasury-accumulation",
+      "name": "Treasury accumulation and financing capacity",
+      "narrative_words": 351,
+      "observed_strength_words": 161,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "fed-rate-expectations",
+      "name": "Fed policy expectations",
+      "narrative_words": 335,
+      "observed_strength_words": 137,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "equity-risk-appetite-beta",
+      "name": "Equity risk appetite co-movement",
+      "narrative_words": 292,
+      "observed_strength_words": 130,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "trade-tariff-escalation-shock",
+      "name": "Trade-war escalation shock",
+      "narrative_words": 281,
+      "observed_strength_words": 110,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "fiscal-stress-haven-contested",
+      "name": "Fiscal stress: contested haven bid",
+      "narrative_words": 255,
+      "observed_strength_words": 78,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "geopolitical-action-seizure-supply-speculation",
+      "name": "US geopolitical action and seizure-supply speculation",
+      "narrative_words": 266,
+      "observed_strength_words": 49,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "leverage-liquidation-deleveraging",
+      "name": "Leverage and liquidation amplification",
+      "narrative_words": 302,
+      "observed_strength_words": 145,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "large-holder-supply-shifts",
+      "name": "Whale/LTH and exchange-held supply",
+      "narrative_words": 285,
+      "observed_strength_words": 102,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "miner-hashprice-stress-sales",
+      "name": "Miner hashprice stress and reserve sales",
+      "narrative_words": 280,
+      "observed_strength_words": 81,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "exchange-airdrop-oversupply-shock",
+      "name": "Errant exchange distribution shock",
+      "narrative_words": 245,
+      "observed_strength_words": 69,
+      "over180": true,
+      "evidence_limits_words": 13
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-expectations",
+              "name": "Fed policy expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-expectations",
+              "name": "Fed policy expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "spot-etf-net-flows",
+              "name": "Spot ETF/ETP net flows"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "equity-financed-treasury-accumulation",
+              "name": "Treasury accumulation and financing capacity"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "leverage-liquidation-deleveraging",
+              "name": "Leverage and liquidation amplification"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-expectations",
+              "name": "Fed policy expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 3,
+      "failed": 1,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "935ecd69e4fbc73fb1b14032e24353b659ab2320a1738d40f6af04baef4274f3",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

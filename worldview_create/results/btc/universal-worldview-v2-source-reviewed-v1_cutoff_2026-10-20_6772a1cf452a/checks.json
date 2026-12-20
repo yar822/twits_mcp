@@ -1,0 +1,211 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 50,
+  "word_budgets": [
+    {
+      "id": "btc-spot-etf-net-flows",
+      "name": "Spot Bitcoin ETF flow cycle",
+      "narrative_words": 346,
+      "observed_strength_words": 349,
+      "over180": true,
+      "evidence_limits_words": 21
+    },
+    {
+      "id": "btc-corporate-treasury-cycle",
+      "name": "Corporate treasury demand cycle",
+      "narrative_words": 469,
+      "observed_strength_words": 365,
+      "over180": true,
+      "evidence_limits_words": 29
+    },
+    {
+      "id": "btc-us-regulatory-clarity",
+      "name": "US regulatory clarity and policy support",
+      "narrative_words": 314,
+      "observed_strength_words": 239,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "btc-fed-rate-expectations",
+      "name": "Fed policy expectations and rate path",
+      "narrative_words": 300,
+      "observed_strength_words": 172,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "btc-dollar-debasement-hedge",
+      "name": "Dollar-debasement hedge demand",
+      "narrative_words": 313,
+      "observed_strength_words": 183,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "btc-tech-risk-appetite-rotation",
+      "name": "Tech risk appetite and capital rotation",
+      "narrative_words": 277,
+      "observed_strength_words": 149,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "btc-us-iran-geopolitics",
+      "name": "US-Iran escalation risk cycle",
+      "narrative_words": 253,
+      "observed_strength_words": 171,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "btc-leverage-liquidation-amplification",
+      "name": "Liquidation and leverage amplification",
+      "narrative_words": 298,
+      "observed_strength_words": 198,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "btc-custody-security-incidents",
+      "name": "Custody and security incidents",
+      "narrative_words": 305,
+      "observed_strength_words": 110,
+      "over180": true,
+      "evidence_limits_words": 16
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "btc-fed-rate-expectations",
+              "name": "Fed policy expectations and rate path"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "btc-fed-rate-expectations",
+              "name": "Fed policy expectations and rate path"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "btc-spot-etf-net-flows",
+              "name": "Spot Bitcoin ETF flow cycle"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 2,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "btc-fed-rate-expectations",
+              "name": "Fed policy expectations and rate path"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 3,
+      "failed": 1,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "292423513ad6cc6eb36ee9473639c9af829d1db0b74a6749575f337e017ff5ed",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

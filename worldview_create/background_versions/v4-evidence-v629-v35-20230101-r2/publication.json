@@ -1,0 +1,66 @@
+{
+  "schema": "gold-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-evidence-v629-v35-20230101-r2",
+  "instrument": "GC1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "published_at_utc": "2026-12-02T17:51:37.551629Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-02T00:00:00Z",
+    "cutoff_exclusive_utc": "2026-12-02T00:00:00Z"
+  },
+  "run_id": "background_v629_high_recall_20230101_20261201_glm53low_20261202_v1",
+  "pipeline_version": "background-runner-v2.1-incremental-reuse",
+  "lineage": {
+    "reuse": {
+      "version": "background-exact-judgment-reuse-v1",
+      "reused": 4339,
+      "new_sources": 1483,
+      "parents": [
+        {
+          "run": "worldview_judge/results/gold/background_v629_20230101_20240421_glm53low_20261202_v1",
+          "summary_sha256": "2d8e5e9b7e69d51e67a76858dfd014bba7aee74ba7285d1b1d1c66dd38fb339d",
+          "decisions_sha256": "ba3c9c6147946a90b821f2736ccaebca67e9b2b3f806bd3596d8473aca5b4356",
+          "candidate_preparation": "asset-evidence-preparation-v3.4-mechanism"
+        },
+        {
+          "run": "worldview_judge/results/gold/background_v629_20240422_20250228_glm53low_20261202_v1",
+          "summary_sha256": "0a7a3d5204e4a73c9ce3a25c074759e8008b6db6e5cb6aea8be8293a5ce745bd",
+          "decisions_sha256": "a00e52c0230280189bdd28ad2aee88f6ba8f0a944ff37f7498b53519acfcf742",
+          "candidate_preparation": "asset-evidence-preparation-v3.4-mechanism"
+        },
+        {
+          "run": "worldview_judge/results/gold/background_v629_full_filtered_20261111_v1",
+          "summary_sha256": "76276a4d0b905cfd31b1d2b9c3c50943782b0c137f394c99a376a94496131127",
+          "decisions_sha256": "b1aad8d407ecafae936d3b53c76ecf4d2363354581caa36f6bc4653438bea469",
+          "candidate_preparation": "asset-evidence-preparation-v3.4-mechanism"
+        }
+      ],
+      "decisions_sha256": "0cb555b746ded43209da200c93c0ddfbc8b171c2bac258019117bacf070ac88d"
+    },
+    "newly_judged_count": 1483
+  },
+  "summary": {
+    "path": "worldview_judge/results/gold/background_v629_high_recall_20230101_20261201_glm53low_20261202_v1/consolidated/summary.json",
+    "sha256": "5ad53db731c3e0d0a0e6ef521033c26cf26898e9a761cbca7dc5eeb9dd16a74f"
+  },
+  "decisions": {
+    "path": "worldview_judge/results/gold/background_v629_high_recall_20230101_20261201_glm53low_20261202_v1/consolidated/decisions.jsonl",
+    "sha256": "a519c739c3aac6d04f7b4af943fe0f0effe3fc52fd782f22eb264e545a7e192c"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v1",
+    "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+    "build_id": "marketfeed_from20230101_reconciliation_20261202_v1",
+    "digest_version": "marketfeed-digest-v2-structure",
+    "threshold_percent": 80.0,
+    "window_minutes": 120,
+    "counts": {
+      "input": 724317,
+      "eligible": 603520,
+      "excluded": 120797
+    }
+  }
+}

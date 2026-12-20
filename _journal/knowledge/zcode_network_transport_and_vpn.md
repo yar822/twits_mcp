@@ -1,5 +1,14 @@
 # ZCode network transport and Browsec routing
 
+2026-12-07T04:58:55.383660+00:00 — Renewedquota recovery: Relay1.10.0 is staged for HTTP429/code1308 and1310. Same-key quota proof gates one audited model probe; exact stop clears only after completion. Thirty-fourofflinechecks/livequotaGETpass; liveautomaticmodelprobe pendingMCPrestart. MX `quota_resume_v1` uses existing frozen jobs and audited expired-window renewals, with results/holds/budgets preserved. [Guide](../../docs/relay_scheduler.md#renewed-zai-quota).
+
+
+2026-12-03T21:27:07.449792+00:00 — Direct Z.ai GLM-5.4 access verified with the configured key and PythonAPIv2 through Relay1.9.1. Use the new execution7/binding9/factory9/stage9 bundle for explicit 5.4 calls. One Low smoke request returned HTTP200 and response model GLM-5.4; High/Max/native inference unverified. [Guide](../../docs/direct_glm54_v1.md), [evidence](../../research/llm_benchmarks/glm54_direct_access_20261204_v1/result.json).
+
+
+2026-12-03T07:32:44.028066+00:00 — New effort-aware Relay clients are selected for Gold judging/construction. Claude supports model-specific effort; OpenRouter model/effort are user-defined and provider-validated. Freeze exact selections before processing; saved jobs retain frozen clients. Forty-seven offline checks and six snapshots passed. [Guide](../../docs/relay_efforts_v1.md).
+
+
 2026-11-04T07:11:41Z — Added explicitOpenRouter z-ai/glm-5.3-flash Low, together→baseten/fp8→z-ai/fp8, no pricecaps. Currentprofile config/openrouter_model_routes_v5.json(settings95/Gold91), explicitoverride openrouter_glm53_flash_v1.json. OpenRouterkeyonly(_secrets/openrouter_api.txt); Z.AIupstreamdoesnotselectdirectZCodekey. DirectbackendGLM-5.3-Flash uses_secrets/zcode_api.txt and distinctbackendgate. SameOpenRouterkeysharesbudgetwithDeepSeek; separatepending15/20cutoverunchanged.21offlinechecks/real0-callpreps/isolatedverify pass, no realkeyread/inference/serviceoperation. Modeladditionneedsnorestart. [Guide](../../docs/openrouter_glm53flash_v1.md), [report](../../research/reviews/gold/openrouter_glm53flash_20261104_v1/REPORT.md).
 
 2026-11-04T06:37:35Z — Userrequested DeepSeek/OpenRouter sharedkeycapacity start15/max20. StagedRelay1.5 + config/relay_provider_policies_v3.json, Claude/ZCode8/10 unchanged. NextMCPstartup uses auditeddrained-gatemigration/current→15 thenCASrelease selection; activeleases/endpointexistence/targethashmismatch refuseactivation. Preservehistory/stops/cooldowns/uncertainrecords/joblimits/receipts. Current1.4/live10/10 unchanged;1activelease seen, drainrequests thenMCPstop/start. Existingfrozenjobworkerlimits remain(1/10observed); aggregatecapacity20doesnotraisetheirindividualdemand.51tests includefiniteNode15→20/cap/ratedrop and mockedMCPstart. No services/inference/liveDBmigration; Low/no-pricecaps/routes/workflowsettings unchanged. [Guide](../../docs/openrouter_capacity_v3.md), [report](../../research/reviews/gold/openrouter_capacity_20261104_v3/REPORT.md).

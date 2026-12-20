@@ -1,0 +1,21 @@
+{
+  "version": "ndx-background-response-only-v1",
+  "instrument": "NDX",
+  "asset_name": "the Nasdaq-100 cash index (NDX) or its index futures, preserving the benchmark actually reported",
+  "asset_aliases": [
+    "Nasdaq-100",
+    "Nasdaq 100",
+    "NDX",
+    "Nasdaq-100 futures",
+    "E-mini Nasdaq-100",
+    "NQ1!",
+    "Nasdaq futures in clearly identified US index-futures context"
+  ],
+  "evidence_reference_pattern": "\\b(?:nasdaq[\\s\\-‑–]*100|ndx|nq1!|e-mini nasdaq(?:-100)?|nasdaq(?:[ -]+100)?(?:[ -]+(?:index|e-mini))?[ -]+futures?)(?!\\w)",
+  "profile": [
+    "Require an actually reported directional Nasdaq-100 cash or futures move. The current report may explain an intraday swing, a reversal or an earlier actual move. Flatness or an unchanged level on its own does not qualify. Cash and futures are different observations. Never transform a futures move into a cash index return. Generic Nasdaq futures refers to the futures branch only in a clearly identifiable US equity-index futures context. If the instrument remains ambiguous use uncertain.",
+    "The Nasdaq Composite, Nasdaq Inc. stock, another index, derivatives positioning and ETF shares such as QQQ are not Nasdaq-100 cash index/futures returns. Their presence does not invalidate a distinct Nasdaq-100 response in the same source. Do not equate shorthand Nasdaq cash movement or premarket index marks with verified NDX if the benchmark cannot be grounded in the original.",
+    "The original must present a concrete earnings result, policy release, market repricing, reported sector move or other identifiable development as a driver of the actual Nasdaq-100 reaction. Preserve the observed benchmark, direction, size, session and claim status when stated. Timing near a scheduled release, forecasts, bare index tables and juxtaposed stock quotes are insufficient. If a cause is assigned to another asset alone, do not transfer it to Nasdaq-100.",
+    "For inclusion reasons, after observed_response: identify the benchmark with the words cash index or futures (or both if both independently qualify). Keep genuine attribution in the original, including qualified reports about an unconfirmed development. Do not insert facts from other sources."
+  ]
+}

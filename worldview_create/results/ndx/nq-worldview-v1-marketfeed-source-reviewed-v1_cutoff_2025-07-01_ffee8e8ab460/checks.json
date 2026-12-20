@@ -1,0 +1,124 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 37,
+  "word_budgets": [
+    {
+      "id": "us-trade-tariff-shocks",
+      "name": "US trade-policy and tariff shocks",
+      "narrative_words": 255,
+      "observed_strength_words": 177,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "ai-competition-repricing",
+      "name": "Chinese AI model competition (DeepSeek) repricing",
+      "narrative_words": 141,
+      "observed_strength_words": 15,
+      "over180": false,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "fed-independence-risk",
+      "name": "Fed independence political risk (Powell)",
+      "narrative_words": 164,
+      "observed_strength_words": 26,
+      "over180": false,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "mideast-geopolitical-risk-premium",
+      "name": "Middle East ceasefire risk-premium unwind",
+      "narrative_words": 146,
+      "observed_strength_words": 44,
+      "over180": false,
+      "evidence_limits_words": 8
+    },
+    {
+      "id": "cpi-rate-path-expectations",
+      "name": "CPI inflation data and rate-path expectations",
+      "narrative_words": 144,
+      "observed_strength_words": 20,
+      "over180": false,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "ndx-mega-cap-concentration",
+      "name": "Mega-cap concentration and NDX breadth divergence",
+      "narrative_words": 142,
+      "observed_strength_words": 60,
+      "over180": false,
+      "evidence_limits_words": 11
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "cpi-rate-path-expectations",
+              "name": "CPI inflation data and rate-path expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "ndx-mega-cap-concentration",
+              "name": "Mega-cap concentration and NDX breadth divergence"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "1627d16f8916786beb2715d8986716d2e88575cac1139730945bb5e6b313da40",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

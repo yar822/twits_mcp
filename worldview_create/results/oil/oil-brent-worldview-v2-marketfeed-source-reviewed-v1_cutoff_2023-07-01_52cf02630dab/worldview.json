@@ -1,0 +1,1288 @@
+{
+  "version": "oil-brent-worldview-v2-marketfeed-source-reviewed-v1",
+  "prompt_version": "oil-brent-worldview-v2-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "oil",
+  "instrument": "BRN1!",
+  "start_inclusive_utc": "2023-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-07T19:03:09.253424+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "oil-worldview-runner-v1-marketfeed",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "b0ec23c326409d158594a3c2c5d744341df4803236aa3ad6e5bb574c87d3893f",
+  "grouping_review": {
+    "audit_sha256": "21066d1192b0a5b3494640ccbd8b29ba8bb5fbf940cac526ffae0e5d1ddd4c70",
+    "review_sha256": "890bd1057ef623e786d1cc18545f6ac03ee2828435f98e33f154e6b205bebe5c"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\oil\\oil_brent_worldview_gold_series_20261207_v2\\2023-07-01\\run",
+    "protocol_sha256": "b90808cef66d63322a184d7aa47acaaf6058ccacbf2aeab12405939fa22f74e2",
+    "raw_refinement_sha256": "7a108bbc697c58ff4d38dcc89ede3589a4941db5b9e2ee0f573c65fdc7259269",
+    "raw_audit_sha256": "21066d1192b0a5b3494640ccbd8b29ba8bb5fbf940cac526ffae0e5d1ddd4c70",
+    "refinement_subdirectory": "local_grouped_v1",
+    "review_spec_sha256": "280caee5b173219ad7f3e3d40859af3a2cf3c23509d319699948e7c02b571d6f",
+    "acceptance_component": "oil-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "a713437f7130ed4d076549fd37dd3b5e6fc86085ebced1aadc2919fb33cecd60",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "1915325a7b8022509d0641375a5bfbebb971ec785dfbb81cff52e5b5b052efc7",
+    "source_identity_map_sha256": "24faf32f6cf2959be76a303e4de1eabee97a9fb4e1d1519226f55db1d5eae94a",
+    "compression_review_sha256": "375b815ec64b628ea7f116b4f8dfc88cee852ec6991f60f204781422845487b1",
+    "upstream_dependencies_sha256": "52dba3d9bcefa16c4d93a262d736e030129f6dde2490a27a1f6273ebb2f91d22",
+    "dependency_accounting_sha256": "6a56be5c79c350f29fe2a3c6edbf44aac0503c11e0ad39e35f45b9d67078d1ac"
+  },
+  "result": {
+    "summary": "The clearest reported reactions followed OPEC+ signals, weekly stocks, US data or dollar changes and demand revisions. Export-access risk and refinery slowdowns were also relevant, but their sparse episodes give limited calibration. The Saudi/OPEC+ and inventory moves are better measured than the forward-looking geopolitical and demand channels.",
+    "topics": [
+      {
+        "id": "opec-supply-restraint-signals",
+        "name": "OPEC+ voluntary supply-restraint signals",
+        "scope": "Outright Brent; OPEC+ and Saudi quota, pledge and cohesion news repricing expected supply; not verified output or exports.",
+        "subtopics": [
+          "Collective surprise voluntary cut announcement",
+          "Saudi Arabia 1 m bpd extra-cut pledge (July)",
+          "OPEC 'growing rift' cohesion reports",
+          "Quota/pledge vs. delivered barrels"
+        ],
+        "mechanism": "Producer announcements can change the expected supply balance before barrels move. Credible restraint can lift crude, while an alliance rift, weaker compliance or a production increase can unwind that support. Reaction strength: strong and two-sided in decisions and reports. Brent and WTI rose around 7% each at the April surprise-cut reopening, one shared decision. WTI fell 2.3% on a separate OPEC rift report.",
+        "positive_change": {
+          "scenario": "New voluntary cut or pledge (collective or unilateral) reported",
+          "effect": "Expected withdrawal lifts crude before barrels change",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Rift, weak-compliance or quota-increase reports",
+          "effect": "Looser expected discipline pressures crude (WTI -2.3%)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Announced cuts stay priced as expected compliance; implies neither unchanged prices nor an inactive channel.",
+        "ambiguity": "Signals move expectations; output, compliance and exports unverified; the rift's barrel impact unmeasured.",
+        "evidence_limits": "One cut decision across several wire marks; Saudi size from a secondary report; no verified output or compliance data.",
+        "observed_strength": [
+          {
+            "event": "April OPEC+ surprise voluntary cut (one decision, several wires)",
+            "reported_response": "Brent jumped more than $6 to $86.44/bbl; WTI and Brent up around 7% each at the futures reopen; US oil +6% in Asia; later up over 5%",
+            "limits": "Same episode; reopen/Asia windows; not independent returns",
+            "evidence_ids": [
+              26525,
+              26526,
+              26563,
+              26524
+            ]
+          },
+          {
+            "event": "Same episode, Shanghai INE",
+            "reported_response": "INE crude +7.75% to 567 yuan/bbl Monday morning",
+            "limits": "Local benchmark; direction corroboration only",
+            "evidence_ids": [
+              26555
+            ]
+          },
+          {
+            "event": "Saudi pledge of another 1 m bpd from July (June, distinct development)",
+            "reported_response": "Oil jumps, about $1/bbl per secondary report; US energy equities up pre-market",
+            "limits": "Benchmark unspecified; equity gains are downstream confirmation, not a crude return",
+            "evidence_ids": [
+              45566,
+              45721
+            ]
+          },
+          {
+            "event": "WSJ 'growing rift' report",
+            "reported_response": "WTI -2.3% to $76.36",
+            "limits": "Single episode; 'after' attribution",
+            "evidence_ids": [
+              17383
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "OPEC",
+              "OPEC+",
+              "OPEC PLUS",
+              "Saudi Arabia",
+              "Saudi",
+              "Riyadh",
+              "ОПЕК",
+              "ОПЕК+",
+              "Саудовская Арабия",
+              "Саудовской Арабии",
+              "Саудовскую Аравию",
+              "Саудовской Аравией",
+              "Эр-Рияд",
+              "Эр-Рияде",
+              "Эр-Рияда"
+            ],
+            [
+              "output cut",
+              "output cuts",
+              "cut output",
+              "cuts output",
+              "cut production",
+              "cuts production",
+              "production cut",
+              "production cuts",
+              "output reduction",
+              "output reductions",
+              "reduce output",
+              "reduces output",
+              "reduced output",
+              "slash output",
+              "voluntary cut",
+              "voluntary cuts",
+              "voluntary output cuts",
+              "surprise cut",
+              "surprise cuts",
+              "pledge",
+              "pledges",
+              "pledging",
+              "quota cut",
+              "quota cuts",
+              "1 million bpd",
+              "сокращение добычи",
+              "сокращения добычи",
+              "сократить добычу",
+              "сокращает добычу",
+              "добровольное сокращение добычи",
+              "добровольные сокращения",
+              "неожиданное сокращение добычи",
+              "обещание сократить",
+              "обещала сократить",
+              "обещал сократить",
+              "заявила о сокращении",
+              "заявили о сокращении",
+              "квоты",
+              "квоту",
+              "млн баррелей в сутки"
+            ]
+          ],
+          [
+            [
+              "OPEC",
+              "OPEC+",
+              "ОПЕК",
+              "ОПЕК+",
+              "Saudi Arabia",
+              "Saudi",
+              "Саудовская Арабия",
+              "Саудовской Арабии"
+            ],
+            [
+              "rift",
+              "growing rift",
+              "split",
+              "discord",
+              "dispute",
+              "disagreement",
+              "infighting",
+              "compliance",
+              "cheating",
+              "discipline",
+              "break-up",
+              "разлад",
+              "раскол",
+              "разногласия",
+              "спор",
+              "несогласие",
+              "конфликт",
+              "трещина",
+              "соблюдение квот",
+              "нарушение квот",
+              "дисциплина",
+              "распад"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          26525,
+          26526,
+          17383
+        ]
+      },
+      {
+        "id": "us-inventory-surprise-reactions",
+        "name": "Weekly US crude and product inventory surprises",
+        "scope": "Outright Brent; weekly US crude and product stock surprises (EIA, API/industry) vs. expectations.",
+        "subtopics": [
+          "EIA crude draw/build surprises",
+          "Gasoline stock surprises",
+          "API/industry early read",
+          "As-expected vs. mixed data",
+          "Builds trimming ongoing advances"
+        ],
+        "mechanism": "An unexpected inventory draw can lift crude if it signals a tighter balance. Builds or smaller draws can reverse the response. A build may only trim existing gains when other drivers dominate. Reaction strength: material and two-sided in the cited WTI reports. WTI rose 2.3% on a large crude draw and fell 1.8% after a separate unexpected gasoline build.",
+        "positive_change": {
+          "scenario": "Large surprise crude or product draw",
+          "effect": "Implied balance tightens; crude rallies (WTI +1.6%, +2.3% episodes)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Surprise crude or gasoline build",
+          "effect": "Looser implied balance; dip or trimmed gains (WTI -1.8%)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Weekly reporting continues; quiet as-expected or mixed outcomes mean little fresh impulse, not an inactive channel.",
+        "ambiguity": "Headline-level attribution; sessions co-move with other drivers; one mixed-data day stayed higher.",
+        "evidence_limits": "Headline marks without contract specifics; build episodes mostly unmeasured; mixed case uncertain-class.",
+        "observed_strength": [
+          {
+            "event": "EIA large crude-inventory drop",
+            "reported_response": "WTI +1.6% to 2-week-high $74.37",
+            "limits": "Weekly-report window; distinct from the +2.3% episode",
+            "evidence_ids": [
+              25320
+            ]
+          },
+          {
+            "event": "Huge weekly crude draw (separate episode)",
+            "reported_response": "WTI +2.3% to $74.57",
+            "limits": "Distinct episode",
+            "evidence_ids": [
+              42468
+            ]
+          },
+          {
+            "event": "Unexpected gasoline build",
+            "reported_response": "WTI -1.8% at $79.44",
+            "limits": "Product surprise feeding crude",
+            "evidence_ids": [
+              31437
+            ]
+          },
+          {
+            "event": "Same-day API/industry then EIA surprise builds",
+            "reported_response": "Oil dips, then pares gains",
+            "limits": "Unmeasured; one day's sequence",
+            "evidence_ids": [
+              2514,
+              2709
+            ]
+          },
+          {
+            "event": "Surprise crude and gasoline build (separate episode)",
+            "reported_response": "Oil edges lower",
+            "limits": "Unmeasured",
+            "evidence_ids": [
+              37616
+            ]
+          },
+          {
+            "event": "Large weekly crude build",
+            "reported_response": "WTI reduces gains to +1% at $71.55",
+            "limits": "Negative directional response from a positive level; day still net up",
+            "evidence_ids": [
+              40387
+            ]
+          },
+          {
+            "event": "Mixed EIA data",
+            "reported_response": "WTI stays higher, +1.4% at $82.69",
+            "limits": "Uncertain-class source; quiet outcome",
+            "evidence_ids": [
+              29231
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "inventories",
+              "inventory",
+              "stockpiles",
+              "stockpile",
+              "crude stocks",
+              "запасы",
+              "запасов",
+              "запасам",
+              "запасами",
+              "нефтяные запасы",
+              "складские запасы",
+              "запасы нефти",
+              "запасы бензина"
+            ],
+            [
+              "crude",
+              "oil",
+              "gasoline",
+              "distillate",
+              "distillates",
+              "EIA",
+              "API",
+              "Cushing",
+              "Energy Information Administration",
+              "American Petroleum Institute",
+              "industry data",
+              "weekly",
+              "нефти",
+              "нефть",
+              "бензина",
+              "бензин",
+              "АПИ",
+              "Министерство энергетики США",
+              "Министерства энергетики США",
+              "Управление энергетической информации США",
+              "отраслевые данные",
+              "данные АПИ",
+              "еженедельные данные"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          25320,
+          42468,
+          31437
+        ]
+      },
+      {
+        "id": "us-macro-financial-transmission",
+        "name": "US macro data, Fed and dollar transmission to crude",
+        "scope": "Outright Brent; US jobs, CPI, Philly Fed, Fed decisions and dollar moves via growth, rate, USD and risk channels.",
+        "subtopics": [
+          "Jobs reports (Jan 6 and Feb 3 releases)",
+          "CPI releases (as-expected; cooling hike expectations)",
+          "Philly Fed manufacturing index",
+          "Fed decisions and equity risk-off",
+          "Dollar rebound (FX leg)",
+          "Cross-asset risk flows and oil short-covering exhaustion"
+        ],
+        "mechanism": "US releases can reprice demand and interest-rate expectations in opposite directions. A dollar rebound or risk-off trading can weigh on crude even when demand expectations improve. Dovish repricing or weaker USD can reverse that pressure. Positioning can amplify a move, with a reported oil stall after short covering ended. Reaction strength: material and two-sided. WTI rose 2% in the strong-jobs episode and fell 3.1% alongside a separate dollar rebound. The reports do not isolate either channel.",
+        "positive_change": {
+          "scenario": "Strong jobs/growth data, or CPI cooling rate-hike expectations",
+          "effect": "Growth-demand optimism or easier macro conditions lift crude",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Dollar rebound, weak manufacturing data, post-Fed equity risk-off",
+          "effect": "Crude pressured (WTI -3.1%, -1.4%, -0.1% episodes)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Release and Fed calendars continue; held gains after as-expected data mean little fresh impulse, not inactivity.",
+        "ambiguity": "Growth vs. hawkish-USD vs. risk-off channels compete within releases; a hike day ended higher, another fell — dominance unresolved.",
+        "evidence_limits": "'After/as' headline attribution; channels not decomposed within moves; one leg rests on a local INE benchmark.",
+        "observed_strength": [
+          {
+            "event": "Strong US jobs reports (Jan 6 and Feb 3 releases)",
+            "reported_response": "Jan 6: WTI +1.4% at $74.68; Feb 3 (one release, two marks): +2% to $77.42 and +0.5% at $76.24",
+            "limits": "Two releases, three marks; 'after/on/as' attribution",
+            "evidence_ids": [
+              1486,
+              9389,
+              9341
+            ]
+          },
+          {
+            "event": "US inflation data (as-expected CPI; CPI release)",
+            "reported_response": "WTI stays higher +1.5% at $78.59; turns higher +0.1% at $73.75",
+            "limits": "Maintained gains; little fresh impulse",
+            "evidence_ids": [
+              3017,
+              37824
+            ]
+          },
+          {
+            "event": "US CPI cools June-hike expectations (China session)",
+            "reported_response": "INE crude +2.3%; most China commodities opened up",
+            "limits": "Local INE benchmark; macro-pressure narrative",
+            "evidence_ids": [
+              48275
+            ]
+          },
+          {
+            "event": "Philly Fed index lowest since May 2020",
+            "reported_response": "WTI sheds gains, -0.1% to $78.53",
+            "limits": "Small net move; weak-data channel",
+            "evidence_ids": [
+              13087
+            ]
+          },
+          {
+            "event": "Fed raises rates",
+            "reported_response": "WTI stays higher +1.3% at $70.57",
+            "limits": "Held gain, not a measured release reaction; channels not decomposed",
+            "evidence_ids": [
+              23214
+            ]
+          },
+          {
+            "event": "Fed decision with US equities falling",
+            "reported_response": "WTI -1.4% to $68.48",
+            "limits": "Risk-off via equities; joint attribution",
+            "evidence_ids": [
+              48580
+            ]
+          },
+          {
+            "event": "Dollar rebounds slightly",
+            "reported_response": "WTI -3.1% at $72.592",
+            "limits": "Co-move with USD, not an isolated elasticity",
+            "evidence_ids": [
+              20348
+            ]
+          },
+          {
+            "event": "Oil short-covering rally completed",
+            "reported_response": "Oil prices stall",
+            "limits": "No size; state change, not a fresh move",
+            "evidence_ids": [
+              30612
+            ]
+          },
+          {
+            "event": "Equity/bank short covering touted; lack of fresh catalysts",
+            "reported_response": "Oil lifted among pro-risk assets",
+            "limits": "No size; cross-asset spillover, not independent crude positioning; shared attribution",
+            "evidence_ids": [
+              39382
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "jobs report",
+              "jobs data",
+              "jobs growth",
+              "US jobs",
+              "U.S. jobs",
+              "payrolls",
+              "payroll",
+              "nonfarm",
+              "non-farm",
+              "employment report",
+              "employment data",
+              "CPI data",
+              "CPI report",
+              "US CPI",
+              "U.S. CPI",
+              "inflation data",
+              "inflation report",
+              "US inflation",
+              "U.S. inflation",
+              "consumer price index",
+              "Philly Fed",
+              "Philadelphia Fed",
+              "manufacturing index",
+              "ISM",
+              "отчет по занятости",
+              "отчет о занятости",
+              "данные по занятости",
+              "занятость в США",
+              "рост занятости",
+              "новых рабочих мест",
+              "ИПЦ США",
+              "индекс потребительских цен",
+              "инфляция в США",
+              "данные по инфляции",
+              "инфляционные данные",
+              "Филадельфии",
+              "Федеральный резерв Филадельфии",
+              "индекс деловой активности"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "ФРС",
+              "Федеральная резервная система",
+              "Федеральной резервной системы",
+              "Федерального резерва",
+              "Федрезерв"
+            ],
+            [
+              {
+                "kind": "regex",
+                "pattern": "\\brates?\\b",
+                "field": "original"
+              },
+              "decision",
+              "rate decision",
+              "policy decision",
+              "raises rates",
+              "raise rates",
+              "raised rates",
+              "hikes rates",
+              "rate hike",
+              "rate hikes",
+              "rate rise",
+              "rate increase",
+              "lifts rates",
+              "meeting",
+              "подняла ставку",
+              "поднял ставку",
+              "повысила ставку",
+              "повышение ставки",
+              "повышение процентной ставки",
+              "решение по ставке",
+              "решение ФРС",
+              "решение о ставке",
+              "заседание ФРС",
+              "заседание"
+            ]
+          ],
+          [
+            [
+              "dollar",
+              "dollar index",
+              "DXY",
+              "USD",
+              "доллар",
+              "доллара",
+              "доллару",
+              "долларом",
+              "индекс доллара"
+            ],
+            [
+              "rebound",
+              "rebounds",
+              "rebounded",
+              "strengthens",
+              "strengthened",
+              "strengthening",
+              "rises",
+              "rose",
+              "risen",
+              "higher",
+              "firmer",
+              "stronger",
+              "weakens",
+              "weakened",
+              "weaker",
+              "falls",
+              "fell",
+              "softer",
+              "retreats",
+              "укрепился",
+              "укрепилась",
+              "укрепление",
+              "укрепления",
+              "укрепляется",
+              "ослаб",
+              "ослабла",
+              "ослабление",
+              "ослабления",
+              "вырос",
+              "выросла",
+              "снизился",
+              "снизилась",
+              "падает",
+              "падение",
+              "отскок"
+            ]
+          ],
+          [
+            [
+              "short covering",
+              "short-covering",
+              "short cover",
+              "short-cover",
+              "short squeeze",
+              "short-squeeze",
+              "covering of shorts",
+              "speculative positioning",
+              "positioning",
+              "закрытие шортов",
+              "закрытие коротких позиций",
+              "закрытия коротких позиций",
+              "фиксация коротких позиций",
+              "фиксация шортов",
+              "шорт-сквиз",
+              "спекулятивное позиционирование",
+              "позиционирование"
+            ],
+            [
+              "oil",
+              "crude",
+              "Brent",
+              "WTI",
+              "equities",
+              "stocks",
+              "risk assets",
+              "pro-risk",
+              "commodities",
+              "нефть",
+              "нефти",
+              "акции",
+              "акций",
+              "рисковые активы",
+              "сырьевые товары"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          9389,
+          20348,
+          48580
+        ]
+      },
+      {
+        "id": "oil-demand-growth-expectations",
+        "name": "Global oil demand-growth expectations",
+        "scope": "Outright Brent; expected oil-consumption growth from China's recovery, US/EU recession risk and forecast revisions.",
+        "subtopics": [
+          "Weak Chinese data; waning-recovery narrative",
+          "Bank cuts to China growth forecasts",
+          "Re-emerging US demand concerns",
+          "Moody's demand-growth reading (interpretive)",
+          "Offsetting SPR refill support (qualified dependency)",
+          "Agency forecasts as context for expected balances"
+        ],
+        "mechanism": "Weak activity or downward demand revisions can weigh on expected crude consumption. Stronger actual data or upgraded forecasts can reverse that pressure, while government purchases or lower available supply can offset it. Qualified upstream context — US SPR reserve refill plan: State purchases of crude for the reserve add oil demand and can support prices or cushion declines; support could become visible if demand fears ease or purchases accelerate, and fades if the plan stalls. Refill plans and purchases are distinct from deliveries or emergency releases. Reported basis (reported link): A US plan to refill the Strategic Petroleum Reserve was described as price-supportive while demand concerns and China's waning recovery pressured oil; two episodes reported net steady or declining states. Limits: No SPR-attributed price move in isolation; both episodes co-attribute net states to offsetting forces, so the refill's sign and size alone are unresolved; execution volumes are unreported. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: mostly negative in the cited reports. WTI fell 3.1% as US demand concerns returned. Oil extended a decline on weak Chinese data without a quoted move size. Agency outlooks mostly accompanied prior moves or local INE changes.",
+        "positive_change": {
+          "scenario": "Convincing Chinese recovery data or upgraded growth forecasts",
+          "effect": "Demand-growth expectations improve, supporting crude",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Weak Chinese data, forecast cuts, US demand concerns, recession narratives",
+          "effect": "Lower expected growth weighs on crude (WTI -3.1%; unmeasured episodes)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Contested demand narratives and quiet net states reflect offsetting channels, not absent pressure.",
+        "ambiguity": "Regional contributions and co-attributed drivers not separable; the offsetting support's magnitude is unknown.",
+        "evidence_limits": "One quantified episode from an uncertain-class source; other attributions unmeasured; Moody's items are commentary.",
+        "observed_strength": [
+          {
+            "event": "US demand concerns re-emerge",
+            "reported_response": "WTI -3.1% to $76.07",
+            "limits": "Uncertain-class source; underlying driver detail unspecified",
+            "evidence_ids": [
+              13568
+            ]
+          },
+          {
+            "event": "Chinese data threatens demand outlook",
+            "reported_response": "Oil extends slump",
+            "limits": "No size; continuation of a decline",
+            "evidence_ids": [
+              44351
+            ]
+          },
+          {
+            "event": "Banks cut China growth forecasts",
+            "reported_response": "Oil comes off earlier gains",
+            "limits": "No size",
+            "evidence_ids": [
+              49738
+            ]
+          },
+          {
+            "event": "Demand weakness vs. SPR refill (two episodes)",
+            "reported_response": "Oil holds a two-day drop; oil steadies",
+            "limits": "Net quiet states; offsetting support; sizes unreported",
+            "evidence_ids": [
+              38605,
+              39649
+            ]
+          },
+          {
+            "event": "Moody's on the drop since June",
+            "reported_response": "Reduced demand-growth expectations amid US/EU recession risk; short-term China demand decline",
+            "limits": "Interpretive commentary on a prior period; no price response",
+            "evidence_ids": [
+              4297,
+              4300
+            ]
+          },
+          {
+            "event": "IEA warns of higher prices",
+            "reported_response": "Oil holds fourth weekly advance",
+            "limits": "Continuation, not a fresh move; no size; global 'oil' scope",
+            "evidence_ids": [
+              30451
+            ]
+          },
+          {
+            "event": "OPEC sees weaker western oil demand countering growing Chinese demand",
+            "reported_response": "China INE crude -1.9% at the open; energy futures lower",
+            "limits": "Local benchmark; uncertain-class source; shared attribution; not the card's global anchor",
+            "evidence_ids": [
+              20414
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "China",
+              "Chinese",
+              "China's",
+              "Beijing",
+              "Китай",
+              "Китая",
+              "Китаю",
+              "Китае",
+              "китайские",
+              "китайская",
+              "китайских",
+              "китайским",
+              "китайского",
+              "Пекин",
+              "пекинские"
+            ],
+            [
+              "demand",
+              "demand outlook",
+              "demand growth",
+              "growth",
+              "growth forecasts",
+              "recovery",
+              "waning recovery",
+              "economic recovery",
+              "data",
+              "economy",
+              "спрос",
+              "спроса",
+              "спросом",
+              "рост",
+              "роста",
+              "прогнозы роста",
+              "прогноз роста",
+              "прогнозы экономического роста",
+              "восстановление",
+              "восстановления",
+              "восстановлением",
+              "данные",
+              "экономика",
+              "экономики"
+            ]
+          ],
+          [
+            [
+              "demand concerns",
+              "demand worries",
+              "demand fears",
+              "weak demand",
+              "weaker demand",
+              "sluggish demand",
+              "softening demand",
+              "recession risks",
+              "recession risk",
+              "recession fears",
+              "growth fears",
+              "recession",
+              "спроса в США",
+              "американский спрос",
+              "спрос в США",
+              "западный спрос",
+              "спрос на Западе",
+              "ослабление спроса",
+              "снижение спроса",
+              "слабый спрос",
+              "слабеющий спрос",
+              "опасения по поводу спроса",
+              "риск рецессии",
+              "риски рецессии",
+              "рисками рецессии",
+              "рецессия",
+              "рецессии",
+              "рецессии в США",
+              "опасения рецессии",
+              "опасения по поводу роста"
+            ],
+            [
+              "oil",
+              "crude",
+              "Brent",
+              "WTI",
+              "barrel",
+              "barrels",
+              "OPEC",
+              "нефть",
+              "нефти",
+              "баррель",
+              "баррелей",
+              "ОПЕК"
+            ]
+          ],
+          [
+            [
+              "IEA",
+              "International Energy Agency",
+              "OPEC",
+              "OPEC+",
+              "МЭА",
+              "Международное энергетическое агентство",
+              "Международного энергетического агентства",
+              "ОПЕК",
+              "ОПЕК+",
+              "отчет ОПЕК",
+              "отчёт ОПЕК",
+              "доклад ОПЕК",
+              "месячный отчет ОПЕК",
+              "месячный доклад ОПЕК"
+            ],
+            [
+              "warns",
+              "warned",
+              "warning",
+              "sees",
+              "saw",
+              "forecasts",
+              "forecast",
+              "outlook",
+              "report",
+              "monthly report",
+              "higher prices",
+              "expects",
+              "cut forecast",
+              "raised forecast",
+              "lowered forecast",
+              "revised",
+              "предупреждает",
+              "предупредило",
+              "предупредил",
+              "предупреждение",
+              "ожидает",
+              "прогнозирует",
+              "прогноз",
+              "прогнозы",
+              "видит",
+              "отчет",
+              "отчёт",
+              "месячный отчет",
+              "доклад",
+              "рост цен",
+              "повышения цен",
+              "снизила прогноз",
+              "повысила прогноз",
+              "пересмотрела прогноз"
+            ]
+          ],
+          [
+            [
+              "SPR",
+              "Strategic Petroleum Reserve",
+              "strategic petroleum reserve",
+              "US SPR",
+              "US reserve",
+              "СПР",
+              "стратегический нефтяной резерв",
+              "стратегического нефтяного резерва",
+              "стратегический резерв",
+              "резерв США"
+            ],
+            [
+              "refill",
+              "refill plan",
+              "refills",
+              "refilling",
+              "reserve fill",
+              "fill",
+              "fills",
+              "filling",
+              "purchase",
+              "purchases",
+              "purchasing",
+              "buys",
+              "buying",
+              "replenish",
+              "replenishment",
+              "пополнение",
+              "пополнения",
+              "пополнению",
+              "закупки",
+              "закупок",
+              "закупку",
+              "покупка",
+              "покупки",
+              "план пополнения"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          44351,
+          13568,
+          39649
+        ]
+      },
+      {
+        "id": "russia-instability-risk-premium",
+        "name": "Political risk to crude export availability",
+        "scope": "Expected availability of politically exposed crude exports.",
+        "subtopics": [
+          "Russian instability and potentially disrupted exports",
+          "Iran sanctions relief and the denial of a possible deal",
+          "Urals price-cap and buyer competition as qualified context"
+        ],
+        "mechanism": "Political instability or continued sanctions can support crude when traders expect fewer accessible export barrels. Credible relief or evidence that shipments continue can reverse the premium. Reaction strength: unmeasured. Oil advanced amid Russian instability and demand concerns. WTI was still down 1.5% after trimming its decline on an Iran-deal denial. The denial response was unmeasured, and Urals cap pricing does not establish a Brent sensitivity.",
+        "positive_change": {
+          "scenario": "An enforcement or political development threatens access to existing exports",
+          "effect": "Crude can gain on a scarcity premium",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Verified continued export access or credible sanctions relief",
+          "effect": "Expected supply can rise and the premium can fade",
+          "basis": "inferred"
+        },
+        "business_as_usual": "The price effect depends on expected access and evidence about actual delivery.",
+        "ambiguity": "Observed responses are shared, partial or unmeasured. Political disruption and buyer behavior need not reduce actual flows.",
+        "evidence_limits": "Three episode references. No documented lost barrels, isolated benchmark reaction, or move window for this mechanism.",
+        "observed_strength": [
+          {
+            "event": "Instability in Russia; growth fears dominate",
+            "reported_response": "Oil advances",
+            "limits": "No size; benchmark unspecified; jointly attributed with growth fears",
+            "evidence_ids": [
+              51528
+            ]
+          },
+          {
+            "event": "White House denies report of a possible Iran deal",
+            "reported_response": "WTI trims its decline, down 1.5% at $71.45",
+            "limits": "Trimmed loss, not a gain; denial-attributed recovery unmeasured; report's pressure inferred",
+            "evidence_ids": [
+              47054
+            ]
+          },
+          {
+            "event": "Urals climbs above the price cap as buyers compete",
+            "reported_response": "Brent price rises, per sources",
+            "limits": "Unmeasured; co-reported/shared attribution; Urals is a grade price, not the target benchmark",
+            "evidence_ids": [
+              27583
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Russia",
+              "Russian",
+              "Russia's",
+              "Moscow",
+              "Kremlin",
+              "Putin",
+              "Prigozhin",
+              "Wagner",
+              "Россия",
+              "России",
+              "Россию",
+              "Россией",
+              "российские",
+              "российская",
+              "российских",
+              "российского",
+              "Москва",
+              "Москве",
+              "Москвы",
+              "Кремль",
+              "Кремля",
+              "Кремле",
+              "Путин",
+              "Путина",
+              "Путину",
+              "Путиным",
+              "Пригожин",
+              "Пригожина",
+              "Пригожину",
+              "Вагнер",
+              "ЧВК"
+            ],
+            [
+              "instability",
+              "unrest",
+              "uprising",
+              "mutiny",
+              "coup",
+              "rebellion",
+              "revolt",
+              "turmoil",
+              "crisis",
+              "protests",
+              "mercenaries",
+              "нестабильность",
+              "нестабильности",
+              "нестабильностью",
+              "беспорядки",
+              "волнения",
+              "мятеж",
+              "мятежа",
+              "восстание",
+              "восстания",
+              "переворот",
+              "переворота",
+              "турбулентность",
+              "кризис",
+              "кризиса",
+              "протесты",
+              "наемники"
+            ]
+          ],
+          [
+            [
+              "Iran",
+              "Iranian",
+              "Iran's",
+              "Tehran",
+              "Иран",
+              "Ирана",
+              "Ирану",
+              "Ираном",
+              "иранские",
+              "иранская",
+              "иранской",
+              "иранских",
+              "Тегеран",
+              "Тегерана",
+              "Тегеране",
+              "Тегерану"
+            ],
+            [
+              "deal",
+              "nuclear deal",
+              "sanctions relief",
+              "sanctions",
+              "sanctions easing",
+              "nuclear talks",
+              "talks",
+              "agreement",
+              "denies",
+              "denial",
+              "сделка",
+              "сделки",
+              "сделку",
+              "сделкой",
+              "ядерная сделка",
+              "ядерной сделки",
+              "ядерную сделку",
+              "снятие санкций",
+              "смягчение санкций",
+              "санкции",
+              "санкций",
+              "санкциями",
+              "переговоры",
+              "переговоров",
+              "ядерные переговоры",
+              "соглашение",
+              "соглашения",
+              "отрицает",
+              "опроверг"
+            ]
+          ],
+          [
+            [
+              "Urals",
+              "Urals crude",
+              "Urals oil",
+              "Urals discount",
+              "Urals premium",
+              "Юралс",
+              "нефть Юралс",
+              "нефти Юралс",
+              "Юралса",
+              "дисконт Юралс"
+            ]
+          ],
+          [
+            [
+              "price cap",
+              "price caps",
+              "price ceiling",
+              "oil price cap",
+              "ценовой потолок",
+              "ценового потолка",
+              "потолок цен",
+              "потолка цен",
+              "предельная цена",
+              "предельной цены",
+              "ценовое ограничение",
+              "ценового ограничения",
+              "лимит цены"
+            ],
+            [
+              "oil",
+              "crude",
+              "Brent",
+              "Urals",
+              "Russian oil",
+              "нефть",
+              "нефти",
+              "Brent",
+              "Юралс",
+              "российской нефти",
+              "российская нефть"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          51528,
+          47054,
+          27583
+        ]
+      },
+      {
+        "id": "cold-weather-refinery-outages",
+        "name": "Refinery disruptions and product tightness",
+        "scope": "Outright Brent; weather-driven refinery run cuts with two-way product-tightness vs. crude-demand effects.",
+        "subtopics": [
+          "Refineries slowing more than forecast in a cold spell",
+          "Product tightness vs. lost crude runs",
+          "Restart / weather normalization"
+        ],
+        "mechanism": "Refinery slowdowns can tighten products and support crude if the broader complex rallies. They also reduce direct crude intake, which can offset that support. Normal weather or restored runs can unwind the balance change. Reaction strength: one WTI gain of 1.4% as refineries slowed more than forecast in a cold spell. The contribution of each path is unmeasured.",
+        "positive_change": {
+          "scenario": "Refineries slow more than forecast in cold weather",
+          "effect": "Product tightness bids the complex (WTI +1.4%)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Deeper or prolonged outages",
+          "effect": "Lost crude runs can outweigh product tightness",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Seasonal weather and run variability continue; ongoing outages don't imply unchanged prices.",
+        "ambiguity": "Product-tightness vs. crude-run-loss channels not decomposed within the single move.",
+        "evidence_limits": "Single episode; net attribution only; no product-price, run or weather data supplied.",
+        "observed_strength": [
+          {
+            "event": "Refineries slowed more than forecast during a cold spell",
+            "reported_response": "WTI +1.4% at $73.83",
+            "limits": "Single episode; net effect despite the opposing crude-demand path",
+            "evidence_ids": [
+              1145
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "refinery",
+              "refineries",
+              "refining",
+              "refinery runs",
+              "refinery outage",
+              "refinery outages",
+              "refinery slowdown",
+              "refining capacity",
+              "НПЗ",
+              "нефтеперерабатывающие заводы",
+              "нефтеперерабатывающих заводов",
+              "нефтепереработка",
+              "нефтепереработки",
+              "переработка нефти",
+              "переработки нефти",
+              "заводы"
+            ],
+            [
+              "cold spell",
+              "cold weather",
+              "cold snap",
+              "freezing",
+              "freeze",
+              "frost",
+              "storm",
+              "hurricane",
+              "flooding",
+              "blizzard",
+              "outage",
+              "outages",
+              "shutdown",
+              "shutdowns",
+              "slowdown",
+              "slowed",
+              "slows",
+              "restart",
+              "turnaround",
+              "maintenance",
+              "морозы",
+              "морозов",
+              "мороза",
+              "заморозки",
+              "холодная погода",
+              "холодов",
+              "холода",
+              "шторм",
+              "ураган",
+              "наводнение",
+              "остановка",
+              "остановке",
+              "остановки",
+              "остановок",
+              "простой",
+              "простои",
+              "авария",
+              "аварии",
+              "ремонт",
+              "снижение загрузки"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          1145
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Brent-specific quantified responses appear only for the OPEC+ surprise cut; other episodes are WTI, generic 'oil' or local INE marks, so documented sensitivity is narrower than the Brent target.",
+      "No supplied evidence verifies OPEC+ output, compliance or exports against announced quotas; only expectation-channel reactions are documented.",
+      "The Russia-instability advance is unmeasured and jointly attributed with growth fears; risk-premium size and export-flow status are unknown.",
+      "US SPR refill shows no isolated target response; only the offset structure inside demand-weakness episodes is documented.",
+      "The agency-outlook bearish leg rests on a local INE open with shared attribution and uncertain-class sourcing; the IEA warning's underlying driver is undocumented.",
+      "Urals-above-cap has one source dispatch, an unmeasured co-reported Brent rise and no flow or enforcement data.",
+      "Demand-side and macro-financial channels are frequently co-attributed within single moves; relative dominance is not measurable from these wires.",
+      "Russian retrieval surface forms beyond listed literals are unresolved vocabulary; no global normalization is assumed."
+    ]
+  },
+  "retrieval_config": {
+    "version": "oil-direct-retrieval-v2",
+    "asset": "oil",
+    "direct_asset_retrieval": {
+      "version": "oil-direct-mention-v2",
+      "asset": "oil",
+      "scope": "Candidate admission only. A narrow crude branch remains eligible in MarketFeed wraps that also discuss vegetable oils. Generic oil prices or futures require food-oil exclusions.",
+      "keyword_rules": [
+        [
+          [
+            "Brent crude",
+            "Brent oil",
+            "Brent futures",
+            "Brent",
+            "WTI",
+            "crude oil",
+            "crude futures",
+            "West Texas Intermediate",
+            "BRN1!",
+            "BR1!",
+            "CL1!",
+            "USOIL",
+            "UKOIL",
+            "нефть",
+            "нефти",
+            "нефть марки Brent",
+            "цены на нефть"
+          ]
+        ],
+        {
+          "include": [
+            [
+              "oil prices",
+              "oil futures"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "palm oil",
+                "soybean oil",
+                "sunflower oil",
+                "vegetable oil",
+                "cooking oil",
+                "olive oil",
+                "coconut oil",
+                "rapeseed oil"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

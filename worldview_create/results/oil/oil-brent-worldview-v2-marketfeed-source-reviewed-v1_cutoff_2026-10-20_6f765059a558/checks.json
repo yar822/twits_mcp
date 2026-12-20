@@ -1,0 +1,138 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 37,
+  "word_budgets": [
+    {
+      "id": "us-iran-war-risk-premium",
+      "name": "US-Iran war escalation and peace-deal cycle",
+      "narrative_words": 681,
+      "observed_strength_words": 217,
+      "over180": true,
+      "evidence_limits_words": 24
+    },
+    {
+      "id": "hormuz-red-sea-transit",
+      "name": "Strait of Hormuz and Red Sea transit status",
+      "narrative_words": 229,
+      "observed_strength_words": 234,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "gulf-energy-infrastructure-outages",
+      "name": "Middle East production and export infrastructure attacks and outages",
+      "narrative_words": 246,
+      "observed_strength_words": 239,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "iran-oil-sanctions-exports",
+      "name": "Oil export restrictions and sales licenses",
+      "narrative_words": 208,
+      "observed_strength_words": 108,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "russia-ukraine-energy-supply",
+      "name": "Russia-Ukraine energy war and Russian supply flows",
+      "narrative_words": 208,
+      "observed_strength_words": 90,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "opec-output-policy",
+      "name": "OPEC+ output policy and membership changes",
+      "narrative_words": 183,
+      "observed_strength_words": 99,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "us-crude-inventory-eia",
+      "name": "US weekly crude inventory surprises",
+      "narrative_words": 156,
+      "observed_strength_words": 113,
+      "over180": false,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "emergency-reserve-releases",
+      "name": "Emergency stocks and fuel supply policy",
+      "narrative_words": 199,
+      "observed_strength_words": 106,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "us-china-trade-oil-demand",
+      "name": "US-China trade diplomacy and oil demand expectations",
+      "narrative_words": 179,
+      "observed_strength_words": 50,
+      "over180": false,
+      "evidence_limits_words": 12
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "vegetable_oil",
+          "text": "PALM OIL FUTURES RISE ON LOWER HARVEST ESTIMATES",
+          "event_class": "vegetable_oil",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "generic_bank",
+          "text": "BANK CUTS MORTGAGE RATES",
+          "event_class": "generic_bank",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "stock_only",
+          "text": "OIL PRODUCER SHARES RISE AFTER CEO APPOINTMENT",
+          "event_class": "stock_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gas_only",
+          "text": "LNG EXPORT TERMINAL REOPENS",
+          "event_class": "gas_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "2527048f65c8df21082c7889b0a29d3809bdfb9e4add4b3ce45d9d2723aa6513",
+  "suite_sha256": "0ca8efa0a6934f2da3fee5eb00041509049b5109db7c21280c2297fbf0f19a28"
+}

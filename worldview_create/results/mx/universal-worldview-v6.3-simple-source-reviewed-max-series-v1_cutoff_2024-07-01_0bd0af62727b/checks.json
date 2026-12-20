@@ -1,0 +1,201 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "e58bb06279c5a4b4674c81ca4ba2190c1704cf2e1b4176098e0380b974229422",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "divcycle"
+      ],
+      "actual_topics": [
+        "divcycle"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "divcycle"
+      ],
+      "actual_topics": [
+        "divcycle"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "divcycle"
+      ],
+      "actual_topics": [
+        "divcycle"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "cbrrate"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "cbrrate"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 8,
+  "all_selected_originals": [
+    {
+      "source_id": 31327,
+      "origin_source_id": "markettwits:271115",
+      "source_text_sha256": "629bee10a171939c56de047fa559a03eed3a07907b83c90aa221c28d2ab53713",
+      "candidate": true,
+      "topic_ids": [
+        "oil"
+      ]
+    },
+    {
+      "source_id": 33835,
+      "origin_source_id": "markettwits:273913",
+      "source_text_sha256": "e1d88c9cffa47bc0651d53fde6adfe4ae3b8394da15c89e718be27b03ef80e6e",
+      "candidate": true,
+      "topic_ids": [
+        "divcycle"
+      ]
+    },
+    {
+      "source_id": 35490,
+      "origin_source_id": "markettwits:275742",
+      "source_text_sha256": "9476600a4e0940756a6c0d00050e093261cf7cf4f7279bb6d83979a3e8c2f45f",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 36062,
+      "origin_source_id": "markettwits:276410",
+      "source_text_sha256": "a669ee54a32eb05f7b7b3d2cd3bea3bbbc31e836654fdeb295e4685f01affec2",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions"
+      ]
+    },
+    {
+      "source_id": 36202,
+      "origin_source_id": "markettwits:276564",
+      "source_text_sha256": "bac9a55b711683c0238d1d186e7e8d4704ce8e89aee66c5feb2fef6968493ec5",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions"
+      ]
+    },
+    {
+      "source_id": 37371,
+      "origin_source_id": "markettwits:277905",
+      "source_text_sha256": "60dd1924bbfa0d7b8b7f39c627de03a13bdda5abd642c8c2572e974e548b1b28",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 39713,
+      "origin_source_id": "markettwits:280519",
+      "source_text_sha256": "8e6933bfeba6dde2d7104ac0b01c5f45cf7b703b62fa124a31bc44afa8e8a4d9",
+      "candidate": true,
+      "topic_ids": [
+        "divcycle"
+      ]
+    },
+    {
+      "source_id": 42964,
+      "origin_source_id": "markettwits:284167",
+      "source_text_sha256": "b3e508014609541cdf8fab0aca17c37c60fc9a836a9ffc2e57b81eb5a194334b",
+      "candidate": true,
+      "topic_ids": [
+        "divcycle"
+      ]
+    },
+    {
+      "source_id": 43171,
+      "origin_source_id": "markettwits:284392",
+      "source_text_sha256": "6c7a3f576e8647a812f72e2e1f57e4142c72de5923cf127cf26086c1105dab60",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 45010,
+      "origin_source_id": "markettwits:286421",
+      "source_text_sha256": "01c41cc5657107dbb0d53079585acca5d1bd3bc45d566c1b3016f4fdf04c4e75",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 45824,
+      "origin_source_id": "markettwits:287306",
+      "source_text_sha256": "c0fdfb3fdf10785299546914db634d405e680c42c3e748dd7d0a7e0da0092c0a",
+      "candidate": true,
+      "topic_ids": [
+        "divcycle"
+      ]
+    }
+  ],
+  "candidate_packet_count": 11,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

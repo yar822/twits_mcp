@@ -1,20 +1,6 @@
 {
-  "schema": "relay-pending-release-v2",
-  "release": "relay-1.9.1",
-  "expected_selector_sha256": "ca09f04c3e7482bf581d1d5c40471bfdead2c24dc27b80f42333e895fae4a9a4",
-  "reason": "Set Claude CLI and Codex CLI to ten initial concurrent calls with caps of fifteen",
-  "provider_migrations": [
-    {
-      "backend": "claude_cli",
-      "profile_file": "config/relay_provider_policies_v6.json",
-      "expected_sha256": "57ea680f316043d1334c7ec9caee828b7564e7c4ee3c78820f8a9712d945824c",
-      "start_at_initial": true
-    },
-    {
-      "backend": "codex_cli",
-      "profile_file": "config/relay_provider_policies_v6.json",
-      "expected_sha256": "57ea680f316043d1334c7ec9caee828b7564e7c4ee3c78820f8a9712d945824c",
-      "start_at_initial": true
-    }
-  ]
+  "schema": "relay-pending-release-v1",
+  "release": "relay-1.10.0",
+  "expected_selector_sha256": "de415ef136a0597d256437a3d657c8fb3d644269649ccb34523e51fb1e3f0dfc",
+  "reason": "Recover configured Z.ai 429/1308 and 1310 stops after quota and live model verification"
 }

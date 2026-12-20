@@ -1,0 +1,411 @@
+{
+  "schema_version": "active-workflows-v2",
+  "revision": 5,
+  "last_updated_at_utc": "2026-12-08T17:34:43.676063Z",
+  "last_used_at_utc": null,
+  "last_use": null,
+  "resources": {
+    "settings_resolver": {
+      "path": "src/twits_mcp/workflow_settings.py",
+      "sha256": "56df5fc2bc4b28735f35afac90ea453eb3fdbac970dc7d334ba4afab67a790dc",
+      "snapshot": "copy",
+      "version": "active-workflows-v2"
+    },
+    "backend_execution_py": {
+      "path": "llm_backend/execution.py",
+      "sha256": "830fde8d6a9bc10cfa1246aaef2cc5d93d485c46d5a624a6667f3b193a67943f",
+      "snapshot": "copy"
+    },
+    "backend_files_py": {
+      "path": "llm_backend/files.py",
+      "sha256": "24dd19ff4f6af1757803511b200fa82674ba24e742b5188bebdc447d82cb5611",
+      "snapshot": "copy"
+    },
+    "backend_parsing_py": {
+      "path": "llm_backend/parsing.py",
+      "sha256": "03e989334c422fffb1e5f15167575d0189a66703afaec8f56e9a03eded2318bf",
+      "snapshot": "copy"
+    },
+    "backend_prompt_layout_py": {
+      "path": "llm_backend/prompt_layout.py",
+      "sha256": "eed7639d017d42e777f0d0c0eecdeff60da0c729e5df46ce34e436db6ca585d4",
+      "snapshot": "copy"
+    },
+    "backend_rate_limit_py": {
+      "path": "llm_backend/rate_limit.py",
+      "sha256": "191bb765ffe9f789d411fd66a4acdc44d8445a1dba8e2fb5a4fd765058640636",
+      "snapshot": "copy"
+    },
+    "backend_adapters_cli_rate_limit_cjs": {
+      "path": "llm_backend/adapters/cli_rate_limit.cjs",
+      "sha256": "aaf31afab43aa6b007583e8d2214ef74b7b73b6a3699329530fb8fee38e43bbb",
+      "snapshot": "copy"
+    },
+    "backend_adapters_cli_rate_bridge_cjs": {
+      "path": "llm_backend/adapters/cli_rate_bridge.cjs",
+      "sha256": "8d36adb7916a00602d57097378f92e1e5d003ff0824be60d3f16e906914280e1",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_py": {
+      "path": "llm_backend/adapters/zcode.py",
+      "sha256": "7c62f50edcada4c0ea1b4d6b1ddebd90e0da04597ee9b1886ae295775e51535e",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_key_guard_cjs": {
+      "path": "llm_backend/adapters/zcode_key_guard.cjs",
+      "sha256": "770b07b6d05b37de93ba1869fbd3a191b49862e722a16461573c038a5dff7d12",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_rate_limit_cjs": {
+      "path": "llm_backend/adapters/zcode_rate_limit.cjs",
+      "sha256": "7e9145f50412316c081f2a55a871086d6889c5cc9336c1c5957f51a275504307",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_stream_py": {
+      "path": "llm_backend/adapters/zcode_stream.py",
+      "sha256": "f2c905dd251a1c64173d611c772cdffe2da0af4fea2d86d1d139b920e68f1e4b",
+      "snapshot": "copy"
+    },
+    "backend_adapters_zcode_stream_cjs": {
+      "path": "llm_backend/adapters/zcode_stream.cjs",
+      "sha256": "f6c82058592b8fd5f2542514ede08e2e4755e7004f4f0b6bc1b5c2b93447c7ed",
+      "snapshot": "copy"
+    },
+    "backend_pool": {
+      "path": "llm_backend/pool.py",
+      "sha256": "b4f19296fd5e8ef65801879b0ab02447e15597192e9a9e41b75ea9722457f14e",
+      "snapshot": "copy"
+    },
+    "background_selection_harness": {
+      "path": "worldview_create/evidence_selection.py",
+      "sha256": "dbc68b102b11f4114c726d37e1aa219a40c3b81ef01cdaf469cba51ac2f4e251",
+      "snapshot": "copy",
+      "version": "source-evidence-selection-v2.11"
+    },
+    "message_loader": {
+      "path": "src/twits_mcp/message_loader_v2.py",
+      "sha256": "0e59e16e3e69840eb1cfe654e7ecf86c670f7fa3fd8356cde88a66033d612192",
+      "snapshot": "copy"
+    },
+    "message_loader_guide": {
+      "path": "docs/shared_message_loader.md",
+      "sha256": "54fc43776898843e4257e72b640cb3ef7a7fe88a67b630fa3f264e73571c404a",
+      "snapshot": "copy"
+    },
+    "backend_relay_transport": {
+      "path": "config/relay_transport.json",
+      "sha256": "0bd2b495cada084cdbaa0dcc62e6898d69a5df3e80d0f8882c3abb0f7bc3042b",
+      "snapshot": "copy"
+    },
+    "backend_scheduler_profile": {
+      "path": "config/workflow_request_recovery_v1.json",
+      "sha256": "67b351326f6bb022f50fd51fe09c54ed686d8710c05e5c128f005b1ebca0657f",
+      "snapshot": "copy"
+    },
+    "background_candidate_harness": {
+      "path": "worldview_create/evidence_candidates_universal_v11.py",
+      "sha256": "2bec7d518795b3c37d93cca4ddc9ba17d442db929887218c4490202c7c47eb41",
+      "snapshot": "copy"
+    },
+    "background_selection_preparer": {
+      "path": "worldview_create/evidence_selection_universal_v1.py",
+      "sha256": "f9ca698be25fba4353ac9ea609d30fe321840f6d31df5e81259e577768c992a9",
+      "snapshot": "copy"
+    },
+    "background_selection_prompt": {
+      "path": "config/worldview_construction/background_explained_response_v2.txt",
+      "sha256": "922a45180b4fb6d41fda7b715d91544a49b72ae186f8fc69f5004d3d779b8d6b",
+      "snapshot": "copy"
+    },
+    "background_mechanism_asset_settings": {
+      "path": "config/worldview_construction/usdrub_background_asset_v3_response_only.json",
+      "sha256": "880815c47e96745a7266b7fb4e61920fbcce75e0425d75ef18a401027a34b30e",
+      "snapshot": "copy"
+    },
+    "background_runner_universal_v1": {
+      "path": "worldview_create/background_job_universal_v14.py",
+      "sha256": "40408dcb74a03171d0f62e6f7333c0d6e2f61a8f7aaa980f5e8244984f805ed8",
+      "snapshot": "copy"
+    },
+    "background_reuse_v1": {
+      "path": "worldview_create/background_reuse_universal_v11.py",
+      "sha256": "760dd22d1b1d7ea8c94612d825fa2c6d7a9c85c09c18aab659d8a57cf688690b",
+      "snapshot": "copy"
+    },
+    "background_recovery_v1": {
+      "path": "worldview_create/background_recovery_v1.py",
+      "sha256": "34e6d346fd59e24ad20e3df99850967a1ac292e6c6bc5e2c69e646d36a2f1dfe",
+      "snapshot": "copy"
+    },
+    "background_stage_transport": {
+      "path": "llm_backend/relay_stage_transport_background_v2.py",
+      "sha256": "75e102eda627cf8a9bd26d9e7f3947e769495bb0c3cd815e8b6eda0a2e8c0ae9",
+      "snapshot": "copy"
+    },
+    "workflow_selection": {
+      "path": "src/twits_mcp/workflow_selection.py",
+      "sha256": "ea7e10ae1bb860f51c198320ba95532deee017977c1ee4209c9a7173a145917f",
+      "snapshot": "copy"
+    },
+    "terminal_sse_client": {
+      "path": "llm_backend/sse_terminal_response_v1.py",
+      "sha256": "03bd0c4cf275a8557caaa034829a80081990e77878adfeb6e6415556a2477cd3",
+      "snapshot": "copy"
+    },
+    "terminal_reconcile_code": {
+      "path": "worldview_create/background_terminal_reconcile_v1.py",
+      "sha256": "6d5fd3b552756e832965385c574bb087dd945b66165ac3a78c8c6aa0bad10888",
+      "snapshot": "copy"
+    },
+    "source_profile": {
+      "path": "config/message_sources/mx_markettwits_v1.json",
+      "sha256": "b0d70110ea8332a8cc3dc8bc37106e6eefdea4de995c33374437ab20c3c9f0d9",
+      "snapshot": "copy"
+    },
+    "candidate_profile": {
+      "path": "research/background_reviews/usdrub_10x_inference_bindings_20261208_v1/markettwits_casepack_profile.json",
+      "sha256": "e9d27bb606757177f29757f1ec408df66679dc89f80c76f19cbb48bcacb30f83",
+      "snapshot": "copy"
+    },
+    "usdrub_two_source_runner": {
+      "path": "worldview_create/background_two_source_v2.py",
+      "sha256": "dc490a93e00cd8bbca9696e8b2cbe5da3385a716f67727c3d8e21ca8fa74261f",
+      "snapshot": "copy"
+    },
+    "usdrub_markettwits_loader": {
+      "path": "src/twits_mcp/message_loader_v2.py",
+      "sha256": "0e59e16e3e69840eb1cfe654e7ecf86c670f7fa3fd8356cde88a66033d612192",
+      "snapshot": "copy"
+    },
+    "usdrub_mt_policy": {
+      "path": "config/filter_markettwits.json",
+      "sha256": "d2aeb4bf04bc85ec4fe3c7881a767403f81a6311af9c2a5eddbfe1dbda4c6295",
+      "snapshot": "copy"
+    },
+    "usdrub_mt_filter_implementation": {
+      "path": "src/twits_mcp/markettwits_filter_pipeline_v1.py",
+      "sha256": "6564e4d1ee0e3ae3728e0c2519294b6af21225c89e13e2d6b2eeebac0a15a40d",
+      "snapshot": "copy"
+    },
+    "usdrub_retrieval_rules": {
+      "path": "config/worldview_construction/usdrub_background_retrieval_v1.json",
+      "sha256": "525c4a546e53c67040acd857aeaa023c90f349aaae21722707d4ed201a7df760",
+      "snapshot": "copy"
+    },
+    "usdrub_retrieval_code": {
+      "path": "worldview_create/background_exchange_rate_candidates_v1.py",
+      "sha256": "e55ae5142d03db79f0a00da0fcabb3bed9c0e6aa21eaeaa342ca3b29a54ac7ad",
+      "snapshot": "copy"
+    },
+    "usdrub_retrieval_proof": {
+      "path": "research/background_reviews/usdrub_background_retrieval_20261208_v1/summary.json",
+      "sha256": "f624def41972d212024e6f026f35b7bde5a98fae7b1cf7e066b7aafdc8f735ac",
+      "snapshot": "copy"
+    },
+    "usdrub_markettwits_source": {
+      "path": "config/message_sources/mx_markettwits_v1.json",
+      "sha256": "b0d70110ea8332a8cc3dc8bc37106e6eefdea4de995c33374437ab20c3c9f0d9",
+      "snapshot": "copy"
+    },
+    "usdrub_markettwits_frozen_candidates": {
+      "path": "research/background_reviews/usdrub_10x_review_20261208_v1/casepack/markettwits_candidates.json",
+      "sha256": "3eef22191ebbdd95e0890bb0c01791385c5fe26d0bbd6199c06c28cfec8d81d5",
+      "snapshot": "copy"
+    },
+    "usdrub_markettwits_candidate_profile": {
+      "path": "config/worldview_construction/usdrub_background_casepack_v2_5x_markettwits.json",
+      "sha256": "bd187ed271e531847fd3d5321a09e81d46592efc0901dbe49507b6637955cff2",
+      "snapshot": "copy"
+    },
+    "usdrub_marketfeed_source": {
+      "path": "config/message_sources/mx_marketfeed_v1.json",
+      "sha256": "021e29a76f8c5bc51f7a6ef3958113d8988f62ea080d24bf45e44eb7494eadae",
+      "snapshot": "copy"
+    },
+    "usdrub_marketfeed_frozen_candidates": {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/casepack_v2/marketfeed_candidates.json",
+      "sha256": "f876ed15b2f8d12189ced7dab5edf493b3a7ae812cb9d57fb345d753afb9c46b",
+      "snapshot": "copy"
+    },
+    "usdrub_marketfeed_candidate_profile": {
+      "path": "config/worldview_construction/usdrub_background_casepack_v2_5x_marketfeed.json",
+      "sha256": "0957b8f15d62cb7914478f4703d32a15c1458b4d9e7a4999f6e2af523348fec1",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_rank_summary": {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/casepack_v2/summary.json",
+      "sha256": "c8e3a0e55f11185e56251209dd076d1319e62f6f94819a418c28289ea532290c",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_rank_profile": {
+      "path": "config/worldview_construction/usdrub_background_review_5x_selection_v2.json",
+      "sha256": "cc3621a99fa2745bb29cc966ee26710a996671eba031a1528b97e03a8ccf2c15",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_high_recall_profile": {
+      "path": "config/worldview_construction/usdrub_background_review_high_recall_v1.json",
+      "sha256": "de6eff1b028db47c147a4bf6a13ef4bd5c482fbd7fdb3a30ee08a154ee6fe81a",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_context_profile": {
+      "path": "config/worldview_construction/usdrub_background_review_context_v1.json",
+      "sha256": "2fdf1ccd1c0c76caa4db81ba75cffa620591744b03f4caa4fe4a58082f6789e0",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_rank_code": {
+      "path": "worldview_create/background_exchange_rate_review_casepack_v1.py",
+      "sha256": "3fc894dac929828e6d4534c3844d4de213ecb25f67d44ce8124452d70c13c944",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_scan_code": {
+      "path": "worldview_create/background_exchange_rate_typed_probe_v1.py",
+      "sha256": "74c7511d2529aff4278e57fa6d6fb231383f285f2685dbde70420376d645df1d",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_marketfeed_scan": {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/marketfeed_scan.json",
+      "sha256": "afdd336c01a342f200abf71d7364395fb39810da3bfa1eb234b37c366e75990b",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_markettwits_scan": {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/markettwits_scan.json",
+      "sha256": "5ef078f6689e56fde9a37aba939991dacd1896901be5c679ab365cd81ea0207f",
+      "snapshot": "copy"
+    },
+    "usdrub_5x_markettwits_context_scan": {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/context/markettwits_scan.json",
+      "sha256": "92fdb6ee935aecd6e9761d987022b413fcb9a728fc280dd45657866c0c7b55ef",
+      "snapshot": "copy"
+    },
+    "usdrub_exact_reuse": {
+      "path": "research/background_reviews/usdrub_10x_inference_bindings_20261208_v1/markettwits_exact_reuse.json",
+      "sha256": "3acd7a1217823570e9867dc5e13f24802756f625a6c714e74b57ddcfd5a50d31",
+      "snapshot": "copy"
+    },
+    "usdrub_10x_selection_proof": {
+      "path": "research/background_reviews/usdrub_10x_review_20261208_v1/casepack/summary.json",
+      "sha256": "10f9ecd8eb4736612dba2e22d618ba3bdb34980dba6163de6d09dced4d805b8f",
+      "snapshot": "copy"
+    }
+  },
+  "instruments": {
+    "si": {
+      "revision": 5,
+      "last_updated_at_utc": "2026-12-08T17:34:43.676063Z",
+      "last_used_at_utc": null,
+      "last_use": null,
+      "workflows": {
+        "asset_background": {
+          "version": "universal-background-selection-v1",
+          "validation_status": "authorized_10x_candidate_review",
+          "resources": [
+            "settings_resolver",
+            "backend_execution_py",
+            "backend_files_py",
+            "backend_parsing_py",
+            "backend_prompt_layout_py",
+            "backend_rate_limit_py",
+            "backend_adapters_cli_rate_limit_cjs",
+            "backend_adapters_cli_rate_bridge_cjs",
+            "backend_adapters_zcode_py",
+            "backend_adapters_zcode_key_guard_cjs",
+            "backend_adapters_zcode_rate_limit_cjs",
+            "backend_adapters_zcode_stream_py",
+            "backend_adapters_zcode_stream_cjs",
+            "backend_pool",
+            "background_selection_harness",
+            "message_loader",
+            "message_loader_guide",
+            "backend_relay_transport",
+            "backend_scheduler_profile",
+            "background_candidate_harness",
+            "background_selection_preparer",
+            "background_selection_prompt",
+            "background_mechanism_asset_settings",
+            "background_runner_universal_v1",
+            "background_reuse_v1",
+            "background_recovery_v1",
+            "background_stage_transport",
+            "workflow_selection",
+            "terminal_sse_client",
+            "terminal_reconcile_code",
+            "source_profile",
+            "candidate_profile",
+            "usdrub_two_source_runner",
+            "usdrub_markettwits_loader",
+            "usdrub_mt_policy",
+            "usdrub_mt_filter_implementation",
+            "usdrub_retrieval_rules",
+            "usdrub_retrieval_code",
+            "usdrub_retrieval_proof",
+            "usdrub_markettwits_source",
+            "usdrub_markettwits_frozen_candidates",
+            "usdrub_markettwits_candidate_profile",
+            "usdrub_marketfeed_source",
+            "usdrub_marketfeed_frozen_candidates",
+            "usdrub_marketfeed_candidate_profile",
+            "usdrub_5x_rank_summary",
+            "usdrub_5x_rank_profile",
+            "usdrub_5x_high_recall_profile",
+            "usdrub_5x_context_profile",
+            "usdrub_5x_rank_code",
+            "usdrub_5x_scan_code",
+            "usdrub_5x_marketfeed_scan",
+            "usdrub_5x_markettwits_scan",
+            "usdrub_5x_markettwits_context_scan",
+            "usdrub_exact_reuse",
+            "usdrub_10x_selection_proof"
+          ],
+          "defaults": {
+            "backend": "zcode_cli",
+            "model": "GLM-5.3",
+            "reasoning": "low",
+            "batch_size": 20,
+            "concurrency": 10,
+            "request_schedule": "validated_seed_then_parallel",
+            "normal_interval_ms": 1000,
+            "max_connect_attempts": 3,
+            "input_layout": "numeric_message_id_text_only_v1",
+            "output_layout": "id_reason_decision_v1",
+            "provider_slug": "zcode-cli",
+            "provider_response_name": "Z.ai via ZCode CLI",
+            "timeout_seconds": 1200,
+            "max_output_tokens": 32768
+          },
+          "contracts": [],
+          "runner_resource": "background_runner_universal_v1",
+          "asset_settings": {
+            "instrument": "USDRUB",
+            "source": "markettwits",
+            "message_source_resource": "source_profile",
+            "candidate_profile_resource": "candidate_profile",
+            "judgment_reuse_manifest_resource": "usdrub_exact_reuse"
+          },
+          "notes": "Authorized 2,290-source full Background processing split by source. Reuse exact judgments with the same v3 rendered prompt."
+        },
+        "worldview_creation": {
+          "version": "unconfigured",
+          "validation_status": "unconfigured_no_runner",
+          "resources": [],
+          "defaults": {},
+          "contracts": [],
+          "asset_settings": {
+            "instrument": "USDRUB",
+            "source": "two_source"
+          }
+        },
+        "worldview_judging": {
+          "version": "unconfigured",
+          "validation_status": "unconfigured_no_runner",
+          "resources": [],
+          "defaults": {},
+          "contracts": [],
+          "asset_settings": {
+            "instrument": "USDRUB",
+            "source": "two_source"
+          }
+        }
+      }
+    }
+  }
+}

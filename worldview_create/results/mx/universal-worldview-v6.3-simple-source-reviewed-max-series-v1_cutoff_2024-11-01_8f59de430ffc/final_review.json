@@ -1,0 +1,48 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:20.412834+00:00",
+  "accepted_sha256": "9ef5886bff19c433e561439d49a3140030a9371b9d18ce00b115c0f0055692b3",
+  "diagnostics_sha256": "105da7d6241c45bd5761f51f593a2c8a33a07871759fb42306d0b939daa3d51b",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "1658b3326d6fa69435855f7db164a9b780c464e151062bf0e1a804a6ce9e4943",
+  "source_corrections_sha256": "189649a3506b69edb4dfada3323f3d6881d57bf3180cd3fd01c1b0632739a06e",
+  "native_reconciliation_sha256": "73e3900d2f1e330f3f4c82ce903ae676bea1ffcebd82d1717f2019cf85e217e2",
+  "role_bindings": {
+    "tp_cbr_monetary_policy": [
+      "rate_crowding_out"
+    ],
+    "tp_ex_dividend_adjustment": [
+      "dividend_mechanics"
+    ],
+    "tp_conversion_supply_overhang": [
+      "nonres_overhang"
+    ],
+    "tp_geopolitics_diplomacy": [
+      "geopolitical_headlines"
+    ],
+    "tp_oil_exporter_headwind": [
+      "commodity_ruble"
+    ],
+    "local_dividend_demand": [
+      "dividend_mechanics"
+    ],
+    "local_tax": [
+      "tax_burden"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_sanctions_expectations"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

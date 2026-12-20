@@ -1,0 +1,146 @@
+{
+  "version": "worldview-keyword-design-review-v1",
+  "owners_sha256": "603b2bf0df3a290ffbf32dd41876a0cb4c2b811dfd8194393bd21296e05a0aaa",
+  "classes": [
+    {
+      "id": "direct_rub",
+      "owner": "direct",
+      "branches": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "rationale": "Explicit pair identity is admitted independently; broad currency identity and price wording exclude digital-currency-only senses, while explicit USD/RUB overrides those local exclusions.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "USD/RUB вырос на фоне экспорта",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "РУБЛЬ обвалился",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "USD/RUB rises after exporter flows",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian ruble falls",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Рост популярности цифрового российского рубля",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Digital Russian ruble platform grows",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Российский рубль стабилен",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Курс рубля опубликован",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Рубль ослабел против доллара",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Обвал рубля продолжается",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Зампред ЦБ Заботкин развеял миф о выгоде слабого рубля для бюджета",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Ruble slump deepens",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "USD/RUB вырос после новости о цифровом рубле",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "USD/RUB falls after digital ruble news",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Прибыль банка выросла до 600 млрд рублей",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Стоимость цифрового рубля обсуждается в ЦБ",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Company profit grows to 600 billion rubles",
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "regex_reviews": [
+    {
+      "pattern": "\\b(?:рубль|ruble|rouble)\\b",
+      "reason": "Original nominative currency subject; normalized amount units must not become subjects.",
+      "positive_examples": [
+        "РУБЛЬ",
+        "ruble",
+        "rouble"
+      ],
+      "negative_examples": [
+        "рублей",
+        "рублевой",
+        "roubles",
+        "рублям"
+      ]
+    }
+  ]
+}

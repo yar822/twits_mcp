@@ -1,0 +1,1498 @@
+{
+  "version": "universal-worldview-v2-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v2",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2026-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-03T16:54:28.132727+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.0-universal-profile",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "07b7a02cb08ee273f5f8d3ef49c6635ce811fdf2081f04b49fb3ddc06ca0d031",
+  "grouping_review": {
+    "audit_sha256": "1ab250f6fe0d0bbf0eb6dce4ead3e40dcceff1fb2598cfabff5316f3ca7cf6ec",
+    "review_sha256": "21c1503fe18b84fc5543a724efe8bdbb6336690f6e7c27a24b2efca85a4b0180"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_universal_v2_glm_max_series_20261203_v1\\runs\\2026-10-20",
+    "protocol_sha256": "9cf81283484199404223fe1630fcf5ae12506c70985b6f3d74522676c9f49a84",
+    "raw_refinement_sha256": "fe7fdfead55973c8ad55ceb78c259c6533c750b5e11ada6e2378efe1d61881e8",
+    "raw_audit_sha256": "1ab250f6fe0d0bbf0eb6dce4ead3e40dcceff1fb2598cfabff5316f3ca7cf6ec",
+    "refinement_subdirectory": "semantic_correction_v1",
+    "review_spec_sha256": "c28711c7c01c35335ad5d137d1b0d957d8879c92ec556718c537d1487f1d8e40",
+    "acceptance_component": "universal-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "76e32f95ddde19ff6c113c823c7ea5c5197a0faa296447457feee3fd2a4ab234",
+    "source_identity_map_sha256": "4d98e0c287a912ed840819368faab34481660a7cc6cbd7478f745e84dd2ae001"
+  },
+  "result": {
+    "summary": "BTCUSD pressure flows through ETF creation/redemption cycles, a corporate treasury buy-sell cycle (sales attributed, purchases inferred), Fed rate expectations, dollar-debasement hedging, US regulatory clarity, US-Iran risk cycles, tech-sentiment rotation, liquidation amplification and custody incidents; attribution is usually shared, several bridges are conditional, and expectation-stage events can move prices before execution.",
+    "topics": [
+      {
+        "id": "btc-spot-etf-net-flows",
+        "name": "Spot Bitcoin ETF flow cycle",
+        "scope": "BTCUSD; net creations/redemptions of US-listed spot Bitcoin ETFs and related digital-asset products as a primary-market BTC demand channel; ETF-share returns are not BTC returns.",
+        "subtopics": [
+          "daily/weekly/monthly net flow reports and streaks",
+          "issuer-specific flows (BlackRock/IBIT, Morgan Stanley launch)",
+          "in-kind conversion programs and minimum cuts",
+          "retail vs institutional holder composition (13F)",
+          "flow-price decoupling episodes"
+        ],
+        "mechanism": "Fund creations can alter BTC demand through cash-funded purchases or in-kind transfers (inferred transmission); in-kind transfers can migrate existing wallet coins without adding net spot demand. Sustained inflow streaks accompanied attributed rallies (+4.4% toward $79,100; +5.8% last mark near $76,900; a +25% August month). Net redemptions can translate into spot disposals depending on the creation/redemption model; where they do, added supply accompanies declines (a -6.6% week; breaks below $60,000; a late-June $4.3B outflow tally with BTC near yearly lows). Composition conditions impact: a 13F-based report interpreted record Q2 outflows as mostly retail, with much smaller reported institutional cuts. Flows can follow price rather than lead it: BTC rose despite outflows when sentiment improved and stayed subdued during an inflow surge. Attribution is usually shared with rates, geopolitics or treasury selling. Reaction strength: material in both directions on multi-day and aggregate flow swings with shared attribution; representative moves carry their own windows and last-mark status; decoupling observed both ways; no typical size inferred.",
+        "positive_change": {
+          "scenario": "Sustained net creations (multi-day inflow streaks, record monthly inflows), especially with institutional participation",
+          "effect": "Primary-market BTC demand absorbs available supply; upward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Net redemptions, multi-week outflow streaks, record monthly outflows, retail-led withdrawals",
+          "effect": "ETF-linked selling can add spot supply depending on the creation/redemption model; downward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "business_as_usual": "Ongoing daily flow reporting; prices may decouple from flows in either direction; flow, turnover and AUM data alone are not price responses; conflicting flow-date reports persist.",
+        "ambiguity": "Flows may be a consequence of price moves rather than the cause; co-attribution with rate expectations, geopolitics and treasury selling; in-kind conversions migrate holdings without adding net spot demand; redemption-to-disposal translation is model-dependent.",
+        "evidence_limits": "Attribution usually shared; duplicate wires report single episodes; a $517.2M inflow figure carries conflicting dates; flow tallies are not price responses.",
+        "observed_strength": [
+          {
+            "event": "Six-day $1.54B inflow streak with ~$200M short liquidations",
+            "reported_response": "BTC +4.4% to ~$79,100, nearing $80,000",
+            "limits": "one episode reported twice; shared with short-squeeze amplification; climb window unspecified (the 24h applies to the liquidation tally)",
+            "evidence_ids": [
+              52818,
+              52819
+            ]
+          },
+          {
+            "event": "Four-day $1.61B inflows amid renewed debasement trades and administration attention",
+            "reported_response": "BTC briefly topped $79,000 overnight; recently up 5.8% near $76,900",
+            "limits": "shared attribution; 'recently up 5.8%' is a last mark, not a measured event return",
+            "evidence_ids": [
+              19147
+            ]
+          },
+          {
+            "event": "Weekly net outflows of $1.34B amid sharp selloff",
+            "reported_response": "BTC -6.6% since Monday, near $59,500 after briefly reclaiming $60,000",
+            "limits": "week window; shared with broader selloff",
+            "evidence_ids": [
+              89272
+            ]
+          },
+          {
+            "event": "~$500M single-day outflow with $660M liquidations",
+            "reported_response": "BTC fell below $60,000",
+            "limits": "shared with long liquidations",
+            "evidence_ids": [
+              88677
+            ]
+          },
+          {
+            "event": "June outflows: eighth straight day ($231M) and month-to-date $4.3B",
+            "reported_response": "BTC trading near its yearly low; a separate report projects the worst month since the January 2024 launch (over $4.1B)",
+            "limits": "shared with rate expectations; level only; figures differ between a month-to-date tally and a projection",
+            "evidence_ids": [
+              91065,
+              91105
+            ]
+          },
+          {
+            "event": "~$3.5B August inflows, strongest month in over a year",
+            "reported_response": "BTC jumps 25%",
+            "limits": "monthly period return; shared with debasement-trade return",
+            "evidence_ids": [
+              24915
+            ]
+          },
+          {
+            "event": "First inflow in weeks ($223.5M, July 2) after Strategy selling",
+            "reported_response": "BTC briefly near $64,000 before pulling back below $62,000; reaction more muted than in the past",
+            "limits": "shared with treasury selling; holiday period; local pullback preserved within episode",
+            "evidence_ids": [
+              93970
+            ]
+          },
+          {
+            "event": "Two-plus weeks of withdrawals, $222.6M month-end outflows",
+            "reported_response": "Major cryptos traded modestly higher despite withdrawals",
+            "limits": "contrary: price-flow decoupling",
+            "evidence_ids": [
+              91832
+            ]
+          },
+          {
+            "event": "$296M Wednesday outflows with improving sentiment",
+            "reported_response": "BTC climbed above $60,000; Fear and Greed rose to Fear",
+            "limits": "contrary: sentiment dominated flows",
+            "evidence_ids": [
+              92536
+            ]
+          },
+          {
+            "event": "Over $850M weekly inflows (four-month high) after Coldcard hack",
+            "reported_response": "BTC relatively subdued; demand possibly shifting toward institutional vehicles",
+            "limits": "quiet price despite flows; preference-shift framing",
+            "evidence_ids": [
+              13198
+            ]
+          },
+          {
+            "event": "Rally losing momentum near $80,000",
+            "reported_response": "BTC up about 22% since Aug. 20, supported by strong ETF inflows; profit-taking could limit gains",
+            "limits": "period return since Aug 20; shared; forecast elements in source",
+            "evidence_ids": [
+              21232
+            ]
+          },
+          {
+            "event": "Record Q2 quarterly outflow composition",
+            "reported_response": "77,033 BTC left ETFs, overwhelmingly non-13F (retail) holders; institutions cut only 1,195 BTC",
+            "limits": "flow composition datum; no price in item",
+            "evidence_ids": [
+              18428
+            ]
+          },
+          {
+            "event": "BlackRock spot ETF largest single-day outflow since January 29",
+            "reported_response": "$733.4M net outflow on May 27 (flow only)",
+            "limits": "flow is not a price response; no BTC price in item",
+            "evidence_ids": [
+              71933
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "BITCOIN ETF",
+              "BTC ETF",
+              "SPOT BITCOIN ETF",
+              "BITCOIN ETFS",
+              "ETF НА БИТКОИН",
+              "БИТКОИН-ETF"
+            ],
+            [
+              "INFLOW",
+              "INFLOWS",
+              "OUTFLOW",
+              "OUTFLOWS",
+              "NET INFLOW",
+              "NET OUTFLOW",
+              "ПРИТОК",
+              "ОТТОК"
+            ]
+          ],
+          [
+            [
+              "IBIT",
+              "ISHARES BITCOIN ETF",
+              "BLACKROCK BITCOIN ETF",
+              "MORGAN STANLEY BITCOIN ETF"
+            ]
+          ],
+          [
+            [
+              "BITCOIN",
+              "BTC"
+            ],
+            [
+              "IN-KIND",
+              "CONVERSION MINIMUM",
+              "CONVERTING BITCOIN"
+            ]
+          ],
+          [
+            [
+              "DIGITAL ASSET INVESTMENT",
+              "DATS",
+              "DIGITAL ASSET PRODUCTS"
+            ],
+            [
+              "INFLOW",
+              "OUTFLOW"
+            ]
+          ],
+          [
+            [
+              "13F"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          52818,
+          89272,
+          19147
+        ]
+      },
+      {
+        "id": "btc-corporate-treasury-cycle",
+        "name": "Corporate treasury demand cycle",
+        "scope": "BTCUSD; corporate Bitcoin treasury demand and distribution (Strategy, Strive, Metaplanet and other holders) funded by equity and preferred issuance; treasury-company equity returns are not BTC returns.",
+        "subtopics": [
+          "financed purchase filings (ATM common and STRC preferred issuance)",
+          "aggregate treasury scale versus mined supply and dependence framing",
+          "purchase-pace collapse and demand-weakening attribution (quiet outcome)",
+          "executed weekly sales funding preferred dividends, buybacks and USD reserves",
+          "monetization programs and sale authorizations (expectation stage)",
+          "other treasury unwinds and sell-and-rebuy round trips"
+        ],
+        "mechanism": "Treasury companies sell common and preferred shares and deploy proceeds into spot Bitcoin, absorbing float and miner issuance (over 171,000 BTC in 2026, exceeding new supply); no purchase event carried an attributed BTC move, and 2026 stagnation was attributed to this channel's weakening alongside ETFs - a quiet shared outcome, not a directional response - with daily buying falling from peaks above $500M to minimal. Disposals funding dividends, buybacks or a USD reserve offer coins to buyers and may weaken perceived commitment of a large recurring buyer (inferred signal; execution venue unstated): confirmed sales coincided with sharp declines (-5.5% to $61.3K; -3.4% to $68,913; a near four-month low of $61,311 before a rebound to ~$62,580), all shared with ETF outflows, geopolitics, rates, liquidations and AI rotation; no sale-isolated return is established. Expectation-stage sale reports and monetization authorizations weighed on sentiment before execution; later reactions were reported more muted. Offsets: Metaplanet rebought 11,000 BTC after selling 10,000; purchases later resumed. A projected decline-forces-selling feedback loop is framed, not observed; treasury-company share declines are equity reactions, not BTC returns. Reaction strength: material negative on confirmed-sale episodes in shared windows, attenuating across successive sales; accumulation support inferred without attributed responses; expectation-stage pressure qualitative; no isolated sensitivity.",
+        "positive_change": {
+          "scenario": "Financed treasury purchases sustained at high daily pace with ample equity and preferred issuance capacity; sales halted, shelved or proceeds recycled into rebuys",
+          "effect": "Absorption of available BTC supply and miner issuance; removal of the supply overhang and standing-buyer-loss signal; demand support",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Confirmed treasury disposals, or disclosed sale capacity and monetization authorization by the dominant holder, alongside a purchase-pace collapse or financing tightening",
+          "effect": "Confirmed disposals can add available supply and weaken perceived buying commitment, with downward pressure observed in shared multi-driver windows; execution venue and isolated impact unestablished.",
+          "basis": "supported"
+        },
+        "business_as_usual": "Routine weekly purchase filings and holdings updates without attributed moves; standing monetization-program disclosure and small weekly sales funding dividends and buybacks; continued net-buyer status with declining pace; equity-only reactions to treasury news.",
+        "ambiguity": "Purchase support has no attributed price response; the stagnation attribution is a quiet shared outcome; decline episodes share drivers (ETF outflows, geopolitics, rates, liquidations, AI rotation); single-buyer dependence and the projected feedback loop are analytical framings; later reactions attenuated.",
+        "evidence_limits": "Purchase records are flows, not price responses; stagnation is a quiet shared outcome; declines are multi-causal with no sale-isolated return; one sale headline is partly garbled; equity reactions excluded.",
+        "observed_strength": [
+          {
+            "event": "Strategy sells Bitcoin (first sale since 2022)",
+            "reported_response": "BTC drops 5.5% to 61.3K after the sale",
+            "limits": "headline attribution; source text partly garbled; shared window, not sale-isolated; move window unspecified",
+            "evidence_ids": [
+              75449
+            ]
+          },
+          {
+            "event": "Reports of Strategy selling amid ETF outflows and $431M long liquidations",
+            "reported_response": "BTC -3.4% to $68,913, below $70,000",
+            "limits": "shared drivers; distinct last mark from other sale episodes",
+            "evidence_ids": [
+              74451
+            ]
+          },
+          {
+            "event": "First sale since 2022 among multiple pressures",
+            "reported_response": "BTC -0.5% to $67,135 after a two-month low of $65,394; nearly four-month low of $61,311 before rebounding to ~$62,580",
+            "limits": "shared with geopolitics, ETF outflows, rate expectations; local rebound preserved within episode",
+            "evidence_ids": [
+              74980,
+              75664
+            ]
+          },
+          {
+            "event": "Executed sale of 3,588 BTC (June 29 to July 5) for ~$216M funding preferred payments",
+            "reported_response": "No BTC return in the filing; the following flow report says selling weighed on prices though the reaction was more muted than in the past; BTC pulled back below $62,000 after nearing $64,000",
+            "limits": "qualitative; shared with first ETF inflow; holiday period",
+            "evidence_ids": [
+              93850,
+              93970
+            ]
+          },
+          {
+            "event": "Reports Strategy may sell; $1.25B monetization program disclosed",
+            "reported_response": "BTC under pressure as investors react to potential sales",
+            "limits": "expectation stage; shared with rate expectations",
+            "evidence_ids": [
+              91670,
+              90276
+            ]
+          },
+          {
+            "event": "Treasury-equity reactions to sales",
+            "reported_response": "MSTR shares -4.1% premarket after the 3,588 BTC sale; Strategy down over 10% since selling",
+            "limits": "share-price responses, not BTC returns",
+            "evidence_ids": [
+              93885,
+              74407
+            ]
+          },
+          {
+            "event": "Metaplanet sells then rebuys",
+            "reported_response": "Sold 10,000 BTC in Q3 before buying back 11,000 BTC to demonstrate liquidity; no BTC response reported",
+            "limits": "offsetting round trip",
+            "evidence_ids": [
+              43859
+            ]
+          },
+          {
+            "event": "Demand-weakening attribution and purchase-pace collapse",
+            "reported_response": "2026 stagnation attributed to significant weakening of spot-ETF and corporate-treasury demand; daily corporate purchases dropped from peaks above $500M to minimal levels, removing a key demand source",
+            "limits": "quiet limited net outcome, not a directional response; shared with the ETF channel; analytical demand-removal framing",
+            "evidence_ids": [
+              85175,
+              87439
+            ]
+          },
+          {
+            "event": "Dependence and aggregate scale framing",
+            "reported_response": "Market described as heavily dependent on Strategy buying; over 171,000 BTC bought in 2026 exceeding new miner supply; Strategy and Strive added 197,000 BTC this year, over 100% of net business purchases",
+            "limits": "analytical attribution and scale data; no same-window price moves",
+            "evidence_ids": [
+              68443,
+              47420
+            ]
+          },
+          {
+            "event": "Rise with no new treasury purchases",
+            "reported_response": "BTC gained 0.5% on geopolitical relief while Strategy reported no new purchases",
+            "limits": "contrary: purchases not necessary for a given day's rise",
+            "evidence_ids": [
+              4891
+            ]
+          },
+          {
+            "event": "Purchases resumed after a break",
+            "reported_response": "Strategy bought $75.7M after a three-week break, framed as rebuilding investor confidence; no BTC response reported",
+            "limits": "intention framing, not price",
+            "evidence_ids": [
+              35929
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "STRATEGY",
+              "MICROSTRATEGY",
+              "MSTR",
+              "SAYLOR",
+              "STRC"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "BUYS",
+              "PURCHASE",
+              "ACQUIRE",
+              "BOUGHT",
+              "SELLS",
+              "SOLD",
+              "SELL",
+              "MONETIZ",
+              "SALE",
+              "DISPOSAL"
+            ]
+          ],
+          [
+            [
+              "STRATEGY BUYS",
+              "STRATEGY PURCHASE",
+              "STRATEGY ACQUIRE",
+              "STRATEGY SELLS",
+              "BITCOIN MONETIZATION PROGRAM"
+            ]
+          ],
+          [
+            [
+              "STRIVE",
+              "METAPLANET",
+              "H100",
+              "TRUMP MEDIA",
+              "SATSUMA",
+              "SEQUANS",
+              "ROBINHOOD",
+              "GOLDMAN LAMPE"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ],
+          [
+            [
+              "CORPORATE TREASUR",
+              "TREASURY COMPAN",
+              "PUBLIC COMPANIES",
+              "BUSINESS PURCHASES",
+              "BUSINESS BITCOIN"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ],
+          [
+            [
+              "СТРАТЕГИЯ",
+              "САЙЛОР",
+              "МИКРОСТРАТЕГИЯ"
+            ],
+            [
+              "БИТКОИН",
+              "КУПИТ",
+              "КУПИЛ",
+              "ПРОДА"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          75449,
+          74451,
+          85175
+        ]
+      },
+      {
+        "id": "btc-us-regulatory-clarity",
+        "name": "US regulatory clarity and policy support",
+        "scope": "BTCUSD; US legislative progress (Clarity Act), administration statements and meetings, SEC/CFTC actions and strategic-Bitcoin-reserve proposals shifting expected regulatory access and risk premia.",
+        "subtopics": [
+          "Clarity Act committee advancement, Senate votes and stalls",
+          "Trump statements and White House crypto meeting",
+          "SEC/CFTC deregulatory actions",
+          "strategic Bitcoin reserve bills and hints (proposal stage)",
+          "relative performance versus altcoins on act progress"
+        ],
+        "mechanism": "Legislative or administrative progress raises expected regulatory clarity, legitimacy and potential official demand, easing risk premia and lifting BTC-USD: Bitcoin reclaimed $82,000 on committee advancement, surged as much as 8% to ~$69,500 ahead of the White House crypto meeting (anticipation before the event), jumped 6.6% to nearly $77,800 amid regulatory optimism, and topped $70,000 for the first time in over two months after the meeting. Stalls or failure unwind that optimism: a slide from nearly $80,000 on the Senate vote, a fall under $76,000 on stalled negotiations, and a joint decline when Senate failure met a Fed rate hike. Strategic-reserve bills and purchase hints remain proposals; no attributed responses in this window. A +17.5% month despite Congressional failure coincided with quick SEC/CFTC actions - a period observation, not isolated proof of either path. XRP outperformed Bitcoin on act progress. Reaction strength: material both directions; discrete events produced level reclaims, breaks and one pre-event surge; anticipation moves precede execution; monthly attribution mixed.",
+        "positive_change": {
+          "scenario": "Clarity Act advances, supportive administration statements or meetings, or SEC/CFTC easing actions",
+          "effect": "Improved expected access and legitimacy; upward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Legislative stall, Senate failure to advance, or withdrawal of crypto initiatives",
+          "effect": "Unwound regulatory optimism; downward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "business_as_usual": "Pending bills, reserve structuring updates and hints without attributed moves; proposal status preserved; votes awaited.",
+        "ambiguity": "Senate-failure episodes co-occur with Fed hikes; a monthly gain occurred despite Congressional failure when regulators acted; reserve proposals produced no attributed responses.",
+        "evidence_limits": "Level-based qualitative sizes dominate; attribution shared with macro in several episodes; proposal and execution stages distinct.",
+        "observed_strength": [
+          {
+            "event": "Senate Banking Committee advances Clarity Act",
+            "reported_response": "BTC reclaims $82,000",
+            "limits": "level, no size; headline attribution",
+            "evidence_ids": [
+              65214
+            ]
+          },
+          {
+            "event": "Senate votes on Clarity Act",
+            "reported_response": "BTC slides from nearly $80,000",
+            "limits": "qualitative level",
+            "evidence_ids": [
+              32247
+            ]
+          },
+          {
+            "event": "Clarity Act negotiations stall",
+            "reported_response": "BTC falls under $76,000",
+            "limits": "qualitative level",
+            "evidence_ids": [
+              32523
+            ]
+          },
+          {
+            "event": "Senate fails to advance act while Fed raises rates",
+            "reported_response": "BTC and crypto-related stocks lower (double whammy)",
+            "limits": "shared with rates",
+            "evidence_ids": [
+              33322
+            ]
+          },
+          {
+            "event": "Anticipation of Trump's White House crypto meeting",
+            "reported_response": "BTC surges as much as 8% to ~$69,500, biggest gain since March",
+            "limits": "pre-event anticipation; as-much-as high mark; not a post-execution return; reserve purchases remained proposals",
+            "evidence_ids": [
+              17998
+            ]
+          },
+          {
+            "event": "Trump urges Congress to pass Clarity Act; hosts crypto leaders",
+            "reported_response": "BTC and Ether surge; BTC topped $70,000 for the first time in over two months, near $72,600; dollar at a three-month low",
+            "limits": "shared with dollar weakness; different marks across reports",
+            "evidence_ids": [
+              18275,
+              18824,
+              18081
+            ]
+          },
+          {
+            "event": "Regulatory optimism with crypto stocks surging",
+            "reported_response": "BTC jumped 6.6% to nearly $77,800; crypto stocks climbed alongside",
+            "limits": "shared attribution; separate mark and window from the 8% and 5.8% episodes; not additive",
+            "evidence_ids": [
+              19077
+            ]
+          },
+          {
+            "event": "Trump big crypto guy remark",
+            "reported_response": "BTC rebounds",
+            "limits": "no size reported",
+            "evidence_ids": [
+              94056
+            ]
+          },
+          {
+            "event": "Regulators act after Senate failure (SEC tokenized-stock exemption, CFTC rules)",
+            "reported_response": "BTC up 17.5% this month despite Congress failing to pass the act",
+            "limits": "period observation; contrary to the legislative path; subsequent actions do not isolate the return or prove legislation irrelevant",
+            "evidence_ids": [
+              35927
+            ]
+          },
+          {
+            "event": "XRP versus Bitcoin on act advancement",
+            "reported_response": "XRP beat Bitcoin gains as the Clarity Act advanced",
+            "limits": "relative performance only",
+            "evidence_ids": [
+              66265
+            ]
+          },
+          {
+            "event": "House committee advances strategic Bitcoin reserve bill",
+            "reported_response": "No BTC price response reported",
+            "limits": "proposal stage",
+            "evidence_ids": [
+              33455,
+              33578
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "CLARITY ACT",
+              "CRYPTO CLARITY"
+            ],
+            [
+              "ADVANCE",
+              "ADVANCES",
+              "ADVANCED",
+              "STALL",
+              "STALLED",
+              "VOTE",
+              "VOTES",
+              "FAILS",
+              "FAILED",
+              "PASS",
+              "URGES",
+              "NEGOTIATION"
+            ]
+          ],
+          [
+            [
+              "TRUMP",
+              "WHITE HOUSE",
+              "SENATE",
+              "HOUSE COMMITTEE",
+              "HOUSE FINANCIAL SERVICES",
+              "ТРАМП",
+              "СЕНАТ"
+            ],
+            [
+              "CRYPTO",
+              "BITCOIN",
+              "BTC",
+              "CLARITY",
+              "КРИПТО",
+              "БИТКОИН"
+            ]
+          ],
+          [
+            [
+              "SEC",
+              "CFTC"
+            ],
+            [
+              "BITCOIN",
+              "CRYPTO",
+              "TOKENIZED",
+              "DERIVATIVES SOFTWARE",
+              "RULEMAKING"
+            ]
+          ],
+          [
+            [
+              "STRATEGIC BITCOIN RESERVE",
+              "BITCOIN RESERVE",
+              "CRYPTO STOCKPILE"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          65214,
+          17998,
+          32523
+        ]
+      },
+      {
+        "id": "btc-fed-rate-expectations",
+        "name": "Fed policy expectations and rate path",
+        "scope": "BTCUSD; expectations for Fed rate hikes or cuts under Chair Warsh, jobs and CPI data, and FOMC communication shifting opportunity cost and risk appetite for Bitcoin.",
+        "subtopics": [
+          "rate-cut odds fading (higher-for-longer)",
+          "rate-hike expectations",
+          "inflation and jobs data surprises",
+          "Fed, Warsh and Waller commentary",
+          "bond-versus-risk competition framing"
+        ],
+        "mechanism": "Expected tighter Fed policy raises risk-free yields, making bonds more attractive versus non-yielding Bitcoin and compressing risk appetite, pressing BTC-USD down: -2% as cut odds faded under Chair Warsh; June's record ETF outflows were attributed partly to higher rates favoring bonds; grind-lower days list rate-hike expectations. Easing or delayed-hike expectations bring relief: Bitcoin, gold and silver rose as hikes were seen delayed after Warsh's inflation comments; it edged higher on weak jobs data; +0.6% after in-line CPI; topped $80,000 alongside Waller's openness to holding steady. The inflation sign must be discovered per episode: in-line CPI relieved through the rate path, while inflation concerns lifted Bitcoin through the debasement-hedge channel. Attribution is frequently shared with ETF flows and geopolitics; prediction-market odds are gauges, not responses. Reaction strength: material in both directions with per-episode magnitudes as reported (-2%, +0.6%, level marks); monthly-scale links run through the ETF channel with shared attribution; no typical size inferred.",
+        "positive_change": {
+          "scenario": "Weaker-than-expected jobs data, in-line inflation, patient or dovish Fed commentary, delayed hikes",
+          "effect": "Relief from rate-path pressure; upward BTC move",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Fading cut odds, rate-hike expectations, higher-for-longer framing",
+          "effect": "Bond competition and compressed risk appetite; downward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "business_as_usual": "Data-dependent Fed stance; markets awaiting CPI, PCE, FOMC minutes; a 25-basis-point hike before year-end still viewed as possible.",
+        "ambiguity": "Inflation news affects the rate path and the debasement hedge with opposite signs; co-attribution with ETF flows; Kalshi and prediction-market odds are expectations gauges, not responses.",
+        "evidence_limits": "Same-day moves small and per-episode; attribution frequently shared; monthly rate links inferred via the ETF channel.",
+        "observed_strength": [
+          {
+            "event": "Rate-cut odds fade under Chair Warsh",
+            "reported_response": "BTC dropped ~2% to $76,660 after briefly hitting $82,000; Kalshi showed 34.3% cut odds before 2027",
+            "limits": "shared with weakening ETF inflows; odds are a gauge, not a response",
+            "evidence_ids": [
+              66951
+            ]
+          },
+          {
+            "event": "Warsh comments on easing inflation risks",
+            "reported_response": "Bitcoin, gold and silver rise as markets bet rate hikes will be delayed; dollar stable",
+            "limits": "qualitative; shared with gold",
+            "evidence_ids": [
+              93624
+            ]
+          },
+          {
+            "event": "Weaker-than-expected US jobs data",
+            "reported_response": "BTC edged higher as hike expectations fell",
+            "limits": "qualitative",
+            "evidence_ids": [
+              93834
+            ]
+          },
+          {
+            "event": "July CPI matched expectations",
+            "reported_response": "BTC rose 0.6% to $64,051",
+            "limits": "analysts credit ETF flows as the bigger driver",
+            "evidence_ids": [
+              14393
+            ]
+          },
+          {
+            "event": "Waller open to holding rates steady",
+            "reported_response": "BTC topping $80,000; dollar lowest since May; S&P 500 +1.1%",
+            "limits": "shared with dollar and equity moves",
+            "evidence_ids": [
+              26306
+            ]
+          },
+          {
+            "event": "June record ETF outflows on higher rates",
+            "reported_response": "BTC trading near its yearly low; $4.3B left ETFs as higher rates boost demand for bonds over risk assets",
+            "limits": "rate link via the ETF channel; shared",
+            "evidence_ids": [
+              91065
+            ]
+          },
+          {
+            "event": "Tighter-Fed expectations (debasement unwind)",
+            "reported_response": "Gold, silver and Bitcoin sold off; prediction markets see BTC potentially toward $48K",
+            "limits": "direction only; forecast level is not a response; shared with debasement unwind",
+            "evidence_ids": [
+              87858
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "FED",
+              "FOMC",
+              "FEDERAL RESERVE",
+              "WARSH",
+              "WALLER",
+              "RATE HIKE",
+              "RATE CUT",
+              "RATE-CUT",
+              "INTEREST RATE",
+              "HIGHER-FOR-LONGER",
+              "PCE",
+              "CPI",
+              "JOBS DATA",
+              "ФРС",
+              "ФЕДРЕЗЕРВ",
+              "СТАВК",
+              "УОРШ"
+            ]
+          ],
+          [
+            [
+              "KALSHI"
+            ],
+            [
+              "RATE CUT",
+              "RATE HIKE"
+            ]
+          ],
+          [
+            [
+              "BONDS",
+              "YIELD",
+              "TREASURY YIELD"
+            ],
+            [
+              "CRYPTO",
+              "BITCOIN",
+              "BTC",
+              "RISK ASSETS"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          66951,
+          14393,
+          93624
+        ]
+      },
+      {
+        "id": "btc-dollar-debasement-hedge",
+        "name": "Dollar-debasement hedge demand",
+        "scope": "BTCUSD; Bitcoin demand as an anti-fiat alternative (alongside gold and silver) driven by inflation, deficits, Treasury intervention and dollar weakness; reversal under tighter policy.",
+        "subtopics": [
+          "debasement-trade return episodes",
+          "Treasury-intervention link",
+          "unwind under tighter Fed expectations",
+          "dollar-weakness episodes",
+          "gold and silver co-movement"
+        ],
+        "mechanism": "Concerns that inflation, widening deficits and policy intervention erode the dollar's value raise demand for alternatives; Bitcoin alongside gold benefits. The trade's return coincided with attributed strength: a weekly gain over 20% briefly breaking $80,000; $2.5B of seven-day ETF inflows at a ten-month high described as benefiting from the trade's return; a rally toward $86,000 linked to Treasury-market intervention. Dollar-weakness episodes coincided with Bitcoin highs. The trade unwinds when tighter Fed expectations revive fiat appeal: gold, silver and Bitcoin sold off together and prediction markets implied scenarios near $48K, a forecast rather than an observed price. The sign is conditional, not a permanent haven property: the same tightening event that pressures the rate path also drives this unwind, and inflation news can lift Bitcoin here while depressing it there. ETF flows co-move and are often the credited proximate driver. Reaction strength: material on trend episodes (a >20% week; a +5.8% last mark; a joint selloff) with shared attribution; period returns carry their own windows; forecast levels are not responses.",
+        "positive_change": {
+          "scenario": "Renewed debasement narrative (inflation, deficit or intervention concerns; dollar weakness)",
+          "effect": "Bitcoin demand as an anti-fiat alternative alongside gold; upward pressure",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Tighter Fed expectations revive fiat and dollar appeal; the trade unwinds",
+          "effect": "Joint Bitcoin, gold and silver selloff; downward pressure",
+          "basis": "supported"
+        },
+        "business_as_usual": "Dollar stable awaiting FOMC minutes; debasement narrative dormant; gold co-movement absent outside return and unwind episodes.",
+        "ambiguity": "Overlaps the rate-path channel (same Warsh events, opposite framing); ETF flows co-move and are often the credited proximate driver; dollar stability does not preclude rate-relief rallies.",
+        "evidence_limits": "Narrative attribution from analysts; few same-day magnitudes; gold co-movement observed only in return and unwind episodes; forecasts are not responses.",
+        "observed_strength": [
+          {
+            "event": "Debasement, inflation and spending concerns with a six-day IBIT inflow streak",
+            "reported_response": "BTC briefly surged above $80,000 for the first time since May, gaining more than 20% in a week; markets calm despite Iran tensions",
+            "limits": "weekly period return; shared with ETF inflow streak",
+            "evidence_ids": [
+              20680
+            ]
+          },
+          {
+            "event": "Return of the debasement trade",
+            "reported_response": "$2.5B seven-day ETF inflows, strongest since October; Bitcoin and gold benefiting",
+            "limits": "flow plus framing; no BTC size in item",
+            "evidence_ids": [
+              22212
+            ]
+          },
+          {
+            "event": "Treasury-market intervention by Bessent",
+            "reported_response": "BTC rally toward $86,000 reflecting renewed anti-fiat hedge demand; analyst says cycle lows may have passed",
+            "limits": "analyst attribution with forecast element",
+            "evidence_ids": [
+              43824
+            ]
+          },
+          {
+            "event": "Debasement unwind on tighter Fed expectations",
+            "reported_response": "Gold, silver and Bitcoin all sold off; prediction markets see Bitcoin potentially toward $48K",
+            "limits": "direction only; forecast level is not a response",
+            "evidence_ids": [
+              87858
+            ]
+          },
+          {
+            "event": "Rebound amid renewed debasement trades",
+            "reported_response": "BTC briefly topped $79,000, recently up 5.8% near $76,900",
+            "limits": "shared with ETF inflows and administration attention; 'recently up 5.8%' is a last mark, not a measured event return; separate mark from other episodes",
+            "evidence_ids": [
+              19147
+            ]
+          },
+          {
+            "event": "Dollar at multi-month lows",
+            "reported_response": "BTC highest since March with the crypto-bill push and meeting; BTC topping $80,000 alongside Waller's comments",
+            "limits": "shared attribution with policy and rates",
+            "evidence_ids": [
+              18081,
+              26306
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "DEBASEMENT",
+              "DEBASEMENT TRADE",
+              "ANTI-FIAT",
+              "DOLLAR DEBASEMENT",
+              "ДЕВАЛЬВАЦИ",
+              "АЛЬТЕРНАТИВА ДОЛЛАРУ"
+            ]
+          ],
+          [
+            [
+              "DOLLAR",
+              "ДОЛЛАР"
+            ],
+            [
+              "WEAK",
+              "WEAKER",
+              "LOW",
+              "FELL",
+              "SLIDES",
+              "STABLE"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "БИТКОИН"
+            ]
+          ],
+          [
+            [
+              "BESSENT",
+              "TREASURY INTERVENTION"
+            ]
+          ],
+          [
+            [
+              "GOLD",
+              "SILVER"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          20680,
+          43824,
+          87858
+        ]
+      },
+      {
+        "id": "btc-tech-risk-appetite-rotation",
+        "name": "Tech risk appetite and capital rotation",
+        "scope": "BTCUSD; Bitcoin sensitivity to tech-equity sentiment (the AI trade) and capital rotation between crypto and AI or semiconductor equities, plus IPO liquidity competition.",
+        "subtopics": [
+          "tech earnings and AI-spending-driven risk sentiment",
+          "crypto-to-AI capital rotation",
+          "IPO liquidity competition",
+          "crypto-internal sentiment gauges offsetting flows"
+        ],
+        "mechanism": "Technology equity selloffs compress broad risk appetite and Bitcoin falls with them (a two-week low of $61,877 as a tech selloff fueled risk-off; declines alongside Ether, Solana and XRP). Tech strength relieves: upbeat Micron earnings and Qualcomm's outlook lifted sentiment and Bitcoin rose 0.3% after briefly touching a 20-month low. Structurally, analysts describe capital rotating out of crypto into AI and semiconductor stocks, removing demand and deepening weakness (nearly four-month lows; capital continues rotating), and blockbuster IPOs compete for liquidity, coinciding with Bitcoin's lowest since February. Crypto-internal sentiment shifts can offset flow pressure (price climbed despite ETF outflows as Fear and Greed improved). Causality runs both ways with crypto-linked equities: regulatory optimism lifted Bitcoin and crypto stocks together, while weak Bitcoin dragged miners and exchanges; those share moves are not BTC returns. Reaction strength: material both directions, mostly level-qualitative with one small quantified move (+0.3%); rotation framing is persistent but analytically attributed within multi-driver declines.",
+        "positive_change": {
+          "scenario": "Tech strength, easing AI-trade concerns, improving crypto sentiment",
+          "effect": "Broad risk appetite lifts Bitcoin",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Tech selloff, AI-spending concerns, rotation into AI or semiconductors, IPO liquidity drain",
+          "effect": "Risk-off and crypto demand removal; downward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "business_as_usual": "Rotation commentary without same-window moves; crypto equities co-moving with Bitcoin's direction; PCE data awaited.",
+        "ambiguity": "Causality bidirectional with crypto equities; rotation claims are analyst framing within multi-driver declines; IPO competition is timing-based.",
+        "evidence_limits": "Mostly level-qualitative sizes; single small percentage; attribution shared across listed pressures.",
+        "observed_strength": [
+          {
+            "event": "Tech selloff on renewed AI-spending concerns",
+            "reported_response": "BTC dropped to a two-week low of $61,877; Ether, Solana and XRP declined; June ETF outflows of $2.4B added pressure",
+            "limits": "shared with ETF outflows",
+            "evidence_ids": [
+              86896
+            ]
+          },
+          {
+            "event": "Upbeat Micron earnings and Qualcomm outlook",
+            "reported_response": "BTC gained 0.3% to $61,106 after briefly hitting a 20-month low of $59,062",
+            "limits": "small rebound after the low, preserved within episode; window unspecified; PCE data awaited",
+            "evidence_ids": [
+              88475
+            ]
+          },
+          {
+            "event": "Liquidity competition with blockbuster IPOs",
+            "reported_response": "BTC hits its lowest since February as crypto competes for liquidity",
+            "limits": "headline attribution, no size",
+            "evidence_ids": [
+              74786
+            ]
+          },
+          {
+            "event": "Rotation out of Bitcoin into AI-focused investments",
+            "reported_response": "BTC to a nearly four-month low of $61,311 before rebounding to ~$62,580; crypto and mining stocks fell; sixth day of losses with BTC -2% to $62,292",
+            "limits": "shared with geopolitics, ETF outflows, Strategy sale; local rebound preserved within episode",
+            "evidence_ids": [
+              75664,
+              76269
+            ]
+          },
+          {
+            "event": "Crypto sentiment improvement despite outflows",
+            "reported_response": "BTC climbed above $60,000; Fear and Greed rose from Extreme Fear to Fear",
+            "limits": "contrary to flow direction",
+            "evidence_ids": [
+              92536
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "AI",
+              "SEMICONDUCTOR",
+              "TECH STOCK",
+              "TECH SELLOFF",
+              "TECH SENTIMENT",
+              "MICRON",
+              "QUALCOMM",
+              "NASDAQ",
+              "S&P 500"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "CRYPTO",
+              "RISK"
+            ]
+          ],
+          [
+            [
+              "ROTAT"
+            ],
+            [
+              "CRYPTO",
+              "BITCOIN",
+              "BTC",
+              "AI",
+              "SEMICONDUCTOR"
+            ]
+          ],
+          [
+            [
+              "IPO",
+              "IPOS",
+              "BLOCKBUSTER IPO"
+            ],
+            [
+              "CRYPTO",
+              "BITCOIN",
+              "BTC",
+              "LIQUIDITY"
+            ]
+          ],
+          [
+            [
+              "FEAR & GREED",
+              "SENTIMENT"
+            ],
+            [
+              "BITCOIN",
+              "CRYPTO",
+              "BTC"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          86896,
+          88475,
+          74786
+        ]
+      },
+      {
+        "id": "btc-us-iran-geopolitics",
+        "name": "US-Iran escalation risk cycle",
+        "scope": "BTCUSD; Bitcoin response to US-Iran military escalation, strikes, deals and MOU collapse, and Middle East tensions including Hormuz and oil spillover framing.",
+        "subtopics": [
+          "strikes exchanged",
+          "deal finalization and peace announcements",
+          "MOU collapse",
+          "delayed-escalation relief",
+          "Hormuz and oil spillover framing"
+        ],
+        "mechanism": "US-Iran escalation triggers risk-off and Bitcoin falls, behaving as a risk asset rather than a haven: under $73,000 after mutual attacks; under $77,000 with $100M liquidated in an hour and gold down as investors watched Hormuz disruption and oil. De-escalation relieves and Bitcoin reclaims levels: $77,000 on a finalizing deal, $65,000 on a peace announcement, +0.5% on delayed escalation. Discrete events carry direct headline attribution; sustained-pressure phases list geopolitics alongside ETF outflows, rate expectations and treasury selling without weights, and different reports carry different last marks. Markets can remain calm despite tensions when debasement and flow support may outweigh them (a >20% week during tensions). Liquidations amplify both directions. Reaction strength: material in both directions; clearest on discrete escalation and de-escalation events as level breaks; shared-driver days report their own marks (e.g., +0.5%, -2%, -0.5%); sustained-tension attribution diffuse.",
+        "positive_change": {
+          "scenario": "Deal finalization, peace announcement, delayed or averted escalation",
+          "effect": "Risk-sentiment relief; Bitcoin reclaims levels",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Strikes exchanged, MOU collapse, sustained Middle East tension",
+          "effect": "Risk-off; downward pressure on BTC-USD",
+          "basis": "supported"
+        },
+        "business_as_usual": "Persistent tensions cited among several pressures without isolated attribution; markets can stay calm during tensions.",
+        "ambiguity": "Sustained-pressure episodes list geopolitics alongside ETF outflows, rates and treasury sales; oil and Hormuz transmission via equities is framed, not isolated.",
+        "evidence_limits": "Level-based sizes; shared attribution in grind-lower phases; clearest on discrete events.",
+        "observed_strength": [
+          {
+            "event": "US and Iran launch attacks against each other",
+            "reported_response": "BTC falls under $73,000",
+            "limits": "headline attribution; level break",
+            "evidence_ids": [
+              71851
+            ]
+          },
+          {
+            "event": "US and Iran exchange strikes",
+            "reported_response": "BTC under $77,000 and ETH under $2,400; $100M liquidated from crypto in 60 minutes; BTC -2% to $77,247 with gold -2.4% on Hormuz watch",
+            "limits": "shared with liquidations and broad risk-off; different last marks across reports",
+            "evidence_ids": [
+              24786,
+              24842
+            ]
+          },
+          {
+            "event": "Trump says US and Iran finalizing a deal",
+            "reported_response": "BTC reclaims $77,000",
+            "limits": "level",
+            "evidence_ids": [
+              70114
+            ]
+          },
+          {
+            "event": "US announces peace deal with Iran",
+            "reported_response": "BTC reclaims $65,000",
+            "limits": "level",
+            "evidence_ids": [
+              81576
+            ]
+          },
+          {
+            "event": "Trump says MOU with Iran is over",
+            "reported_response": "BTC falls under $62,000",
+            "limits": "level",
+            "evidence_ids": [
+              95151
+            ]
+          },
+          {
+            "event": "Trump delays a major escalation",
+            "reported_response": "BTC gained 0.5% as risk sentiment improved",
+            "limits": "shared with Clarity Act watching; Strategy purchase pause noted",
+            "evidence_ids": [
+              4891
+            ]
+          },
+          {
+            "event": "Sustained Middle East tensions",
+            "reported_response": "BTC -0.5% to $67,135 after a two-month low of $65,394; sixth straight day of losses with BTC -2% to $62,292",
+            "limits": "shared with ETF outflows, rates, Strategy sales; distinct last marks",
+            "evidence_ids": [
+              74980,
+              76269
+            ]
+          },
+          {
+            "event": "Rally during ongoing Iran tensions",
+            "reported_response": "Markets remained calm despite Iran tensions and US-Canada trade disputes during a week of gains over 20%",
+            "limits": "contrary: other drivers dominated",
+            "evidence_ids": [
+              20680
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "IRAN",
+              "US-IRAN",
+              "U.S.-IRAN",
+              "HORMUZ",
+              "MIDDLE EAST",
+              "ИРАН"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "CRYPTO",
+              "БИТКОИН",
+              "КРИПТО"
+            ]
+          ],
+          [
+            [
+              "TRUMP",
+              "ТРАМП"
+            ],
+            [
+              "IRAN",
+              "ИРАН"
+            ],
+            [
+              "DEAL",
+              "MOU",
+              "PEACE",
+              "ATTACK",
+              "STRIKES",
+              "FINALIZING",
+              "ESCALATION"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          71851,
+          81576,
+          95151
+        ]
+      },
+      {
+        "id": "btc-leverage-liquidation-amplification",
+        "name": "Liquidation and leverage amplification",
+        "scope": "BTCUSD; forced liquidation of leveraged positions amplifying directional Bitcoin moves; funding and positioning extremes plus structural leverage conditions.",
+        "subtopics": [
+          "short squeezes (liquidated shorts fueling climbs)",
+          "long flushes deepening declines",
+          "short funding cost extremes",
+          "open interest, depth and leverage structure",
+          "options share of derivatives and expiry positioning"
+        ],
+        "mechanism": "A move that breaks funding or margin thresholds forces liquidation of opposite-side leveraged positions, whose market orders amplify the move. Wiped shorts added fuel to a +4.4% climb toward $80,000; $1.1B of hourly short liquidations ($633M Bitcoin) accompanied a surge to $69,000. Long flushes ($431M; $660M; $150M in fifteen minutes) deepened declines below $70,000, $60,000 and $63,000. Liquidations are amplifiers, not initiators: tallies identify neither the initiating cause nor remaining forced supply, and the declines' initiators (ETF outflows, geopolitics, treasury sales) are separately attributed. Extreme short funding costs (~11%, briefly 19%) are positioning statistics - not returns - suggesting short-positioning tension that could raise squeeze risk; crowding size is unmeasured. Structural conditions condition amplitude: open interest about 16% below pre-crash levels, dollar spot depth down 27%, less leverage per unit of depth, and options now roughly half of crypto-native derivatives. Reaction strength: material as an amplifier in both directions with quantified moves (+4.4%; -3.4%); initiating attribution always shared; structural states unmeasured.",
+        "positive_change": {
+          "scenario": "Crowded short positioning broken by an upward trigger (funding extremes, squeeze)",
+          "effect": "Forced short covering amplifies the climb",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Leveraged longs flushed by a downward trigger",
+          "effect": "Forced long selling amplifies the decline",
+          "basis": "supported"
+        },
+        "business_as_usual": "Nine-month-low expected volatility with declining activity; options-dominant derivatives with reduced leverage; positioning without forced unwinds.",
+        "ambiguity": "The initiating driver (flows, geopolitics, macro) varies per episode; liquidation tallies follow price; reduced leverage and depth could dampen or amplify moves; options-share shift relocates leverage.",
+        "evidence_limits": "Amplifier attribution explicit in few items; initiating causes separately attributed; structure data point-in-time; expiry positioning lacks responses.",
+        "observed_strength": [
+          {
+            "event": "Shorts wiped during rally",
+            "reported_response": "BTC climbed 4.4% to ~$79,100; about $200M in short positions liquidated in 24 hours, adding fuel",
+            "limits": "shared with ETF inflows; climb window unspecified",
+            "evidence_ids": [
+              52818
+            ]
+          },
+          {
+            "event": "$1.1B short liquidations in one hour ($633M BTC)",
+            "reported_response": "BTC surges to $69,000",
+            "limits": "squeeze attribution; level only",
+            "evidence_ids": [
+              17962,
+              17956
+            ]
+          },
+          {
+            "event": "Long liquidations of $431M",
+            "reported_response": "BTC fell -3.4% to $68,913",
+            "limits": "shared with ETF outflows and Strategy-selling reports",
+            "evidence_ids": [
+              74451
+            ]
+          },
+          {
+            "event": "$660M liquidations with longs hit hardest",
+            "reported_response": "BTC fell below $60,000 after ~$500M ETF outflows",
+            "limits": "shared with ETF outflows",
+            "evidence_ids": [
+              88677
+            ]
+          },
+          {
+            "event": "Over $150M longs liquidated in 15 minutes",
+            "reported_response": "BTC falls under $63,000",
+            "limits": "timing attribution",
+            "evidence_ids": [
+              86756
+            ]
+          },
+          {
+            "event": "Short funding ~11%, briefly 19% (highest since early 2023)",
+            "reported_response": "Funding-cost statistics; BTC down 1.6% to $75,754; clash of heavy buying and rising shorts read as signaling a major move ahead",
+            "limits": "funding rates are positioning statistics, not BTC returns; the -1.6% is a separate last mark; forecast framing",
+            "evidence_ids": [
+              55922
+            ]
+          },
+          {
+            "event": "Post-crash leverage structure",
+            "reported_response": "BTC perp open interest ~16% below pre-crash levels, dollar spot depth 27% lower, 20% less leverage per dollar of depth",
+            "limits": "structure data; no same-window move",
+            "evidence_ids": [
+              50652
+            ]
+          },
+          {
+            "event": "Options share of crypto-native derivatives",
+            "reported_response": "Options now almost half of the market, up from a quarter, after dated futures faded and perpetuals took over the leverage",
+            "limits": "structure datum; no price response in item",
+            "evidence_ids": [
+              35822
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "LIQUIDAT",
+              "ЛИКВИДАЦИ"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "CRYPTO",
+              "LONGS",
+              "SHORTS",
+              "БИТКОИН"
+            ]
+          ],
+          [
+            [
+              "SHORT SQUEEZE",
+              "SHORTS GET WIPED",
+              "WIPED OUT"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ],
+          [
+            [
+              "OPEN INTEREST",
+              "FUNDING",
+              "PERP",
+              "PERPETUAL"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ],
+          [
+            [
+              "OPTIONS"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ],
+            [
+              "EXPIR",
+              "OPEN INTEREST",
+              "STRIKE"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          52818,
+          17962,
+          74451
+        ]
+      },
+      {
+        "id": "btc-custody-security-incidents",
+        "name": "Custody and security incidents",
+        "scope": "BTCUSD; hardware-wallet and network hacks, stolen-Bitcoin tallies, and trust shifts between self-custody and regulated vehicles; wallet transfers are not verified disposals.",
+        "subtopics": [
+          "Coldcard hardware-wallet hack loss escalation",
+          "price reaction on hack fears",
+          "post-hack ETF demand shift",
+          "Liquid Network hack with return intention",
+          "seized-coin movements (unverified disposals)"
+        ],
+        "mechanism": "A disclosed vulnerability or hack can pressure Bitcoin through risk sentiment: it dropped 1.3% to $62,591 on Coldcard fears, with same-day ETF outflows adding pressure. The flaw was in hardware wallets - a device-layer issue, not evidence of a Bitcoin protocol breach. Pressure can also run through potential stolen-coin disposal, though disposals remain unverified since wallet transfers are not sales. Loss tallies escalated ($40M to over $100M) without further attributed price moves. The trust channel could redirect demand toward regulated wrappers: after the $130M hack, ETF inflows hit a four-month high as the breach potentially made regulated ETFs more attractive, while Bitcoin stayed subdued - a flow redistribution rather than a price response; in-kind or wallet-to-ETF switching can raise ETF holdings without matching new net BTC demand. Hacker return intentions (Liquid Network) could reduce disposal risk if honored; no price response was reported. Reaction strength: one material shared decline (-1.3%); other effects unmeasured, including reaction duration; demand redistribution surfaces in ETF flows rather than Bitcoin price.",
+        "positive_change": {
+          "scenario": "Incident contained, stolen coins returned or the vulnerability patched",
+          "effect": "Removal of sentiment pressure and disposal overhang; relief",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Disclosed hack or vulnerability with escalating stolen-Bitcoin tallies",
+          "effect": "Risk-sentiment pressure and unverified disposal overhang; downward pressure",
+          "basis": "supported"
+        },
+        "business_as_usual": "Loss-tally updates without price moves; custody product launches unrelated to incidents; users urged to move funds.",
+        "ambiguity": "The sentiment effect was shared with ETF outflows; disposal risk is unverified; the ETF-preference shift benefits the flow channel without necessarily adding net BTC demand.",
+        "evidence_limits": "Single shared price episode; loss tallies are not responses; transfers are not verified disposals; duration unmeasured.",
+        "observed_strength": [
+          {
+            "event": "Coldcard wallet hack fears",
+            "reported_response": "BTC dropped 1.3% to $62,591; Coinkite urged users to move funds; Friday ETF outflows added pressure",
+            "limits": "shared attribution; device-layer flaw, not a protocol breach",
+            "evidence_ids": [
+              9256
+            ]
+          },
+          {
+            "event": "$130M Coldcard hack aftermath",
+            "reported_response": "ETF inflows above $850M last week, strongest since April; Bitcoin remained relatively subdued",
+            "limits": "flow response with quiet price; preference-shift framing; in-kind switching may not add net BTC demand",
+            "evidence_ids": [
+              13198
+            ]
+          },
+          {
+            "event": "Coldcard loss escalation",
+            "reported_response": "Losses grew from $40M to $70M to over $88M and then $100M",
+            "limits": "tallies only; no attributed price moves",
+            "evidence_ids": [
+              8078,
+              8386,
+              9605
+            ]
+          },
+          {
+            "event": "Liquid Network hack",
+            "reported_response": "4,000 BTC ($320M) withdrawn; hacker communicating on-chain and intending to return coins after the vulnerability is fixed",
+            "limits": "no price response; transfer is not a verified disposal",
+            "evidence_ids": [
+              27649
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "COLDCARD",
+              "COINKITE"
+            ]
+          ],
+          [
+            [
+              "HACK",
+              "HACKED",
+              "STOLEN",
+              "THEFT",
+              "VULNERAB",
+              "ВЗЛОМ",
+              "ХАКЕР"
+            ],
+            [
+              "BITCOIN",
+              "BTC",
+              "WALLET",
+              "БИТКОИН"
+            ]
+          ],
+          [
+            [
+              "LIQUID NETWORK"
+            ]
+          ],
+          [
+            [
+              "MT. GOX",
+              "MT GOX"
+            ],
+            [
+              "BITCOIN",
+              "BTC"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          9256,
+          13198,
+          27649
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Miner Bitcoin disposals and AI-pivot mining contraction (Core Scientific Q1 $208M; Marathon 23,093 BTC sale; Keel shutdown) are documented without attributed BTC price responses.",
+      "Product and venue approvals (Nasdaq Bitcoin index options, 3X leveraged ETFs, Kalshi perpetuals, Schwab, Sparkassen, FNB, Standard Chartered UAE launches, Russian exchange and Sberbank approvals, Thailand ETF listings, BlackRock income ETF) showed no attributed BTC responses; the Kalshi launch moved exchange stocks, not BTC.",
+      "Mt. Gox and government seized-Bitcoin wallet movements lacked verified disposals or attributed responses.",
+      "Wrapped and bridged Bitcoin products (Coinbase-wrapped supply, Circle CIRBTC, strkBTC) showed no attributed price responses.",
+      "Large options expiries (~$10.16B notional) and expiry-risk framing lacked attributed responses.",
+      "Iran's Bitcoin-settled Hormuz insurance and sanctions-evasion usage lacked price attribution; the Kazakhstan oil-shipment item uses BTC as the Baku-Tbilisi-Ceyhan pipeline acronym and is not Bitcoin evidence.",
+      "Bitcoin's rising share of spot trading volume (~67%) remained a structural observation without process attribution or response.",
+      "Whale, long-term-holder, conviction-buyer and individual accumulation, LTH-SOPR distribution and majority-underwater supply states are documented without attributed directional BTC responses; the $73,000 break was co-reported with the 83% long-term-holder supply share while momentum was attributed to Trump support and lower Treasury yields, and renewed whale accumulation coincided with an unchanged price."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

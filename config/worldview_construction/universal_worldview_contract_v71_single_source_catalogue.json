@@ -1,0 +1,137 @@
+{
+  "version": "universal-worldview-contract-v71-single-source-catalogue",
+  "topic_schema_parent": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "private_audit_parent": "worldview-grouping-audit-v3-original-identity",
+  "construction_envelope": [
+    "worldview",
+    "construction_audit",
+    "context_dependencies",
+    "dependency_accounting"
+  ],
+  "refinement_envelope": [
+    "worldview",
+    "construction_audit",
+    "changes",
+    "compression_review",
+    "context_dependencies",
+    "dependency_accounting"
+  ],
+  "worldview_fields": {
+    "summary": "string",
+    "topics": "list of topic objects",
+    "coverage_gaps": "list of concise strings; conditional gaps are not established drivers"
+  },
+  "topic_fields": {
+    "id": "stable process slug",
+    "name": "short process name",
+    "scope": "target and necessary economic boundary",
+    "subtopics": "list of supported activation types or distinctions",
+    "mechanism": "self-contained conditional paths, reversals, qualifications and Reaction strength summary",
+    "positive_change": "object with scenario, effect, basis (supported|inferred)",
+    "negative_change": "same structure; opposite need not be observed or symmetric",
+    "business_as_usual": "continuing conditions without assumptions of unchanged prices/prior pricing/inactivity",
+    "ambiguity": "material competing links and unresolved dominance",
+    "evidence_limits": "qualitative support/measurement limits, <=40 words",
+    "observed_strength": "list of objects with event, reported_response, limits (strings), evidence_ids (supplied numeric IDs)",
+    "keyword_rules": "Private OR rules -> AND groups -> OR terms. A term is a literal string or exactly {kind:regex,pattern:string,field:original}. Rule objects may use include/exclude/unless. Public fields unchanged.",
+    "evidence_ids": "one to three representative supplied numeric evidence IDs; do not claim they support every clause automatically"
+  },
+  "construction_audit_fields": {
+    "families": "list of {family_id,label,topic_ids,grouping_reason}",
+    "candidates": "list of {candidate_id,family_id,primary_process,trigger_types,disposition,topic_ids,evidence_ids,reaction_evidence,reason,mechanism_support,attribution_clarity,magnitude_status,contrary_evidence_ids}",
+    "shared_episodes": "list of {evidence_ids,topic_ids,attribution_limit}"
+  },
+  "audit_enums": {
+    "disposition": [
+      "standalone",
+      "subtopic",
+      "gap"
+    ],
+    "reaction_evidence": [
+      "material",
+      "attributed_unmeasured",
+      "muted",
+      "indeterminate",
+      "duplicative"
+    ],
+    "mechanism_support": [
+      "supported",
+      "inferred",
+      "unclear"
+    ],
+    "attribution_clarity": [
+      "clear",
+      "shared",
+      "unclear",
+      "none"
+    ],
+    "magnitude_status": [
+      "quantified",
+      "qualitative",
+      "unreported"
+    ]
+  },
+  "audit_invariants": [
+    "Each topic has exactly one standalone candidate and belongs to exactly one declared family; all references resolve.",
+    "Standalone requires material or attributed_unmeasured; support supported or explicitly inferred; attribution clear or shared.",
+    "attributed_unmeasured requires unreported magnitude; material requires quantified magnitude or explicit qualitative size, not merely a direction.",
+    "Every candidate cites supplied evidence; gaps have empty topic_ids. Record only observed contrary evidence.",
+    "changes is a list of strings; preserve every original response and separately audit any local recovery."
+  ],
+  "context_projection": {
+    "wind_minimum": [
+      "name",
+      "mechanism"
+    ],
+    "private_not_projected": [
+      "keyword_rules",
+      "evidence_ids",
+      "construction_audit",
+      "source_identity_map",
+      "retrieval_config"
+    ],
+    "public_reader": "Recursively exclude private keyword/retrieval fields in every detail mode; preserve accepted original files."
+  },
+  "compression_review_contract": {
+    "draft_accounting": "list of {draft_topic_id, final_topic_ids:list[str], disposition:standalone|subtopic|gap, reason}; cover every draft topic exactly once; gaps have no final IDs",
+    "compact_alternative": "list of {member_draft_topic_ids:list[str], proposed_name, tradeoff}; each draft topic appears once across the alternative; consider fewer main groups when possible, not a mandatory decrease",
+    "alternative_decision": "concise string explaining why the final representation preserves important distinctions better or accepts the alternative",
+    "retained_splits": "list of {topic_id, nearest_topic_id, distinct_transmission, opposing_or_reversal_difference, lost_interpretation_if_merged, evidence_ids}; exactly one per final topic; neighbor is a different final topic, null only if there is at most one final topic",
+    "dependencies": "list of {from_topic_id,to_topic_id,relationship,shared_evidence_ids}; no self links; IDs must be final topics; relationships distinguish trigger/transmission/amplifier and shared support",
+    "benchmark_review": "list of {topic_id,response_scope:main_target|local_benchmark,main_card_justification}; exactly one per final topic; local-only cases require an explicit supported main-target bridge or must be context/gaps",
+    "evidence_rule": "cite supplied numeric evidence IDs only; do not infer independent support from multiple cards or require measured size/isolated causality"
+  },
+  "context_dependencies": "list of source-bound records, not extra standalone topics; may be empty only when no supported dependency exists",
+  "context_dependency_fields": {
+    "dependency_id": "unique short string",
+    "parent_topic_id": "one retained final topic ID",
+    "name": "short upstream factor name",
+    "event_class": "source-supported upstream event class",
+    "support_type": "reported_link|association|forecast_support",
+    "reported_intermediate": "concise factual intermediate or forecast, not an invented BTCreturn",
+    "conditional_transmission": "concise possible connection to parent with offset/reversal conditionality",
+    "inferred_links_and_unknowns": "concise explicit inference, unresolved sign/causality or missing response",
+    "target_price_response_status": "not_reported|unmeasured_attributed; never a copied parent return",
+    "evidence_ids": "nonempty unique supplied numeric IDs",
+    "scope_terms": "nonempty literal actor aliases or concrete event-class identifiers; each rule must require an OR group consisting entirely of these scoped terms",
+    "retrieval_rules": "private OR rules -> AND groups -> OR literal strings, each OR branch independently scoped; no mandatory asset/vehicle term on upstream branches"
+  },
+  "dependency_accounting": "list of {factor,disposition:standalone|dependency|gap,topic_ids:list[str],dependency_ids:list[str],reason,evidence_ids:list[int]}; all retained dependencies must be accounted with their parent; gaps have empty topic/dependency IDs; original-based reasons, no prescribed roster",
+  "dependency_projection": "Base worldview keeps unchanged13-field public topic schema. Renderer adds qualified dependency text before parent Reaction strength and independent OR retrieval branches; does not add topics or price observations. Private dependency records and retrieval fields are stored locally; public name+mechanism must retain qualifications.",
+  "model_evidence_fields": [
+    "source_id",
+    "text"
+  ],
+  "retrieval_representation": "Shared pinned stored normalized text; literal rules compile with same normalizer; originals only for economic evidence.",
+  "typed_keyword_contract": {
+    "matcher": "shared-typed-keyword-matcher-v2",
+    "regex_subset": "bounded-keyword-regex-v1",
+    "normalizer": "conservative v3, literals only",
+    "regex_original_line_bound": true,
+    "dependency_scope": "mandatory literal-only scope_terms group"
+  },
+  "model_input_allowlist": [
+    "source_id",
+    "text"
+  ]
+}

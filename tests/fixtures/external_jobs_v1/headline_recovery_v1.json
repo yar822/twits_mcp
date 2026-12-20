@@ -1,0 +1,90 @@
+{
+  "note": "Synthetic wire identities only. No model calls or production apply authorization.",
+  "plan": {
+    "schema_version": "external-job-v1",
+    "operation": "headline_recovery_plan",
+    "result": {
+      "recovery_version": "external-headline-recovery-v1",
+      "request_id": "fixture-headline-recovery",
+      "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "run": "fixture/run",
+      "parent_protocol_sha256": "d1c82a6bfc657c94640968978b4f3058f3ee9fbf459542ad968a2c32f5256886",
+      "validator_sha256": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb",
+      "reference_sha256": "a0e401cd35439ead8ebeb17169c7cb993785507bfe2c5a2478872d07e278bf34",
+      "checkpoint_sha256": "19579e175a7f95dbbef742911e379d322b44ae7a81c68afeb23d10a84ed95d25",
+      "accepted_cohort_sha256": "de523c86b9de6f45312324a749ec6c2c18280165b37ba8bf911a94119037b1da",
+      "source_inventory_sha256": "ba651eb087caec344687a8d66466cc27af87c572e9b2e28e61accde7973b0fe4",
+      "workflow_version": "light-worldview-judge-v2.9.16-draft",
+      "runner_version": "light-unattended-runner-v2.18-reference-background",
+      "validator_version": "light-seven-field-contract-v2.9.1-digest-v3",
+      "model": {
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low"
+      },
+      "worldview_sha256": "4afc61f3edbee4966e3f2aa011e7fe4acee5201f145763c3407bfc42949d7530",
+      "scope": {
+        "start_utc": "2026-11-30T00:00:00Z",
+        "end_exclusive_utc": "2026-12-01T00:00:00Z",
+        "cutoff_exclusive_utc": "2026-06-20T00:00:00Z"
+      },
+      "original_counts": {
+        "total": 90,
+        "accepted": 89,
+        "unresolved": 1
+      },
+      "candidates": [
+        {
+          "source_id": 1087635,
+          "source_text_sha256": "c607e37e807080ce1ced42ba219d9540ca8f6e6b8b88b0d8db4ec72401b1b7c3",
+          "owning_request_token": "f5044249401c4fd3b0b8c476f8a748bf",
+          "owning_request_id": "7d1e85c2c23f5db30547650eceb88d44fec414bb52870accae453a0aec6fca7e",
+          "response_sha256": "ff805e810611fc922c8126d84800df67cd23d0affb170b33429a1c0d90a2f615",
+          "response_available_at_utc": "2026-12-01T15:58:33.253903Z",
+          "corrections_consumed": 3,
+          "corrections_remaining": 0,
+          "edits": [
+            {
+              "source_id": 1087635,
+              "kind": "remove_redundant_subtopic",
+              "removed": "Equity and banking stress",
+              "existing_parent": "Geopolitical escalation and safe-haven flows"
+            }
+          ],
+          "judgment_sha256": "9106cec4c64121b2386c36de4a979db329a773535c00bc8212cf5f05662ac7a5"
+        }
+      ],
+      "blockers": [],
+      "completion_ready": true,
+      "new_model_calls": 0,
+      "adapter_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "repair_sha256": "4c53122c7ea7a3c520f9cfd2fc664b6f359031070b6701eb07416900723a4669",
+      "dependency_sha256": {
+        "worldview_judge/light_contract_v27.py": "1e8b75d564bcebd3d13c0fb414f245f7fad24a6d875fa927903126faf88ea54a",
+        "worldview_judge/light_output_recovery_v1.py": "ca3cb5c63d247dcf5843fa286ef161b82496c4ea306e6132495b81081a5873c4",
+        "worldview_judge/unattended_recovery_v1.py": "dbbae669840c3a4f741dd71fedd22ee257bbf22135e442079cb14181203a968f",
+        "worldview_create/digest_filter_v3.py": "9b37e66c81a41feed6d8323cc6299da1c833cebc55e0a4913e83d8a62c7d07c0",
+        "worldview_create/digest_filter.py": "26acdf536e91b0623b2604b8f30a82f651ff8bd940cbe7315c7868f9228fda4c",
+        "worldview_judge/light_contract_v291.py": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb",
+        "worldview_judge/topic_recovery_v1.py": "4c53122c7ea7a3c520f9cfd2fc664b6f359031070b6701eb07416900723a4669"
+      },
+      "evidence_sha256": {
+        "fixture/run/protocol.json": "d1c82a6bfc657c94640968978b4f3058f3ee9fbf459542ad968a2c32f5256886"
+      },
+      "next_allowed_action": "headline-recovery-apply",
+      "plan_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+    }
+  },
+  "action": {
+    "schema_version": "external-job-v1",
+    "recovery_version": "external-headline-recovery-v1",
+    "action_id": "fixture-local-repair-1",
+    "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "plan_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "authorization": {
+      "inference": false,
+      "authorized_by": "fixture only; not production authorization",
+      "authorized_at_utc": "2026-12-02T06:00:00Z"
+    }
+  }
+}

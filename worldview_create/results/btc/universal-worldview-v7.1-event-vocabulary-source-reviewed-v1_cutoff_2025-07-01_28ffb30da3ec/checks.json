@@ -1,0 +1,192 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 45,
+  "word_budgets": [
+    {
+      "id": "official-bitcoin-reserve-policy",
+      "name": "Official-sector Bitcoin reserve and disposal policy",
+      "narrative_words": 352,
+      "observed_strength_words": 203,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "us-banking-regulatory-access",
+      "name": "US financial-sector regulatory and banking access for Bitcoin",
+      "narrative_words": 286,
+      "observed_strength_words": 114,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "spot-etf-institutional-flows",
+      "name": "Spot Bitcoin ETF flows and institutional vehicle demand",
+      "narrative_words": 597,
+      "observed_strength_words": 159,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "macro-risk-asset-repricing",
+      "name": "Macro data, trade policy and tech contagion risk repricing",
+      "narrative_words": 335,
+      "observed_strength_words": 237,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "dollar-fed-credibility-haven",
+      "name": "Fed credibility, dollar and sovereign-debt stress haven channel",
+      "narrative_words": 285,
+      "observed_strength_words": 121,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "crypto-infrastructure-counterparty-stress",
+      "name": "Crypto market infrastructure and counterparty stress",
+      "narrative_words": 286,
+      "observed_strength_words": 105,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "memecoin-speculative-spillover",
+      "name": "Memecoin speculation spillover to Bitcoin",
+      "narrative_words": 240,
+      "observed_strength_words": 80,
+      "over180": true,
+      "evidence_limits_words": 11
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "btc_etf_flows",
+          "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+          "expected_match": true,
+          "event_class": "btc_etf_flows",
+          "matched_topics": [
+            {
+              "id": "spot-etf-institutional-flows",
+              "name": "Spot Bitcoin ETF flows and institutional vehicle demand"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "btc_etf_decision",
+          "text": "SEC APPROVES SPOT BITCOIN ETF",
+          "expected_match": true,
+          "event_class": "btc_etf_decision",
+          "matched_topics": [
+            {
+              "id": "spot-etf-institutional-flows",
+              "name": "Spot Bitcoin ETF flows and institutional vehicle demand"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "fed_upstream",
+          "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+          "expected_match": true,
+          "event_class": "fed_upstream",
+          "matched_topics": [
+            {
+              "id": "macro-risk-asset-repricing",
+              "name": "Macro data, trade policy and tech contagion risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "company_rate_negative",
+          "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+          "expected_match": false,
+          "event_class": "company_rate_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gold_fund_negative",
+          "text": "GOLD ETFS RECEIVE NET INFLOWS",
+          "expected_match": false,
+          "event_class": "gold_fund_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "not_run": 0,
+      "total": 5
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "fomc_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+          "expected_match": true,
+          "event_class": "fomc_guidance",
+          "matched_topics": [
+            {
+              "id": "macro-risk-asset-repricing",
+              "name": "Macro data, trade policy and tech contagion risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gbtc_outflows",
+          "text": "GBTC REPORTS NET OUTFLOWS",
+          "expected_match": true,
+          "event_class": "gbtc_outflows",
+          "matched_topics": [
+            {
+              "id": "spot-etf-institutional-flows",
+              "name": "Spot Bitcoin ETF flows and institutional vehicle demand"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "issuer_without_btc",
+          "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+          "expected_match": false,
+          "event_class": "issuer_without_btc",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "unrelated_tech",
+          "text": "A SCHOOL INTRODUCES AN AI COURSE",
+          "expected_match": false,
+          "event_class": "unrelated_tech",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "7013ad15c6b669f91fbe2a7d606beed33891e34e20701941153ab656ce7834bc",
+  "suite_sha256": "ccaf407b6d564dcde2a2c82711475f08bdbf9354187c8901f13db929c52f6334"
+}

@@ -11,8 +11,10 @@ For MarketFeed (`-1001263412188`), processing order is:
    plural, number, negation, correction and short-text safeguards.
 3. Downstream asset selection/judging, separately authorized by its workflow.
 
-All other channels keep their duplicate-only policy. Their rows have
-`digest_decision='not_applied'`; no Gold/Oil/instrument inference is performed.
+MarketTwits now has a separate content-only policy with deduplication disabled;
+see [the source integration](shared_message_loader_v2.md). Remaining channels
+keep their duplicate-only policy with `digest_decision='not_applied'`.
+No Gold/Oil/instrument inference is performed by source filtering.
 
 ## Fields and SQL use
 
@@ -47,7 +49,8 @@ Existing published background/judged snapshots and raw MCP tools are unchanged.
 Legacy `message_duplicates_current`/`message_duplicates_ready` are **read-only
 compatibility views** of digest-eligible duplicate results. They omit excluded
 digests and must not be used to audit combined coverage or to write new flags.
-MarketTwits results through these views preserve all original duplicate fields.
+The views omit MarketTwits rows whose duplicate processing is disabled; its
+content flags remain available in the combined master and ready view.
 
 `message_duplicate_filter_state` retains its established name for compatibility;
 it now records the combined policy for MarketFeed. Its keep/skip counts describe
@@ -131,3 +134,16 @@ Finite recovery and completeness audit:
 The explicit audit scans all stored content hashes and checks complete coverage,
 orphans and retained eligible anchors. It is not run every minute. An interrupted
 download must first finish through its existing owner so its fence can clear.
+
+## Reconcile a completed historical backfill
+
+For older messages that put the accepted MarketFeed channel into stale state, use the explicit backfill driver with a new evidence folder.
+
+```powershell
+.venv/Scripts/python.exe -m twits_mcp.message_filter_backfill_v1 prepare --database data/market_twits.sqlite3 --output <new-evidence-folder>
+.venv/Scripts/python.exe -m twits_mcp.message_filter_backfill_v1 install --database data/market_twits.sqlite3 --output <new-evidence-folder>
+.venv/Scripts/python.exe -m twits_mcp.message_filter_pipeline_v1 drain --database data/market_twits.sqlite3 --channel-id -1001263412188
+.venv/Scripts/python.exe -m twits_mcp.message_filter_pipeline_v1 audit --database data/market_twits.sqlite3
+```
+
+Review candidate counts, anchors and historical decision changes before installation. This driver requires the same accepted policy, checks the complete frozen raw prefix, archives previous flags and queue, and restores channel readiness atomically. The existing incremental processor remains selected and needs no reload.

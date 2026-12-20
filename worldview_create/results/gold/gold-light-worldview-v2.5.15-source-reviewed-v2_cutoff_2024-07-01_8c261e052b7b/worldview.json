@@ -1,0 +1,844 @@
+{
+  "version": "gold-light-worldview-v2.5.15-source-reviewed-v2",
+  "prompt_version": "light-worldview-v2.5.15",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2024-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T07:49:29.219077+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v1.18-attributed-unmeasured",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "9821d3aa5dd37de6ea1c55ff5039294ebeb1275dea9b714bf52b1b325b8da868",
+  "grouping_review": {
+    "audit_sha256": "fd8e191b11b28495aae8d8b67b8880a182245bd72d5baa2b8bd896ba850c3ed7",
+    "review_sha256": "88607c134721e01f73e45bebe4e9052b736cf9194e1407879be428597f513a6c"
+  },
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/runs/2024-07-01",
+    "protocol_sha256": "a425af43ca451e869a7dc686a67ae2c6db2a6b8d920266ffad8ecd490432e993",
+    "raw_refinement_sha256": "382b1c2fd2f6f932b63c23472d6e99a324cf42e2423f539a90a0be0f3e5a391b",
+    "raw_audit_sha256": "fd8e191b11b28495aae8d8b67b8880a182245bd72d5baa2b8bd896ba850c3ed7",
+    "review_spec_sha256": "35cf5db726b55b8c00f839b6590aee714dda6d511ad9fc3b2b2a7c86d5f8e43d"
+  },
+  "result": {
+    "summary": "Four mechanisms carry attributed global USD Gold responses: U.S. rate expectations via yields and the dollar, geopolitical haven demand, central-bank reserve accumulation and its pause, and private fund flows/ETF positioning (direction attributed, size unreported). Exchange rules, physical demand/supply, crypto substitution and survey intentions lack attributed responses and remain gaps.",
+    "topics": [
+      {
+        "id": "us_rate_path_gold",
+        "name": "U.S. rate expectations, yields and the dollar leg",
+        "scope": "U.S. data surprises (CPI, PPI, payrolls, retail sales), Fed decisions and guidance repricing the expected policy path via Treasury yields and the rate-induced dollar. Excludes haven shocks, official reserve demand and private flows.",
+        "subtopics": [
+          "CPI/inflation surprises",
+          "payroll and employment data",
+          "PPI and retail sales",
+          "Fed guidance and rate-cut speculation",
+          "Treasury yields and DXY intermediates",
+          "fiscal-debt/QE narrative (secondary, speculative)"
+        ],
+        "mechanism": "U.S. data surprises and Fed-path repricing move gold through opportunity cost. Hawkish surprises (upside inflation, strong payrolls) raise the expected policy path, lifting Treasury yields and the rate-induced dollar and pressuring non-yielding gold; dovish data, weak payrolls or cut speculation eases both, lifting gold. Response windows are unreported; the CPI surprise's direction is unstated; '10-year above 4%' is a level, not a reported rise. A speculative fiscal-debt/QE narrative possibly reinforced one dovish episode and its author flags it may not come to pass. Expectations may be priced in advance, so a confirmed cut need not extend gains; hawkish surprises or guidance reverse the path. Reaction strength: both directions - spot -$10/oz after a consensus-beating NFP (DXY to 103.4); spot +$20 to about $2,320 after an NFP miss; futures +0.5% and +0.7% on dovish repricing; CPI and PPI declines with unreported sizes; one dovish episode shared a Middle East haven bid, weakening attribution.",
+        "positive_change": {
+          "scenario": "Weak CPI, payrolls or retail sales, or dovish Fed guidance, deepens expected cuts; yields and the dollar ease",
+          "effect": "Gold's opportunity cost falls; gold may rise unless the shift is already priced",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hot CPI or PPI, consensus-beating payrolls or hawkish guidance lifts yields and the dollar",
+          "effect": "Opportunity cost rises; gold pressured",
+          "basis": "supported"
+        },
+        "business_as_usual": "Unchanged expected path amid mixed data; the channel stays live and fresh surprises remain consequential. Continuation implies neither unchanged prices nor inactivity.",
+        "ambiguity": "One dovish episode shared a Middle East haven bid; another mixes rate-cut and debt narratives inseparably. Yield moves may reflect non-policy forces, so channel dominance and persistence are unestablished.",
+        "evidence_limits": "Clear two-way attributions; CPI/PPI sizes and response windows unreported; spot and futures benchmarks mixed; CPI surprise direction unstated; debt narrative speculative; shared catalysts flagged.",
+        "observed_strength": [
+          {
+            "event": "U.S. CPI surprise",
+            "reported_response": "Spot gold falls; 10-year bond yield above 4% reported alongside",
+            "limits": "Headline attribution only; CPI surprise direction, gold move size and window unreported; yield figure is a level",
+            "evidence_ids": [
+              477425
+            ]
+          },
+          {
+            "event": "Consensus-beating NFP readings",
+            "reported_response": "Spot gold falls $10 per ounce; DXY jumps to 103.4",
+            "limits": "Attribution, size and dollar co-move stated; response window unspecified; spot benchmark",
+            "evidence_ids": [
+              484077
+            ]
+          },
+          {
+            "event": "April NFP miss (headline reads 'NPF')",
+            "reported_response": "Spot gold jumps $20, back to $2,320; DXY dropped",
+            "limits": "Attribution and size stated; window unspecified; spot benchmark",
+            "evidence_ids": [
+              500528
+            ]
+          },
+          {
+            "event": "Mounting U.S. rate-cut speculation with government-debt narrative",
+            "reported_response": "Gold futures rise 0.7% to $2,141.3 a troy ounce, a new record high",
+            "limits": "Futures benchmark; dual attribution (rate cuts, debt) inseparable; analyst flags debt/QE outcomes may not occur; window unspecified",
+            "evidence_ids": [
+              492373
+            ]
+          },
+          {
+            "event": "Weak U.S. retail sales and inflation toward target; Treasury yields slide",
+            "reported_response": "Gold futures rise 0.5% to $2,381; LBMA silver +2.6% in sympathy",
+            "limits": "Futures benchmark; Middle East conflicts also cited as possible haven driver; window unspecified",
+            "evidence_ids": [
+              506489
+            ]
+          },
+          {
+            "event": "PPI rises more than forecast",
+            "reported_response": "Gold declines",
+            "limits": "Uncertain-collection item; attribution stated; size, benchmark and window unreported",
+            "evidence_ids": [
+              493854
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "U.S. CPI",
+              "US CPI",
+              "CPI",
+              "consumer price index",
+              "consumer prices",
+              "core inflation",
+              "headline inflation",
+              "inflation data",
+              "inflation report",
+              "inflation reading",
+              "U.S. inflation",
+              "US inflation",
+              "PPI",
+              "producer price index",
+              "NFP",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "payroll report",
+              "payrolls",
+              "payroll data",
+              "jobs report",
+              "jobs data",
+              "employment data",
+              "employment report",
+              "jobless claims",
+              "unemployment rate",
+              "retail sales",
+              "labor market data"
+            ],
+            [
+              "surprise",
+              "surprises",
+              "beats",
+              "beat",
+              "miss",
+              "misses",
+              "missed",
+              "consensus",
+              "forecast",
+              "forecasts",
+              "expectations",
+              "expected",
+              "hotter",
+              "cooler",
+              "stronger",
+              "weaker",
+              "above forecast",
+              "below forecast",
+              "less than forecast",
+              "more than forecast",
+              "higher than expected",
+              "lower than expected",
+              "rises",
+              "rise",
+              "rose",
+              "falls",
+              "fall",
+              "fell",
+              "jumps",
+              "drops",
+              "slides",
+              "slips",
+              "climbs",
+              "surge",
+              "disappoints",
+              "delays",
+              "delayed",
+              "postpones",
+              "revised"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Fed officials",
+              "policymakers",
+              "U.S. central bank",
+              "US central bank",
+              "Fed chair",
+              "Powell",
+              "FOMC meeting",
+              "rate-setting committee"
+            ],
+            [
+              "rate cut",
+              "rate cuts",
+              "rate-cut",
+              "rate hike",
+              "rate hikes",
+              "rate path",
+              "policy path",
+              "dovish",
+              "hawkish",
+              "easing",
+              "tightening",
+              "guidance",
+              "forward guidance",
+              "policy meeting",
+              "interest rate decision",
+              "policy statement",
+              "rate decision",
+              "policy stance",
+              "cuts rates",
+              "cut rates",
+              "cuts interest rates",
+              "cut interest rates",
+              "raises rates",
+              "hikes rates",
+              "holds rates",
+              "rates remain",
+              "rates to remain",
+              "remain high",
+              "remain elevated",
+              "higher for longer",
+              "inflation risks",
+              "signals",
+              "rates unchanged",
+              "lowers rates",
+              "lifts rates"
+            ]
+          ],
+          [
+            [
+              "rate cut speculation",
+              "rate cut hopes",
+              "rate cut expectations",
+              "rate-cut bets",
+              "rate cut odds",
+              "rate cut timing",
+              "first rate cut",
+              "interest rate cut",
+              "Fed rate cut",
+              "U.S. rate cuts",
+              "rate cuts ahead",
+              "easing cycle",
+              "rate cut cycle",
+              "bets on rate cuts",
+              "expectations of rate cuts",
+              "pricing in rate cuts",
+              "chances of a rate cut"
+            ]
+          ],
+          [
+            [
+              "Treasury yield",
+              "Treasury yields",
+              "10-year Treasury yield",
+              "10-year yield",
+              "benchmark Treasury yield",
+              "bond yields",
+              "yields",
+              "DXY",
+              "dollar index",
+              "U.S. dollar",
+              "dollar"
+            ],
+            [
+              "rise",
+              "rises",
+              "rose",
+              "climbs",
+              "climb",
+              "jumps",
+              "jump",
+              "slides",
+              "slide",
+              "slips",
+              "slip",
+              "falls",
+              "fall",
+              "fell",
+              "drops",
+              "drop",
+              "dropped",
+              "eases",
+              "ease",
+              "strengthens",
+              "weakens",
+              "firms",
+              "surge",
+              "tops",
+              "above"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Fed officials",
+              "Fed chair"
+            ],
+            [
+              "rates will be lower",
+              "rates will be higher",
+              "rates would be lower",
+              "rates would be higher",
+              "rates to be lower",
+              "rates to be higher",
+              "lower interest rates",
+              "higher interest rates",
+              "reduce rates",
+              "reduces rates",
+              "reducing rates",
+              "rate reduction",
+              "rate reductions"
+            ]
+          ],
+          [
+            [
+              "US",
+              "U.S.",
+              "United States"
+            ],
+            [
+              "consumer price index",
+              "consumer prices",
+              "producer price index"
+            ],
+            [
+              "increases",
+              "decreases",
+              "rises",
+              "falls",
+              "projected",
+              "expected"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          484077,
+          500528,
+          506489
+        ]
+      },
+      {
+        "id": "geopolitical_haven_gold",
+        "name": "Geopolitical escalation and safe-haven demand",
+        "scope": "Armed-conflict escalation and geopolitical shocks raising gold's safe-haven demand; Israel-Iran episodes are the reported examples, not eligibility limits. Excludes rate-path repricing, official reserve demand and private flows.",
+        "subtopics": [
+          "conflict escalation and attacks",
+          "safe-haven demand shifts",
+          "de-escalation reversal (inferred)"
+        ],
+        "mechanism": "Armed-conflict escalation raises uncertainty and safe-haven demand for gold. Iran's attack on Israel lifted gold 1% the following Monday, traders' haven appetite 'seemingly' increased; Israeli strikes on Iran took gold through $2,400, and renewed tensions returned it above $2,400 - threshold levels, not measured changes, and possibly overlapping episodes. The 1% move's instrument is unspecified. No offsetting channel was reported, but rate-path repricing can dominate or offset haven demand, and one rate-cut episode cited Middle East conflicts secondarily. De-escalation or fading tension would be expected to unwind haven demand; no such episode was observed. Reaction strength: positive on escalation - a 1% move and $2,400 threshold breaks; de-escalation response unobserved; no severity-to-size relationship or persistence is measured; rate-path pressure could offset haven demand.",
+        "positive_change": {
+          "scenario": "New strikes, attacks or widened conflict raise geopolitical risk",
+          "effect": "Haven demand lifts gold; magnitude and persistence unestablished",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Ceasefire, de-escalation or a fading geopolitical risk premium",
+          "effect": "Haven demand unwinds; gold could ease",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Persistent tensions leave the current haven contribution and its duration unknown. New or anticipated developments can reprice Gold before an attack or a formal resolution.",
+        "ambiguity": "Rate-path repricing can dominate or offset haven demand; one dovish rate episode cited the Middle East secondarily. Threshold reports are levels, not response sizes; de-escalation transmission is inferred only.",
+        "evidence_limits": "Escalation attribution clear but partly 'seemingly'; 1% instrument and window unspecified; threshold levels not measured changes; possible episode overlap; single region observed; de-escalation unobserved.",
+        "observed_strength": [
+          {
+            "event": "Iran's attack on Israel over the weekend",
+            "reported_response": "Gold pops 1% the following Monday; precious metals increased",
+            "limits": "Haven attribution stated with 'seemingly'; gold instrument and precise window unspecified; flows unmeasured",
+            "evidence_ids": [
+              497021
+            ]
+          },
+          {
+            "event": "Israeli strikes on Iran",
+            "reported_response": "Gold smashes through the $2,400 mark",
+            "limits": "Attribution via headline framing; a level threshold, not a measured change; may overlap the renewed-tensions item",
+            "evidence_ids": [
+              498139
+            ]
+          },
+          {
+            "event": "Renewed Middle East tensions",
+            "reported_response": "Gold price rises back over $2,400",
+            "limits": "'Amid' phrasing, concurrent conditions; level threshold; possibly overlapping with the strikes item; separate IDs do not prove independence",
+            "evidence_ids": [
+              498195
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Middle East tensions",
+              "Israel-Iran",
+              "Israel and Iran",
+              "Israeli strikes on Iran",
+              "Iran's attack on Israel",
+              "Iran attack on Israel",
+              "attack on Israel",
+              "strikes on Iran",
+              "Middle East conflict",
+              "Middle East escalation",
+              "escalation in the Middle East",
+              "war in the Middle East",
+              "geopolitical tensions",
+              "geopolitical risk",
+              "geopolitical escalation",
+              "safe-haven demand",
+              "safe haven buying",
+              "haven demand",
+              "flight to safety",
+              "risk-off",
+              "risk off",
+              "war breaks out",
+              "invasion",
+              "military escalation",
+              "armed conflict",
+              "conflict escalation",
+              "attacks escalate",
+              "regional conflict"
+            ]
+          ],
+          [
+            [
+              "Israel",
+              "Iran",
+              "Middle East",
+              "Gaza",
+              "Lebanon",
+              "Yemen",
+              "Houthi",
+              "Houthis",
+              "Hezbollah",
+              "Russia",
+              "Ukraine",
+              "Ukrainian",
+              "Russian"
+            ],
+            [
+              "strikes",
+              "strike",
+              "airstrikes",
+              "air strikes",
+              "missile attack",
+              "missile strikes",
+              "missiles",
+              "drone attack",
+              "drones",
+              "attacks",
+              "attack",
+              "retaliation",
+              "escalates",
+              "escalation",
+              "war",
+              "invades",
+              "invasion",
+              "offensive",
+              "bombing",
+              "bombardment",
+              "clashes",
+              "ceasefire",
+              "truce",
+              "de-escalation",
+              "tensions flare",
+              "peace talks",
+              "negotiations",
+              "hostilities"
+            ]
+          ],
+          [
+            [
+              "ceasefire agreement",
+              "truce reached",
+              "de-escalation",
+              "tensions ease",
+              "ceasefire negotiations",
+              "peace deal",
+              "peace talks progress",
+              "safe-haven flows reverse",
+              "haven demand fades",
+              "haven bid unwinds",
+              "risk premium fades",
+              "gold profit-taking",
+              "profit-taking in gold",
+              "haven buying fades"
+            ]
+          ],
+          [
+            [
+              "Russian",
+              "Ukrainian",
+              "Kyiv",
+              "Kiev"
+            ],
+            [
+              "missile",
+              "missiles",
+              "drone",
+              "drones",
+              "attack",
+              "attacks",
+              "strike",
+              "strikes",
+              "bombing",
+              "shelling"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          497021,
+          498139,
+          498195
+        ]
+      },
+      {
+        "id": "official_reserve_accumulation",
+        "name": "Central-bank reserve accumulation and pauses",
+        "scope": "Central-bank and official-sector gold reserve purchases, streaks, pauses and holdings reports; PBOC, India, Russia and Turkey are examples, not requirements. Excludes private ETF/fund flows and consumer physical demand.",
+        "subtopics": [
+          "PBOC monthly adds and streaks",
+          "reserve-buying halt",
+          "other central banks' holdings",
+          "official-sector demand totals",
+          "valuation versus flow"
+        ],
+        "mechanism": "Official-sector buying is a structural demand pillar. The PBOC added gold for 18 straight months (roughly 0.06-0.39 million ounces monthly; WGC Q1 official net buying 290 tonnes). Removing the expected bid moved price: the halt after the streak tumbled spot gold $20/oz - it concerns incremental PBOC buying, not official sales or other banks. Monthly adds, other banks' holdings and WGC totals carried no attributed price response; reserve values ($148.2B to $170.9B over December-May) follow price rather than demand, with both ounces and price changing over the period. Resumption could restore incremental demand; broader pauses or official selling could withdraw it, but those extensions are inferred. Rate or dollar pressure can offset buying, and other demand can offset a pause. Reaction strength: negative on the PBOC halt (spot -$20/oz; window unreported); no attributed responses to monthly adds, other banks' changes or WGC totals; resumption unobserved.",
+        "positive_change": {
+          "scenario": "The PBOC or other central banks resume or accelerate net gold purchases after a pause",
+          "effect": "The expected official bid returns; gold plausibly supported",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "A confirmed extended pause in official buying, or reported official selling",
+          "effect": "The expected official bid is withdrawn; gold pressured",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Monthly accumulation reports continue or holdings hold steady; valuation drifts with price. Tonnage continuation is not a price response and implies neither inactivity nor unchanged prices.",
+        "ambiguity": "Halt motive unreported (strategy versus price view); other central banks' changes lacked price attribution and their weight is unknown; WGC digests aggregate official, ETF and consumer segments. Resumption would reinforce, not offset, the pillar.",
+        "evidence_limits": "One attributed response (halt, spot -$20/oz; window unreported); monthly adds and WGC totals lack price attribution; valuation follows price; other banks' weight unknown.",
+        "observed_strength": [
+          {
+            "event": "PBOC halts gold reserve buying after an 18-month streak",
+            "reported_response": "Spot gold tumbles $20 per ounce",
+            "limits": "Attribution stated; no percentage, baseline or response window; single episode reported in two headlines; spot benchmark",
+            "evidence_ids": [
+              505038,
+              504998
+            ]
+          },
+          {
+            "event": "Monthly PBOC adds through the streak (0.29M-0.39M oz monthly; +60,000 oz in April to 72.8M oz); end-May ounces unchanged",
+            "reported_response": "No gold price moves attributed; May reserve value $170.9B vs $167.9B, attributed to higher gold prices, from $148.2B at end-December",
+            "limits": "Tonnage and valuation are not price responses; valuation runs price-to-value; both ounces and price changed December-May, so the multimonth value change is not a purchase flow",
+            "evidence_ids": [
+              475936,
+              501037,
+              505040
+            ]
+          },
+          {
+            "event": "Other central banks' holdings (India +7.812t in Jan; Russia +3.110t in Mar; Turkey 439t to 540t over 2023) and WGC Q1 official net buying of 290t",
+            "reported_response": "No gold price responses attributed in these reports",
+            "limits": "Holdings and aggregate demand measures, not returns; WGC digest spans official, ETF and consumer segments",
+            "evidence_ids": [
+              492013,
+              498609,
+              496226,
+              499944
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "PBOC",
+              "People's Bank of China",
+              "China's central bank",
+              "Chinese central bank",
+              "central bank",
+              "central banks",
+              "central-bank",
+              "official sector",
+              "official reserves",
+              "official holdings",
+              "reserve managers",
+              "monetary authority",
+              "IMF data",
+              "IMF",
+              "China",
+              "Chinese",
+              "India",
+              "Russia",
+              "Turkey"
+            ],
+            [
+              "gold reserves",
+              "gold holdings",
+              "gold buying",
+              "gold purchases",
+              "gold reserve",
+              "official gold demand",
+              "raised gold holdings",
+              "added gold",
+              "increased gold holdings",
+              "gold buying streak",
+              "gold accumulation",
+              "stopped gold buying",
+              "halted gold buying",
+              "suspended gold buying",
+              "resumed gold buying",
+              "gold reserve purchases"
+            ]
+          ],
+          [
+            [
+              "China gold reserves",
+              "China's gold reserves",
+              "gold reserves rise",
+              "gold reserves rose",
+              "gold reserves increased",
+              "gold reserves increase",
+              "gold reserves fall",
+              "gold reserves unchanged",
+              "gold reserves are",
+              "raises gold holdings by",
+              "consecutive month increase in gold reserves",
+              "stops gold reserves building",
+              "China halts gold buying",
+              "halts gold buying",
+              "stops gold buying",
+              "resumes gold buying",
+              "pauses gold purchases",
+              "ends gold buying streak",
+              "gold buying streak",
+              "central bank gold demand",
+              "official gold purchases",
+              "monthly gold reserves"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          505038,
+          501037,
+          505040
+        ]
+      },
+      {
+        "id": "gold_fund_flows_etf_positioning",
+        "name": "Investment fund flows and ETF positioning",
+        "scope": "Private investable demand: weekly gold fund flows (BofA/EPFR), gold ETF holdings and flows (WGC), and speculator positioning support; crypto substitution appears only as disputed ambiguity. Excludes central-bank reserves and consumer physical demand.",
+        "subtopics": [
+          "weekly fund flows (BofA/EPFR)",
+          "ETF holdings and flows",
+          "speculator positioning support",
+          "crypto substitution (disputed)"
+        ],
+        "mechanism": "Private investment demand arrives through fund flows, ETF holdings and positioning. Weekly gold flows were mostly small outflows ($0.4-1.2B), once a $1.1B inflow, the largest since May 2023; ETF holdings fell 244t in 2023 and 114t in Q1 2024. The attributed response: gold lower on lesser ETF interest - the smallest net ETF flow change since December, net positive on North America demand - with SPDR Gold down 0.4%, an ETF vehicle price rather than a global bullion return (bullion size unreported). Commerzbank noted prices were then supported more by speculators hoping for record highs; if that positioning-dependent support shifts, gold could come under pressure without observed selling - no unwind, concentration or forced liquidation is reported. Sustained inflows would restore the demand leg; persistent outflows would weigh. Reaction strength: attributed gold decline on mild ETF interest (ETF vehicle -0.4%); flow weeks and holdings digests carried no attributed moves; global Gold magnitude, duration and a flow-size/return relationship are unknown; rates or haven demand can offset the flow leg.",
+        "positive_change": {
+          "scenario": "Sustained gold fund inflows and an ETF demand revival beyond a single week",
+          "effect": "Investable demand returns; gold plausibly supported",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "ETF interest stays mild or outflows persist while speculator support fades",
+          "effect": "Gold lower, as attributed in the mild-interest episode",
+          "basis": "supported"
+        },
+        "business_as_usual": "Small weekly outflows and mild ETF interest persist alongside speculator support. Positioning can shift without observed selling; continuation implies neither unchanged prices nor inactivity.",
+        "ambiguity": "Crypto substitution is disputed ('not clear cut'; JPMorgan: not driving gold ETF outflows) - co-movement only. Speculator support is positioning, not flow; whether it is concentrated enough to amplify a move is unknown. Reinforcing, not offsetting.",
+        "evidence_limits": "One attributed response, direction only; -0.4% is the ETF vehicle, bullion size unreported; flows and holdings lack price attribution; crypto link disputed; analyst commentary frames attribution.",
+        "observed_strength": [
+          {
+            "event": "WGC data: ETF interest generally mild; smallest net ETF flow change since December, net positive on North America demand; speculators cited as main price support; first U.S. cut expected end-year",
+            "reported_response": "Gold lower; SPDR Gold down 0.4%",
+            "limits": "Global bullion size unreported; -0.4% is the ETF vehicle price; attribution framed by Commerzbank commentary; rate-cut timing view also stated; window unspecified",
+            "evidence_ids": [
+              507161
+            ]
+          },
+          {
+            "event": "Weekly BofA/EPFR gold flows: $1.1B inflow, largest since May 2023; most weeks $0.4-1.2B outflows; one $0.4B inflow week",
+            "reported_response": "No gold price moves attributed in these reports",
+            "limits": "Fund-flow observations, not price responses; flow size is not an asset return; repeated digests are not independent confirmations",
+            "evidence_ids": [
+              494682,
+              475650,
+              489989
+            ]
+          },
+          {
+            "event": "WGC ETF holdings: -244t in 2023; -114t in Q1 2024",
+            "reported_response": "None attributed in the digests",
+            "limits": "Holdings differ from flows and from price responses; distinct annual and quarterly periods, not summed",
+            "evidence_ids": [
+              482970,
+              499944
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU",
+              "gold funds",
+              "precious metals"
+            ],
+            [
+              "ETF",
+              "ETFs",
+              "ETP",
+              "ETPs",
+              "fund flows",
+              "flows",
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "holdings",
+              "EPFR",
+              "BofA",
+              "Bank of America",
+              "liquidation",
+              "redemptions"
+            ]
+          ],
+          [
+            [
+              "gold ETF",
+              "gold ETFs",
+              "SPDR Gold",
+              "GLD",
+              "gold ETF flows",
+              "gold ETF holdings",
+              "gold ETF outflows",
+              "gold ETF inflows",
+              "ETF interest in gold",
+              "ETF investors in gold",
+              "gold exchange-traded funds",
+              "gold fund inflow",
+              "gold fund outflow",
+              "gold fund flows",
+              "gold liquidation",
+              "gold redemptions",
+              "ETF demand for gold",
+              "inflow to gold",
+              "outflow from gold",
+              "flows into gold",
+              "flows out of gold"
+            ]
+          ],
+          [
+            [
+              "Bitcoin",
+              "bitcoin",
+              "BTC",
+              "crypto",
+              "cryptocurrency",
+              "crypto funds",
+              "digital assets",
+              "crypto ETFs"
+            ],
+            [
+              "gold",
+              "gold ETFs",
+              "bullion",
+              "gold ETF outflows",
+              "gold ETF flows",
+              "precious metals"
+            ]
+          ],
+          [
+            [
+              "crowded trade",
+              "crowding",
+              "most crowded trade",
+              "positioning survey",
+              "fund manager survey",
+              "speculative bets",
+              "speculators",
+              "speculative positioning",
+              "bets on record highs",
+              "long positioning",
+              "short positioning",
+              "profit-taking",
+              "unwind",
+              "liquidation"
+            ],
+            [
+              "gold",
+              "bullion",
+              "precious metals",
+              "XAU"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "precious metals",
+              "XAU"
+            ],
+            [
+              "fund",
+              "funds",
+              "ETF",
+              "ETFs",
+              "investment fund",
+              "investment funds"
+            ],
+            [
+              "redemptions",
+              "redemption",
+              "inflows",
+              "outflows",
+              "buying",
+              "selling",
+              "holdings",
+              "flows"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          507161,
+          494682,
+          482970
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "China exchange trading rules: SHFE gold position limits (2,800 lots daily opening position), SGE gold T+D margin hikes (8% to 9% to 10%), price-fluctuation limit changes (7% to 8% to 9%) and CAU99.99 margin to 51,000 yuan. Mechanism supported - after the April 12 risk controls, China gold futures holdings stayed stable while trading volume fell over 40%, with copper little changed - but turnover, holdings, price bands and collateral requirements are distinct measurements, and no global USD Gold response is attributed; same-day Shanghai gold gains (+0.3%, about 3%) were market snapshots amid broad metals rallies, so rule attribution is unclear; local benchmark only.",
+      "Physical consumer demand and cross-border flows: China 2023 consumption +8.78% y/y (Q1 2024 +5.94%); Swiss shipments to China +31% m/m and to India -82%; Hong Kong-mainland exports +40.2% m/m; India March imports -$1.77B. Jewellery sales and Shuibei production cuts are attributed to high prices (price-to-demand), not the reverse; no global Gold price response is attributed, and a 9.3% monthly rise is co-reported with flow data without causal attribution.",
+      "Mine supply and recycling: 2023 mine production +1% y/y and recycling +9% y/y responding to high prices; China Q1 output +1.16% y/y. Price-to-supply elasticity is documented; no Gold price response is attributed to supply changes.",
+      "Gold-crypto substitution: same-week co-movement (crypto +$2.4B versus gold -$0.5B; YTD crypto +$7.7B) is reported, but analysts call the relationship not clear cut and JPMorgan says Bitcoin ETFs are not driving gold ETF outflows; no attributed Gold price response.",
+      "Intentions and local markets: China high-net-worth households name gold the top investment choice for the coming year (stated intention, not executed flows or allocations); Zimbabwe's gold-backed ZIG launch reports no Gold move; Iran's 40x coin-price rise over a decade reflects local inflation and currency, not global USD Gold."
+    ]
+  }
+}

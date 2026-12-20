@@ -1,3216 +1,33617 @@
+## 2026-12-20 UTC — December 14 scheduled Gold Background recovery rehearsal
+
+Replayed scheduled job `28ee385a44a1038c325e9c4c8ec4ac1fb77962235159a759f1763c5b5982719c`
+in an isolated registry. Parent `background-runner-v2.1-incremental-reuse`,
+prompt `generic_asset_v6_2_9_draft`, GLM-5.3 Low, batch20. The frozen parent had
+15 accepted and 40 held. Recovered one exact 20-source response and one exact
+20-source response plus its saved correction, producing 55 accepted and a
+packet at the original 2026-12-13T21:00:00Z cutoff. The accepted parent rows and
+the production packet were preserved. Missing receipts and a changed response
+held the affected batches. Simulated transport exercised local JSON repair,
+GLM correction, bounded proven pre-send retries and a post-send failure.
+Zero real model calls. [Regression](../tests/test_weekly_gold_background_recovery_v1.py).
+
+## 2026-12-10 — standalone source-readiness preparation recovery
+
+Added external-readiness-recovery-v1 for the proven nonempty pre-execution Gold GLM Background-reader download-fence stop. Same request/recipe/source hashes, original failed files retained, no initial/model-budget reset. One child preparation plus sealed standard-boundary routing; changed eligibility, delivery evidence and failed children stay held.93 focused checks and exact-case isolated preparation with child network guard pass. Production preparation made zero model calls; normal Wind Gate processing then accepted4/4 with two done request records.165 originals and active selections preserved. No MCP/Relay service restart, promotion or publication.
+[Evidence](../research/mcp_checks/source_readiness_recovery_20261211_v1/REPORT.md) · [Guide](../docs/agent_windgate_source_readiness_recovery.md).
+
+## 2026-12-09T08:55:21Z — Full USD/RUB Judge replay of Background vocabulary
+
+Compared all 11 keyword revisions against their exact parent snapshots with the shared phrase-aware v4 matcher. The eligible input inventories matched the prior count across both sources and all dated windows. Of 688,196 eligible headlines, admissions rose from 7,789 to 7,797. All eight additions are MarketTwits and match the eight recovered Background source IDs. No removals or routing changes on previously admitted headlines. Initial batch20 requests rose from 480 to 481. No inference or binding change. [Counts](../research/reviews/si/judge_background_vocab_delta_20261209_v1/DELTA.json) · [Eight headlines](../research/reviews/si/judge_background_vocab_delta_20261209_v1/CHANGED_MATCHES.json).
+
+## 2026-12-09T08:47:50.000866+00:00 — USD/RUB Background-derived keywords and prompts selected
+
+Selected construction `usdrub-worldview-v2.1-background-vocabulary` with v2.4.1 catalogue and both prompts. The v31/v11 pipeline prepared and verified the June20,2026 cutoff with46 originals and no LLM calls. Five narrow classes bind to retained mechanisms, including separate broker and exchange routes. Added original-text bounded negated official-sale forms. 141class/35regex controls and84tests pass. No model output under the new prompt family yet.
+
+Registered11 keyword-only revisions under the prior accepted v1 construction identity. 8 retained Background gains in1916 candidate originals,7 pre-cutoff evidence reroutes,0 changes across41950 eligible evaluation headlines. Reviewed all15 changes and verified44public projections. The prior 9-gain prototype had an imprecise venue/revenue check. Two exchange-session reports lack a matching retained March2024 venue owner, while explicit broker routing recovers one extra original. Preserve economics/evidence, previous revisions and frozen judge bindings. Exact IDs required under the existing publication pin. [Report and IDs](../research/worldview_construction/si/usdrub_background_vocab_20261209_v1/REPORT.md).
+
+## 2026-12-09T08:38:31.664761+00:00 — USD/RUB Background vocabulary transfer audit
+
+Replayed the frozen 2,290-message Background review queue with the actual matcher and assigned the latest refreshed cutoff at or before each message's UTC day. This is retrospective lexical testing. Of 651 selected originals, 107 precede the first cutoff. The remaining 544 yield 390 topic matches and 450 topic-or-direct admissions (134/145 explained moves, 316/399 drivers). Raw explicit-pair quotes add no selected cases and four other quote/forecast reports. Raw local-FX scope adds 31 retained and 166 others from the queue. Outside-final-Background is not a relevance label.
+
+Tested five narrow Background-derived event groups gated on corresponding retained topic/dependency roles. They recovered nine retained misses (eight driver reports and one explained move) and no additional nonselected rows in this previously screened queue. Examples: exporter conversion 372559 and 292881, end of tax support 276710, exchange/broker access 287502/287526/287579/278027, household dollar buying 313255, and paused official sales 275606. Use these as candidate rule packs and regression examples, with separate eligible-headline evaluation before adoption. Counts are reports, not independent episodes or held-out recall. No construction, settings, or snapshot changes made. [Frozen Background queue](../research/background_reviews/usdrub_10x_review_20261208_v1/casepack/summary.json) · [Refreshed worldviews](../research/worldview_construction/si/keyword_refresh_all_20261209_v1/REPORT.md).
+
+## 2026-12-09T08:23:36.897053+00:00 — USD/RUB keyword-only refresh of all 11 accepted cutoffs
+
+Registered immutable 'usdrub-keyword-refresh-all-v1' revisions under 'usdrub-worldview-v1-two-source'. Kept original economics, evidence, and v3 matcher pins; added supported bilingual aliases, selected v4 phrase families as original-text regex, scoped official-flow vocabulary, and a guarded direct-ruble profile. Zero LLM calls. Reviewed 41 route changes across evidence and 41,950 eligible replay headlines: topic 497→497, admissions 532→539 (eight adds, one CBDC-only removal). 84 tests and 44 local public readbacks pass. Date-plus-family lookup is ambiguous under the existing shared publication-pin restriction; exact IDs are verified. [Report and IDs](../research/worldview_construction/si/keyword_refresh_all_20261209_v1/REPORT.md).
+
+## 2026-12-09T08:08:00Z — Loss-preserving production v4 prepared
+
+Implemented the safer candidate: unchanged conservative-v3 stored word text plus finite original-phrase families in versioned shared matcher3/reader4. Targeted1,007-original replay: Bank642→945, full name37→58, yuan1→15, zero lost matches; genericРоссия1,001/Набиуллиной18/юаневой13unchanged. All762,146eligible originals covered at audit, exact baseline originals/flags/v3/pins preserved after excluding seven new owner-collector IDs.258regressions plus retirement tests and three in-process real-store MCP tools pass. No model calls, downloads or service lifecycle; restart still needed to load MCP code. Active construction/judging remains pinnedv3. First backfill partial was preserved; resumed parent-reuse preparation147.805s excludes partial/audit time, not an end-to-end benchmark. Original-predicate phrase searches scan scope; ordinary literals keep FTS. No exhaustive semantic-recall claim. [Report](../research/normalization/shared_v4_20261209_v1/REPORT.md).
+
+## 2026-12-09T07:48:06.112841+00:00 — Russian normalization candidate evaluated; keep v3, prefer typed phrase predicates
+
+Reproduced64formswithpinnedv3/dictionaries:BankРоссииcanonical2/5cases;bareNabi1/4unknown;yuanphrase1/3;exporter e/ё8/8,purchase/sale nouns4/4 alreadywork. Купить/покупать,продать/продавать andконвертация/конвертировать arelexical/aspect/derivation families,notmissinginflection. Набиуллине predictorismasculine/OOV;0auditedoccurrences,notautomaticallyfemalealias.
+
+Newunregisteredv4candidate handlesfiniteBank/fullfemale-name/yuan-liquidityphrases only,conservativeelsewhere. Read-only762131eligible snapshot,35.198s,1007changedoriginals. Frozenqueryreplay gains303Bank/21fullnames/14yuan matches butloses90genericРоссия,18isolatedНабиуллиной,13юаневой queries. DoNOTpromotebasedongains. Typedoriginalpredicates onunchangedv3 cover945Bank/58fullnames/15yuan inthesamesubset withoutstoredtextrewrites. CurrentSIcataloguer4alreadycoversBankcasealiases;plainliteralnormalizationmiss≠configuredworkflowmiss.
+
+183tests pass. Corporateprofit+rublesdemonstratesunsafe AND eventrule;рублей→рубль retained,originalsubjectpredicate rejectsamounts andunion-safeexplicitUSD/RUBbranchadmitsmixed digital/price news. No productionwrites/default/policy/publication/frozeninputchanges,downloads,inferenceorservices. [Report](../research/normalization/russian_candidate_20261209_v1/REPORT.txt) · [Matrix](../research/normalization/russian_candidate_20261209_v1/FORM_MATRIX.tsv) · [Querylosses](../research/normalization/russian_candidate_20261209_v1/query_impact.json) · [Saferreplay](../research/normalization/russian_candidate_20261209_v1/safe_alternative_replay.json).
+
+## 2026-12-09T07:14:54Z — Detailed Russian/regex keyword-construction review implemented
+
+Selected `usdrub-worldview-v2-keyword-reviewed` for future SI/USDRUB construction only (active revision372, SI revision8). Parent `usdrub-worldview-v1-two-source` remains the identity of all accepted worlds. New runner `construction_v31`/v3.0, inputs v11, acceptance v11; generic keyword-review/gate plus USD/RUB catalogue `usdrub-event-vocabulary-v2.3-russian-case-families`. No new GLM calls/results or judge rebinding; GLM-5.3Max/defaults, normalizer/loader behavior, other assets, publication map and12accepted artifacts unchanged.
+
+The older four-example diagnostics did not enforce each final branch, language/state or regex family. New prompts separate actor/object/state/sense design from economic admission. Finite original-text regex covers Russian noun cases (including продаж/покупке/ставок), names and bounded speculation forms; literal aliases handle English verbs/synonyms and ambiguous Bank of Russia cases. Mixed-country controls and union-safe digital-ruble exclusions prevent alternate-branch bypasses. Every actual branch/regex and every changed original route now needs a hash-bound local review before acceptance/finalization; no topic roster/quota.
+
+81focused project-venv tests pass(2.85s). Selected catalogue109class/29regex controls, direct17/7, plus48additional wording checks pass. Final stable-launcher pilot prepare/verify passes with46unchanged originals(43include/3uncertain),0model calls. Background lexical recommendations19→35of46, zero prior losses; all46still reach the model. An intermediate replay found5regressions missed by seeds (359103/359184/359607/368804/373130); restored as source checks. Typed reader fixture needed the project environment's RapidFuzz; no dependency installation.
+
+9171frozen eligible originals in two July windows: prospective direct profile64→65in4492development messages,16→16in4679additional messages, zero lost admissions. Sole gain376529 discusses the weak-ruble/budget myth, reviewed as context rather than a return. This is a shadow lexical replay with accepted topic rules fixed, not a rebuilt dated worldview or exhaustive relevance/accuracy evaluation. Prior candidates/pilots/failing controls preserved. [Detailed report](../research/worldview_construction/si/keyword_design_v2_20261209/REPORT.txt) · [Completion evidence](../research/worldview_construction/si/keyword_design_v2_20261209/FINAL_VERIFICATION.json) · [Design](../docs/worldview_keyword_design_v1.md).
+
+## 2026-12-09T06:34:03.814762+00:00 — USD/RUB June2026 keyword coverage repair accepted
+
+USD/RUB exclusive2026-06-20 keyword-only revision, same `usdrub-worldview-v1-two-source` prompts/economics and original evidence; no new model calls. One main topic/six dependencies unchanged. Registered `si/usdrub-worldview-v1-two-source-source-reviewed-v1_cutoff_2026-06-20_307897277791`; parent990acea0ec40 and all other dates preserved. Shared conservative-v3 reader/matcher-v2 replay for June29–July5Istanbul:4492eligible (841MarketTwits/3651MarketFeed), topic52→59, topic-or-direct56→64, zero losses. All8gained originals reviewed, including MarketFeed990094/990095/990096 (gross daily/monthly versus net purchases), four Russian context reports and monthly RUB-fall recap376008.17official-scope/6direct controls pass; all46construction originals retain exact routes; registered rules reproduce4492decisions; four public modes omit private rules.
+
+Bounded original-text RUB-subject regex avoids a false positive where normalized corporate ruble amounts collapsed to рубль; initial failing candidate preserved. Literal Russian/English official-operation aliases and budget-rule states expand context without promoting future news into causal evidence. NWF conversion is not automatically market intervention; repeated reports are not independent events. Targeted unmatched inspection covered24Russian/FX-language candidates;376529weak-ruble/budget-comment remains outside this specific repair. No held-out recall or predictive claim.
+
+Registration succeeds; automatic preference/default promotion is blocked by the existing shared publication-pin guard. Config publication bytes unchanged. Same-family/date lookup is ambiguous for the preserved June revisions; exact new ID works. Existing frozen jobs unchanged. [Replay/report](../research/worldview_construction/si/usdrub_20260620_keywords_v2_20261209/REPORT.txt) · [Per-source review](../research/worldview_construction/si/usdrub_20260620_keywords_v2_20261209/gained_source_reviews.json) · [Verification](../research/worldview_construction/si/usdrub_20260620_keywords_v2_20261209/verification.json).
+
+## 2026-12-09T05:43:49Z — USD/RUB November 2023 recovery accepted; all eleven cutoffs complete
+
+Explicit user repair request completed using unchanged `usdrub-worldview-v1-two-source`, frozen175sources in `[2023-05-01,2023-11-01)`, GLM-5.3 Max/ZCode/Python API/existing Relay. One fresh construction1074.74s and one planned refinement543.47s both completed end_turn under the isolated3600s ceiling; subscription cost unreported. Old partial delivery remains preserved and unresolved as delivery history, while its missing-worldview task is resolved.
+
+Native7topics/6dependencies retained. Reviewed114cited originals (37exact original identity/hash matches to prior reviews;77additional), compact conditional prose/strength and branch-local Russian scope. Local repairs preserve complete responses: contract echo removal, source62879→52879, two scope-metadata inflections; final source edits distinguish export value from volume, plans from execution, quote levels/flows from returns and July/August rate meetings. Eight routing controls pass; zero selected-original route losses.18recovery-policy tests and88series reader checks pass; all previous10IDs/hashes unchanged. Local reader tests, not live MCP network checks.
+
+Registered `si/usdrub-worldview-v1-two-source-source-reviewed-v1_cutoff_2023-11-01_5c8eeb85e3f4`; accepted11/held0. SI default remains unselected under the existing shared publication-pin restriction; explicit family/ID works. No service/backend/default change. [Current results](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/SERIES_RESULTS_v2.json) · [Report](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/REPORT_v2.txt) · [Review](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/2023-11-01/final_notes.json).
+
+## 2026-12-09T05:06:38Z — USD/RUB November2023 authorized timeout recovery prepared
+
+User explicitly requested “Please fix the 1 Nov 2023 world view”. New `construction-authorized-timeout-usdrub-v1` policy (parent scoped timeoutv2; construction family unchanged) prepares one new GLM-5.3Max construction and planned refinement against the original175sources, `[2023-05-01,2023-11-01)`. New settings container and copied executor freeze an isolated3600s deadline; global defaults, original1200s hold, source/prompt/runtime bytes and all other accepted snapshots remain unchanged. The old delivery remains unknown, not retrospectively reconciled.18authorization/executor tests pass; parent frozen verification and preparation pass. Processing about to start, no new model calls during preparation. [Authorization](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/2023-11-01/AUTHORIZED_RECOVERY_20261209_v1.json) · [Continuation plan](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/2023-11-01/run/continuations/authorized_timeout_usdrub_01/plan.json).
+
+## 2026-12-08T22:22:30Z — USD/RUB Gold-aligned series: eight new accepted, one held
+
+`usdrub-worldview-v1-two-source`, `si`/`USDRUB`, GLM-5.3 Max/ZCode/PythonAPI/existing Relay. Frozen revision366, construction_v30/universal_inputs_v10, six-month two-source Background windows. Eight new snapshots source-reviewed/accepted/registered; the March2024 and October2026 pilots retain exact hashes. Actual availability per accepted artifact is in the index.
+
+| Exclusive cutoff | Sources | Main topics | Dependencies | Snapshot suffix/status |
+|---|---:|---:|---:|---|
+| 2023-07-01 | 114 | 8 | 6 | `c26f82295ff7` |
+| 2023-11-01 | 175 | — | — | held partial delivery |
+| 2024-07-01 | 94 | 8 | 2 | `77782dffdb0f` |
+| 2024-11-01 | 101 | 7 | 4 | `1dffc05cb914` |
+| 2025-03-01 | 73 | 6 | 3 | `7f23fe963db4` |
+| 2025-07-01 | 69 | 7 | 2 | `11c3595ccca2` |
+| 2025-10-20 | 58 | 4 | 3 | `5ee0506619db` |
+| 2026-02-20 | 40 | 6 | 2 | `d8d4e53e026f` |
+| 2026-06-20 | 46 | 1 | 6 | `990acea0ec40` |
+
+Sixteen new complete end-turn stages, two explicit429/code1302 rejections recovered with same-body bounded continuations, one1201.8s partial construction hold (November2023). No blind replay or failed-card publication. Native June2026 refinement compressed3→1 main topics with six dependencies; October2025 compressed5→4 with three dependencies. Local recovery fixes schema/private-audit bookkeeping; final prose and vocabulary received explicit source review. No local main-topic count override in these eight new builds. July2025 global-dollar clause retained as qualified co-driver within private demand during local review.
+
+Eighty registered-reader checks pass across all10accepted snapshots/four modes, including exact hashes, cutoff selection and private-keyword exclusion. Eight local controls per new date pass; zero selected-original route changes. These checks do not establish exhaustive retrieval or forecasting accuracy. Public SI default still unselected due shared publication-pin guard; explicit family/ID lookup required. No services or shared active choices changed. [Results/IDs/availability](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/SERIES_RESULTS.json) · [Text without keywords](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/WORLDVIEWS.txt) · [Report](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/REPORT.txt).
+
+## 2026-12-08T22:09:30Z — Six additional USD/RUB cutoffs registered
+
+July2023, July2024, November2024, March2025, July2025 and February2026 accepted with 8/8/7/6/7/6 native main topics. All six received explicit local source/prose and private-vocabulary corrections; eight local controls per date pass with zero selected-original route changes. Exact family/cutoff reader selects each accepted hash. October2025 construction recovered its explicit429 and entered source-bound refinement; June2026 refinement runs. November2023 remains held partial delivery, unchanged. No shared configuration/default or services changed. [Checkpoint](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/REVIEW_CHECKPOINT_20261208T2209Z_v2.json).
+
+## 2026-12-08T21:43:30Z — USD/RUB series partial-delivery hold and draft recovery
+
+All nine authorized run containers are frozen with source counts 114/175/94/101/73/69/58/40/46 in cutoff order. Four completed drafts entered GLM Max refinement after cutoff-specific original-source review. Local repairs preserve native responses (unsupported whitespace repetition, repeated evidence ID, schema echo/rule labels and cross-family audit membership); no additional inference for those repairs. November 2023 returned HTTP200 but timed out after 1201.8s with partial text and no terminal completion, so it remains held, not accepted or blindly replayed. October 2025 had a conclusive HTTP429/code1302 rejection; a same-body bounded continuation is waiting its inherited cooldown without an API lease. No backend, shared Relay settings or service changes. [Series](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1/FROZEN_SERIES.json).
+
+## 2026-12-08T21:21:30Z — Remaining USD/RUB Gold-aligned dates authorized and starting
+
+User authorized nine missing cutoffs under the tested `usdrub-worldview-v1-two-source` pipeline, both published Background channels and GLM-5.3 Max on Relay. Six-month exclusive cutoffs July/November 2023, July/November 2024, March/July/October 2025, February/June 2026. Preserve the accepted March 2024 and October 2026 pair. First four preparations contain 114/175/94/101 eligible originals. Subsequent preparation, per-cutoff source review, refinement and registration are in progress. [Series directory](../research/worldview_construction/si/usdrub_gold_aligned_20261209_v1).
+
+## 2026-12-08T21:11:43Z — USD/RUB first two cutoffs completed
+
+The six-month March 2024 and October 2026 builds used 155 and 48 eligible two-source Background originals. Both GLM-5.3 Max drafts and refinements completed. Construction/refinement elapsed seconds were 848/677 and 1012/548, with subscription cost unreported. Completed draft format defects recovered locally. Native refined counts 7/6 became reviewed 6/5: retail flow amounts had no separately attributed price effect in March, and October's Ministry purchases and CBR offset sales belong to one net official balance. These local review decisions are distinct from the original model outputs.
+
+Most responses remain unquantified, with levels, broad-RUB observations and shared attribution. The reported RUB strengthening on reduced CBR FX sales is preserved as a contrary observation. Bank FX demand around bond offers has no established exact settlement mechanics. A swap-driven TOD/TOM gap does not supply a fundamental exchange-rate return. Scope review retains native Russian inflections while requiring Russian actor or FX context. Rejected intermediate lexical candidates lost supporting originals and were preserved. The final candidates retain every previously routed selected original.
+
+Sixteen source controls, 16 registered-reader/privacy checks and 62 tests passed. The two accepted snapshots are accessible by explicit construction family or exact ID. Default promotion was blocked by the shared publication pin. No services or headline judging were run. [Exact IDs, stage receipts and text links](../research/worldview_construction/si/usdrub_two_source_20261208_v1/BUILD_RESULTS.json).
+
+## 2026-12-08T20:34:26Z — USD/RUB paired worldview construction started
+
+Authorized six-month exclusive cutoffs 2024-03-01 and 2026-10-20 use pinned
+Background `v4-usdrub-move-driver-20261208-r1` from both channels and
+GLM-5.3 Max on Relay. Frozen 155 and 48 eligible originals, mostly MarketTwits,
+contain explained USD/RUB, broad-RUB and concrete driver evidence. New asset
+guidance keeps benchmark and sign boundaries, distinguishes expected operations
+from execution and calibrates main cards only from actual attributed moves.
+Two independent model drafts running. Source review and refinement pending.
+[Preparation checks](../research/worldview_construction/si/usdrub_two_source_20261208_v1/PREPARATION_CHECKS.json).
+
+## 2026-12-08T09:32:03Z — Nine Gold-aligned Nasdaq-100 additions complete
+
+Held the prior pipeline, evidence policy and GLM-5.3 Max constant. New source counts 4/2/3/6/13/15/23/21/26 and topic counts 4/1/3/3/5/6/6/6/4 (cutoff order). Sparse windows frequently have one observation per topic. Retained all native final topic boundaries and made local evidence and matcher corrections. Recognized repeated headline marks, shared attribution, unspecified futures contracts, one-year levels, and isolated company/basket moves. The February 2026 review moved an underspecified Trump headline off the China topic and verified that it still matches the direct Nasdaq-100 admission rule. The July 2025 tariff marks and June 2026 conflict marks illustrate reactions in both directions. The review does not validate forecasting or exhaustive retrieval.
+
+Eighteen HTTP 200 end-turn deliveries and two explicit rate-limit rejections. Both 429s recovered through the existing bounded same-body continuation. Completed rule envelope or grouping-accounting defects were repaired locally. Successful construction/refinement seconds by date: 382/630, 307/668, 360/341, 269/646, 628/606, 406/644, 580/425, 578/373, 817/711. Subscription cost unreported. Thirty-seven final scope controls, 88 registered-reader checks across 11 snapshots and 59 regression tests passed. Exact IDs, timestamps and stage receipts in [series results](../research/worldview_construction/nq/nq_marketfeed_gold_aligned_20261208_v1/SERIES_RESULTS.json).
+
+## 2026-12-08T09:07:00Z — First two added Nasdaq-100 dates registered
+
+November 2023 retained one Treasury-yield card with unquantified cash reports. July 2024 retained three one-report cards after the refiner compared a merged tech alternative, with one qualified shared-source Asian-equity context. June 2026 construction and July 2023 refinement received conclusive HTTP429/code1302 replies and moved through audited bounded same-body continuations. Five other refinements are in progress. Explicit family and exact-ID readback verified for the two newly registered and two prior snapshots. [Series directory](../research/worldview_construction/nq/nq_marketfeed_gold_aligned_20261208_v1).
+
+## 2026-12-08T08:46:54Z — Nine missing Gold-aligned Nasdaq-100 dates dispatched
+
+The registered March 2024 and October 2026 references are excluded from reconstruction. The nine other Gold v2.5.15 schedule dates use NDX/NQ1!, unchanged `nq-worldview-v1-marketfeed`, published MarketFeed-only Background `v4-nq-marketfeed-20261208-r1`, six months of eligible originals, and GLM-5.3 Max on Relay. Reused the July 2023 and March 2025 offline freezes. Counts in date order are 4, 2, 3, 6, 13, 15, 23, 21, and 26. Source review, refinement and registration are pending. [Frozen scope and protected prior snapshots](../research/worldview_construction/nq/nq_marketfeed_gold_aligned_20261208_v1/FROZEN_SERIES.json).
+
+## 2026-12-08T07:30:01Z — First Nasdaq-100 worldview pair completed
+
+The March 2024 sparse-window comparison retained four model-selected topic cards after GLM considered a two-card grouping. Constituent weighting, TSMC read-across, ISM data, and Powell remarks have different triggers and intermediate channels. Five eligible originals are too few to estimate typical returns. Only three named the cash index, and the two futures reports did not specify the contract. All five report positive responses. October 2026 used 65 eligible originals and yielded three recurring drivers: conflict/oil/risk, AI and semiconductors, and inflation/Fed repricing. Two upstream dependencies under rates have no calibrated target reactions. Reviewed the signed reported marks, preserved overlapping attribution and separated named futures from cash and generic futures. No underlying judge or coverage performance was tested.
+
+Both cutoffs used the GLM-5.3 Max two-stage workflow, pinned MarketFeed Background v4, and frozen revision 361. Four HTTP 200 end-turn deliveries. Construction/refinement elapsed seconds were 558/601 for March and 795/562 for October. Subscription cost unreported. Completed rule-envelope defects were recovered locally, and subsequent source and matcher review preserved all previously routed supplied originals. Seventeen local controls, 16 registered-reader checks and 59 regression tests passed. March has a documented direct-only CPI/yield case. [Run results](../research/worldview_construction/nq/nq_marketfeed_20261208_v1/BUILD_RESULTS.json).
+
+## 2026-12-08T07:05:26.657315+00:00 — Nasdaq-100 first pair dispatched
+
+Asset ndx / NQ1!, nq-worldview-v1-marketfeed, pinned published Background v4, workflow revision 361 and GLM-5.3 Max on existing Relay. Six-month MarketFeed-only cutoff scopes 2024-03-01 with 5 originals (4 include, 1 uncertain) and 2026-10-20 with 65 (61 include, 4 uncertain). October uses its unchanged preflight freeze. Source reviews, refinement and registration pending. [Run directory](../research/worldview_construction/nq/nq_marketfeed_20261208_v1).
+
+## 2026-12-08T07:00:28.118970+00:00 — Nasdaq-100 MarketFeed construction binding active
+
+Active settings revision 361 selects `nq-worldview-v1-marketfeed` for asset key `ndx` and target `NQ1!`. The shared v7.1 two-stage runner reads pinned published `v4-nq-marketfeed-20261208-r1` through the eligibility-aware reader, using conservative v3 and typed matcher v2. Both prompts add Nasdaq-100 benchmark, recurring-mechanism, actual-response, episode grouping, and reversal guidance, with shared vocabulary and three scoped Nasdaq-100 recognition packs. The six-month 2023-07-01, 2025-03-01 and 2026-10-20 preparations froze 4, 13 and 65 originals respectively. The 2025 window retained both manually reviewed Background additions. 126 vocabulary controls and 63 regression tests passed. Offline preparations only, zero model calls. [Preflight verification](../research/worldview_construction/nq/nq_marketfeed_20261208_v1/VERIFICATION.json).
+
+## 2026-12-08T05:58:56.140179+00:00 — Five MX Judge v1.4 week replays completed
+
+All 1,723 inputs accounted for and all five final audits passed. GLM-5.3 Low, batch20, exact February and June worldviews and cumulative weekly Background. 78 High vs 79 in v1.3, 626 Medium, 620 Low, 370 ungraded, 22 semantic pending, seven policy exclusions and zero technical pending. Per-week High counts v1.3 to v1.4: March23 29 to 25, June15 13 to 14, July27 7 to 8, August3 6 to 6, October12 24 to 25. Local exports verified by supervisor. [Results](../worldview_judge/results/mx/mx_judge_v14_five_weeks_20261208_v1/results.json).
+
+## 2026-12-07T21:45:34.768251+00:00 — Five MX Judge v1.4 prior-week replays started
+
+User-requested Monday cutoffs March23, June15, July27, August3 and October12, 2026. Each replay uses the preceding seven days in Istanbul, with exclusive Monday midnight end. 1,723 originals from the completed dated series, respectively 390/274/329/322/408. February20 worldview cfc09107b05c for March/June, June20 worldview 6ae26564f68c for July/August/October. Same GLM-5.3 Low, batch20 and seven-field results, with frozen cumulative v1.4 Background. No reviewed event links were supplied for these five cohorts. The supervisor validates source IDs and exact worldview bindings before inference, then saves per-week exports and v1.3 comparison counts. Publication is unchanged. [Progress](../worldview_judge/results/mx/mx_judge_v14_five_weeks_20261208_v1/plan_progress.json) · [Results when complete](../worldview_judge/results/mx/mx_judge_v14_five_weeks_20261208_v1/results.json).
+
+## 2026-12-07T21:42:18.199255+00:00 — MX v1.4 August replay completed and reviewed
+
+365/365 validated GLM-5.3 Low outputs, batch20, with no pending technical cases. Seven High, 96 Medium, 170 Low, six semantic pending; 21/23 requests reported cache hits and 166,400/208,361 input tokens were cache reads. Both weekly Background prefixes held 16 post-cutoff observations. Three supportive focus headlines stayed Medium, so the change did not deliver the proposed summit headline into High. The Axios follow-up rationale asserted a prior Putin rejection unsupported by the supplied packet. Record this as a source-grounding issue. Comparison is a single replay, not an isolated prompt-effect estimate. [Comparison](../worldview_judge/results/mx/mx_judge_v14_20260824_20260901_glm53low_20261208_v1/comparison.json) and [local export](../worldview_output/mx_judge_v14_20260824_20260901_glm53low_20261208_v1/manifest.json). 
+
+## 2026-12-07T21:37:41.994246+00:00 — MX Judge v1.4 cumulative Background and prior-report pilot started
+
+Parent v1.3. Prompt v1.4 applies the same materiality threshold to adverse and supportive developments and separates competing implications from factual conflicts. Seven output fields retained. Weekly prefixes append only eligible dated observations from the worldview cutoff to the headline week start. Optional prior reports use original text, explicit reviewed linkage, and strict publication-time ordering. This replay uses reviewed Moscow-visit links for three targets. No automatic discovery is claimed. Exact June 20 Max worldview 6ae26564f68c, source cohort 365 from the prior sealed series, UTC [2026-08-24,2026-09-01). Both prefixes contain 16 observations. GLM-5.3 Low, batch20, 19 initial batches, shared Relay. Focused legacy tests and offline cohort, prefix, and forward-link checks passed. The first preparation failed on a missing helper import; the new prepared snapshot corrected it before any model calls. Standing v1.4 retains the former October worldview binding. [Frozen protocol](../worldview_judge/results/mx/mx_judge_v14_20260824_20260901_glm53low_20261208_v1/run_verified/protocol.json) · [Prompt](../config/worldview_judging/mx_judge_v1_4.txt).
+
+## 2026-12-07T19:52:56.908986+00:00 — Oil v2 MarketFeed Judge workload counted, inference pending
+
+User requested a plan and keyword-filter workload for the registered eleven-cutoff Oil v2 series. Shared reader with conservative v3 normalization and typed matcher selected 69,721 from 554,003 eligible MarketFeed originals in UTC [2023-07-01,2026-12-07T19:42:28.121183Z);114,295upstream exclusions from668,298archive rows. Exact per-headline cutoff routing, no overlap.63,000topic matches plus6,721direct-only matches. Configured batch20, weekly grouping and50KBpayload yield3,579initial requests. No Oil judgments currently published and no configured Oil Judge runner, so all selected originals require new LLM assessment. Proposed Oil-specific prompt/runner and frozen weekly Background, then20-item pilot before full authorized inference. All exact IDs/hashes, normalized-rule compilation and per-window source provenance saved. Zero model calls or active setting changes. [Counts](../research/reviews/oil/judge_selection_counts_v2_20261207_v1/COUNTS.json) · [Plan](../research/reviews/oil/judge_selection_counts_v2_20261207_v1/REPORT.md).
+
+## 2026-12-07T19:33:21.378049+00:00 — Oil v2 Gold-aligned series complete and registered
+
+All nine missing dates accepted, registered and verified by cutoff and exact ID. Main topics and snapshot hash suffixes: 2023-07-01 6 (52cf02630dab), 2023-11-01 8 (aa5e12aca10e), 2024-03-01 8 (c66d9e32875e), 2024-11-01 8 (7e812b81be6b), 2025-03-01 10 (b4490f707cc5), 2025-07-01 9 (33c26f2d6151), 2026-02-20 10 (b08222139434), 2026-06-20 11 (37f63807476c), 2026-10-20 9 (6f765059a558). The verified full IDs and actual source-reviewed availability are in the series results. July 2024 (7) and October 2025 (10) pilots retained byte for byte; the legacy October 12 Oil snapshot is outside the chosen Gold family schedule. Frozen six-calendar-month UTC windows used MarketFeed and Oil v2 revision 345; eligible originals 41/63/65/96/192/265/275/556/617, unresolved excluded 0/0/0/0/60/38/60/80/18, in cutoff order.
+
+GLM-5.3 Max/ZCode/Python API/existing Relay for both stages. Recorded 18 HTTP 200 end-turn deliveries and 6 completed rate-limit rejections. Bounded same-body continuations recovered explicit rate rejections; completed structural defects recovered locally. July and November 2023, March 2025 and October 2026 include explicitly logged source-review regrouping; other counts retain the model refinement topology. No previously routed frozen selected original lost all routes in the local grouping and scope checks. Round-trip model-stage time for successful construction/refinement receipts: 2023-07-01 1018/703s; 2023-11-01 994/559s; 2024-03-01 777/479s; 2024-11-01 777/593s; 2025-03-01 1001/581s; 2025-07-01 949/766s; 2026-02-20 302/1014s; 2026-06-20 823/507s; 2026-10-20 959/645s. Subscription cost unreported. 88 finite registered-reader checks across 11 snapshots and 63 existing regression tests passed. Oil remains explicit-family or exact-ID lookup because the prior shared publication guard blocked default selection. [Series results](../research/worldview_construction/oil/oil_brent_worldview_gold_series_20261207_v2/SERIES_RESULTS.json).
+
+## 2026-12-07T19:03:28.966252+00:00 — Three Gold-aligned Oil v2 cutoffs accepted; series ongoing
+
+Registered July 2023 (6 cards), March 2024 (8) and November 2024 (8) by explicit construction family. July authored source-review regrouping reduced ten model cards while keeping every previously routed original reachable. March grouped the Libya example under unplanned crude supply outages. November had enough of an evolving Libya interruption/compromise/restart story to retain the named card. Four complete HTTP429/code1302 construction rejections used the existing audited same-body cooldown continuation; July 2025 had a second full 1302 and queued the final attempt within the same bound. The March 2025 refinement received a complete 1302 and queued the same-body continuation. No speculative retry of an uncertain delivery. February 2026 completed its continuation with recoverable JSON shape and a missing private grouping audit, reconstructed locally and disclosed in its refinement review. [Series directory](../research/worldview_construction/oil/oil_brent_worldview_gold_series_20261207_v2).
+
+## 2026-12-07T18:31:15.540342+00:00 — Oil v2 Gold-aligned series frozen and dispatched
+
+Oil-brent-worldview-v2-marketfeed, current Oil settings, GLM-5.3 Max with frozen runner and existing Relay. Nine new six-calendar-month UTC windows from MarketFeed-only selected eligible originals, conservative v3 and typed matcher v2. Eligible/unresolved by date: 2023-07-01 41/0, 2023-11-01 63/0, 2024-03-01 65/0, 2024-11-01 96/0, 2025-03-01 192/60, 2025-07-01 265/38, 2026-02-20 275/60, 2026-06-20 556/80, 2026-10-20 617/18. July 2024 and October 2025 v2 pilots reused after exact hash checks. The legacy October 12 Oil artifact is outside the series. Temporary download readiness failure for July 2025 recovered with a new pre-model preparation and unchanged eligibility. Construction started in cutoff order. Per-cutoff source review, refinement, acceptance and explicit-version registration remain pending. [Frozen scope](../research/worldview_construction/oil/oil_brent_worldview_gold_series_20261207_v2/frozen_series.json).
+
+## 2026-12-07T16:41:11.315483+00:00 — Oil worldview v2 grouping rebuild accepted at both cutoffs
+
+Oil-only construction/refinement family `oil-brent-worldview-v2-marketfeed` accepted for both tested six-month MarketFeed cutoffs. Revision 345 records source-reviewed results with local recovery. Frozen run settings were revision 344. Evidence, originals, IDs, private recommended vocabulary and unresolved exclusion audit were byte-identical to each v1 pilot. Brent remains the reference, with actual attributable Brent, WTI or outright crude observations kept under their reported benchmarks. The new prompt requires developing stories or recurring mechanisms, narrow parent placement for isolated episodes, a counterfactual grouping review, and deduplication of shared moves.
+
+- July 2024: 23 originals (21 include, 2 uncertain). V1/V2 main cards 8/7 and contextual dependencies 3/1. GLM kept eight cards. Local source review grouped the Libyan shutdown and Russian refinery strikes as different branches of physical infrastructure disruptions. Iraq remained an example inside OPEC+ policy, with one muted unmeasured decrease. The +2% inventory/refinery move was one shared episode. Snapshot `oil/oil-brent-worldview-v2-marketfeed-source-reviewed-v1_cutoff_2024-07-01_a5f7f4781e3c`.
+- October 2025: 352 originals (312 include, 40 uncertain), 60 unresolved excluded. V1/V2 main cards 10/10 and dependencies 3/1. The model retained all ten; local review shortened mechanisms, corrected attribution and narrowed lexical scope. The distinct sanctions versus physical loading paths, Iran diplomatic versus kinetic paths, agency forecast versus inventory channels, and evolving Kurdistan story survived. Snapshot `oil/oil-brent-worldview-v2-marketfeed-source-reviewed-v1_cutoff_2025-10-20_9521e6118939`.
+
+Four successful HTTP200 end-turn GLM-5.3 Max requests over the selected Relay transport. July model time 433s construction and 556s refinement, October 975s and 677s. Subscription cost unreported. Native shape issues recovered locally without added model calls. Local controls 5/13 by cutoff, zero route changes from final wording/scope corrections versus the respective recovered comparator, and 16 finite public reader checks. The shared publication pin blocked default promotion, so both accepted snapshots were registered for explicit version or exact-ID lookup. Gold, BTC and MX settings passed unchanged-scope comparison. [Verification](../research/worldview_construction/oil/oil_brent_worldview_grouping_20261207_v2/PUBLICATION_CHECKS.json).
+
+## 2026-12-07T16:30:47.990951+00:00 — Oil v2 July accepted; October refinement dispatched
+
+Oil July 2024 v2 accepted and registered as `oil/oil-brent-worldview-v2-marketfeed-source-reviewed-v1_cutoff_2024-07-01_a5f7f4781e3c` with 7 main cards and 1 contextual dependency (v1 had 8 and 3). GLM-5.3 Max natively returned 8 draft and 8 refined cards. Both HTTP200 end-turn answers were preserved. Local reviewed recovery repairs typed rule shape, completes counterfactual accounting and groups Libya plus Russian refinery interruptions as two explicitly different branches of physical infrastructure disruptions. The shared 2% unspecified-oil move was one report co-attributing refinery strikes and US inventory draws. Iraq is the muted OPEC+ policy example. Five local scope controls and eight public exact-ID and explicit-version checks passed. The global publication guard rejected assigning an Oil default, so the reviewed snapshot was registered only. [Public text](../research/worldview_construction/oil/oil_brent_worldview_grouping_20261207_v2/2024-07-01/run/outputs/reviewed_v1/WORLDVIEW.txt) · [Local grouping provenance](../research/worldview_construction/oil/oil_brent_worldview_grouping_20261207_v2/2024-07-01/run/outputs/refine_reviewed_envelope_v3.json).
+
+October draft recovered from its completed Max result, then source review bound to the exact draft, archive scan and frozen evidence. Refinement was dispatched and is pending.
+
+## 2026-12-07T16:05:47.228542+00:00 — Oil v2 grouping rebuild dispatched for the two pilot cutoffs
+
+Oil-only family oil-brent-worldview-v2-marketfeed replaces v1 in active construction settings at revision 344. Both prompts explicitly separate repeatable mechanisms, developing stories and one-off evidence episodes. Brent remains the reference, with actual attributed Brent, WTI and clearly identified outright crude moves admissible. Preserve native quote benchmark and shared attribution. Smaller-grouping review asks what future interpretation the standalone would lose. No fixed topic inventory, named forced disposition or count.
+
+20 October 2025 and 1 July 2024 frozen preparation verified. Compared evidence payload, original rows and identities, channel, unresolved coverage and vocabulary hashes against their respective v1 parents. All six bindings match byte-for-byte on both dates. GLM-5.3 Max via existing Relay/Python API, constructor v1, six months per cutoff, same source and evidence selection. 352 and 23 originals, respectively. Prior v1 artifacts remain immutable. Construction requests dispatched. Refinement, final source and keyword review, and registration pending. [Grouping instructions](../config/worldview_construction/oil_worldview_grouping_v2.txt) · [Evidence comparison](../research/worldview_construction/oil/oil_brent_worldview_grouping_20261207_v2/evidence_comparison.json).
+
+## 2026-12-07T10:41:05.560317+00:00 — Two Brent MarketFeed worldview pilots accepted and registered
+
+Oil instrument BRN1!, prompt family oil-brent-worldview-v1-marketfeed, runner oil-worldview-runner-v1-marketfeed. Six-month MarketFeed-only inputs from oil-marketfeed-local-validated-20261207-r1. GLM-5.3 Max via ZCode/Python API Relay. All four responses completed HTTP 200/end_turn. October construction/refinement took 1030s/411s and July took 444s/366s. Total provider usage 87851 input, 264165 completion and 33792 cached input tokens. Subscription cost/quota not reported. October construction dispatched first. July started while October remained active. Three saved complete responses required local contract or scope formatting recovery. No inference repeats.
+
+20 October 2025: 352 selected originals (312 include, 40 uncertain), 60 unresolved held outside evidence, 10 topics and 3 dependencies. 1 July 2024: 23 originals (21 include, 2 uncertain), 8 topics and 3 dependencies. Source-reviewed observation scope and reaction text, with native topology preserved. Sparse window retained all eight cards. Three cite a reported Brent direction/level, five use secondary crude evidence, and one +2% unspecified-oil event is shared across inventory and refinery cards. The test exposes limited compression for sparse data. October presents several quantified two-sided Brent reactions, including OPEC+ and Gulf escalation/relief.
+
+124 catalogue, 8 direct fallback and 18 added topic-scope controls passed. Project suite 63 passed. All selected originals compared with actual matcher. July reduced eligible archive matches 2158 to 1949 with no selected-original route changes. October removed generic supply as inventory and added Primorsk loading grammar. Six broad headlines lost their sole topic route, a false inventory association. Sixteen finite public reader checks passed with explicit construction version or exact ID, including recursive vocabulary removal. Default-family promotion was rejected by the existing shared publication pin, so the accepted files were registered by ID and explicit family. Gold, BTC and MX workflow configuration verified unchanged, legacy Oil snapshot preserved. [Pilot results and exact IDs](../research/worldview_construction/oil/oil_brent_worldview_pilots_20261207_v1/PILOT_RESULTS.json).
+
+## 2026-12-07T09:34:52.627615+00:00 — Oil MarketFeed worldview pilots frozen and verified
+
+Oil variant `oil-brent-worldview-v1-marketfeed` derives from the BTC v7.1 construction and refinement core. New runner `oil-worldview-runner-v1-marketfeed` binds Brent, full eligible MarketFeed originals, conservative v3 and typed matcher v2. Oil settings promoted at revision 343 (Oil revision 1). The local completed-with-unresolved Background reader verifies the original run summary, decisions and pending hashes. This does not publish an incomplete Background. Cases that remain unresolved appear only in the coverage audit.
+
+20 October 2025 uses 312 include and 40 uncertain originals with 60 unresolved held outside evidence. 1 July 2024 uses 21 include and 2 uncertain originals with no unresolved. Both six-month windows are frozen. All 124 shared/Oil catalogue checks and eight revised direct fallback controls pass. GLM-5.3 Max staged as proposed. Backend choice pending, zero inference and no new accepted or published worldview. [Preparation](../research/worldview_construction/oil/oil_brent_worldview_pilots_20261207_v1/PREPARATION.md).
+
+## 2026-12-07T07:04:46.745790+00:00 — Eleven dated MX Judge windows completed
+
+GLM-5.3 Low / MX Judge v1.3, configured batch20. All 38,849 new candidates accounted for: 38,794 accepted, 34 held, 21 correction-exhausted. The validated local series includes 42,816 judged rows (1,514 High, 16,668 Medium, 19,240 Low, 368 semantic pending), 75 opt-in held rows and 85 exclusions. The carried October segment preserves 4,102 judgments and 20 held rows plus five exclusions. Full eleven-cutoff publication export validation passed. MCP registration is pending. [Manifest](../worldview_output/mx_judge_dated_series_20261206_v1/manifest.json).
+
+## 2026-12-07 — Standalone GLM Background resolver and pre-dispatch recovery
+
+Discovery used v2 but binding preparation used a legacy configuration table.
+Added GLM-only external_job_bindings_v2, preserving legacy sources/configs.
+New local preparation-recovery plan/apply uses identical request identity in a
+sealed child continuation; original failed files intact, no run/action/delivery
+cases replayed.80 focused checks and exact isolated preparation pass. Production
+same-ID preparation is ready:1489 candidates, GLM-5.3 Low, backup disabled,
+zero inference in recovery. No defaults/publications/MCP/Relay lifecycle changes.
+[Guide](../docs/agent_windgate_preparation_recovery.md) · [Evidence](../research/mcp_checks/preparation_recovery_20261207_v1/REPORT.md).
+
+## 2026-12-06T21:39:05.432801+00:00 — MX dated Judge paused by provider quota
+
+Eight windows exported. The February 2026 window stopped on HTTP 429/code 1308 and Relay retained its protected stop. Across the new cohort: 28,189 accepted, 14 request-rejection holds, 20 quota-stop holds, 20 exhausted, 248 awaiting technical correction and 10,358 untouched. No active workers or replay. The 30-minute monitor remains active. Resume eligible work only after confirmed quota recovery, retaining frozen settings and all attempt history. [Checkpoint note](../worldview_judge/results/mx/mx_judge_dated_series_20261206_v1/backend_block_1308.json).
+
+## 2026-12-06T16:05:21.552805+00:00 — Four held BTC v7.1 constructions completed, refined and registered
+
+User-authorized new attempts completed for2025-03-01(11topics/1dependency),2025-07-01(7/1),2026-06-20(8/3),2026-10-20(9/4). Same universal-worldview-v7.1-event-vocabulary/constructor2.8/GLM-5.3Max/ZCode/PythonAPI, six-calendar-month v4Background windows, cataloguev2 and conservativev3/typedmatcher2. Eight HTTP200/end_turn responses; outbound Max/128000cap verified. Isolated3600s timeout only; original1200s defaults and uncertain request history preserved. March/July2025 construction exceeded the old1200s ceiling. No fallback or extra model corrections.
+
+Source review and planned refinement complete; local qualifications and scope changes are audited work, not all native model output. Topic IDs, candidate dispositions and dependency assignments retained. June2026 construction needed one delimiter replacement in a complete end_turn answer, with exact reconstruction/hash receipt; complete envelope/typed keyword normalization also retained. Twenty-four targeted recovery/offline-guard tests,36exposed lexical cases and88additional controls pass; all1059remaining-date original topic routes unchanged in final both-sided comparisons. All191earlier accepted files preserved. These checks do not establish forecasting quality or representative recall.
+
+ZCode installer CLI/builtin files changed after Python-API dispatch. New offline-only review adapters qualify only those unused dependencies after complete-response and frozen-input verification; used Python/Node hashes still checked. Native answers, frozen runtime/settings and installer untouched. Local first wrapper packaging failures were proven pre-dispatch/0APIcalls, with prior premature usage-metadata warning retained.
+
+All11series cutoffs have accepted artifacts. FinalJune/October2026 reviewed_v2 fix bareGBTC flow routes and the October SEC-approved spotBTCETF route; leveraged/futures products are excluded from that new spot branch. Preserved v1parents are also registered. Existing shared Gold/BTC/MX publication hashpin prevents selecting explicit dated preferences, so9dates select normally and2require exactworldview_id; unpinned reads correctly report ambiguity.44finite public/detail checks pass using those exact IDs for2dates; no liveMCPclaim. BTC/shared-resource choices and publication map unchanged; concurrent MX revision changes are independently journaled and were not reverted.
+
+New8response usage276084input/771229completion/29184cached-inputtokens; subscription currency/quota and old timed-out usage unreported. No services, downloads or headline judging. [Finalmanifest](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/series_manifest_v3_final.json) · [Report](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/REPORT_v3_final.txt) · [Text](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/WORLDVIEWS_v3_final.txt) · [Requestaudit](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/authorized_continuation_completion_v2.json) · [Finalchecks](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/final_public_reader_checks_v3.json).
+
+## 2026-12-06T16:04:00.425410+00:00 — MX eleven-cutoff Judge series preparation started
+
+User approved the dated v6.3-simple Max plan. News uses the latest eligible cutoff at publication time, with eleven UTC windows starting 2023-07-01 and ending at the two-channel archive boundary 2026-12-02T11:59:59Z exclusive. Exact IDs and hashes come from the source-reviewed MX construction series manifest. Pinned carry-forward covers 2025-10-20 through 2026-01-12 exclusive from the existing MCP publication (4,102 judgments and 20 held). The earlier October-bound warmup is replaced by the applicable July worldview selection. Judge v1.3, frozen weekly Background, conservative v3 eligibility and typed matching, GLM-5.3 Low, batch20 and existing Relay settings. All windows prepare and verify before inference. First window verified with 2,247 selected originals, 1,126 MarketTwits and 1,121 MarketFeed. A finite supervisor runs the prepared jobs sequentially and a finalizer assembles and verifies the local v2 publication candidate after all exports complete. Existing MCP dataset and defaults retained. 26 publication/reader tests plus the earlier 12 focused MX tests passed. [Progress](../worldview_judge/results/mx/mx_judge_dated_series_20261206_v1/plan_progress.json) · [Supervisor](../worldview_judge/mx_series_v1.py) · [Assembler](../src/twits_mcp/judge_promotion_mx_series_v1.py).
+
+## 2026-12-06T15:11:01.241121+00:00 — Four held BTC cutoffs explicitly reauthorized; longer-timeout continuations running
+
+User requested construction of the four Held-after-timeout dates:2025-03-01,2025-07-01,2026-06-20,2026-10-20. Exact hash-bound authorization receipt permits one new audited attempt perstage; original unknown-delivery requests remain preserved, not reclassified or erased. GLM-5.3Max, samev7.1prompt/body/v4Background and frozen source hashes. Isolated executorv5 permits3600s; selected global1200s defaults unchanged. Four fresh continuation settings snapshots compare equal to parent BTC configuration; actual override and prior request history sealed in plans. Existing sharedRelay owns admission, no capacity override or service action.
+
+First wrapperv1 stopped locally on a missing copied executor dependency before any request.json/APIcall; unused snapshots/local failure receipts preserved. Versioned wrapperv2 copies both dependencies, validates the complete bundle before dispatch and records use at transport entry.16targeted authorization/timeout/dependency/rate tests passed. Four request records now confirm3600s/max/128000cap. Source findings reuse the completed original-text review with10/12/12/12targeted examples; final source review/refinement and publication pending. [Authorization](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/authorized_held_new_attempts_20261206.json) · [Launcher](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/retry_held_authorized_v2_20261206.py).
+
+## 2026-12-06T12:55:06.249388+00:00 — BTC v7.1 series:6new accepted, July2024 reused,4delivery holds
+
+MX GLM dependency gate passed10/10HTTP200before dispatch. Same BTC current `universal-worldview-v7.1-event-vocabulary`/constructor2.8/GLM-5.3Max/ZCode/Python API/existingRelay; six-calendar-month windows, Background `v4-btc-v12-20230101-20261203-r1`, cataloguev2, conservativev3/typedmatcher2. All2330selected-source inclusions/1720uniqueoriginal hashes independently reviewed; no future-cutoff worldview imported.
+
+New accepted dates/topics/dependencies:2023-07-01(5/1),2023-11-01(4/0),2024-03-01(3/3),2024-11-01(8/2),2025-10-20(9/2),2026-02-20(9/3). Exact immutable IDs/text paths in [manifest](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/series_manifest.json). Native topology preserved; explicit source and branch-scope corrections are audited local work, not all native model output. March2024 rates omission flag reviewed and retained as independently retrieved qualified context; source/benchmark/forecast boundaries retained. Registration only after shared Gold/BTC/MX publication-pin guard rejected dated-preference mutation; existing v7.1 default and unique-date selection verified, publication map and active configuration unchanged. July2024 pilot29files unchanged.
+
+18requests:12completeanswers,2explicit429/code1302rejections each recovered once with same-backend audited `construction-rate-rejection-continuation-v1`,4HTTP200partial streams timed out1200s with unknown delivery/zero final-answer content. Held constructions:2025-03-01,2025-07-01,2026-06-20,2026-10-20; no replay queued, no fallback. Both rate-continuation responses recovered locally; attempts/budgets preserved. All calls drained. Further held work needs provider reconciliation or explicit user direction for a new audited attempt.
+
+54pipeline and96additional source/scope controls passed;28finite public-reader/detail checks pass, private vocabulary stripped. These are development diagnostics, not representative recall or predictive quality; no live-MCP claim. Recovery classifier7tests pass. Known completed usage319167input/997460completion/52480cached-input tokens; timed-out usage and subscription currency/quota unknown. First construction dispatch11:44UTC; checkpoint12:54UTC approximately. No services/downloads/headlinejudging. [Report](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/REPORT.txt) · [Text](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/WORLDVIEWS.txt) · [Requests](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/model_request_summary.json) · [Delivery](../research/worldview_construction/btc/btc_v71_gold_aligned_series_20261206_v1/delivery_reconciliation.json).
+
+## 2026-12-06T11:58:58.659417+00:00 — MX v6.3 Max series matches all eleven regular Gold cutoffs
+
+User authorized ten missing six-month builds; October20,2025 acceptedMax reused. v6.3-simple/compact1.1/sharedinputs6/conservativev3;10HTTP200GLM-5.3Max calls (outboundeffortverified), no replay or full model refinement.202new sourceappearances;62nativecards→49reviewedcards, including2same-mechanism consolidations and11evidence-gate demotions. Final topiccounts4/7/5/4/6/6/5/(reuse6)/5/2/5 acrossJul2023–Oct2026. All retained cards carry reaction summaries and conditionality in mechanism text; source-qualified local decisions are not native model output.
+
+Independent per-date role bindings, candidate-only uncalibrated pack roles, reviewedRU/EN additions and direct Russian-equity phrase/hashtag supplement; no forced unrelated-card binding.42canonicalplusnewcontrols perdate, allselectedsources survive boundedpackets,20retained/nonmatch original assessments; not representativeprecision/recall.45liveMCPreads pass, all4publicmodes strip privatevocabulary. Publicv6.1/defaultmap, activeconfiguration andotherassetsunchanged; exactIDs inmanifest, no preference/defaultpromotion peruser. Reviewv2 for3dates preservesv1; samefamily/cutoff canbeambiguouswithout exactID. ActualavailabilityDec6,2026. No services/downloads/headlinejudging. Provider 26,239input/111,059completiontokens, currency/quotaunreported. [Report](../research/worldview_construction/mx/mx_v63_gold_cutoffs_glm_max_20261206_v1/REPORT.md) · [IDs](../research/worldview_construction/mx/mx_v63_gold_cutoffs_glm_max_20261206_v1/series_manifest.json) · [Text](../research/worldview_construction/mx/mx_v63_gold_cutoffs_glm_max_20261206_v1/WORLDVIEWS.txt).
+
+## 2026-12-05T13:26:05.369594+00:00 — MX Judge published and live MCP verified
+
+User-authorized immutable dataset `mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1` registered/preferred under `mx-judge-v13-worldv63max-glm53-low` (registryrevision21).9,400judgedrows:314High/3,927Medium/4,476Low/648non-driver/35semanticpending;22opt-inheld(21providerrejections+1validationexhausted),15exclusions outside publicnews. Original MarketTwits/MarketFeed numericIDs and channel names restored from sealed localmapping; uniqueness verified.353public inheritedrows retain actualv1.2prompt version (one further inheritedjudgment excluded); newerrows remainv1.3. Exact October20Max worldview5fc783b87700 and3month authorizedwarmup preserved;5298warmupjudgments available atOctober20historicalcutoff,October19noeligible,strict2026availabilityrejected. Postcutoffanchor pins exactconfiguration/worldview. New publication-only MXvalidator verifies sourcepool,parentprovenance,originalIDs and full warmup; existingpublic MCPreader/schema unchanged,no restart.28focused tests and live9400rowpagination/equality,gradecounts,heldlookup,preferredconfiguration/datechecks pass. Otherassets/publicdefaults unchanged;MXinstrumentdefault remainsunset,useexactdataset/configuration. No inference/Windreplay. [Manifest](../worldview_output/mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1/manifest.json) · [Live checks](../worldview_output/mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1/live_mcp_verification.json).
+
+## 2026-12-05T10:42:36.261533+00:00 — MX GLM Low batch20 dataset completed and locally verified
+
+Finite continuation finished2026-12-05T10:31:08Z(~80min33s since launch),Judgev1.3/runner1.3,batch20,GLM-5.3 Low,exactOctober20Max worldview5fc783b87700;27weeklyBackground prefixes and conservativev3 inputs unchanged.9,437cohort fully accounted:9,415accepted(354inherited unchanged+9,061new),21provider-rejectionholds,1exhausted after3corrections. Localdataset contains9,400public-compatible rows plus15policyexclusions:314High/3,927Medium/4,476Low/648ungraded/35semanticpending. ExhaustedlocalID814: “INVESTINGLIVE AMERICAS FX NEWS WRAP 6 AUG: COULD THERE BE PEACE IN UKRAINE? FED SHIFTING. ...”,missing/extrafields;no fourthattempt or manualgrade.146Medium2+reprintcases queued separately. All9finalaudits,exporthashes,354parentjudgments and9,437composite-sourceIDs verified.556continuationrequests/connections;knowninput5,979,101including5,067,776cache-read tokens,output1,950,728;providercostunreported. No remaininguntouched/running/technicaleligiblework;22held/exhaustedcases retained,no blindreplay. No MCPpublication/Windreplay;populationquality unreviewed.30minmonitor reason complete. [Manifest](../worldview_output/mx_judge_v13batch20_worldv63max_20250720_20260112_glm53low_20261205_continuation_v1/manifest.json) · [Verification](../worldview_judge/results/mx/mx_judge_v13batch20_worldv63max_20250720_20260112_glm53low_20261205_continuation_v1/completion_verification.json).
+
+## 2026-12-05T09:11:04.230661+00:00 — MX GLM Low batch20 continuation started
+
+User explicitly authorized processing9,437withGLM Low/batch20. New immutable v1.3 continuation preserves all354accepted v1.2judgments (including8semanticuncertain),1provider-rejectionhold,4technicalpending and all consumed budgets;9,078untouched IDs regrouped into465week-bounded initial batches. Same originals/v3normalized inputs/compiled rules/reference/worldview hash and27Background windows verified byte-for-byte; only prompt/batchlayout/runner changed. Parent stoppedrun untouched. Exact source-level provenance identifies inherited v1.2 versus new v1.3judgments.12offline tests and full import accounting pass. New native20source seed required before followers; same adaptive8/cap10shared Relay,GLM-5.3 Low,sevenfields. Renewed recovery window recorded after manual stop; existing rate rejection counts preserved. Local migration replay rejected already-imported target as intended. No model calls during migration; finite worker nowstarted.30-minute monitoring resumed for this continuation, preservingbatch20 and later stoprequests. No MCP/Wind publication. [Migration](../worldview_judge/results/mx/mx_judge_v13batch20_worldv63max_20250720_20260112_glm53low_20261205_continuation_v1/run/inputs/continuation_migration.json) · [Launch](../worldview_judge/results/mx/mx_judge_v13batch20_worldv63max_20250720_20260112_glm53low_20261205_continuation_v1/launch.json).
+
+## 2026-12-05T09:04:11.973968+00:00 — User-mandated batch20 restored; autonomous batch changes forbidden
+
+AGENTS.md now fixes headline judging at20perinitialbatch; changing configured batch size requires an explicit user instruction. Existing partial-week/payload-limited tails and unresolved technical recovery remain smaller actual requests. MX selects new Judge `light-worldview-judge-mx-v1.3`/runner `mx-unattended-runner-v1.3-batch20`; removes single-source guard and prompt assumption, retains exact-source_id evidence boundaries and forecast/survey safeguards. Same worldview/Background/GLM-5.3 Low/shared concurrency/sevenfields.12offline tests passed; new batched grounding prompt has not been model-tested. No inference/resume/publication. Stoppedv1.2run remains354accepted,monitorpaused; frozen inputs/runtimes untouched. Gold/BTC settings unchanged; allthree active judge defaults are20. [Rule](../AGENTS.md) · [Prompt](../config/worldview_judging/mx_judge_v1_3.txt) · [Runner](../worldview_judge/mx_unattended_v1_3.py).
+
+## 2026-12-05T08:59:23.094882+00:00 — MX full Judge stopped at user request
+
+Graceful stop marker drained active calls and cancelled queued admissions; final status `stopped_after_active`:354accepted,4technicalpending,1held,9,078untouched. All results,attempts and frozen checkpoints preserved; no publication.30-minute monitoring `monitor-mx-judge-progress` paused. Do not resume without a new user instruction. [Receipt](../worldview_judge/results/mx/mx_judge_v12_worldv63max_20250720_20260112_glm53low_20261205_v1/user_stop_receipt.json).
+
+## 2026-12-05T08:28:03.346636+00:00 — MX Judge v1.2 isolation fix verified; full July20–January12 run started
+
+User requested fixing pilot cross-headline contamination before full processing. Newprompt `light-worldview-judge-mx-v1.2`/harness `mx-unattended-runner-v1.2-isolated` enforce1headline/request (sevenfields unchanged), clarify current facts versus historical context and forecast/survey status. Five live GLM-5.3 Low regression requests resolve observed borrowing in344898/344971 and mislabel344466; same-source contradictory345188surveys preserved.10focused offline tests pass. Prior prompts/runners/pilots preserved. Exact source-reviewed Max worldview `5fc783b87700` cutoff20October2025,actualavailable2026-12-05T07:37:57Z. Full UTC[2025-07-20,2026-01-12)run:129,294eligible originals→9,437matched(3,456MT/5,981MF);5,310retrospective warmup/4,127compliant.27complete rolling MX Backgroundr2weeklyprefixes,conservativev3literals/originalregex,MTdedupdisabled,MFpolicyunchanged. Shared Relay/adaptive8/cap10retained,GLM-5.3 Low,no backup. Finite worker launched with checkpoint/recovery and audited local export; dataset pending,not qualityaccepted or MCPpublished. Run-specific authorization removed from future active settings after freezing; unrelated instruments/construction unchanged. Estimate4–10hours,provisional. [Report](../worldview_judge/results/mx/mx_judge_v12_worldv63max_20250720_20260112_glm53low_20261205_v1/REPORT.md) · [Regression](../worldview_judge/results/mx/mx_judge_v12_isolation_pilot_20251027_glm53low_20261205_v1/REVIEW.json).
+
+## 2026-12-05T08:18:00.737393+00:00 — MX Judge v1.1 one-batch pilot completed; quality followup required
+
+Exact Max worldview `mx/universal-worldview-v6.3-simple-source-reviewed-max-v1_cutoff_2025-10-20_5fc783b87700` (available2026-12-05T07:37:57Z), GLM-5.3 Low/Relay1.9.1, new MX-only pilot harness `mx-unattended-pilot-v1.0-two-source`, seven-field contract.20postcutoff headlines:12MT/8MF, stored conservativev3 literals/original regex, source-specific eligibility (MTdedupdisabled), composite source mappings and small channel IDs.12dated rolling Background observations, Istanbul decision27October. New promptv1.1 removes inherited Gold examples found after initialv1.0dispatch; both attempts preserved,2total calls, no correction retries. Corrected20valid outputs:0High/10Medium/9Low/1semantic uncertain;0technical unresolved. All9live audits pass;7focused offline tests pass. Broader old Flash seed fixture fails516vs537,unrelated runner. Manual review finds peer-fact leakage in344898/344971 and forecast→survey mislabel344466; full-run quality not accepted. Pilot-only active MX settings updated via instrument CAS; other instruments/construction unchanged. No MCP/Wind publication. [Report](../worldview_judge/results/mx/mx_judge_v1_one_batch_20251027_glm53low_20261205_v1/REPORT.md) · [Review](../worldview_judge/results/mx/mx_judge_v1_one_batch_20251027_glm53low_20261205_v1/REVIEW.json).
+
+## 2026-12-05T08:04:58Z — BTC April8–November1 Judge processing completed
+
+GLM-5.3 Low completed the frozen April8–Nov1 exclusive Istanbul run at 2026-12-05T07:54:08Z (24m25s). Final audit passed, output hashes and full accounting verified. Of2,227candidates,2,226accepted:2,208local public judgments and18policy exclusions. Grades10High/403Medium/1495Low/292ungraded/8semanticpending. One technical case525524 exhausted three corrections for invalid topic names: “THE FED IS TO CUT THE FED FUNDS RATE BY 25 BPS EACH IN NOV AND DEC TO 4.25%-4.50% - 86 OF 107 ECONOMISTS.” It remains separately pending; no budget reset or backend fallback.22Medium reprint-review cases queued. Per-headline flags preserve661retrospective warmup/1566cutoff-compliant inputs. Local dataset export succeeded and retains pending status. No MCP registration. [Manifest](../worldview_output/btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_v1/manifest.json).
+
+## 2026-12-05T07:41:07.923401+00:00 — MX v6.3 Simple rebuilt with Max, accepted and registered by exact ID
+
+User explicitly requestedMax. Same compact prompt bytes/26originals as Low; new run_max/snapshot262 after transient-lock unused Low preparation. One GLM-5.3 Max/ZCode/Python API/existingRelay call,215.78s,3553input/18673completiontokens; outboundeffortmaxverified,quota/costunreported.128kceiling, no full model refinement/keyword generation. Native7→6maincards plus qualified liquidity context under general response-evidence gate.32localfieldqualifications/citation edits; no invented rank, rate causality, swap return or exact dividend formula. Samepack1.1;13routing/29guard/16risk/7storyupdates and10liveMCPreads pass (development, not accuracy). Maxpacking improves on Low's diplomatic overlap/combined technical card; source review still required.
+
+ExactID `mx/universal-worldview-v6.3-simple-source-reviewed-max-v1_cutoff_2025-10-20_5fc783b87700`; publicdefaultv6.1 unchanged peruser, LowexactIDpreserved. Samefamily/cutoff now has two accepted revisions: useexactID. Readiness264; actualprocessing262. Otherinstruments/pubbytes,35acceptedfiles andstoppedstream preserved; no service/download/judging actions. [Report](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_max_20261205_v1/REPORT.txt) · [Text](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_max_20261205_v1/run_max/outputs/reviewed_v1/WORLDVIEW.txt).
+
+## 2026-12-05T07:31:11Z — BTC April8–November1 processing started
+
+User-approved full BTC run spans April8 00:00 through November1 00:00 Istanbul exclusive, 2024 (UTC Apr7 21:00–Oct31 21:00). New harness `btc-unattended-runner-v1.2-retrospective` preserves Judge v1.0, context v1.1 and seven-field output, adds exact full-window authorization and per-headline warmup flags. Fixed July1 v7.1 worldview/hash and conservativev3 typed matching retained. Shared reader:50,565archived/46,504eligible;2,227selected,336fallback-only.661beforecutoff warmup/1,566cutoff-compliant. All30weeklyprefixes have complete Background coverage; final54headlines use only Oct28–Nov1 from the November4 decision week.13offline warmup/boundary/matcher/export tests passed. GLM-5.3 Low via Relay1.9.1, batch20 and inherited8/cap10 scheduling; seed stage started. Run resumes frozen resources. Preparation authorization removed after an instrument-scoped CAS reconciliation preserving a concurrent MX update. Finite job exports the audited pool to the new local BTC dataset format, preserving exclusions/pending and per-headline temporal/model provenance. [Scope](../worldview_judge/results/btc/btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_v1/scope_summary.json) · [Protocol](../worldview_judge/results/btc/btc_judge_v1_worldv71_20240408_20241101_glm53low_20261205_v1/run/protocol.json).
+
+## 2026-12-05T07:30:43.274155+00:00 — MX v6.3 simplified Max rebuild running
+
+User explicitly requested Max. New run_max/snapshot262 after a transient settings lock left an earlier Low preparation unused; no requests were sent from that unused preparation. Same compact prompt bytes and26originals versus the accepted Low run; one planned GLM-5.3 Max/ZCode/Python API/existingRelay call.128k ceiling accommodates reasoning, not a larger native schema or keyword/audit output. Public default remainsv6.1 and new result will use exact-ID access per user instruction. Low and stoppedv6.2 preserved. Source review/acceptance pending. [Scope](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_max_20261205_v1/scope.json) · [Comparison binding](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_max_20261205_v1/comparison_binding.json).
+
+## 2026-12-05T07:22:19.827722+00:00 — MX v6.3 simplified Oct20 build accepted and registered by exact ID
+
+universal-worldview-v6.3-simple, parentv6.2; one-call compact native schema, adapter to typed5.4 public schema; reuse pack1.1. GLM-5.3 Low (Medium unsupported),1HTTP200/end_turn call/25.53s,3553input/1495outputtokens,quota/costunreported.26identical originals,Apr20–Oct20exclusive2025; failed preparation/launch artifacts preserved, actual run_r3/snapshot256,readiness260. Complete malformed version prefix recovered locally;35source-field qualifications preserve6modelIDs/grouping/evidence. No mandatory full refinement or model keyword generation. 13routing/29guard/16real-news/7story-update checks,8implementationtests and9liveMCPreads pass (exposed, not precision/recall). Diplomatic overlap and combined technical processes remain packing limitations.
+
+ExactID `mx/universal-worldview-v6.3-simple-source-reviewed-v1_cutoff_2025-10-20_7832b7932319`. Shared Gold/BTC publication pin blocked default promotion; user explicitly selected exact-ID access, public default remainsv6.1. Other instruments/publication bytes preserved; stoppedMax stream unchanged. No services/download/judging actions. [Report](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_medium_20261205_v1/REPORT.txt) · [Text](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_medium_20261205_v1/run_r3/outputs/reviewed_v1/WORLDVIEW.txt).
+
+## 2026-12-05T07:13:29Z — BTC Judge preparation: August19 historical-context example
+
+Selected BTC-only Judge `light-worldview-judge-btc-v1.0`, parent Gold v2.9.16, with runner `btc-unattended-runner-v1.1-normalized`. Uses exact July 1, 2024 v7.1 worldview hash `b144eb5484c165d122934d96eb369a9e0271487c6a756e6a2996c073d63e7b35` (Jan 1–Jul 1 exclusive evidence, available 2026-12-04T23:44:02.590229Z), conservative v3 shared-reader inputs and typed matching, complete original ID/text model payloads and seven output fields. GLM-5.3 Low/Relay, batch cap20, bounded corrections, Medium2+ review queue. Decision weeks use Monday00:00 Istanbul and prior seven-day headlines; historical BTC Background v4 rolls from three calendar months before W through W−7 days. Context v1.1 adds compact observation dates to distinguish construction-era evidence from later drift. The v1.0 preparation and resources remain preserved. Offline August19 pilot selected65/1398eligible (9fallback-only) and43Background observations; all untouched, zero model calls.73 targeted tests passed and final frozen runtime reproduced the exact normalizer identity. No model quality claim. [Guide](../docs/btc_headline_judge_v1.md) · [Verification](../research/reviews/btc/judge_v1_0_offline_20261205_v1/verification.json).
+
+## 2026-12-05T07:07:52.083646+00:00 — MX v6.3 simplified construction running, supported GLM Low
+
+User accepted one-call simplification and construction for20Oct2025. New simple_constructor1/native compact schema: mechanisms, conditional paths, reaction summary, source IDs; no model keyword/audit expansion or mandatory full refinement. Keyword pack reused locally. Medium recommendation was unsupported by endpoint (low/high/max); preparation failed before snapshot/inference, preserved as run. Audited setting254/fresh run_r2 uses GLM-5.3 Low/ZCode/Python API/existing Relay,16384output budget,1plannedcall.26identical pre-cutoff originals, Apr20–Oct20exclusive. Stopped252Max stream held without replay. Publicv6.1 unchanged until source review/acceptance. [Scope](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_medium_20261205_v1/scope.json) · [Effort correction](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_medium_20261205_v1/effort_correction.json) · [Run](../research/worldview_construction/mx/mx_v63_simple_20251020_glm_medium_20261205_v1/run_r2/protocol.json).
+
+## 2026-12-05T07:01:08.174720+00:00 — MX v6.2 rerun stopped at user request; simplify before further inference
+
+User stopped Oct20 construction because of elapsed time. Local owned constructor exited after interrupt; no run Python/Node descendants remain. Delivered partial response stream preserved with hashes; no completed validated draft, refinement or publication. Hold partial delivery without blind retry. Frozen252 inputs and all attempts unchanged; public MX remainsv6.1. No service/Relay lifecycle action. User now requests a simpler workflow; no further inference until a revised scope/settings are agreed. [Stop record](../research/worldview_construction/mx/mx_v62_review_completeness_20251020_glm_max_20261205_v1/user_stop_record.json).
+
+## 2026-12-05T06:51:59.713212+00:00 — MX v6.2 Oct20 rebuild authorized and construction running
+
+User requested rerun of20October2025 cutoff. Selected universal-worldview-v6.2-review-completeness (parentv6.1), runner2.5/inputs6, new review2+parent guard frozen together, current conservativev3 and direct5.1. Settings/snapshot252; GLM-5.3 Max/ZCode/Python API/existing Relay,2planned calls.26identical original evidence records(21include/5uncertain), Apr20–Oct20exclusive. December19 Sber-share rebuttal excluded from construction. Native results/source review/refinement and paired-state packet gate pending. Public default remains acceptedv6.1 until completion. [Scope](../research/worldview_construction/mx/mx_v62_review_completeness_20251020_glm_max_20261205_v1/scope.json) · [Run](../research/worldview_construction/mx/mx_v62_review_completeness_20251020_glm_max_20261205_v1/run/protocol.json).
+
+## 2026-12-05T06:47:15.231227+00:00 — MX review-completeness v2 implemented and tested offline
+
+New candidate universal-worldview-v6.2-review-completeness, parent v6.1; new generic construction/refinement prompt drafts and keyword_review_v2 acceptance module. Tests check every OR branch, required/forbidden topics, actual candidate/packet IDs and hash-bound story counterevidence. Coverage-gap labels cannot clear a lost material or uncertain update.26 tests pass; saved v6.1 fails6/13 exposed cases, offline private vocabulary candidate passes13/13. No new LLM/worldview or active/default promotion. Existing sources/frozen runs unchanged.
+
+Located MarketTwits352442 (19Dec2025): Nabiullina says exchange into Sber shares will not create an overhang because sales are restricted. Shared reader confirms eligible storedv3; v6.1 has no match, candidate retrieves it. AfterOct20cutoff, so later-runtime test only, never historic construction evidence. User waived remaining exact-case reconciliation; other quoted failures use labelled synthetic controls, not invented source IDs. [Guide](../docs/mx_review_completeness_v2.md) · [Evidence](../research/reviews/mx/review_completeness_v2_20261205/).
+
+## 2026-12-05T05:44:21.360648+00:00 — MX v6.1 remaining relevance/recall problems: correction and proposed repair
+
+User follow-up reports palm-oil/bond-promotion leakage, Fed/Brazil/BoJ assigned to CBR, three missing private-share updates including Sber sale restrictions preventing overhang, and missing Russian-oil exemption from proposed EU restrictions. Exact new message IDs/full texts have not been independently replayed in this check. Direct inspection confirms petroleum OR branches2/3 bypass food exclusions, branch4 excludes only crude steel; CBR branch1 accepts bare ЦБ with finite foreign-bank blacklist. Share retrieval uses narrow phrase inventories and one branch requires an overhang term, risking loss of rebuttals. Prior75/29 development controls and liveMCP checks did not establish relevance clearance or complete recall.
+
+Proposed only: versioned v6.2 repair, trace each failure through eligibility/background/candidate/topic/packet stages; separate broad candidate admission from scoped claim/topic assignment; positive CBR identity rather than an expanding country blacklist; symmetric exchange/restrictions coverage including limits, exemptions and cancellation; check all alternative OR branches and mixed legitimate claims. Audit counterevidence in background inputs before rebuilding same cutoff only. Preserve v6.1, active settings/publication unchanged; no inference/service action authorized by this planning request. [Existing report](../research/worldview_construction/mx/mx_v61_keyword_guards_20251020_glm_max_20261205_v1/REPORT.txt).
+
+## 2026-12-05T00:26:08.320827+00:00 — MX keyword-definition rebuild: semantic guards help known cases; matching still is not relevance
+
+MX1!, Apr20–Oct20exclusive2025;26identical originals versus v6, GLM-5.3 Max/ZCode/Python API/existingRelay1.9.1,2HTTP200calls/26.71min;cost/quotaunreported. Snapshot247,publication250/readiness251. Same6maincards/4dependencies; source qualifiers and private keyword review preserve model topology. ExactID `mx/universal-worldview-v6.1-keyword-guards-source-reviewed-v1_cutoff_2025-10-20_21b28bf4c4d4`. [Report](../research/worldview_construction/mx/mx_v61_keyword_guards_20251020_glm_max_20261205_v1/REPORT.txt) · [Text](../research/worldview_construction/mx/mx_v61_keyword_guards_20251020_glm_max_20261205_v1/run/outputs/reviewed_v2/WORLDVIEW.txt).
+
+Old27branches/0exclusions versus58/4. Both-sided original review caught noise that fixtures missed and losses caused by over-narrow wording. Recovered prospective CBR/oil/private-share states, corrections and talks variants. Final75/75+29/29 overlap; native65/75+28/29. Same4222replay topic506→500,union521→513, not accuracy. Complete39-removal review restored4; other removals include explicit uncalibrated gaps, not just irrelevant stories.78implementationtests/8liveMCPchecks pass. No held-out sample, trading test or general relevance/consolidation stage. No normalizer/source-policy change.
+
+## 2026-12-04T23:48:51.119480+00:00 — BTC shared-vocabulary July2024 pilot: modest retrieval improvement, blind spot remains
+
+Same220originals as v3.1; v7.1/cataloguev2/constructor2.8, GLM-5.3Max,2HTTP200calls/21.73min,41759input+145199completiontokens; quota/costunreported. Catalogue-assisted refinement retains2ETFcards/4qualifieddependencies, adoptsFed/fundscope and rejects political/positioning lexical triggers. Nativeformat repairs and24auditedsource/vocabulary changes retained separately; source reviewcomplete.51technicaltests/30finalcontrols/11publicreaderchecks pass. Same-v3 sample2003:topic213→270, unionwithdirectBTC298→331; known20missprobes6→8, only1postcutoffeligible. Absent Background families still blockCPI/payroll/yields/tariff/BoJ/AIcoverage; do not infer judge/tradingimprovement or catalogue-only effect. Accepted/registered/defaultv7.1singlecutoff; Gold/MXpreserved, no judging/download/serviceactions. [Report](../research/worldview_construction/btc/btc_v71_shared_vocabulary_20240701_glm_max_20261205_v1/REPORT.txt) · [Scope](../research/worldview_construction/btc/btc_v71_shared_vocabulary_20240701_glm_max_20261205_v1/scope.json).
+
+## 2026-12-04T23:22:07.028597+00:00 — MX retrieval semantics: claim-level relevance stage recommended
+
+User reports4861selected recent messages/145targeted full texts/27clear exclusions;
+audit not representative and not independently re-read here. Read-only code review
+and8synthetic probes reproduce palm/cooking-oil/crude-steel ambiguity, coupon-ad
+incidental references, government-bond-index direct admission, cross-sentence
+prisoner-exchange/frozen-asset combination and historical-rhetoric matching.
+Whole-message AND scope and broad index+MOEX/commodity routes explain the failures.
+Earlier69fixtures/8MCPreads established mechanics, not real-news relevance.
+
+Recommend separate claim-level include/background/exclude/uncertain decisions,
+corrected topic routing, prospective and uncalibrated mechanisms, then dated event
+consolidation before direction. Keep current Background reaction-calibration gate
+separate from live relevance. Validate retained/rejected AND independently sampled
+unretrieved news; targeted145are error fixtures, not a precision estimate.
+No inference, production code/settings/publication/normalizer/service changes.
+[Design](../research/reviews/mx/retrieval_relevance_design_20261205_v1/design_review.json) · [Synthetic reproduction](../research/reviews/mx/retrieval_relevance_design_20261205_v1/probes.json).
+
+## 2026-12-04T23:05:46.672481+00:00 — Shared event vocabulary broadened from Gold series (draft only)
+
+User requested vocabulary before asset-specific refinement selection. Reviewed all11 accepted Gold v2.5.15 dated snapshots (66 topic occurrences), inventoried saved literals and recorded exact overlaps. Proposed22 shared event families plus3 explicitly asset-bound templates (reserves, physical markets, access).112 positive/negative controls pass; added sovereign-vs-company downgrade scope. No whole-Gold-message replay or held-out recall claim;20 known BTC omissions are outcome-aware fixture recognition only. No model calls/active settings/publication/service changes. Preserve v1 and v7 pins; later asset profiles determine relevance, not a common topic roster. [Draft](../config/worldview_construction/shared_event_vocabulary_v2_draft.json) · [Evidence](../research/worldview_construction/shared/shared_event_vocabulary_v2_draft_20261205/VOCABULARY.txt).
+
+## 2026-12-04T22:49:38.487428+00:00 — MX v6 same-cutoff GLM Max build and actual keyword review
+
+Same26 originals/six-month window as v4, cutoff2025-10-20. GLM-5.3 Max:
+2HTTP200 calls, 28.78min summed request time;36536input/187927completion
+tokens; subscription quota/currency cost unreported. No retries/fallback.
+Model7→6 maincards and4dependencies: diplomacy/sanctions separate, VAT contextual,
+flow rotation no longer independently calibrated. Rate expectations unmeasured;
+timing/"despite" declines do not become rate effects. Final source qualifiers
+preserve scopes/approximations and remove invented recovery/index arithmetic.
+
+Native refinement49/55 lexical controls. Audited local vocabulary first passed55
+but4222-original replay exposed over-narrow event predicates(279admissions).
+Restored supported phone/negotiation/war states and all concrete commodity states;
+conservative v3/hashtag boundaries require explicit forms. Final55/55+14/14;
+real admissions406old-vocabulary-with-v3→506reviewedv6,130gained/30lost. Not all
+lost messages irrelevant; no held-out accuracy or trading-performance claim.
+Parent cards still verbose due deterministic dependency projection.
+
+Accepted/registered as MX v6 default;8live MCP reads pass, no private fields,
+657protected files and Gold/BTC unchanged. No other cutoff/judging/services.
+[Report](../research/worldview_construction/mx/mx_v6_20251020_glm_max_20261205_v1/REPORT.txt) · [Comparison](../research/worldview_construction/mx/mx_v6_20251020_glm_max_20261205_v1/comparison_v4.json) ·
+[Replay](../research/worldview_construction/mx/mx_v6_20251020_glm_max_20261205_v1/real_news_replay_v3.json).
+
+## 2026-12-04T22:24:08.992201+00:00 — Shared event catalogue and refinement recommendations implemented (offline)
+
+Question: reuse MX normalized literals/typed regex for evidence-driven shared Gold/BTC vocabulary recommendations. Created catalogue v1 (six macro/risk packs) and universal v7/runner2.6 opt-in integration. Independent Background scan recommends packs even with zero draft topics; hints do not become economic evidence. 72 tests/35 scope controls pass. Known omission recognition17/20 initially,20/20 after generic EST/PREV,macro-rate and scoped tariff-plan repairs; outcome-aware development, not held-out recall or delivered-news improvement. No LLM calls/settings/publication/services changed; ongoing MX v6 remains frozen. [Report](../research/worldview_construction/shared/shared_event_vocabulary_v1_20261205/REPORT.txt) · [Guide](../docs/shared_event_vocabulary.md).
+
+## 2026-12-04T21:57:56.736023+00:00 — Gold/BTC shared event vocabulary audit (offline)
+
+Compared accepted Gold v2.5.15 and published BTC v2 at the same eligible cutoffs against the 20 saved BTC omissions. Frozen matcher files are byte-identical. Gold admits 12/20, BTC 0/20; both miss BoJ RATE DECISION. Eighteen synthetic controls show complementary gaps and false positives (BTC local-bank interest rate; Gold utility tariff). Supports a shared scoped event library plus explicit asset bindings/context route, not copying Gold rules or strength into BTC. Selected misses are not a recall/performance benchmark. No inference, settings, publication, normalization or service changes. [Report](../research/worldview_construction/shared/gold_btc_common_event_keywords_review_20261205_v1/REPORT.txt); adjacent replay/probes and source hashes.
+
+## 2026-12-04T21:56:15.807495+00:00 — MX conservative v3 vocabulary with opt-in typed regex
+
+Question: cover important RU/EN forms without changing normalization or losing
+actor/FX scope. Implemented v6 typed predicates and replayed the same 4,222
+originals from both sources with stored v3 text. Baseline is accepted vocabulary
+recompiled with v3, not a v5 model output. Offline candidate retains six topics;
+admissions 406→396 (14 gained, 24 removed). Fourteen known monetary-unit cases
+lose incorrect FX routing. Meeting/call/name/receipt/index and FX quote controls
+are covered; removed messages may still matter through other mechanisms.
+
+56/56 development controls and 142 technical tests pass. One extra call control
+requires the intended political topic: an unrelated CBR hit is insufficient.
+Frozen runtime: 55/55 diagnostics and same 26 originals as v5; no matching-time
+normalization. A test initially confused prose containing "pattern" with a
+private JSON field; corrected it to inspect keys recursively, then passed.
+This is outcome-aware development validation, not held-out recall/precision or
+LLM quality. Select future MX v6; do not publish the offline vocabulary fixture.
+No inference cost/model call or service action; candidate replay about 5.9s.
+[Report](../research/worldview_construction/mx/mx_v6_typed_regex_20261205_v1/REPORT.txt) · [Replay](../research/worldview_construction/mx/mx_v6_typed_regex_20261205_v1/validation_v4/candidate_validation.json).
+
+## 2026-12-04T21:32:32.765636+00:00 — V3keyworddesignreview: explicitvariants first, opt-in regex as matchingextension
+
+Currentresolverv3-only andfutureMXv5offlineprepared confirmed. Englishnounplurals/RUunanimousknownlemma splitmatchesuserdesign; ambiguousставки/ставок andunknownnamesremain.13literalprobes show9misseswithbasevocabularycoveredbyexplicitORaliases; noqualityrateclaim.11boundedregexprototypepositive/negativechecks pass. Currentmatcherescapesregexstrings andv5promptforbidsregex, sotypedregexsupportrequiresversionedmatcher/contract/prompt, notnormalizerchanges. Prefernormalizedliteralsonstoredv3text; regexoriginaltextunmodified; actor/FXguardsretained. Monetaryрублей→рубльstilldemonstratessemanticroutingrisk. Noactivecode/settings/publication/cache/services/inference changes; nolegacyarchiverecreated. [Report](../research/reviews/mx/conservative_v3_keyword_design_20261205_v1/REPORT.txt) · [Probes](../research/reviews/mx/conservative_v3_keyword_design_20261205_v1/review.json).
+
+## 2026-12-04T21:15:15.384524+00:00 — Legacy normalization retirement: explicit users, not mixed data, were the cause
+
+InspectionfoundrunningMCPv2 andactiveMXpreparationv1; versionswereisolatedbyIDs. Useracceptedbreak/rebuild andstoppedMCP. Rebuiltsharedentryv3-only andfutureMXv5/runner2.4 withconservative-awareexplicitvariantprompt instructions.26originalsprepared/frozenverified,0LLM;v5qualityunexecuted,oldacceptedv4publicationkept.1520077oldderivedrows archivedandremoved,760051v3rows retained; oldwriteguards rejectcachedoldcode.112targetedtests/58finiteMCPdispatchchecks,raw/flags/v3digests/indexintegrity pass. No externaltokens/currencycost orservicesmanaged. This is atechnicalmigration,notnewmodelqualityevidence. [Report/evidence](../research/normalization/retire_v1_v2_20261205_v1/REPORT.txt).
+
+## 2026-12-04T20:57:21.403201+00:00 — Conservative v3 replaces full English lookup and Russian score selection
+
+Userapprovedsimpledesign. ENpurelegacyWordNetnounplurals+acronymguards; RUallknownanalysesmustagreeonelemma, elsekeepform; unknownpreserved. FullEnglishverb/adjective andv2 entityaliases areabsent. 149priorcontextquerytransitions71hit-kept/54miss-kept/6gained/18lost; lossesmixremovedcollisionsandintentionalabstention, notaccuracy.10000frequentforms second-passstable. Preserveexplicitvocabulary forimportantknownmisses(ставка/ставки,Набиуллина/Набиуллиной); naturalhomographsneedcontext.
+
+760050eligibleprebuilt,0gaps/corruption/pending,110unique tests/58finiteMCPcalls pass; initialraw/flags/v1/v2digests preserved. 294.631s migration, noexternalmodelcosts. Versionedsourceimplementationcomplete, ownerrestartpending; noactiveworkflow/defaultpublication/frozenrun rebase. [Report](../research/normalization/shared_v3_conservative_20261204_v1/REPORT.txt) · [Contextcomparison](../research/normalization/shared_v3_conservative_20261204_v1/context_comparison.json).
+
+## 2026-12-04T20:44:47.881885+00:00 — Conservative split-language design reviewed, not implemented
+
+Useraskedtosimplifyafterresidualaudit. Recommendone sharedentry/store with different languagepolicies: ENreusepurefrozenWordNet nounsingularizer, protectacronyms, preserveotherforms; RUknown-dictionary-only andunique-lemmaagreement, preserveunknown/ambiguousforms. CurrentRUalreadykeepsunknownwords;knownambiguities,notonlyOOV,causeresidualerrors. All-lemmaagreement deliberatelyleavesставки(ставка/ставок),прибыли,данных,стали unchanged, reducingmatchingrecall. LegacyENleavessales/rates/funds/stocks unchanged andbyitselfstillmapsGS→g,FARS→far,JOLTS→jolt;guardneeded. Sanctions/bonds/taxes singularizecorrectly. CurrentSimplemma-v1 isNOTtheolderpureWordNetpluralprimitive.
+
+This is aconservativeprecision-firstproposal, notvalidateduniversalqualityoracceptedmigration. Explicitkeyword/entityformscoverimportantmisses; noautomaticnamesensedisambiguationclaim. Existingoriginal+normalizedtext/hash/version andMCPflags suffice, no newtokenlattice/POSservice required. A future newsharedversion wouldpinbothpolicies andapplysametomessages/keywords;v1/v2/frozeninputs retained. No production/code/data/settings/services changes. [Installed-ruleprobes](../research/normalization/simple_design_20261204_v1/probes.json).
+
+## 2026-12-04T20:37:58.563579+00:00 — MXnormalized-keyworddesign: same-version symmetry helps; scope/family risks measured
+
+UnchangedMXv4rules;4222same-originals fromApr20–Oct20,2025exclusive, balanced300/source/monthplus26knownsources,143536eligiblepopulation. Raw/raw260admitted; normalizednews/rawkeywords415; v1both436; v2both433. Candidatevolume,notprecision/recall. V2loses3relevantMEETdiplomacyheadlines(749944,752768,806690) because nounmeeting no longer mapsmeet. In-memorysemantic/spellingcandidate recovers3andadds1(IstanbulMT324427),437total; no savedpolicychanges. All26constructionoriginals passbothversions, so evidence-onlychecks missregressions.
+
+Fourteen currency-amount gainsread: correctрублей→рубль createswrong oil/rublemechanismroutes on companyresults/courtclaims/budgetunits, not necessarilyirrelevantnews. RequireFXevent/quotecontext; retainRU/ENsemanticnoun/verb/place/spellingaliases. Sharedcurrentv2/MCP differsfromfrozenMXv1; legacyBackgroundcandidate regex stillreadsoriginals. Recommendversionedcandidate+gained/lost/topic-IDreview beforemigration. Matching~2.1–2.3s/4222warmrows; noLLM/downloads/services/settings/publicationchanges. [Report](../research/reviews/mx/normalized_keyword_design_20261204_v1/REPORT.txt) · [Measuredanalysis](../research/reviews/mx/normalized_keyword_design_20261204_v1/analysis.json) · [Candidate](../research/reviews/mx/normalized_keyword_design_20261204_v1/alias_candidate.json).
+
+## 2026-12-04T20:36:06.192481+00:00 — Multi-agent residual normalization review finds broad v2 gaps
+
+User-requested3-agent manual audit:284form selections(100EN/110RU/74notation),149word-context checks across143originals. Parent independently reproduced149hash/output/querychecks and17bad outcomes via34liveMCPcalls,0downloads. Healthy controls included; purposiveearliest-context selection, not held-outaccuracy. All productionv2/code/data/settings/services unchanged.
+
+Important: SALES8,236/ASKED1,808/GROWING1,570 exact-case messages; sale/ask/grow canonicalqueries miss selected originals. BUYING/CUTTING verbforms, ETF/ETFS andIPO/IPOS split; AWS→aw,ET→eat,GS→g,contextualUPS→up. RU Маска→маска(Musk),Сбера/Байдена,допэмиссии/бондов/префов,среднего andмаркаUrals query failures confirmed. Hyphencompound inflections bypass morphology. Counts are incidence fromfrozen760003inventory, not errors; notation separate currentsnapshot760038. Simplemma2sameguards improves8testedoutputs butretainsgrowe/mixe/fixe/WORSEwrong andmajorverb/nounfamilygaps. V2's36/40earliercontrols neverestablishedgeneralquality; thisbroaderreview exposes missingcoverage. Recommendsharedv3 reviewedlexical/entity/acronymfamilies+vettedcompounds+contextpolicy, validatefreshheldoutqueries, preserveoldversions. No fix applied inthisaudit. [Report](../research/normalization/residual_manual_20261204_v1/REPORT.txt) · [Liveproof](../research/normalization/residual_manual_20261204_v1/live_residuals.json) · [Independentvalidation](../research/normalization/residual_manual_20261204_v1/independent_validation.json).
+
+## 2026-12-04T20:25:02.793485+00:00 — MX bilingual keyword inventory exposes paired-coverage gaps
+
+Read exact acceptedMXv4cutoff2025-10-20 rules, exported unchangedkeywordJSON/text. Actual sharedmatcher confirms EnglishAlaska/Istanbul diplomatic probes match while correspondingRussianАляска/Стамбул probes miss; savedaliases are misspelled алашка/станбул. Englishdepositaryreceiptconversion misses while depositoryreceipt andRussianавтоконвертация examplesmatch. EnglishMOEXindexfalls misses bothtopic/direct routes whileRussianиндексМосбиржипадает matchesdirectadmission. Bothlanguagespresent doesnotmeanfullsemanticduplication; prior41/41controls omittedtheseequivalencepairs. No acceptedfile, settings, publication, normalizer or keywordrules changed;0LLMcalls/downloads. [Exactinventory](../research/reviews/mx/keyword_display_20261204_v1/exact_keywords.json) · [Pairedmatcherchecks](../research/reviews/mx/keyword_display_20261204_v1/paired_checks.json).
+
+## 2026-12-04T20:09:17.022771+00:00 — Normalization v2 repairs implemented; archive/MCP regression verified
+
+Supersedes proposal-only status of qualityaudit. Sharedv2 guards acronyms/financialspans and reviewed entity/English families without dependency replacement.40issue-selectedcontrols19→36 agreements; remaining verbmeeting/rose/steelcontext errors explicitly retained, not archiveaccuracy.11selectedrealexamples via33finiteMCPcalls preserve originals; canonicaltax/meeting/fall/namequeries recover6previouslymissed examples. Separate realAI363336 querybe falsepositive removed. No held-outprecision/recall claim or newmodelcalls.
+
+760,023eligible messages prebuilt side-by-side,0missing/corrupt/pending;267.886s migration inclinventories/indexchecks. Existing894,226originals/flags and760,022v1rows preserved by reconstructed count/digest despite5externalnewraw messages.92unique targetedtests pass; no services/defaultworkflow/publication/frozenrun changes. SharedMCPnormalizer changes on ownerrestart; oldprocess may require finite catchup afterward. [Report](../research/normalization/shared_v2_20261204_v1/REPORT.txt) · [Migration](../research/normalization/shared_v2_20261204_v1/migration.json) · [MCP](../research/normalization/shared_v2_20261204_v1/mcp_dispatch.json) · [Falsepositive](../research/normalization/shared_v2_20261204_v1/false_positive_check.json).
+
+## 2026-12-04T19:47:41.060107+00:00 — MX universal-worldview-v4-bilingual pilot accepted and registered
+
+Parentv3.1dependencies; English conditional cards and private RU/ENsame-normalizer retrieval across MarketTwits+MarketFeed. Cutoff2025-10-20exclusive, Apr20start,26originals(21include/5uncertain), GLM-5.3Max/ZCode/PythonAPI/sharedRelay. 6final model-selected maincards; native counts7/7/7/6. FourHTTP200requests (2planned+2boundedsourcegates), no fallback/transport replay; allresponses/frozen235preserved. Source review corrected attribution, benchmarks, OTC recovery, type-Ctranslation and episode-date conflation. MinimumsourceID/dayexception recorded duringcorrection. Sharednormalizer unchanged; reader/matcher/runtimeclosure frozen.
+
+74offline checks; 41/41exposed bilingualprobes, 2/2realcontrols,10/10direct-admissioncontrols,9liveMCPreads,927protectedoriginalfiles pass. These are development controls, not held-outrecall/prediction. Register/selectMXfamily under standinginstruction; exactID `mx/universal-worldview-v4-bilingual-source-reviewed-v1_cutoff_2025-10-20_826567329ea1`. Actualavailability 2026-12-04T19:47:04.028578+00:00. ActiveMXreadiness revision237; Gold/BTCsemanticchoices/preferences preserved. No othercutoffs,judging,downloads or services managed; costunreported.
+
+[Report](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/REPORT.txt) · [Manifest](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/manifest.json) · [Text](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/WORLDVIEW.txt) · [Quality](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/quality_assessment.json) · [Verification](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/verification.json).
+
+## 2026-12-04T19:18:21.186870+00:00 — Shared RU/EN normalizer quality audit; guarded v2 recommended
+
+Read-only audit of 760,003 eligible originals (605,500 MF/154,503 MT), source hashes verified and identities frozen; 10,000 frequent case-specific forms reviewed automatically. AI→be occurs in12,022 messages; M/M→be/be5,887; M&A215/H&M30; TAXES→taxis607; GREED→gree1,714. Noun MEETING→meet versus MEETINGS→meeting breaks family matching. Unknown Russian names/companies remain unmerged; blindly enabling predictions is unsafe (Силуанова→силуановый). стали/долговой expose context ambiguity. Counts overlap and are not an error rate.
+
+Isolated Simplemma2 fixes taxes/fell but leaves AI/M/greed/gone and meeting(s) issues. spaCy3.8.18 small EN/RU models improve some POS controls but fail uppercase ROSE, Taxes, Russian names and steel context. Forty issue-selected development controls: current19/40, Simplemma2 existing-wrapper23/40, rawspaCy31/40; not held-out accuracy. Warm-cache baseline and model timings are not comparable speed ratios. Recommend protected spans + shared reviewed entity aliases + tested English lexical/family handling in a new shared v2, side-by-side backfill only after retrieval validation. Stanza untested. No production/default/dependency/data/service changes, no LLM calls; audit37.076s plus finite local model evaluation. [Report](../research/normalization/quality_audit_20261204_v1/REPORT.txt) · [Protocol](../research/normalization/quality_audit_20261204_v1/protocol.json) · [Controls/results](../research/normalization/quality_audit_20261204_v1/comparison.json).
+
+## 2026-12-04T18:54:29Z — Index-first normalized query: paired speedup with unchanged results
+
+User authorizes optimization after prior benchmark found full-window preload made FTS slower. Saved exact reader/index baseline source copies before edits. New query_v2 validates the complete window in SQL, scopes FTS to source/date/version/hash, checks literal boundaries on candidate normalized text, and loads only result-page originals. One SQLite snapshot prevents representation mixing during concurrent writes. Integrity still hashes all in-window raw and eligible normalized strings, including nonmatches; this cost is retained rather than traded for speed.
+
+Same2026-11-25–2026-12-02exclusive scope, warm-cache5interleaved measured rounds after warmup: MTсанкции3matches/823eligible/879raw, previous586.562ms→93.167ms(6.296x); MFraisingrates3/3170/3686,464.015→157.180ms(2.952x). Both materialize3original records; complete outputs/metadata/cursor fingerprints equal.10further real-data checks cover common RU/ENterms, signs, percent, empty query and page continuation. Local benchmark21.179s, not an HTTP latency guarantee. [Exact baseline files](../research/normalization/index_first_20261204_v1/baseline_sources.json) · [All timing samples/checks](../research/normalization/index_first_20261204_v1/verification.json).
+
+Additive maintained source-count metadata removes a large normalization-table count; SQL trigger/FTS count checks remain. No re-lemmatization/history rewrite; scoped4565raw/flag and3993normalized row hashes unchanged around migration. Final760001eligible/current/indexed,0pending.148targeted tests and cached finite MCP dispatch pass; old historical v15fixture bootstrap copy corrected, production runner preserved. Existing asset/frozen workflows, matching/normalizer identity and publications unchanged;0models/downloads/service actions. New engine needs owner MCP restart. [Migration proof](../research/normalization/index_first_20261204_v1/metadata_migration.json) · [Coverage](../research/normalization/index_first_20261204_v1/final_coverage.json) · [MCP](../research/normalization/index_first_20261204_v1/mcp_dispatch.json).
+
+## 2026-12-04T18:42:18.015412+00:00 — universal-worldview-v4-bilingual implemented; MX single-cutoff pilot in progress
+
+Parent universal-worldview-v3.1-dependencies; English conditional cards and source-grounded reaction summaries; private equivalent RU/EN literal event classes applied to both sources. New runner2.3/construction_v24, inputs_v4/bootstrap_v24, normalized diagnostics and acceptance_v4 use shared message_reader and matcher; originals only in model payload plus numeric evidence/channel IDs. Current normalizer pinned as-is, no morphology fixes. Snapshot235:26 originals (21include/5uncertain), MX1!, Apr20–Oct20,2025 exclusive, sealed Backgroundr2, GLM-5.3Max/ZCode/PythonAPI/sharedRelay. 23offline checks pass; construction started, not accepted yet. First preparation only stopped for missing packages in dedicated LLM runtime; exact existing pinned libraries provisioned and normalizer hash matched. Concurrent shared-reader query delegation refreshed via MX-scoped settings before freeze. No services, downloads, judging or other cutoff builds.
+
+[Checkpoint](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/checkpoint.json) · [Scope](../research/worldview_construction/mx/mx_bilingual_v4_20251020_glm_max_20261204_v1/scope.json) · [Prompt](../config/worldview_construction/universal_worldview_construction_v4_bilingual.txt).
+
+## 2026-12-04T18:19:28.352945+00:00 — Independent shared-reader validation for MX: stored normalization and live route applied
+
+UserrequestsconfirmnewcommonentryandMXusage. Inspectednormalizerv1/store/updater/facade/literalmatcher/sharedFTS andactualactive233. Latestmastercoverage154503MT+605484MF=759987normalizations/FTSrows,0missing/0pending;earlierMF605483advancedbyoneviaexternalingestionduringaudit,finalcoveragecomplete. Newreaderloadedall131MXinclude+38uncertain(168MT/1MF),exactoriginal/hashpreservation,0message-normalizationcallswithcomputehookdisabled. InstalledRU:pymorphy3/EN:Simplemma supersedesearlierdesign-only/noun-onlyproposal;identityf130b8255e36958b1d01691907a05255459e7afe39e314e5440868b21ed8067c.
+
+19focusedtests,18bilingualprototypechecks,2realEnglishscopecontrols and6cachedliveMCPcalls pass. All3messagetools/bothsourcesverifyoriginal+storedtext;normalizedqueryотсечкаmatchesотсечкиandincreasematchesINCREASED,FTSused,fetched0. RuntimeAPIavailableafteruser'spriorrestart;noservicemanagement. Notfullmigration:MXconstruction/judgingunconfigured,pinnedrunnersstayold. ProposenewMXpreparerusingfacade/pinnedidentity,original-onlymodelpayload,privatebilingualsemanticaliases/compile_rules,sharedFTSandv3/v3.1grouping/dependencycriteria.NoindependentMXlemmareader/localtransforms.
+
+Confirmedlinguisticedges:Набиуллинойremainsunchanged;AI→be.Noconsumer-localpatch;anyfixneedsversionedsharednormalizer/materialization. No LLMinference,download,eligibility/backgroundreclassification,active/publishedselectionorproductioncodechanges. [Report](../research/normalization/mx_shared_reader_validation_20261204_v1/REPORT.txt) · [Verification](../research/normalization/mx_shared_reader_validation_20261204_v1/verification.json) · [MXadoption](../research/normalization/mx_shared_reader_validation_20261204_v1/mx_adoption_proposal.json).
+
+## 2026-12-04T18:12:39Z — Stored-normalization read/search speed comparison
+
+User asks previous versus current normalized access and prebuild status. Read-only coverage:759984eligible/current normalized/indexed (MT154503,MF605481),0missing/0pending,FTSready. Paired warm-cache medians on identical originals/checks, five interleaved rounds after warmup: MT823rows previous reconstructed per-message reader312.286ms→shared bulk306.167ms(1.02x); MF1000rows26.271→19.551ms(1.344x); one-record paths essentially unchanged. Previous function faithfully reconstructed because current name delegates to facade; this is not a historic live-server measurement. All outputs identical; both read precomputed data, neither lemmatizes messages on request. Legacy partial noun/regex matching has different semantics and is not an equivalent normalization baseline.
+
+Complete seven-day normalized searches (3interleaved measured rounds after warmup), 823MT/3170MFeligible: санкции3matches scan367.119ms vs currentFTS574.902ms; raisingrates3matches scan289.452 vs FTS467.538ms. Identical counts/pageIDs. Thus current FTS is ~1.6x slower on these windows: facade still reads/validates the full eligible window before global FTS preselection, adding overhead. Do not claim universal search acceleration or conflate repaired30s timeout with an equivalent speed benchmark. Next performance design would separate coverage verification from loading matching texts, using index-first scoped retrieval. No implementation/default/service/inference/data changes; benchmark20.097s. [Method/code and all samples](../research/normalization/read_speed_20261204_v1/summary.json) · [Coverage](../research/normalization/read_speed_20261204_v1/coverage.json).
+
+## 2026-12-04T16:57:59.288583+00:00 — BTC upstream dependency pilot: retained context becomes retrievable, standalone gate preserved
+
+Question: can selectedpolicy/flowcontext reachnewsretrieval without forcinga calibratedmacrocard? ExecutedonlyJuly1,2024underuniversal-worldview-v3.1-dependencies, same220originalpayload/Background/profile/GLM-5.3Max asbaselinev2. Structured dependencies + deterministic name/mechanism and ORruleprojection now preservefees/access/Fedcontext with sourceassociation,inferredbridges and ownnot_reportedpriceresponse. ParenthistoricalETFstrengthnotinherited. Final3cardsversusbaseline2isamodelgroupingdifference(separateGBTCestatecard), notoptimal-topiccountproof. FOMCsource28836reportsoutflowsamidpolicy, notBTCprice;15063+7.2%followedbyfutureforecastsdoesnotcalibrateFed/halvingreaction.
+
+Sourcecorrectivepassneededafterplannedrefinementkeptsole-flathalvingasattr_unmeasured and fee rulesmatchedGoldETFnews. Generalcriteria, notnamedcommands, ledGLMtogapquiet-onlycase and narrowproductidentity; expected-demandrepricingbeforepurchasespreserved. FourlocalfinalsourcequalificationskeepmodelIDs/dispositions/dependencyrecords/rulesunchanged.77tests/9of9developmentprobes/49livechecks pass;all220originalsread/52finalcitedsourceschecked/798protectedhashesunchanged. All11defaultBTCdates/Goldconfiguration/preferencespreserved. Sixof20oldomissionsmatchcandidategate;fiveareJune-before-July,socannotrepairthosehistoricinputs;oneOctFedcaseisdate-eligible. Noaccuracyclaimorjudgmentchanges; outsidefamiliesstillneedbroadercontextscope.
+
+3HTTP200requests(2planned+1boundedsourcecorrection),40.3mindeliveryspan; reportedprompt52470,completion229890,cached-input36864keptseparate;subscriptioncurrencycostunreported. No backendfallback,transportretry,source downloadorservices. CurrentBTCconstructionselectsv3.1/readiness233; runfrozen232;acceptedresearchcandidateexplicitlyregistered, full-seriesMCPdefaultv2kept. ActualavailabilityDec4,2026. Decision:acceptnarrowdependencyrepair; broaderfeed and othercutoffrebuildsnotperformed.
+
+[Report](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/REPORT.md) · [Manifest/ID](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/manifest.json) · [Text](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/WORLDVIEW.txt) · [Quality](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/quality_assessment.json) · [Gates](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/retrieval_checks_accepted.json) · [Verification](../research/worldview_construction/btc/btc_universal_v31_dependencies_20240701_glm_max_20261204_v1/verification.json)
+
+## 2026-12-04T16:56:49Z — Shared reader/literal retrieval adoption: offline behavior comparison
+
+User authorized common entry point and incremental migration. Implemented shared reader, same-version literal matcher and explicit normalized MCP search with shared FTS projection. Matched scope2026-11-25–2026-12-02exclusive, current accepted flags/Gold worldview-v2.5.10 snapshot f9dbe4f7:823MT/3170MFeligible. Legacy versus new matching sources MT4/4, MF276/298;25MFsourcesgain topics (3alreadyhad another match),0losses. All25changed originals read: useful Fed/yield recall alongside foreign-rate actor gaps and attack/criticism polysemy. Existingnormalizer AI→be issue observed in1085113; normalizer v1 bytes retained, no ad-hoc consumer repair. These are keyword candidates, not LLMjudgments/quality gains. Oldregex profiles reproduce exact routes through reader.10RU/EN/numeric indexed-vs-scan comparisons agree, including signs and percent; complete-window readiness prevents off-page omissions.
+
+Shared FTS build759953rows/18.388s with raw/filter SHA256 identities unchanged; comparison total201.986s. Zero model calls/cost, downloads, publication/default promotions or services managed. New literal retrieval available to future versioned preparations; pinned/frozen jobs and Gold story compatibility remain unchanged. Finite MCP dispatch verifies original/normalized output and normalized search for both sources; user restart still required for running service. [Protocol](../research/normalization/shared_reader_adoption_20261204_v1/protocol.json) · [Counts](../research/normalization/shared_reader_adoption_20261204_v1/verification.json) · [All25deltas](../research/normalization/shared_reader_adoption_20261204_v1/changed_matches.json) · [Review](../research/normalization/shared_reader_adoption_20261204_v1/source_review.json) · [MCP](../research/normalization/shared_reader_adoption_20261204_v1/mcp_dispatch.json).
+
+## 2026-12-04T15:59:44Z — Shared bilingual normalization implemented and historical archive populated
+
+User authorized shared RU/EN normalization and normalized MCP output. Pinned dictionary processing reduces Russian inflections and English noun/verb forms (raised/raising→raise), preserving original envelopes, punctuation/order/numbers/negation/protected identifiers. This replaces the earlier design-only status; it does not change deduplication normalization or existing retrieval/judge/worldview bindings. Dictionary ambiguity remains: e.g. Russian «уверена» may normalize to «уверить»; no contextual/semantic accuracy claim.40time-spread sample replays and all759928stored row hashes verified.113targeted tests cover eligibility, immutability, incremental processing, stale/corrupt records, source isolation, cursor bindings and MCP dispatch.
+
+Final verified coverage154503MT/605425MF; stored archive only, not a Telegram completeness claim. Initial MFreadiness interruptions caused by concurrent source acquisition were safely resumed through two audited continuations, retaining prior outputs; live raw/filter counts changed, explicitly recorded rather than claiming global input immutability. Final backfill continuation89.897s; initial/interrupted timing not aggregated; zero model calls/cost. [Initial protocol](../research/normalization/shared_ru_en_20261204_v1/protocol.json) · [Continuation](../research/normalization/shared_ru_en_20261204_v1_resume2/continuation.json) · [Integrity](../research/normalization/shared_ru_en_20261204_v1_resume2/verification.json) · [40original/normalized examples](../research/normalization/shared_ru_en_20261204_v1_resume2/samples.json) · [MCP](../research/normalization/shared_ru_en_20261204_v1_resume2/mcp_verification.json). Manual service restart required; none performed.
+
+## 2026-12-04T15:59:07.951269+00:00 — BTC construction proposal: retain retrievable upstream dependencies without more standalone cards
+
+User supplies downstream20omission audit plus completed783rowBackground→construction review and asks for a construction fix. Read both reports, replaymetadata, currentv3core/refinement/contract andactive231(BTCfuturev3/publicdefaultv2). Diagnosis: relevant selected upstream references reached construction, but the standalone-price-response gate and ETF-scoped vocabulary leave them nonretrievable. Existing private compression dependencies only link finaltopicIDs, so storing macro context there would still lose it in name+mechanism Windprojection.
+
+Recommend generic source-grounded main/dependency/gap accounting; keep standalone reaction gate, allow conditional parent dependencies from reported intermediate links/association/forecasts, label inference and absent BTCresponse, derive actor-scoped dependencyORretrievalbranches withoutBTC/ETFrequirements and preserve essential text in actualprojection. No parentstrength inheritance, forcedmacro roster or automaticgrade. FirstmatchedpilotJuly1,2024/220inputs uses505872FOMC-outflow association; no July-toJune backdating. Forecast490960doesnotestablishFed-driven7.2%; BoJRATEDECISIONbarematchdoesnotestablisheconomiccoverage. Construction-onlyfixcannotguaranteeall20; separatebroadercontextfeedremainsdistinctscope. Proposalonly, no code/prompts/settings/publication/LLMchanges. [Design](../research/background_reviews/btc_worldview_macro_coverage_20261204_v1/construction_dependency_proposal_20261204_v1.json) · [Lineage review](../research/background_reviews/btc_worldview_macro_coverage_20261204_v1/REPORT.md).
+
+## 2026-12-04T15:35:27.340062+00:00 — Precomputed bilingual search design; existing English normalization traced
+
+User prefers eager precomputation/storage. VerifiedMFcurrentpolicyplural_normalization=true viaWordNetnoun_plurals_v1.singularize/overlap_dedup_v13.normalize duringduplicate matching. Separateworldview_inflections_v1expandslimitedEnglishnounfamiliesatregexcompiletime (sanction/sanctions),not a fullEnglishlemmatizer. ExistingGoldFTSstoredtokensarebasiccleanedtokenization,separatefrommasterarchive;mastermessageshasno normalized/lemmafield. Localhelperexamples:sanctions→sanction,countries→country,children→child;funds/rates/stocksandraised/raisingstayunchanged. Officialpymorphy3LatinAnalyzerrecognizes/tagsLatinwordsbutdoesnotlemmatizeEnglish.
+
+Revisedproposal:versionedderivedsearchrecord eagerlycomputedafterexistingeligibilitybatch,beforeasset/topicgate;finiteinitialbackfillthennew/changedonly. RUbranchpymorphy3candidate;ENreuseconservativewordlogicandexplicitkeywordfamilies/verbsynonyms. Do not reusewholeduplicateCounterasphrasetext orchangededuppolicy;preserveoriginals,phraseorder,negation,entities,numbersandlocaldecimalconventions. No install/backfill/schema/settings/serviceorLLMchanges. [Design](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/precomputed_storage_addendum_v1.json).
+
+## 2026-12-04T15:19:37.468415+00:00 — MX bilingual design: evaluate pymorphy3 instead of manual Russian-form expansion
+
+User suggests a widely used simple Russianlemmatizer. Verified officialpymorphy3PyPI/API docs:dictionary-based morphology with multiple possible parses, release2.0.6, Python3.9–3.14 support; projectPython3.13.2, notinstalled. Revised proposal:private normalized Russian retrieval view for both rules and messages,rawaliaspath for entities/tickers,explicitRU/ENsemantic equivalents,context/wordboundary/negationpreserved,conservativeambiguityhandling,oneanalyzer/cache,freeze library+dictionary+normalizeridentity. Benchmark169frozenMXtexts andnear-miss/controlnews beforeselection; no performanceclaimyet. This supersedes explicitinflectionenumeration as preferredfirstimplementation, not a change to any active matcher. No installs,LLMcalls,downloads of messages,settings/publication orservices changed. [Addendum](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/lemmatization_addendum_v1.json) · [Docs](https://pymorphy3.readthedocs.io/en/latest/misc/api_reference.html).
+
+## 2026-12-04T15:17:31.801670+00:00 — MX bilingual worldview design studied; proposal only
+
+User requests design afterMXr2publication131includes(130MT/1MF),38uncertain(allMT). Readall169originals,verifysealeddescriptors/counts and sharedloadercurrenteligibility169/169; no selectionreclassification. Fullresponse-selectedBackgroundisnotEnglishnewsuniverse. ReadeligibleMFsamplesaroundDec2024/Aug2025;751760meetingannouncementhasnoindexmention,750600Malaysiankingmeetingisanear-miss. SoleEnglishpricecase751784reportsbroadRussianindex+4.5%onpossiblesummit,notexecutedagreementorMXfuturesreturn.
+
+Propose Englishpubliccards fromjointRU/ENoriginals plus private language-neutral event classes with parallelRU/EN aliases/actions/forms,appliedtobothsources. ReproduceRussianliteralinflectionmisses(переговоры/переговорах,Набиуллина/Набиуллиной);18exposedactual-matcherprototypecasespass,notindependentrecall. Preserve despite/offset clauses,dividendexpectation/ex-gap/reinvestment distinctions,issuer/index/OTC/futurebenchmarks and sarcasm/selectionreasonboundaries. Retainv3counterfactualcompression/noquotas; vocabcount/sourcecountdoesnotaddcards. MXconstructioncurrentlyunconfigured; existinguniversalpreparerhardcodeslegacyloader, so propose newper-sourcefrozenloaderroute(MTv2/MFlegacy), bothr2bindings,smallchannelIDs/localoriginalmap, separatecoverageandanalyticalepisodegroupingwithoutchangingdedupflags.
+
+Draftuniversal-worldview-v4-bilingual-draft andmx-mechanism-profile-v2-bilingual-draft are unselected/unexecuted. Suggestedfirstpilot2025-10-20(21include+5uncertain)becausebothsourcespresent; no runlaunched. No activepromotions,models,downloads,filters/publication/servicechanges. [Design](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/DESIGN.txt) · [Data/verification](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/assessment.json) · [Promptaddendum](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/shared_language_extension_draft.txt) · [MXprofile](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/mx_profile_draft.json) · [Lexicalprototype](../research/worldview_construction/mx/mx_bilingual_design_20261204_v1/retrieval_prototype.json).
+
+## 2026-12-04T15:07:51.286103+00:00 — Full MarketFeed MX scarcity audit:source coverage, no additional clear eligible reaction
+
+User asked why MarketFeed contributesoneBackgroundmessage. Frozen2023-01-01–2026-12-04T12:06:23Z:726321raw,605272sharedeligible,121049excluded,3directMXcandidates,1include/2exclude. Rawcachehasmessagesonall1434calendardays;nofull-daygaps,notproofallupstreampostscollected. Ingestioniteratesverifiedchannel/daterangewithoutassetkeywordprefilter;onlytextcollected,noimage/OCR/articleexpansion.
+
+BroaderIMOEX/MOEX/MICEX/MMVB/RTS/Moscow/Russian-shares/Russia-s-benchmark/reversewording scan found50eligibletexts;all50fulltexts reviewed. Classified2Russian-indexpriceposts,5ownershipactions,11exchangeoperations/crypto,8foreignequitymoves,1unidentifiedstockmarket,6RTSnewsagency,16nonequitymeaningsshares/stocks,1satire. Further41wide-contextmatches screened withgeopoliticalcontextpassages;noadditionalclearRussian-equityexplainedresponse.13broadshared-excludedmatches:8digests/5duplicate-only(note digest_reason=no_compilation_evidence is KEEP,notdigestexclusion);noadditionaleligibleMXreactionfound.
+
+Threeexistingjudgments appropriate:600797Feb13,2025Russianstocks/MOEX+5%hasnocatalyst;632869Apr2GoldmanRussian-equitysaleauthorizationhasnopriceresponse;751784Aug7Russianstockindex+4.5%afterKremlinpossibleTrump-Putinsummitstatementselected. BareexchangehaltsorRussianissuer/foreignstockstorieswouldincreaseretrievalbutnotmeetresponse-onlyadmission. MainverifiedconstraintissparsecachedRussian-equityresponsecoverage,notdemonstratednewkeyword/dedup/LLMmiss. Limitedtocachedtexts/scannedpatterns;noexhaustiveupstreamrecallclaim. No inference/download/settings/publication/servicechanges. [Assessment](../research/background_selection/mx/marketfeed_full_audit_20261204_v1/assessment.json) · [Originalcases](../research/background_selection/mx/marketfeed_full_audit_20261204_v1/AUDIT.txt) · [Dailycachecounts](../research/background_selection/mx/marketfeed_full_audit_20261204_v1/raw_daily_counts.json).
+
+## 2026-12-04T14:55:56.865637+00:00 — MX Background r2 published:131messages; liveHTTPstilloldreader
+
+UserauthorizedupdatedMCPpublication. Newversionedpublisher background_promotion_mx_v2 validates unchanged1701parentjudgments plus79completedreview/todayinputs, samev3prompt/fullGLM backend, frozenoriginals/hashseals andzero technicalpending; publication bothsourcepointers atomicallyupdated with CAS under sharedlock. Immutabledefaultrevisionv4-mx-v3-c4-tagsv6-20230101-20261204-r2:1780classified,131include(130MT/1MF),38uncertain,1611exclude. Prior123snapshot retained. Sourcepolicylineage distinguishes olderfrozen1698MTresults andcurrentv6policy79delta; no historical relabeling. Gold/BTCpointers and inference choicesunchanged.
+
+Eightpublication/toolkit tests passed includingpublisherv2CAS/idempotence/atomicbothsources. ActualfiniteFastMCPdispatcher verifiesall131originaltexts/reasons/timestamps, default=explicitv4,130/1sourcecounts,metadata/defaultagreement,Gold1098/BTC1061unchanged. LiveHTTP8020call failed unknownchannelall:thatprocessstillhasolderreaderfrombeforeMXsupport. Correctiontoinitialno-restartassumption:registryupdatehotloadsbutthisolderprocessneedsone manualrestart toloadexistingMXreaderchanges. No serverstarted/restarted/stopped byagent. No inference/downloads. [Verification](../research/mcp_checks/mx_background_131_published_20261204_v1/verification.json) · [Guide](../docs/mx_background_mcp_publication.md).
+
+## 2026-12-04T13:59:03.655835Z — MX review/today delta completed:8added,131localselected
+
+79newaccepted-policyinputs resolved with samev3prompt/profile/fullGLM-5.3Low:8include/4uncertain/67exclude,0pending. Parent1701judgments exactlyunchanged; combined1780:131include/38uncertain/1611exclude. New#обзор60→7include/3uncertain/50exclude;#today19→1include/1uncertain/17exclude. H12023sixinputs→1include/5exclude;236948Apr10earnings-linkedrecoveryselected,244313Jun2Q1pricegrowth/dividendexpectationsstillmodel-excluded. ClearCBR295588(-9.9%August2024)and298602(+7.8%September2024)retained. All8includes/4uncertainread;3gradedinclusionflags(389278reasoninvention/technicalcontext,390302despite-as-cause,375663broadgeopolicyidentity) pluslikely244313whole-source/expectationmiss separatelyannotated. No semanticoverrides.
+
+FourHTTP200initialbatches(20/20/20/19),allvalidfirstpass,noJSONcorrections/holds. Modelrequestspan54.28s;reported12364prompt/4608cachedinput/4869completiontokens,currencycostunreported(subscription). WireID/fulltextonly,all1780IDs/originals/outputhashesverified. Scopedsettingspinrefresh231/MX4recordedbeforelaunch;activechoicesunchangedduringrun,v3explicitoverride sealed. PublishedMCPdatasetstill123;new8localonly. No downloads/publication/serviceactions. [Completion](../research/background_selection/mx/allowed_tags_delta_20261204_v1/completion.json) · [Verification](../research/background_selection/mx/allowed_tags_delta_20261204_v1/final_verification.json) · [New8originals](../research/background_selection/mx/allowed_tags_delta_20261204_v1/NEW_SELECTED_HEADLINES.txt) · [All131](../research/background_selection/mx/allowed_tags_delta_20261204_v1/SELECTED_HEADLINES.txt) · [Review](../research/background_selection/mx/allowed_tags_delta_20261204_v1/source_review.json).
+
+## 2026-12-04T13:56:50.228386Z — MX accepted tag-policy delta started:79newLLMinputs
+
+Userauthorized79newcandidates. RefreshedMX-only savedhashpins for acceptedMTv6filtersettings andloaderguide through CASpromotion231/MX4; defaults/prompt/backend/Relay/sourcepolicy/otherinstrumentsunchanged. No producerreclassification bythisjob. Sharedloader_v2 validatedall79originalIDs/texts/currenteligibility withnewkeep_todaybuild; noneoverlap1701priorjudgments. Mandatorysnapshot/frozenruntime selected fullGLM-5.3Low/ZCode/PythonAPI/sharedRelay8/cap10,batch20,validatedrealseedbeforefollowers. Explicitparent-compatiblev3prompt/profileoverride retained, exactrenderedprompt9db59fe2matchespublishedparent. Scope2023-01-01–2026-12-04T12:06:23Z. Fourinitialbatches(20/20/20/19),automaticlocalJSONrecoveryandboundedcorrections. Mergewillpreserve1701priorresultsandcover1780. PublishedMCP123notchanged;noacquisition/publication/serviceactions. [Plan](../research/background_selection/mx/allowed_tags_delta_20261204_v1/plan.json).
+
+## 2026-12-04T13:52:02.722941+00:00 — MX additional candidates after accepted review/today migration:79unjudged
+
+User asked what now matches additional Background processing. Verified liveinstalledMTsettingsv6keep-reviews-today,masterstatecurrent/buildmarkettwits_keep_today_20261204_v1-active,noqueue; sharedloader_v2 read validatedalloriginals/policyreadiness withoutdownloads/recalculation. Samefrozen2023-01-01–2026-12-04T12:06:23Z scope:150207→154503eligible(+4296),0previouseligiblelost. Activecandidatev4 matches1698→1777MTsources;79additionalunjudged,allpreviouslyineligible:60#обзор/19#today,noneboth. All1698existingMTjudged originals unchanged andstill eligible. Publishedcombined1701/123selected unchanged; MFnotreprocessed(policyunchanged).
+
+Additionalbyyear2023:10,2024:8,2025:28,2026:33;Jan–Jun2023:6(Jan1,Feb2,Mar0,Apr1,May1,Jun1). Both236948Apr10earnings-linkedrecovery and244313Jun2dividendexpectationgrowthnowreachcandidatefilter; otherH1sources includeunexplainedquote,volatilitywarning,unlinkedmonthlyequitygainsandSberindexweight,notautomatic Backgroundadmissions. Strongotherexamples295588Sep6,2024(-9.9%Augustwithrate/deposit/earningsdrivers) and298602Oct8,2024(+7.8%Septemberlinkeddividendannouncements)restored. No LLMcalls/semanticrelabelling/settingsorpublicationchanges.
+
+Readinessnote:activeMXpinsforconfig/filter_markettwits.json anddocs/shared_message_loader_v2.mdstillhashpreviousbytes. Sharedreaderitselfisready,butnewsettingssnapshotsneed instrument-scopedrefresh ofthesetwopins beforeinference;notchanged bythisaudit. [Counts](../research/background_selection/mx/new_tag_eligibility_check_20261204_v1/summary.json) · [79originals](../research/background_selection/mx/new_tag_eligibility_check_20261204_v1/NEW_CANDIDATES.txt) · [Frozenfilterprovenance](../research/background_selection/mx/new_tag_eligibility_check_20261204_v1/filter_provenance.json) · [Settingsreadiness](../research/background_selection/mx/new_tag_eligibility_check_20261204_v1/workflow_resource_readiness.json).
+
+## 2026-12-04T13:45:27.509765+00:00 — MarketTwits #today allowed; structured-digest rule audited
+
+User authorized removing #today. Settingsv6keep-reviews-today restored2,282 of167,603stored originals:154,503eligible/13,100excluded;322tagged posts independently excluded (284empty,32entertainment,2chart,2calendar,2price). Nine restored posts in prior266MXalias-audit subset, not nine acceptedBackground judgments. Audited migration archived previous MTflags and preserved allother-source identities; originalhash/time audit clean.14integrationtests and6cached liveMCPcalls pass; no downloads/restarts/inference/publication changes. FrozenMX123unchanged. Replay 40.43s; migration/verification 71.74s; no model cost.
+
+Structured-digest rule currently matches0messages, including secondary reasons. Requires anchored explicit roundup heading plus3blank-separated sections with>=4alphabeticwords each; investor-day guard. Read all5rawphrasecandidates232726/321556/335800/349524/366906:allkept; programme title, investor-day news, closing phrase and short heading are not qualifying structures. Zero matches is not evidence that no differently formatted roundups exist. This corrects any implication that structured-digest exclusions currently remove MTposts. [Report/originals](../research/filters/markettwits_keep_today_20261204_v1/REPORT.md) · [Liveproof](../research/filters/markettwits_keep_today_20261204_v1/live_verification.json).
+
+## 2026-12-04T13:37:00Z — MX-driven reversal of blanket MarketTwits review-tag exclusion
+
+Rechecked the existing266MXdirect-aliasexclusions against the installed policy:46restored/220remain (124price-only,32chart,25calendar,16emptytext,11todaytag,7jokes,5entertainment). Read14additional reason examples;252347reportsTinkoffoutages but phrase «индекс IMOEX в моменте» tripschartgate, another mixed-content concern, not automaticMXselection. Full266originals/currentreasons saved in the linkedreport folder.
+
+User requests recovery of #обзор. Replayed all167603 stored MT originals (2023-01-01–2026-12-02 partial archive): v4baseline150207keep/17396skip versus settingsv5keep-reviews152221keep/15382skip;2014restored,0newexclusions,30taggedpostsretainindependentreasons. MX236948/244313/295588/298602 restored and visible through livefilteredMCP. Source-wide eligibility change, not2014MX-relevant judgments. Prior flags archived, other-source identities exactly preserved; no raw-text changes, downloads, inference, savedBackground/publication changes or services managed. Replay88.25s; reviewed migration+integrity76.35s;14tests7.77s;6cachedlivecalls passed. No model cost.
+
+Manually read65time-spread remaining-exclusion samples across13reasons, all30residualreviewposts,7controls; purposive audit, not an accuracyestimate. Calendars/reminders/empty/price-only samples generally match intent; missing attachmenttext remains unassessed. Other whole-message losses:382351 validIMOEX/WSJreaction plusKanyeaside→entertainment;298118Glassnodeholder/ETFanalysis pluschartlanguage→chart;393097Brent/Iranmixednews→chart;392199NASDAQ/fearmixedanalysisborderline.344640actualVK/advertisingaudiencenews→#реклама matchesearlieruserchoice337512, remainsunchanged;394922taxnews+webinar is mixedtradeoff. No broader rules silently relaxed. Recommend separately review financial-content guards after this accepted tag reversal. FrozenMX123selection stillrequires a new authorized selectiondelta to include recovered evidence. [Report/originals](../research/filters/markettwits_keep_reviews_20261204_v1/REPORT.md) · [Manualfindings](../research/filters/markettwits_keep_reviews_20261204_v1/manual_review.json) · [Liveproof](../research/filters/markettwits_keep_reviews_20261204_v1/live_verification.json).
+
+## 2026-12-04T13:27:47.558819+00:00 — MX H12023 manual plus independent keyword audit:tag exclusions, no new clear alias gap
+
+Userquestioned sparseJan–Junoutput and explicitly authorized multiagentkeywordaudit. Rootmanuallyread all116judgedoriginals:9include/5uncertain/102exclude; no clearrequiredmiss among102exclusions. MTfrozencacheH1:23600raw,21029eligible,2571sharedexcluded. IndependentMTagent scanned21029eligible,readall78unjudged#акции+#россия plusalias/unnamed-marketvariants;no newclearlexicalmiss;zero unjudgedMMVB/MICEX/MX/Mambaaliases. IndependentMFagent:52581eligible,all23expandedRussia/equity/benchmarkmatchesread;none an explainedRussian-equity/indexresponse. Targetedpre-LLM review found236948(2023-04-10:marketrecovery explainedbycorporateresults/lessforeignnegative) cleareligibletext,244313(2023-06-02:actualsharepricegrowthindividendexpectations) likelyeligiblepassage;bothblockedreview_tag/#обзор. Existingacceptedpolicyretained.235253March29IMOEX+8%withdividendexpectations borderlinewhole-sourcelinkageuncertain,notkeywordmiss.232108uncertainreasonimports233789dividend-budgetstoryfromsamebatch;modelneighborcontamination,notasourcecatalystorrequiredinclude.
+
+Provideriter_rangeskipsTelegrampostswithoutmessage.message anddoesnotextractmedia/OCR.19relevantshared-excludedH1recordshavenoalphabeticprosebeyondhashtags;unseenattachmentcontentscannotbejudged. No upstreamcompletenessclaim. Monthlycountsarepublicationdates:June2reportexplainsQ1. Recommendation:auditedconditional#обзор/coherentanalysispolicy beforemorekeywords;keepstructuraldigests/calendarsout. No modelcalls/download/settings/flags/publication/servicechanges;published123unchanged. [Assessment](../research/background_selection/mx/manual_h1_2023_audit_20261204_v1/assessment.json) · [Originalexamples](../research/background_selection/mx/manual_h1_2023_audit_20261204_v1/AUDIT.txt) · [Monthlystages](../research/background_selection/mx/manual_h1_2023_audit_20261204_v1/monthly_stages.json).
+
+## 2026-12-04T13:16:49.423771+00:00 — MX Background published via MCP:123messages, source-aware v4
+
+User authorized publication. Added MX1!/markettwits and MX1!/marketfeed to existing hot-loaded Background registry/readers; channel=all combines both from one index snapshot, preserves source IDs and per-source coverage. Immutable revision v4-mx-v3-c4-20230101-20261204-r1:1701classified,123include(122MT/1MF),34uncertain,1544exclude,0pending. Metadata-only list_worldview_toolkit exposes per-source/combined defaults and pipeline identities. Selectionpromptv3/profilev3/candidatev4/fullGLM-5.3Low; no inference/defaultconfig changes. Source-specific duplicate policy:MTdisabled→0/appliedfalse;MFexistingbuild/cutoff rules. Public source-prefix validation prevents cross-channel snapshot swaps.
+
+New background_promotion_mx_v1 validates sealed childinputs/results, exactparent1240 preservation and461delta, prompt compatibility and allcount/hash seals; bothpointers selected in one atomic CAS transaction, append-onlyjournal, immutable/idempotent descriptors. Existing Gold/BTC publication pointers unchanged. Finite FastMCP dispatcher verified123exacttexts/reasons/timestamps, default=explicitv4, bothsources, metadata/defaultconsistency, exclusiveas_of; Gold1098/BTC1061unchanged.87tests pass including hotload, atomic source publication, CAS/idempotence, channel identity, metadata and historicalreads. No model calls, downloads or service starts/restarts. RunningMCPrequires one manualrestart for new code; laterpublicationchangeshotload. FrozenMTeligiblecoverageends2026-12-02T11:50:10Z,MF2026-12-04T12:06:21Z; coveragegaps explicit. Existing editorialreviewflags preserved; publication does not assert error-free modelselection. [Guide](../docs/mx_background_mcp_publication.md) · [Verification](../research/mcp_checks/mx_background_123_published_20261204_v1/verification.json).
+
+## 2026-12-04T13:04:39.680765Z — MX v4 delta complete:26added,123totalselected
+
+461newMTcandidates resolved with explicit parent-compatible v3prompt/fullGLM-5.3Low/ZCode/PythonAPI/sharedRelay:26include/5uncertain/430exclude,0pending. Parent1240judgments exactly unchanged. Combined1701:123include/34uncertain/1544exclude. All5auditedpositivecontrols243653/257861/306488/321133/374014included. Delta106named-indexalias sources all exclude(mostlyMMVBpositioning),166directequities→19include/2uncertain/145exclude,189taggedcontext→7include/3uncertain/179exclude. Combinedselectedyears19/35/33/36for2023/24/25/26.
+
+29HTTP200requests(24initial inclseed,5correction);initial61technicalcases recovered automatically,one20-source correction needed another round. Noholds/priorjudgmentreplays. Modelspan219.03s(~3.7min); reported51253prompt/44800cachedinput/27300completiontokens,currencycostunreported(subscription). Allwirepayloads numericID/fulltextonly,all1701IDs/originals/hashpins/defaultidentity verified. All26newincludes source-read;7gradedflags:ITsector/measure275742,inventedDavosstatements355923,slangdirection372714,constituent358174,selling/profit-taking320941/327432,overstatedOTCreversal335876. Concerns not7provenerrors or an accuracyestimate; originalmodeldecisionspreserved. Activepromptv2+candidatev4unchanged; run-onlyv3override sealed. MTcacheendsDec2,frozenscopeends2026-12-04T12:06:23Z. No acquisition/publication/serviceactions. [Completion](../research/background_selection/mx/candidate_v4_delta_20261204_v1/completion.json) · [Verification](../research/background_selection/mx/candidate_v4_delta_20261204_v1/final_verification.json) · [New26](../research/background_selection/mx/candidate_v4_delta_20261204_v1/NEW_SELECTED_HEADLINES.txt) · [All123](../research/background_selection/mx/candidate_v4_delta_20261204_v1/SELECTED_HEADLINES.txt) · [Review](../research/background_selection/mx/candidate_v4_delta_20261204_v1/source_review.json).
+
+## 2026-12-04T13:00:00.093581+00:00 — MX v4 candidate delta prepared and started:461new only
+
+User authorized processing new candidates. Active230/MX3 read: candidatev4, fullGLM-5.3Low/ZCode/PythonAPI/sharedRelay8/cap10,batch20. Activepromptv2 differs from lastfullhistoryv3; explicit run-only v3prompt/profile override communicated to preserve existing1240v3judgments. Renderedprompt matches parent9db59fe2 exactly, defaults unchanged. Sharedmessage_loader_v2 verifies461audited originalIDs/texts/currentacceptedeligibility; all461selected, no downloads or flagrecalculation. Mandatorychildsnapshot/frozenruntime plusversioned finitecontroller/protocol/parenthash pins prepared. Scope frozen2023-01-01–2026-12-04T12:06:23Z; no newtime-window acquisition. Parent1240immutable, no inference on priorresults; newoutputs will merge to1701withseparateprovenance. Promptdefault/publication/serviceunchanged. [Plan](../research/background_selection/mx/candidate_v4_delta_20261204_v1/plan.json).
+
+## 2026-12-04T12:56:27.677766Z — MX candidate filter v4 activated; no inference
+
+User requested missing keywords. New source-specific immutable candidate profiles mx-direct-response-candidates-v4-expanded-aliases add ММВБ/MICEX/MMVB, акцииРФ/России, indexspacing/мсбиржи typo variants, and bodyрынокакций/фондовыйрынок/индекс with both#акции+#россия. Wordboundaries avoid реакцияРФ/России; body guard excludes hashtag-only matches. Same reusable stratum engine/loaders and active response-only promptv2/backend/Relay/recovery retained. No shared#обзор/contentpolicy/dedup changes or saved-result rewrites.
+
+Fullfrozen2023–2026replay:MT150207eligible→1698candidates vs1237lastv3run(+461) and1191activev2(+507);MF605272eligible→3unchanged. All prior candidates preserved. Delta routes106namedindex/166directequities/189taggedcontext. Earlier411estimate corrected: actual contextual index rule adds54additional cases, including separately named index candidates that still require LLMbenchmarkvalidation;4earlierunbounded акцииregex matches were geopolitical реакция, correctlyexcludedbyv4wordboundary. CandidatecountsarenotselectedBackgroundcounts.34offlinechecks pass; bothcandidate/actualactive snapshots verify. Scoped CASpromotion at230/MX3, prompt/backend/otherinstrumentconfigurationunchanged;resourceversionsv4, workflow/promptidentityv2retained. NoLLMcalls/download/publication/serviceaction/restartrequired. [Activation](../research/background_selection/mx/candidate_v4_activation_20261204_v1/activation.json) · [Replay](../research/background_selection/mx/candidate_v4_activation_20261204_v1/offline_replay.json) · [Guide](../docs/mx_background_response_only_v2.md).
+
+## 2026-12-04T12:50:07.909865+00:00 — MX pre-LLM recall audit: missing direct aliases and contextual equity wording
+
+User questioned97selected fullhistory. Frozen2023-01-01–2026-12-04T12:06:23Z MarketTwits audit:167603raw→150207sharedeligible→1237candidates→96include (+1MF=97). All654eligibleIMOEX mentions and593Russianindex-name matches reachcandidates(groups overlap). MissingMMVB/MICEX106of108eligible and акцииРФ/России171of224;union276.104/106missedMMVBarefutures/positioning,2operator/issuerstories, so not106goodpriceexplanations. Further135eligible#акции+#россия sources with bodyрынокакций/фондовыйрынок/индекс outsidebotholdcandidates/direct276; retrievalproposal1237→1648(+411), not an estimated inclusioncount. BareMOEX/RTS/slang insufficientassetidentity. Clearlostsources243653(2023-05-30dividend/FXrise),321133(2025-04-19brokerweekend+2%afterceasefire,notIMOEXreturn),374014(2026-06-15reboundafterPutin-Trumpcall),306488(2024-12-18inflation/highrate-linkeddecline),257861(2023-09-19geopolitics/tighteningdecline).45directmechanism-wordmatches andtargetedcontext/sharedexamplesread;notallnewcandidatesadjudicated.
+
+Sharedpolicy separatelyexcludes266direct-aliasmessages:124priceonly,50reviewtag,28chart,25calendar,etc. MTdedupdisabled. Usefulsingle-topicCBR295588(2024-09-06AugustIMOEX-9.9%explained) and298602(2024-10-08September+7.8%dividends)blockedby#обзор;382351validnewsreactionplusKanyeasideblockedentertainment. Existingacceptedpolicyexclusionspreserved;changingthemwouldrequireauditedmigration,notrawSQLoverride. ThiscorrectstheearlierimplicationthatonlytheLLM’ssmallsemanticgapexplainscoverage:verifiedpre-LLMrecallgapsexisttoo. No prompt/settings/flag edits,inference,download,publicationorserviceactions. [Audit](../research/background_selection/mx/alias_filter_audit_20261204_v1/AUDIT.txt) · [Counts](../research/background_selection/mx/alias_filter_audit_20261204_v1/summary.json) · [Originalexamples](../research/background_selection/mx/alias_filter_audit_20261204_v1/review_findings.json).
+
+## 2026-12-04T12:02:20.537295+00:00 — MX v3 exclusions: two likely editorial misses, not an exhaustive audit
+
+User requested excluded-case audit. Manually read288/717 excluded originals (all75 mechanism-keyword targets, first120 other sources, all93 longer remaining sources) plus all19uncertain. Likely misses309333(2025-01-19: Russian equities no longer react negatively to sanctions because priced in/deal leverage) and312298(2025-02-13: Putin-Trump call raised broad-market capitalization RUB0.5trn; preserve units, no invented IMOEX return).387809(2026-10-07: explicit nonreaction to expected EU sanctions) remains borderline because no explanation why; model reason wrongly requires implemented news/nonzero move. Constituent-only360118/Sber332421 and counterfactual support311643 remain separately qualified, not automatic includes. Most reviewed forecasts/price-only/unlinked flow facts correctly fail response-only rule. No complete recall/accuracy claim, new inference, semantic relabels, prompt/settings/publication change. [Audit](../research/background_selection/mx/response_only_v3_test_20261204_v1/exclusion_review_20261204_v1/REVIEW.txt) · [Coverage and annotations](../research/background_selection/mx/response_only_v3_test_20261204_v1/exclusion_review_20261204_v1/assessment.json).
+
+## 2026-12-04T11:35:17.348911Z — MX v3 response-only candidate executed on same period; targeted improvement, not default
+
+ParentMXv2 preserved. User authorized change+test on2025-01-01–2026-11-30UTC. New background_explained_response_v2 template requires response/catalyst/link from same source, blocks trade-as-price/invented events/satire/neighbor facts, preserves whole-body forecast-led and genuinely attributed announced-news reactions. MXprofilev3 and directcandidatev3 add only equity-tagged российский рынок. Configurable two-source runner v2 binds asset/prompt/profile from explicit settings, preserves unchanged childrunner1.4/loaders/Relay/backend/recovery/batch20.30offline checks pass. No active promotion/publication or service/download/filter change.
+
+Fresh fullGLM-5.3Low/ZCode/PythonAPI/sharedRelay:789judged,0technical pending; original775IDs/texts/hashes/times unchanged +14new. Matched775:68/16/691include/uncertain/exclude →52/19/704.50oldincludes retained,13exclude/5uncertain;2newmatchedincludes.43decisionchanges. New14:1include(VAT/sanctions340682)/13exclude. Total53include/19uncertain/717exclude (MT52/19/715,MF1/0/2). No prior judgments reused or semantic relabels.
+
+Prior15flaggedincludes:9exclude/1uncertain/5stillinclude. Clear whale-buying378163,Vaticanpump382185,Sbershortjoke380659andtradersbuy/sell356387/390303 removed.383950remainsinclude with neighbor-source reference removed from reason. Four retainedflags324487/354798/365916/376794 still need source-meaning review.17positivecontrols:16retained;312298broadmarket-cap reaction excluded, possible overapplication of exact-benchmark safeguard. New adverse340225 include treats decline DESPITEratecuts as explained by cuts;387809explicit nonreaction exclusion conflicts with allowing stability, though final admission still needs review.333324rate-cut timing demotion also illustrates unresolved linkage threshold. No clean no-regression pass; candidate improves targeted errors/retrieval, do not promote default yet. All53include reasons plus control/demotion/new-admission originals reviewed; no independent full789groundtruth/accuracy claim.
+
+47HTTP200requests,6corrective calls,333.9s(~5.6min)modelspan; reported77,518uncached-input/73,728cached-input/47,285completiontokens;46cache-reading requests; currencycostunreported. All47payloads numericID/fulltextonly, same source prefixes/initial-correction prompts verified. Frozeninputs/fullcoverage/hashchecks pass; activeconfiguration/defaultMXv2 and publicationmaps unchanged. Newcandidates interleavebatches, and sampling/batch context are not isolated from prompt effects; exposed same-period cases are not held-outgeneralization. [Comparison](../research/background_selection/mx/response_only_v3_test_20261204_v1/COMPARISON.txt) · [Machinecomparison](../research/background_selection/mx/response_only_v3_test_20261204_v1/comparison.json) · [Evaluation](../research/background_selection/mx/response_only_v3_test_20261204_v1/evaluation.json) · [Selected53](../research/background_selection/mx/response_only_v3_test_20261204_v1/SELECTED_HEADLINES.txt).
+
+## 2026-12-04T11:24:25.597535Z — MX v3 response-only same-period test started (candidate only)
+
+User authorized new prompt/retrieval test on same2025-01-01–2026-11-30UTC. Generic response templatev2 enforces actual response +identifiable catalyst +source link; MXprofilev3 preserves benchmarks/status and blocks invented events/flow-as-price/satire. Candidatev3 adds only equity-tagged российский рынок. New configured two-source runner v2 removes hardcoded prompt/profile identity from orchestration; unchanged source loaders/eligibility, childrunner1.4, Relay/backend/recovery/batch20.30offline checks pass. Mandatory explicit candidate snapshots freeze789sources:786MT+3MF, matched775originalIDs/text/hash/time unchanged +14new;340682reachesprompt. FullGLM-5.3Low/ZCode/PythonAPI/existing sharedRelay, no old judgments reused. Default remainsMXv2; no publication/service/download/filter changes. Paired-ID result comparison will separate newretrieval coverage, but interleaved batches/model sampling prevent claiming a pure isolated prompt effect or held-out accuracy. [Launch](../research/background_selection/mx/response_only_v3_test_20261204_v1/launch_audit.json) · [Frozenrun](../research/background_selection/mx/response_only_v3_test_20261204_v1/run/protocol.json).
+
+## 2026-12-04T11:09:49.193550Z — MX v2 own-quality judgment and blind-spot audit
+
+Reviewed all68includes/all16uncertain plus43purposive causal-wording exclusions and30deterministic other-exclusion controls; prior15include flags retained with severity distinctions, not a measured error rate. Most sampled exclusions defensible; main observed quality risk is over-inclusion and inconsistent linkage/satire/price-response standards. New narrow frozen-inventory audit found likely pre-LLM miss340682(2025-09-22):«Санкции и повышение НДС усилили давление на российский рынок» with#акции/#россия, missed by specific alias wording. Additional wording scan213MTmatches/36causal,0MF; most inspected extras not qualifying, not213lost headlines. Upstream12MTdirect-reference+causal-wording skips include accepted#обзор tradeoffs; no policy bypass or12-error claim. Source concentration67/68MT, scope2025Jan–2026Nov and one-route exclusion of pre-response developments remain explicit coverage limits. User prefers Russian originals for news examples. Recommend retain sole response route, tighten actual-response/source-link consistency, audit contextual aliases and review flags/uncertain before publication. No model calls, relabels, prompts/settings/filter/publication changes. [Assessment](../research/background_selection/mx/response_only_v2_ready_20261204_v1/quality_review_20261204_v1/ASSESSMENT.txt) · [Retrieval audit](../research/background_selection/mx/response_only_v2_ready_20261204_v1/quality_review_20261204_v1/retrieval_audit.json).
+
+## 2026-12-04T10:57:24Z — MX response-only v2 executed: 775 complete, 68 model selections, unpublished
+
+User authorized the prepared job. Scope2025-01-01–2026-11-30UTC,772MarketTwits+3MarketFeed, unchanged response-onlyv2/profilev2, fullGLM-5.3Low/ZCode/PythonAPI/existing sharedRelay,batch20. **775resolved:68include/16uncertain/691exclude,0technical pending**. MT67/16/689;MF1/0/2. Includes by year2025=27,2026=41. No prior two-route judgments reused, no manual semantic relabeling or fresh SQL rebase. Parent source-phase schema failures resolved with bounded post-plan correction; seven total corrective calls. One explicit429/1302completed rejection held20MTsources; new generic background_rate_continuation_v1 (derived from prior audited BTC one-off, now asset/source-aware, exact original prompt checked) snapshots original settings/inputs and retries only explicit complete rate rejections, not content errors/partial/unknown deliveries. All20resolved (5include/15exclude); all755parent accepted rows unchanged. Parent holds remain immutable audit; final consolidated layer is complete.
+
+48actual requests:47HTTP200/1HTTP429;344.8sfirst-to-lastmodelspan(~5.7min), additional local review/export time. Reported73,090uncached-input/49,920cached-input/51,319completiontokens;46requests cache reads; currencycostunreported. All48payloads numeric ID/fulloriginaltext only, fixed initial/correction prefixes. All775originalIDs/texts/hashes/times preserved; source coverage and unique IDs verified.23focused tests pass (13source/pipeline +10new rejection-gate adversarial cases). No downloads/filter recalculation/services/publication actions; publication maps unchanged. Active MX readiness subsequently promoted at229/MX2 to executed-with-semantic-flags, criteria/model/runner unchanged; Gold/BTCchoices preserved.
+
+Read all68included originals/reasons.15editorial flags, not15independently proven falsepositives: includes attempted buying/selling without observed index response (378163,356387,390303), invented Vatican catalyst(382185), satire/anticipation(354798,380659), vagueoilcause(365916), forecast turned into observed dividend drag(376794), neighboring-source/detail leakage(383950,332421), benchmark equivalence overclaim(312298), plus timing/adjacency/unspecified-announcement boundaries. Useful actual phone-call/MFA statement, dividend ex-date, sanctions-linked decline and forecast-led historical explanations retained. Excluded/uncertain rows not exhaustively audited; no measured precision/recall. Decision: execution complete, do not treat counts as quality acceptance or publish automatically. Original decisions preserved; review annotations separate. [Completion](../research/background_selection/mx/response_only_v2_ready_20261204_v1/completion.json) · [Selected originals](../research/background_selection/mx/response_only_v2_ready_20261204_v1/SELECTED_HEADLINES.txt) · [Source review](../research/background_selection/mx/response_only_v2_ready_20261204_v1/source_review.json) · [Verification](../research/background_selection/mx/response_only_v2_ready_20261204_v1/final_verification.json).
+
+## 2026-12-04T10:48:56.788356Z — Authorized MX response-only v2 processing started
+
+User authorized the prepared LLM run. Frozen775direct candidates (772MarketTwits/3MarketFeed),2025-01-01–2026-11-30UTC; exact response-only prompt308a3e1c… unchanged, fullGLM-5.3Low/ZCode/PythonAPI/existing sharedRelay, batch20/cap10. Prepared parent and source snapshots verified, explicit first run launched, firstMTseed20valid. Source phases separated; no rebase on current flags, downloads/filter recalculation, service or publication changes. [Launch baseline](../research/background_selection/mx/response_only_v2_ready_20261204_v1/launch_audit.json) · [Frozen run](../research/background_selection/mx/response_only_v2_ready_20261204_v1/run/protocol.json).
+
+## 2026-12-04T10:28:47Z — MX response-only v2 and two-source pipeline prepared, no inference
+
+User removed the material-development admission route, then authorized prompt/pipeline setup only. Created generic explained-response template v1 + MX asset profile v2-response-only (parent MX profile v1.1/universal two-route prompt preserved). Exactly one inclusion criterion: actual IMOEX/broad Russian-equity response or explained stability/weakness with same-source concrete catalyst; full-body/forecast-led evidence permitted. Standalone policy, sanctions, access, flow, company facts without an explained actual response fail. Candidate v2 uses direct index/equity wording and equity-tagged Russian-market context; no broad country or material-event retrieval gate.
+
+New background-two-source-v1 orchestrator snapshots the parent and two generic v1.4 source jobs, keeps identical rendered prompts, runs separate source phases through one existing Relay budget, retains numeric ID/full-text-only model inputs and source-prefixed local identities. Source loaders/policies are explicit: MarketTwits v2/content-only/no dedup; MarketFeed v1/structural digest+80%/120min dedup. Existing seeds/local JSON recovery/three post-plan correction attempts/resume/held handling delegated to unchanged child runner; no blind replay or new backend. Parent checks complete cross-source ID coverage and separates accepted/pending outputs. Gold/BTC frozen resources unchanged.
+
+20 offline checks pass: narrow routing/negative macro+crypto controls, unmodified source projections, response-only rendering, source ID collisions, held-row preservation, idempotent explicit resume and tamper failure. Actual offline preparation on 2025-01-01–2026-11-30 UTC froze **775 candidates:772MarketTwits/3MarketFeed,40 initial batches of up to20**. Both rendered prompt SHA256=308a3e1c7071b5da05f0bc7f89a07a2fa7221e1e0e9eadb6b133b5bbdcc8bd08; source flags/builds/loader hashes verified. Full GLM-5.3 Low/ZCode/Python API; configured shared Relay initially8/cap10. No real seed/model quality test has run. No processing started, publication, download/filter recalculation or service changes.
+
+Instrument-scoped settings promotion selected mx-background-explained-response-v2 at global revision228/MXrevision1, using configuration CAS; Gold/BTC choices verified unchanged. Preparation does not mark last use. Current ready job was frozen from the explicit tested candidate before promotion; do not rebase it. [Readiness](../research/background_selection/mx/response_only_v2_ready_20261204_v1/readiness.json) · [Frozen protocol](../research/background_selection/mx/response_only_v2_ready_20261204_v1/run/protocol.json) · [Prompt](../config/worldview_construction/background_explained_response_v1.txt) · [Profile](../config/worldview_construction/mx_background_asset_v2_response_only.json) · [Guide](../docs/mx_background_response_only_v2.md).
+
+## 2026-12-04T10:00:03Z — MX two-source Background source study and design (no inference)
+
+User requests MarketTwits+MarketFeed design, analogous to Gold/BTC. Active settings227 configure Gold/BTC, no MX; no fallback or active changes. Read-only shared loaders on prior comparison window2025-01-01–2026-11-30:MT85,466raw/77,135eligible;MF508,827raw/410,170eligible. Refined direct index/Russian-equity wording candidates MT753(667named+86equity) vs MF3(1+2); another19MT equity-tagged market-context cases separate. Ambiguous exchange references829MT/7MF audit pools, not all LLM candidates. First-pass рынок РФ substring captured crypto/auto/fertilizer stories; refined scan requires equity context, earlier evidence preserved. Counts are lexical, not selection yield/recall.
+
+63example entries/56originals manually read plus prior MX320pilot. Positive:MT334880 IMOEX rally/upcoming summit,MF779744 tradinghalt; flow candidateMT330967 decreased equity/mixed outflows after ratecut (not net inflow). Negatives:MT345711 tired-of-falling satire,MT351749 other named index,MT318368 adjacent Ukrainian-bond attribution,price-only/forecast/promotions. Retain source eligibility:MF80/120dedup,MTcontent-only/no dedup/no length cutoff; do not bypass accepted tags. Propose explicit new MX prompt with generic two-route criteria+compact IMOEX benchmark/materiality/status/language profile; narrow direct+equity-trading/access/flow retrieval, no broad Russia/Fed/oil bucket. Separate source batches preserve ID/text-only inputs and common prefix; one shared Relay budget, source-prefixed local IDs. New versioned dual-source preparer/runner/publication adapter required; existing single-source runner is not already mixed-source capable. Optional downstream report grouping preserves originals and does not restore MT fuzzy dedup. Pilot+untouched time slice before full run, no LLM/promotions/download/services here. [Design](../research/background_selection/mx/two_source_design_20261204_v1/DESIGN_REVIEW.txt) · [Refined audit](../research/background_selection/mx/two_source_design_20261204_v1/source_audit.json).
+
+## 2026-12-04T09:32:46.293497+00:00 — Live MCP acquisition/filter route passed for both channels
+
+Existing MCP only: raw MarketTwits search downloaded85 and auto-processed85 →71eligible/14contentexclusions. Filtered MarketFeed request downloaded1/processed1 →eligible; another concurrent MCP refresh added3, including1duplicate. All4newMF flags matched replay; duplicate1090519 raw-present/filtered-absent. Cached follow-ups fetched0/counts matched SQL; queues/fences0,current; active-fence readiness holds observed. Historical prefix hashes unchanged (MT167,518/MF726,261). No producer manually invoked, synthetic raw/flag edits, code changes, services managed or model calls. User clarified they wanted a simple MCP-call review; keep future route checks concise. [Report](../research/filters/live_two_channel_route_20261204_v1/REPORT.md).
+
+## 2026-12-04T08:49:51.648485+00:00 — Filtered-access design/performance review
+
+Read-only user-requested architecture check: MT/MF share masterflags/readiness/MCPquerypath; per-source rules differ. Local single-run limit1 MTfull167,518raw→150,136eligible firstpage5.408s/next5.160s; MTrecentweek879raw0.029s; MFrecentweek3,686raw0.142s. Differentvolumes/order/cache, no HTTP/loadtest; not controlled sourceperformancecomparison. Fullscopeper-page hash/count/result-fingerprint scan dominates, despite precomputed eligibility. Currentroutine windows fast; bulkpreps should use versioned sharedloaderonceperfrozenscope rather than fullhistoryMCPpagination. Futureoptimization must preserve readiness/hash/cursor invalidation; globalmigrationtools need schema-aware successors. No code/policy changes. [Measurements](../research/filters/markettwits_access_review_20261204_v1/measurements.json).
+
+## 2026-12-04T08:29:48.278029+00:00 — Reviewed MarketTwits v4 transferred to production without decision changes
+
+Source-scoped migration now accepted/installed, superseding the earlier export-only/stale boundary. Newclassifier+config replay matches all167,518historicaloriginals,primary/allreasons andrulematches;150,136keep/17,382skip. No new semantic quality claim: 507-exampleweeklyfindings/knownmisses remain unchanged. Versioned readerdispatch preservespinnedGold/BTCresources; onecurrentMTpolicy/masterbuild, oldflagsarchived.47finiteintegrationchecks and6livecachedMCPcalls afteruserrestartpass;MFpolicy/flagsandcurrentdefaults preserved exactly.0modelcalls/newlive-source downloads, no servicesmanaged. [Report](../research/filters/markettwits_install_20261204_v1/REPORT.md), [completion](../research/filters/markettwits_install_20261204_v1/completion.json).
+
+## 2026-12-04T07:52:46.884994+00:00 — MarketTwits 2023–December1,2026 acquisition, content-only processing and weekly audit
+
+User requested full processing plus weekly sampling within three-month blocks. User restarted existing MCP after scoped config.yaml MarketTwits floor2024→2023; verified live.149sequential missing-range MCPcalls,52,003netnewrawmessages,167,518total Jan1,2023–Dec1,2026inclusiveUTC. Full-scope cached MCPcount167,518/fetched0;149requesttotal-vs-SQLchecks,coveragegaps0,fences0,quick_checkOK.22.05min acquisition. Covered old intervals were not forcibly re-enumerated; deleted/media-only/inaccessible posts not reconstructible. No alternate Telegram client/service/modelcalls.
+
+Frozen reviewed content-onlyv4 unchanged, no dedup or lengthcutoff:150,136keep/17,382skip(10.3762%); complete exports50.652s. Full original IDs/textSHA/input/settings/classifier/result hashes, JSONL and standalone filtered_messages.sqlite3 (all decisions+filtered_headlinesview) sealed.44parent regressioncontrols and exact row/hash/partitionchecks pass. **Export dataset only: no production master-policy migration. Historical acquisition leaves old MarketTwits master stale; MCPfiltered reads cannot yet use content-only results.** Other-source policies, activeworkflow choices and saved Background/judgment snapshots unchanged.
+
+Manually inspected507fixedoriginals across206ISOweeks/218quarter-weekstrata/16quarters:1keep+1skip per available stratum plus71reason-coverage examples.285policy-consistent skips,154reasonable keeps,33residualnoise,2missedpromotions,29borderlinecontexts,3accepted-tagtradeoffs,1entertainmenttradeoff. Source IDs/hashes/decisions exactly match final frozen sample. Older bank/cashback and giveaway promotions, макс/мин/ATH alerts, untagged research/jokes/meeting/earnings notices escape. Blanket#обзор loses some fresh OPEC/Berkshire/flow information; maintained explicit user preference, documented. Not populationprecision/recall or held-outmodelaccuracy; no media inspection. No recurringtaskcreated. [Report](../research/filters/markettwits_20230101_20261201_20261204_v1/REPORT.md) · [Review originals/findings](../research/filters/markettwits_20230101_20261201_20261204_v1/REVIEW_FINDINGS.md) · [Completion](../research/filters/markettwits_20230101_20261201_20261204_v1/completion.json) · [MCPaudit](../research/downloads/markettwits_20230101_20261201_20261204_v1/completion_audit.json).
+
+## 2026-12-04T07:18:03.698938+00:00 — MarketTwits content-only test completed; no deduplication
+
+User requests the revised filtering test and explicitly drops MarketTwits deduplication. Reused frozen July–September2026 originals,10,844IDs/textSHA; no SQL/download/LLM/service/active-setting/publication changes. Final researchv4 keeps9,576, skips1,268(11.69%): review/today410; calendars/reminders/reportinglists256; price/chart/routineFX391; empty163; ads/promotions10; entertainment/commentary/livestatus38. Complete pass3.975s,Pythonstdlib/noAPIcost. No similarity calls or duplicate reasons;41/49oldduplicate skips restored,8independentlyexcludedforcontent. MarketFeed and production MarketTwitsflags unchanged.
+
+Preserved separatev2/v3runs. Manual review restored4realnews items caught by overbroadjoke/chartgates (oil377235, influencerrelease378194, BlackRock selling377668, regulatorymeeting379215); refined guard/no-resultsdate/broker-CTA patterns, no per-ID overrides. Reviewed484finalexclusions (all304price-only, all75small-category,4x14formatsamples, cross-revisionchanges; overlapping sets) +60retained:45reasonable,3borderline,12residualnoise.4entertainment removals knowinglylose mixed realdetails.44regressioncontrols/coverage/text+settings+codehash/outputpartitions pass. Same-sample refinement is not held-outaccuracy/generalization; mediaunreviewed. Residualseasonality/indicatorresearch/rhetoric/jokes/nonmatchingmeeting/earningspreviews documented, no silentoverrides. Decision: useful fast deterministic candidate, testonly; noactivation. [Report](../research/filters/markettwits_content_only_20261204_v4/REPORT.md) · [Examples](../research/filters/markettwits_content_only_20261204_v4/REVIEW_EXAMPLES.md) · [Verification](../research/filters/markettwits_content_only_20261204_v4/verification.json).
+
+## 2026-12-04T07:00:46.279376+00:00 — MarketTwits retained-noise review and clarified exclusions
+
+User accepts skipping #обзор and price-only alerts: supersedes prior recommendation to restore those. Inspection only, no policy/code/SQL changes or rerun. Targeted scan of10,081savedkeeps plus40deterministic exploratory samples;62distinct retained originals recorded by category, not full manual accuracy audit. Found7confirmedpromotions (4workshop invitations, freecourse, goldwebinar, strategy/video promotion), entertainment/satire, worded price-only/FXalerts, chartchatter, calendar/reminder/liveevent-only notices.66dailycalendar and66officialFXnotice phrase matches are automated counts, not all manually adjudicated. Mixed celebrity-economic stories/politicalcontext kept as candidate choices, not blanket exclusions.
+
+All6cross-entity/event duplicate pairs shown with full earlier/latertexts, scores and timegaps. BTC/IMOEX pair is humour best removed beforededup; BoE/ECB, maize/wheat, OZON/AFKS, Krasnodar/Makhachkala warehouses, China-falling/Russia-rising property differ substantively. Research only;0modelcalls/services/publication changes. [Review and fulltexts](../research/filters/markettwits_ru_pilot_20261204_v1/FOLLOWUP_REVIEW.md) · [Annotations](../research/filters/markettwits_ru_pilot_20261204_v1/FOLLOWUP_REVIEW.json).
+
+## 2026-12-04T06:52:23.832028+00:00 — MarketTwits Russian filtering: three-month offline pilot
+
+User-authorized July–September2026 cached test, 10,844messages; tag/promo/calendar/no-text gates then isolated parentrefined RapidFuzz80%/120min with Russian decimal/thousand/ruble cleanup and negation/correction markers. 10,081keep,763skip:239review-tag,286no-text,171today,17calendar,1ad,49duplicate;4.545s,0modelcalls/noAPIcost. Production baseline56duplicates; all49candidatepairs already baseline skips. No production SQL/settings/services/publication changes. Frozen script/settings/inputs/IDs/text hashes/full decisions saved. Unique ID coverage/hash checks and3normalization controls pass; user-ad337512correct outside-period control.
+
+Manual review: all49textualpairs ->5acceptable,6differentassets/entities/events,30addedfacts/statusupdates,8ambiguous/media captions. Containment detail loss may fit user tolerance; cross-entity matches are distinct errors. Also54contentexclusions+30keeps reviewed purposively, not accuracy estimate:12/12review-tag samples useful financialcontent;3/12today useful context;5/12no-text valid numeric alerts. Two retained daily calendars; automated heading scan66, not all manually checked.123no-text exclusions contain digits (review candidates, not123confirmed errors). Weekly/tagcalendars mostly caught; daily heading fails behind promo prefix. Decision: do not activate unchanged. Fix numeric alerts/calendar prefixes, make aggressive tag losses explicit, test hashtag-free/content-difference duplicate safeguards without event keywords. Images/asset-specific relevance/retained duplicate recall unverified. [Report](../research/filters/markettwits_ru_pilot_20261204_v1/REPORT.md) · [Manual annotations](../research/filters/markettwits_ru_pilot_20261204_v1/manual_review.json) · [Verification](../research/filters/markettwits_ru_pilot_20261204_v1/verification.json).
+
+## 2026-12-03T21:27:07.449792+00:00 — Verify direct Z.ai GLM-5.4 access
+
+Question: does the configured Z.ai key serve GLM-5.4 through the existing Messages endpoint and shared Relay admission? One generic JSON smoke request at Low, PythonAPIv2, Relay1.9.1 passed with HTTP200, response model GLM-5.4 and `{"glm54_access":"ok"}`. Request elapsed2.67s; cost and subscription delta unreported. No headline/worldview evidence or prompt was used. Eighteen offline transport/binding checks passed. High/Max and native CLI inference remain unverified. [Result](../research/llm_benchmarks/glm54_direct_access_20261204_v1/result.json) · [Protocol](../research/llm_benchmarks/glm54_direct_access_20261204_v1/protocol.json).
+
+## 2026-12-03T18:27:53.274783+00:00 — Matched BTCFebruary2026 grouping test: eleven cards to seven
+
+User requests pipeline correction and one-period test, not all cutoffs. Universalv3adds counterfactual split justification and mandatory private compression coverage/dependencies/benchmark review, preserving the BTCprofile and all314originals/modelpayload. GLM-5.3Max/ZCode/PythonAPI/sharedRelay. Nativeconstruction7vsbaseline11; plannedrefinement retained7afterrejecting3broadgroups. Thus refinement didnotitself cause a count reduction. Newregulatedaccesscard qualifies via sharedlegislative-stall downside; this is not just mechanical merging. Risk/equity/trade/fiscal cases consolidate with contestedhaven sign; holder/miner supply consolidates; unbridgedBithumbbecomesgap. SpeculativeVenezuelaseizure remains a narrower supply case; no claims of independently measured effects.
+
+Source review corrected mandatoryETFspottrades, whale-attributed6% and an invented observedshortsqueeze; remaining local qualifications address issuancefunding, reset/overshoot causality, custodyvsmarketablefloat and unestablished positiveinflow/purchase responses.15localfieldedits preserve modeltopics/dispositions. Strength/benchmarklimits survive actual name+mechanism projection. Mechanismtext1770→1232(-30.4%); native and reviewed counts separately logged. Assessment: clearer and moreusable for this cutoff, but riskcardstillbroad, accesssupportnarrow, same-modelselfreview/onesample cannotproveoptimal grouping or held-outjudge accuracy.
+
+2HTTP200requests, 27.3minute deliveryspan; reported prompt45122, completion166256, cached-input23552 (separate counters); subscriptioncurrencycostunreported. No backendfallback/retry. Privatefamilylabels and flatOR/ANDliteralgrammar recovered locally without moreLLM.69tests/49livechecks/783protectedfilespass;9/10topiccontrols, residualtrading-banwordingmissdocumented/directBitcoinfallbackunchanged. Candidate registered explicitly, full-seriesv2default preserved; other10periods/Golduntouched semantically. ExternalGoldusage metadata changed concurrently and was retained. Activeconstructionv3readiness227, frozen226. No service changes/downloads/headlinejudging.
+
+[Report](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/REPORT.md) · [Manifest/ID](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/manifest.json) · [Text](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/WORLDVIEW.txt) · [Comparison](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/comparison_metrics.json) · [Quality](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/quality_assessment.json) · [Verification](../research/worldview_construction/btc/btc_universal_v3_grouping_20260220_glm_max_20261203_v1/verification.json)
+
+## 2026-12-03T17:31:06.196529+00:00 — BTC topic-quality review: good evidence discipline, uneven standalone granularity
+
+User questions large topic counts. Reviewed all79mechanisms/11cutoffs and exact representative original sources. Opinion: useful mechanism inventory, but several snapshots oversegmented; technical/source acceptance did not establish optimal grouping. March2025 has11cards across5nonempty private families; February2026 has11across6, versusOctober2026nineacross7. November2023fakeETFreport duplicates expected-access process; July2023onchain mapping is borderline attribution; February2026trade card largely activates equityrisk-off, miner card shares multi-driver807361 and later noncontemporaneous financial stress, Venezuelan supply is one speculative shared episode, Bithumb is venue-local without globalUSDbridge. These are editorial/evidence-depth concerns, not a rule that missing numerical magnitude fails eligibility.
+
+Recommend general merge/split test based on distinct transmission/opposing signs/reversals; distinguish event, channel and amplifier; deliberately design public hierarchy without exposing private audit/retrieval, and test that qualifications survive wind's name+mechanism projection. Rough6–8main topics may suit many later views, not a quota; October2026nineis defensible. Existing prompts/settings/snapshots/publication unchanged; no new modelcalls/downloads. [Review](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/topic_quality_review_20261203_v1.json).
+
+## 2026-12-03T17:08:00.463841+00:00 — Eleven BTC universal-v2 worldviews completed; generic/profile split executed
+
+Question: can Goldv15 mechanism construction become a reusable core with explicit target/measurement/source profiles? Executed BTC only:11six-month cutoffsJuly2023–October2026, Backgroundv4-btc-v12-20230101-20261203-r1 include+uncertain/shared loader, fullGLM-5.3Max/no fallback. Topic counts6/5/2/2/8/11/7/9/11/9/9. Model-selected processes vary with evidence; no mandatory asset roster or fixed count. Both expected-access and realized-flow channels survive early2024; realized halving was quiet while pre-event support was forecast-stage. Corporate quiet buys later coexist with attributed sales; holder-stabilization evidence rolls out byOctober2026. These findings are source/grouping judgments, not proof of causal isolation or ranking.
+
+Read1768originals/2550windowrecords; final11gates and10adjacent pairs/137flags accepted. Important recovery finding: combined review notes must require every exact supporting original, not partial ID overlap; two completed early refinements were superseded from original drafts, third clean review prepared before delivery. All old attempts retained. Two explicit429/1302completed rejections continued with bounded same-backend recovery; no service or backend switch. Two source-corrective refinements let GLM decide under the common gate. Private JSON grammar recovery and local source qualifications preserved all final modeltopicIDs/dispositions.
+
+28requests (26HTTP200/2HTTP429), 75.5minute delivery span. Reported counters: prompt561901, completion1893594, cached-input136448 (kept separate); currency subscription cost unreported.59focusedtests and100liveMCPread-onlycalls pass,427protectedoriginals unchanged. Public modes strip keyword/retrieval/audit, retain reaction summaries; detailed observations stay in local reports/explicit evidence views. Twenty-nine topic-only synthetic case failures remain; direct-BTC companion9controls pass. No independent recall/forecast validation, no headlinejudging or downloads. Actual availabilityDecember3,2026; no historical availability backdating. Decision: accept/register11datedBTCsnapshots, selectuniversal-v2defaultBTC; keepGoldsemanticchoices and snapshots. Readiness225 after frozen213; globalregistryintegritypin owner metadata separately refreshed.
+
+[Report](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/REPORT.md) · [IDs/hashes/cutoffs](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/series_manifest.json) · [Worldviews as text](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/WORLDVIEWS.txt) · [Review](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/batch_semantic_review.json) · [Verification](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/verification.json)
+
+## 2026-12-03T16:09:26.808492+00:00 — universal-worldview-v2 implemented; eleven BTC runs in progress
+
+User-authorized implementation and BTC series: all11 Gold-aligned cutoffs,2023-07-01 through2026-10-20,each six calendar months before exclusiveUTC cutoff. Explicit BTC instrument construction settings213 select shared core/refinement/contract/settings template plus BTC economic/source profile,full GLM-5.3 Max,ZCode/Python API/sharedRelay,no fallback. New construction_v21/harness2.0 and grouping-auditv3 freeze local numeric evidenceID -> original(channel,messageID,textSHA), compare continuity by original identity and read include+uncertain via shared message_loader and sealed Backgroundv4. All11 preparations/manifest checks passed:2550 records,1768 distinct originals. No Gold workflow choices or accepted files changed.
+
+Source review/refinement underway, not accepted or published. Original texts all read. Saved responses require some local private-label/lexical recovery; preserve raw outputs and model topic/disposition choices. Three early review-note projections admitted combined notes by partial source overlap; supersede affected refinements with one clean same-model refinement from each original construction draft, never from contaminated outputs. Complete-support exact-identity projection and tests now prevent partial/future/cross-channel notes. Prior requests/settings/flags remain unchanged; no blind replay. Generic reviewed-copy finalizer added; publication helperv3 refreshes a global registry integrity pin through its single configured owner without changing other-asset selection. Multi-owner shared pins still fail closed. Offline checks50pass; model quality remains under review.
+
+[Batch](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/batch.json) · [Frozen windows](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/prepared_windows.json) · [Scope correction](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/review_scope_correction_v1.json) · [Source notes](../research/worldview_construction/btc/btc_universal_v2_glm_max_series_20261203_v1/source_fact_notes.json) · [Shared prompt](../config/worldview_construction/universal_worldview_construction_v2.txt) · [BTC profile](../config/worldview_construction/btc_worldview_asset_v1.json).
+
+## 2026-12-03T15:35:22.025647+00:00 — universal-worldview-v2-draft: reusable settings template and explicit asset bindings
+
+User requests one generic/specific prompt-and-pipeline design reusable across assets. Draft parents universal-worldview-v1-draft/BTCworldviewv1/Goldv15. Shared reasoning/refinement cores and13-field schema/audit unchanged. New authoring execution template copies currentGoldconstructor operational values (GLM-5.3Max,6months,include+uncertain,128000tokens/1200s/boundedrecovery) with a proposed universal numeric_evidence_id_fulltext_v2 layout for single/multi-source use. No new backend execution authorization. Profile defines exact target/direction/benchmark/market mechanics, not required topics/ranks. Source/Background/alias/diagnostics remain explicit asset bindings; sharedRelay admission, not a per-assetbudget.
+
+Template is authoring-only: future builder materializes complete instruments[asset].workflows.worldview_creation settings, with scoped compare-and-swap promotion and mandatory frozen run snapshots. No runtime global defaults, Gold fallback, newest-file inference or automatic multi-asset update. Updated template versions are explicitly selected perasset; existingGoldv15andfrozenjobsremainunchanged. Full universal runner must freeze unique numeric evidenceID→original(channel,messageID,hash) mapping and compare cross-run evidence byoriginalidentity, not accidental local integers. This new layout is distinct from the incrementalBTCsingle-channel proposal; no oldcache/result relabeling. Runner/configuration builder notimplemented.
+
+Gold/BTC/MX authoring previews share exactly the same execution settings with different explicit profiles/sources/data. MissingMXBackground and unboundOil/Nasdaq/USD identities/data are explicit; unknownasset rejects. IXIC/NQ and DXY/SI distinctions remain. Existing sharedcores, BTCprofile, active212 and publicationmaps unchanged;0processingruns/models/downloads/services/promotions. Offlinechecks verify template/materializedpreview equality, boundprofileidentity, hashes and absentfallback only; notmodel/marketquality. [Architecture](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/architecture.txt) · [Promptcomposition](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/prompt_template.txt) · [Sharedsettings](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/shared_settings_template.json) · [Assetbindings](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/asset_bindings_examples.json) · [BTCpreview](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/preview_btc.json) · [Bundle/checks](../research/worldview_construction/shared/universal_worldview_v2_draft_20261203/bundle.json).
+
+## 2026-12-03T15:28:55.321789+00:00 — btc-mechanism-worldview-v1-draft proposed from Gold v2.5.15, not executed
+
+
+
+User requests BTC construction prompt/pipeline recommendations after publication of1,061 BTC Background messages. Read/validate sealed v4-btc-v12-20230101-20261203-r1 descriptor407b9e916f8828ba99c0a84b2552707faf4939f4d9832b07165259c852d4e64d/summary/6,586exact decisions and source-text hashes. Selection identity remainsbtc-background-selection-v1.2-draft/profilev3/GLM-5.3Low/runner1.4; new worldview identity is a separate draft, parentGoldv15/universal-corev1. Public reader returns1,061includes only; all797uncertain judgments exist in the pinned full decisions. Gold-compatible future constructor should explicitly load include+uncertain, keep their status, recheck both through shared loader, and freeze source originals/eligibility per run. DeclaredDec4scope exceeds observedDec3,14:28:46.000001Zcoverage; new runner must guard the observed boundary or explicitly freeze gaps.
+
+
+
+BTC-specific profile defines BTC-USD, instrument/quote distinctions, ETF/net-flow versus AUM/turnover, transfers versus sales, treasury/policy stages, liquidation cause/amplification and no assumed Gold-like haven sign. Forecast-led actual BTC reaction/support remains usable without elevating targets into observations. Same13topic fields/privateauditv2, no required cards/count/High rules. Keep common name+mechanism qualification and compact Reaction strength; detailed observations private/local by default text. Background inclusion alone does not establish standalone eligibility or prove selection quality; no named omission roster. Known Background caveats/absence of BTC-free context not silently fixed.
+
+
+
+Currentactive212stillconfiguresGoldonly; draft proposes explicitBTCconstruction bindings, profile composition and observed-coverage guard in a new small runner revision. BTCMarketFeed-only can keep numeric_message_id_text_only_v1; MXmulti-channel/run-local-ID adaptation is unnecessary. Existing read_snapshot already supportsBTC, so do not claim a new basic dataset adapter is required. Modelchoice/cutoff notselected; proposed GLM-5.3Max would matchGoldconstruction, separate from BackgroundLow. Suggestednotprepared pilotDec20,2025→Jun20,2026has199include+103uncertain(302)beforecurrenteligibility; firstJan→Jul2023has33+56,sparsewithoutforcedcounts. Ten exposed singularidentity checks and draft/provenance checks pass; no semantic full-source review or market-quality test claimed.
+
+
+
+Zero inference/run snapshots/downloads/publication/active-settings changes or services. Local data validation doesnotestablishrunningMCPreload. PreserveGoldv15andsharedMXdraftunchanged. [Preparationproposal](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/preparation_proposal.txt) · [BTCprofile](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/asset_btc_worldview.json) · [Renderedconstruction](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/rendered_btc_construction.txt) · [Refinement](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/rendered_btc_refinement.txt) · [Binding](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/background_binding_proposal.json) · [Bundle/checks](../research/worldview_construction/btc/btc_worldview_from_gold_v1_draft_20261203/bundle.json).
+
+
+
+## 2026-12-03T15:19Z — BTC Background published through MCP (one code restart required)
+
+
+
+
+
+User authorized MCP availability. Added explicit BTCUSD/marketfeed v4 publication binding alongside unchanged Gold keys; default reads and metadata-only list_worldview_toolkit use the same hot-loaded instrument-scoped pointer. Registered v4-btc-v12-20230101-20261203-r1:1,061 selected/6,586 candidates,797uncertain/4,728exclude,0pending; BTC v1.2/profile v3/fullGLM-5.3Low. The versioned BTC publisher validates frozen originals, parent6466 + audited continuation120, complete IDs/hashes and exact judgments; seals a normalized publication summary referencing the unchanged final decision file; CAS/atomic/idempotent publication with append-only journal. Original runs/recovery/prompt artifacts remain unchanged.
+
+
+
+
+
+Coverage is conservatively bounded by frozen eligible inventory through2026-12-03T14:28:46Z; remainder of Dec3 is a gap, not full-day coverage. Existing duplicate counts attach through shared policy and are currently available. Finite in-process MCP dispatcher verified default=explicitv4=1061,exactalloriginaltext/time/reason,toolkit/default match,94Q4,Gold1098unchanged,no downloads/models. 82 tests pass including same-service hot-load changes, cross-asset isolation, SHA tamper rejection, exclusive cutoff, partial-day gaps, publication CAS/idempotence/Gold preservation. Existing running MCP not restarted or claimed live-verified; user must restart once for code/tool-schema changes. Future pointer updates hot-load. No active inference/default workflow promotion or service lifecycle action.
+
+
+
+
+
+[Verification](../research/mcp_checks/btc_background_1061_published_20261203_v1/verification.json) · [Descriptor](../worldview_create/background_versions/v4-btc-v12-20230101-20261203-r1/publication.json) · [Guide](../docs/btc_background_mcp_publication.md).
+
+
+
+
+
+## 2026-12-03T15:07:53Z — Full BTC v1.2 Background run complete, unpublished
+
+
+
+
+
+MarketFeed only, 2023-01-01 through current day 2026-12-03 UTC (last candidate 14:15:30Z; partial day). Shared loader froze 725,588 raw / 604,634 eligible -> 6,586 direct BTC candidates; unchanged BTC v1.2/profile v3, full GLM-5.3 Low/ZCode/Python API/existing shared Relay, batch20/cap10. 870 compatible judgments reused, 5,716 newly judged: **1,061 include / 797 uncertain / 4,728 exclude / 0 technical pending**. Includes by year: 2023=74, 2024=227, 2025=360, 2026=400. All 94 prior Q4 selections retained without semantic relabeling; all 870 reused decision/reason/request/availability values and full original source fields validated unchanged.
+
+
+
+
+
+Parent run accepted 6,466. All 369 initial schema/output failures resolved by automatic correction rounds (21 corrective calls). Six explicit HTTP429/code1302 rejections held 120 sources. New finite audited rate-rejection continuation v1 verifies completed rejection evidence, parent originals/protocol/settings, prior correction budgets=0 and separate snapshot; consumes frozen parent runtime under isolated Python. It retries only the explicitly rejected sources via same Relay/backend, never accepted/content-rejected/uncertain-delivery cases. All120 resolved in6 initial +1 technical correction requests;28include/12uncertain/80exclude. Parent artifacts and accepted6466 rows preserved. No blind resend, fresh SQL rebase, service or active-default/publication changes. Parent pending120 remains historical; final consolidated layer resolves all6586.
+
+
+
+
+
+314 actual requests:308HTTP200/6HTTP429;22 total corrective calls. Model request span including continuation 2,180.0s (36.3min), plus preparation/export checks. Reported496,743 uncached-input /550,144 cached-input /404,009 completion tokens;307 successful requests reported cache reads. Monetary cost unreported. All314 actual model payloads validated numeric ID/full original text only, expected fixed initial/correction prefixes. New finite scripts syntax-checked and exercised on actual audited outputs; source/prompt/runtime/settings hashes verified. Cached coverage is not proof of complete upstream history. No independent quality/return claim; previously identified semantic boundary cases unchanged. [Completion](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/completion.json) · [Selected originals](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/SELECTED_HEADLINES.txt) · [Verification](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/final_verification.json) · [Rate continuation](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/rate_rejection_continuation_v1/protocol.json).
+
+
+
+
+
+## 2026-12-03T14:30Z — Full BTC v1.2 run prepared and authorized for processing
+
+
+
+
+
+MarketFeed only, 2023-01-01 through current day 2026-12-03 UTC (end-exclusive Dec 4; current day partial). Shared loader froze 6,586 direct eligible candidates. Exact rendered BTC v1.2/profile v3 prompt unchanged; full GLM-5.3 Low/ZCode/Python API/existing shared Relay, batch20/cap10. A sealed compatible-result union preserves 870 unique completed originals from the 297 matched test and 619 Q4 result (46 identical overlaps), including the 20 locally recovered Q4 rows; parent artifacts/seals and all original fields/judgments validated. New run rechecks current shared eligibility and exact original matches before reuse: 5,716 new sources. Mandatory explicit BTC research configuration/snapshot/runtime/protocol sealed; no Gold fallback, active-default/publication or service changes. Automatic local JSON recovery and up to 3 technical correction attempts; uncertain semantics are accepted, not retried. [Run protocol](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/run/protocol.json) · [Reuse-view seal](../research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/completed_reuse_view_v1/seal.json).
+
+
+
+
+
+## 2026-12-03 — BTC full-period workload estimate before inference
+
+
+
+
+
+User requests unchanged BTC last prompt, Jan 1 2023 through current Dec 3 2026, keeping Gold/BTC separate. Read-only shared loader + existing direct candidate profile v1.4: 725,576 cached raw / 604,624 eligible -> 6,586 BTC candidates (2023:825; 2024:1482; 2025:2554; 2026:1725). Last eligible source 2026-12-03T14:21:31Z; current day partial, not upstream completeness proof. Verified 619 exact Q4 judgments potentially reusable; conservative 5,967 fresh sources / 299 batches of 20. Prior 573 fresh sources in 244.1s -> 42.4min linear estimate; plan 40–60min with recovery/final checks, subject to shared Relay load. Same BTC v1.2/profile v3, full GLM-5.3 Low/ZCode/Python API, shared Relay initially8/cap10; no prompt/default changes or inference.
+
+
+
+
+
+Subsequent check for additional pilot reuse blocked by live Source download incomplete readiness fence; no bypass/download/service action. Additional compatible pilot reuse not included in conservative estimate. Before execution, wait for normal acquisition/filter readiness, create fresh mandatory settings/run snapshot with explicit BTC research bindings, freeze actual scope/inventory and validate all reuse. No processing run prepared or launched during this estimate. [Estimate](../research/background_selection/btc/btc_full_period_estimate_20261203/estimate.json).
+
+
+
+
+
+## 2026-12-03T14:08:27Z — BTC Q4 manual review: semantic misses and inconsistent boundaries
+
+
+
+
+
+Reviewed all 619 frozen MarketFeed original texts/reasons (94 include, 64 uncertain, 461 exclude), 2025-10-01–2025-12-31 UTC, BTC v1.2/profile v3, GLM-5.3 Low. Zero technical pending. Strongest likely missed explanations: 830504 (Nov 18, BTC down 0.4%, shutdown-related missing data -> Fed/liquidity uncertainty), 835496 (Nov 24, stalled BTC recovery with ETF outflows/liquidity stress). Three material-evidence review candidates: 814058 (broad treasury buying near YTD lows), 845025 (Saylor-attributed major-bank BTC credit claim), 850922 (Bhutan commitment up to 10,000 BTC, not executed sales). Most price-only/forecast-only non-inclusions remain defensible. Editorial source review, not measured recall or independent causal verification; pre-LLM eligibility/retrieval exclusions not audited.
+
+
+
+
+
+Included-set issues: 853984 incorrectly converts global crypto ETP inflows to BTC demand; 852956 overreads stocks/options-expiry attribution as BTC causation. Inconsistent small-purchase/seizure/holdings/access materiality; repeated reports of the same corporate purchase mean 94 messages are not 94 independent events. Existing profile already allows qualitative flows and forecast-led current explanations, so do not claim missing prompt wording alone explains misses. Preserve selected positive CPI/miner-selling/major-buy controls. No model calls, prompt/default/publication changes or manual relabeling; original export hashes verified unchanged. [Review](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/manual_review_20261203/REVIEW.txt) · [29 detailed findings with original text/reason](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/manual_review_20261203/findings.json).
+
+
+
+
+
+## 2026-12-03T13:48:27.857776Z — Full BTC Q4 2025 Background selection completed locally
+
+
+
+
+
+Userauthorized2025-10-01–2025-12-31inclusiveUTC(endexclusive2026-01-01),MarketFeedonly. Sharedloader63018raw/51811eligible,fullsingularBitcoin/BTC/XBT/pairs/Russianmatcher619candidates(nosample/proxy-only/cross-market route). ExactBTCv1.2/profilev3/fullGLM-5.3Low/ZCode/PythonAPI/existingRelay/batch20.46compatiblejudgmentsreused,573newsourcejudgments;619resolved:94include/64uncertain/461exclude,0technicalpending. IncludesbymonthOct37/Nov31/Dec26;reasons22observed_response/70material_development/2unlabeled,notindependentqualitylabels. Sourcefulltext/hash/date/IDsand46reuseavailabilityverifiedunchanged. No manualsemanticrelabeling orMCPpublication/defaultchange.
+
+
+
+
+
+Initialfinitejobcompleted599with20schemafailuresafter3correctiveattemptsperaffectedsource. Eachresponsehadamalformednon-sourceplaceholderrowblockingwholeJSON;finalcorrectioncontains20intactexactexpectedrows +onecorrupt796192_placeholder_checkfragment(notanexpectedID). Newlocalrecoveryv1 conservativelyextractscompleteoriginalJSONrowvalues,quarantinesfragmentonlywhenitmentionsnoexpectednumericID,requiresfulluniqueexpectedIDcoverage/strictschema/HTTP200/end_turn/exactoriginalrequest+correctiveprompt. All20recoveredlocally,noID/valueguessing/noextraLLM/noresetcorrectionbudget. Newsealedrecoverycontainerusesfrozenparentconfiguration/originalinputs,nevernewSQLflags;original599acceptedrecordsbyte-valueidenticalandparentrunpreserved. Newhelper3checks+31existing=34tests pass. Recoveryexplicitversionnotglobalautomaticrunnerpromotion.
+
+
+
+
+
+34HTTP200requests,5schema-correctiverequests,244.1sfirst-to-lastmodelspan;reported49305prompt/39744completion/63232cached-inputtokens(separatecounters),currencycostunreported. Localpostplanrecovery/exportadditional. All34actualpayloadsID/fulltextonly.Activeconfiguration/publicationhashesunchanged,noservice/download/filter-recalculationaction. BTCnotgloballyactive;mark_run_usedattemptwarningspreservedinstead ofborrowingGoldmetadata.
+
+
+
+
+
+Exports94selectedoriginalswithdates/reasons,64semanticuncertainand461exclusions;unresolvedfileempty. Research/unpublished,knownv1.2material-access/qualitative-flowboundariesremain;notacceptedtruth/returnvalidatedpublication. [Completion](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/completion.json) · [Selectedheadlines](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/SELECTED_HEADLINES.txt) · [SelectedJSONL](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/selected_background.jsonl) · [Report](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/REPORT.txt) · [Sealedlocalrecovery](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/recovery_intact_rows_v1/protocol.json).
+
+
+
+
+
+## 2026-12-03T13:39:53.836631Z — Full BTC Q4 2025 Background processing started
+
+
+
+
+
+Userauthorizedfirstfullfilteredperiod2025-10-01–2025-12-31inclusiveUTC(endexclusive2026-01-01). ExplicitresearchsettingsresolveBTCv1.2/profilev3 + fullcandidateprofilev1.4(same singularBitcoin/BTC/XBT/pairs/Russianmatcher, nosample/proxy-only/cross-market route). Sharedloaderverified63018raw/51811eligible/619directcandidates.46exactcompatiblecompletedv1.2judgmentsreusedwithoriginalavailability/requestIDs;573freshsources,GLM-5.3Low/ZCode/PythonAPI/existingRelay/batch20/automaticJSONrecovery+boundedcorrections. Exactpromptbytesandscope/full-originalsverifiedbeforeAPIstart. No inferencefallback or service/download/filterrecalculation/default/publicationaction. Source selection remains research/unpublished; no manualrelabelingofknownaccess-boundarycases. [Design](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/design_protocol.json) · [Frozenrun](../research/background_selection/btc/btc_v12_20251001_20260101_glm53low_20261203/run/protocol.json).
+
+
+
+
+
+## 2026-12-03T13:24:51.528396Z — BTCv1.2/profilev3 tested: requested forecast-led explanation recovered
+
+
+
+
+
+Exactsharedcorev1+BTCprofilev3,GLM-5.3Low/ZCode/PythonAPI/existingRelay,batch20,new297freshjudgmentswithidenticalfulloriginals vsprofilev2.46include/37uncertain/214exclude→43/39/215;0technicalpending.38oldincludes retained,8demoted(5uncertain/3exclude),5newincludes;26totaldecisionchanges. Primary671181exclude→include:actualBTC+2.3%/ETFflowgrowth/stablecoinbill support keptseparatefromfuturetargets.9/9clearpriceexamples and6/6materialfactcontrols retained. Genericmacrotailwinds704645/866462,forecast-adjacency874699,reservevaluation883460still excluded.14/15priorweakflagsnotinclude.
+
+
+
+
+
+Usernon-target754715bare30Mshortliquidationinclude→exclude;617093SGXfuturelistinguncertain→include underunchangedmaterialaccessroute, so overallselectionnotfullyuser-aligned. No newlistingrulewasadded; same-modelsamplingvariationremains. New827708BTCdrop/qualitativeETFflows/holder-selling explanationfitsrequestedrule;774789aggregate1Mholdingsmilestoneand868785no-sale'newpolicy'overclaimremainborderline.1013777ArkhamBTCestimateinclude→uncertain,1043152BTCash/Uniswapwrongassetexclude→uncertain needsidentityconsistency. No manualrelabeling; all26changes/controlpanels reviewed.
+
+
+
+
+
+17HTTP200requests,2schema-correctiverequests,141.5smodelspan;reported32191prompt/22670completion/28672cached-inputtokens(separatecounters),currencycostunreported.All17actualpayloadsverifiedID/fulltextonly,no oldlabels/reuse. Firstsettings-onlypreparationblockedbytransientdownloadfence; naturalreadinessclear thennewrun_r2; no queue/fence/service manipulation. Activeconfiguration/publicationhashesunchanged,Golduntouched,nopublication/defaultchange.
+
+
+
+
+
+Decision:requestedforecastadjustmentworks; donotactivateyetbecauseuser-unwantedlistingstilladmittedbyotherroute. Noadditionalpromptrevision/modelrunmade. NoOOD/populationprecision/recall/returnclaim. [Comparison](../research/background_selection/btc/btc_profile_v3_test_20261203/COMPARISON.txt) · [Source review](../research/background_selection/btc/btc_profile_v3_test_20261203/SOURCE_REVIEW.txt) · [Machinecomparison](../research/background_selection/btc/btc_profile_v3_test_20261203/comparison.json) · [Exactpositive](../research/background_selection/btc/btc_profile_v3_test_20261203/source_review.json).
+
+
+
+
+
+## 2026-12-03T13:21:18.534867Z — BTCv1.2/profilev3 exact matched297 test started
+
+
+
+
+
+Userauthorizedupdate+test; exactsavedcorev1+BTCprofilev3,GLM-5.3Low/ZCode/PythonAPI/existingRelay,batch20. Same297originalsbyte-identicaltov1.1test, freshjudgments/noreuse. Primary userpositive671181;617093SGXlisting/754715bareliquidationnotdesiredpositiveadmissions. Freeze9clearpricecontrols/5negative/6materialfacts beforecomparison; IDs/labelsnotinmodelprompt. FirstpreparationcorrectlyblockedbytransientMarketFeeddownloadfence; afterqueue/fenceclearednaturally, prepareda newrun_r2 preservingfailedsettings-onlyrun. No queue/fencechange/download/serviceaction. No default/publicationpromotion. [Protocol](../research/background_selection/btc/btc_profile_v3_test_20261203/design_protocol.json) · [Evaluationplan](../research/background_selection/btc/btc_profile_v3_test_20261203/evaluation_plan.json) · [Frozenrun](../research/background_selection/btc/btc_profile_v3_test_20261203/run_r2/protocol.json).
+
+
+
+
+
+## 2026-12-03T13:14:54.689773Z — User narrowed BTC prompt adjustment to forecast-led price explanations
+
+
+
+
+
+Userconfirmed671181(actualBTC+2.3%,growingETFflows,newstablecoinbill support)mustqualify; SGXlisting617093andbareliquidation754715are notrelevantpositiveadmissions. Supersedesthepriorrecommendationtofixallthreebyexpandingroutes. NewBTCprofilev3/compositev1.2-draft changesonlyobserved-response/forecastparagraphs:readwholearticle,retainactualmove+reportedcurrentdevelopments acrosssentences,allowqualitativeflow/supportingbillwithoutnetfigures/completedimplementation,preserveforecast/status/attribution. Genericmacroandforecast-plus-unexplainedtickstillfail. No newlisting/liquidationadmissionrules;otherprofileparagraphs/sharedcore/singular-onlyretrievalunchanged.
+
+
+
+
+
+Rendered/config/hashchecksoffline,0modelcalls/defaultpromotion/publication. No source-specificID/name/direction/price/amountwhitelistinprompt. Priorv2testresultsimmutableandnotclaimedv3evidence. [Prompt](../research/background_selection/btc/btc_profile_v3_20261203/selection_prompt.txt) · [Manifest](../research/background_selection/btc/btc_profile_v3_20261203/manifest.json).
+
+
+
+
+
+## 2026-12-03T13:09:07.272846Z — Tightened BTCprofilev2 tested on matched297; useful improvement, not default-ready
+
+
+
+
+
+Exactbtc-background-selection-v1.1-draft(sharedcorev1+BTCprofilev2) judgedfreshfullGLM-5.3Low/ZCode/PythonAPI/existingRelay. Same297originalMarketFeedheadlines Jan2025–Nov2026,3plural-onlyoldrows excludedfromboth sides. Baseline56include/27uncertain/214exclude→46/37/214,0technicalpending.35oldincludesretained,21demoted(10uncertain/11exclude),11added(3uncertain/8exclude);45totaldecisionchanges. Thisisnotjust10feweridenticalselections. Sourcehashes/fulltext/IDs match,all19actualpayloadsID+originaltextonly;nojudgmentreuse.
+
+
+
+
+
+Predefinedexposedpanels:9/9clearpriceexplanations retained(USreserve disappointment,Powell unchangedrates,tradeagreement,ETFflows/Strategy-sales),14/15priorweakadmissions no longerinclude,6/7materialfactcontrols retained. Genericmacrodrivers/valuation-only/filingsbetterbounded. Source-reviewall45changes/panels/retainedreasons:SGXfuturelisting617093demotedbecause notlive despite firmcommitmentroute;671181forecast-ledactualBTC+2.3%/inflows/stablecoinbillreport excluded(reasonignoresbill) isGold-stylecoverageconcern. New754715bare30Mshortliquidation wronglyobserved_response;1084263Nvidiabump lacksidentifiedevent;796000reserve'forever' treatedfirmcommitment;659915comparativeETFflowsimplynet/breadth;smallpurchasesandunscoped250Mshortflow admitted. Explicit633MBTCforcedflow1021240isdebatablematerialmeasurement,notinitiatingpriceexplanation.1044949unattributed107Kaccumulationstillinclude.950440debt-drivenBTCsalenowuncertainpreservesmechanism;1087692BTC-backedfinancingreasonablyqualifiesconditionally.831776inventedtickeriBTC/822231inventedexchangetheftscopeareminorretained-rationalefacterrors. Allmodeldecisionspreserved,reviewannotationsonly.
+
+
+
+
+
+19HTTP200requests,4correctiverequests(schemaonly),175.5smodelspan,reported36547prompt/25276completion/27648cached-inputtokens(separatecounters),currencycostunreported.31offlinechecks. SelectedterminalSSEclientavoidspriorEOFhang;31tests/livecompleted. No fallback/download/service/default/publicationchanges;activeconfigurationandpublicationhashesunchanged.
+
+
+
+
+
+Decision:prefertightenedprofileforprecisiononknownweakcases,butnotdefault-ready. Need generalclarityonfirmannouncedaccess,forecast-ledexplainedmovesandliquidation/size/entity-nameadmission. No nextprompt revision/modelrunmade; currentexactdraftresultrecorded. DevelopmentcomparisonnotOOD/populationprecision/recall orreturntest,modelrandomnessremains. [Comparison](../research/background_selection/btc/btc_profile_v2_test_20261203/COMPARISON.txt) · [Source review](../research/background_selection/btc/btc_profile_v2_test_20261203/SOURCE_REVIEW.txt) · [Pairedoriginals](../research/background_selection/btc/btc_profile_v2_test_20261203/paired_decisions.jsonl) · [Machinecomparison](../research/background_selection/btc/btc_profile_v2_test_20261203/comparison.json).
+
+
+
+
+
+## 2026-12-03T13:02:10.970166Z — Tightened BTCprofilev2 matched test started
+
+
+
+
+
+User authorized model test of exacttighteneddraft. Newfrozen297-originalMarketFeedcomparison:previous300minus3plural-only sources excludedfromboth sides; baseline56include/27uncertain/214exclude. Sharedcorev1+BTCprofilev2 renderedbytes verifiedagainstsaved draft, singularcandidatev1.3, fullGLM-5.3Low/ZCode/PythonAPI/existingRelay/batch20. Newrunner1.4 combinesselected-source sharedloaderwithscopedterminalSSEclient;31targetedtests pass. No oldjudgmentreuse or labelsinmodelinput;297freshjudgments authorized. No default/publication/servicechange. Evaluation:pairedchanges/knownweakcases/goodexplainedBTCmoves and materialfacts; developmentpanel notOOD. Seed/APIprocessingunderway at checkpoint. [Protocol](../research/background_selection/btc/btc_profile_v2_test_20261203/design_protocol.json) · [Frozenrun](../research/background_selection/btc/btc_profile_v2_test_20261203/run/protocol.json).
+
+
+
+
+
+## 2026-12-03T12:07:34.208109Z — BTC-specific Background prompt tightened as new draft
+
+
+
+
+
+User requested asset-specific prompt fix after pilot review. Newbtc-background-asset-v2/compositebtc-background-selection-v1.1-draft keeps shareduniversalcorev1 and singular-onlycandidatev1.3. Removesfund/issueraliasesfromassetreferenceheader; explicitBTCmechanismsremainpossiblewhensourceactuallymentionsBTC. Concretecatalystrequiredforobservedmove; rejects vague-macro/forecast+tick adjacency; distinguishesnetfundflowfromturnover/AUM/secondarytrades; excludesvaluation-only/unchangedholds; applicationsnotapproval; limitedadoption/notautomaticallymaterial; miner costsnotprotocolissuance; liquidationconsequencesnotinitiatingcauses. Symmetricpurchase/salesizejudgment,noinventeddollarcutoff; potentiallymaterialdebt-drivenBTCsalescanbeuncertainratherthanautomaticallytrivial. Source-groundednewmaterialactionsandqualifiedreportedresponsesretained.
+
+
+
+
+
+Renderedcomposite/hashes andopt-inconfigurationvalidateofflinewithnomissingplaceholders; noLLMcall/qualityclaim/defaultpromotion/publication/servicechange. Historicalpilot58/27/215keepsprofilev1identity; cannotclaimit testedv2. Newrenderedpromptinvalidatesoldjudgmentreuse. [Renderedprompt](../research/background_selection/btc/btc_profile_v2_20261203/selection_prompt.txt) · [Manifest](../research/background_selection/btc/btc_profile_v2_20261203/manifest.json) · [BTCprofile](../config/worldview_construction/btc_background_asset_v2.json).
+
+
+
+
+
+## 2026-12-03T12:05:30.099552Z — BTC plural-only alias removed at user request (offline)
+
+
+
+
+
+User requested skip standaloneEnglish'Bitcoins' as lesslikelyprice commentary. Candidateprofilev1.3-singular matchesBitcoin/BTC/XBT/pairs/Russianvariants; plural-onlyEnglishdoesnotadmit,but anotherexplicitBTCaliastilldoes. FrozeneligibleJan2025–Nov2026pool4287→4257(-30). Prior300testcontains3affected(2include/1exclude); oldresults/profileversionsimmutable, nohandrelabeling orLLMrerun. Newopt-in researchconfig usescleanrunner1/nohistoricalrecoverybindings; activeGold/default/publicationunchanged. [Delta+originals](../research/background_selection/btc/universal_v1_marketfeed_20261203/singular_alias_delta.json) · [Profile](../config/worldview_construction/btc_background_direct_candidates_v1_3.json).
+
+
+
+
+
+## 2026-12-03T11:58:12.161361Z — BTC direct-mention MarketFeed Background pilot complete; research only
+
+
+
+
+
+User requested BTC analogue, then excluded proxy-only IBIT/FBTC/GBTC/MSTR retrieval.2025-01-01–2026-12-01exclusiveMarketFeed:508827raw/410170sharedeligible; corrected explicit Bitcoin/Bitcoins/BTC/XBT/pairs/Russian alias pool4287(earlier4257missed30plural originals). No generic crypto/Fed/oil/geopolitical candidate route. Same universal-background-selection-v1 core + explicit BTCprofilev1, GLM-5.3Low/ZCode/PythonAPI/existingRelay. Final300directoriginals:58include/27uncertain/215exclude,0technicalpending.15include reasons taggedobserved_response/42material_development/1unlabeled; labels are model claims, not validated quality.
+
+
+
+
+
+Initial mixed300(240direct/60relatednames) was already running at clarification and remains superseded audit. Deterministic directcontinuation reuses242exactmatchingjudgments +58new, without importing proxy-onlyresults. Its seed's HTTP200response containedclosedtextblocks/finalend_turn but no message_stop/HTTPclose; after601s framingIncompleteRead, oldrunnerheld20 and completedother38. Auditedrunner1.3 continuation freezesfullreceipt/rawstream/request/prompt/sourceproof, reuses280completed, recovers15validlocally andcorrects5schemafailures(onlythose5resubmitted;oldcorrectionbudgets0). All300resolved. Originalattempts/frozenruntimes preserved; no uncertain-delivery blindreplay. Scoped newSSEterminalwrapper stops at explicitclosed-block/end_turn, not guessedtextcompletion;30tests pass. No process/service stopped,restarted orstarted; slowfinitejobfinished itself. 
+
+
+
+
+
+Across superseded+direct+recovery:20actualHTTP200requests,358distinct originals judged,2correctiverequests,1279s first-to-lastmodelspan includingpreparation/review/framingdelay. Reported36348prompt/22016completion/23808cached-inputtokens(separatecounters),currencycostunreported. All20actualpayloads numericID+fulltextonly. Activeconfiguration/publicationhashes unchanged. Usageattemptwarningspreserved becauseBTCnotactive; neverwriteGoldusageforBTC.
+
+
+
+
+
+Review:all85finalinclude/uncertain +54systematicallysampledexclusions. Goodexamples616806reserve-disappointmentBTCdecline,741346PowelldecisionBTCdecline,833627ETFoutflow-linkeddecline,829842marketdepthmeasurement,majorpurchases/netflows/retailaccessapproval. Weakincludes866462macro-tailwinds/704645macro-meltsdown/874699forecastbesidepricetick;883460valuation-onlyreserve loss;888052ETFapplicationinconsistentwithuncertain680919;limitedproduct/adoption/minerfactsneedmateriality.950440concrete1025BTCdebt-funding saleexcludedwhile1142BTC/$78Mbuyincluded: softmaterialityboundaryinconsistent,notautomaticallytrivial. Preservemodeldecisions; reviewsareannotations. No matchedoldBTCbaseline/OODorreturntest; sampleoversamplesrelatednamesininitialphasebutfinalexplicitBTCsampleisdeterministicdirectpool. No full4287run,defaultchange orpublication. [Report](../research/background_selection/btc/universal_v1_marketfeed_20261203/REPORT.txt) · [Assessment](../research/background_selection/btc/universal_v1_marketfeed_20261203/direct_assessment.json) · [Final300originals](../research/background_selection/btc/universal_v1_marketfeed_20261203/direct_decisions_with_originals.jsonl) · [Recoveryreceipt](../research/background_selection/btc/universal_v1_marketfeed_20261203/terminal_seed_receipt.json) · [Metrics](../research/background_selection/btc/universal_v1_marketfeed_20261203/execution_metrics.json).
+
+
+
+
+
+## 2026-12-03T11:35:47.887364Z — BTC MarketFeed universal selector: direct-mention clarification during pilot
+
+
+
+
+
+User requested BTC version of MX universal selection test, then clarified original text must mention BTC/Bitcoin/XBT rather than substitute IBIT/FBTC/GBTC/MSTR aliases. Same Jan2025–Nov2026 scope; shared loader508827raw/410170eligible. Initial pilot4257direct +160proxy-only candidates,300sample(240direct/60proxy) already launched with GLM-5.3Low/Relay/PythonAPI/batch20.25offline alias/scope/render/recovery checks pass. Preserve initial attempts/results; prepare audited direct-only continuation with same prompt/profile/model and deterministic seed to reuse240compatible direct judgments and add60direct sources, never proxy-only results. No active settings/defaults/publication/service changes. Parent still processing at checkpoint; continuation not started. [Protocol](../research/background_selection/btc/universal_v1_marketfeed_20261203/design_protocol.json).
+
+
+
+
+
+## 2026-12-03T11:20:26.352365Z — Unified MX / MarketFeed Background pilot completed; do not activate yet
+
+
+
+
+
+320distinct original MarketFeed messages judged under universal-background-selection-v1/core + MXprofilev1.1, GLM-5.3Low/ZCode/PythonAPI/existingRelay1.9.1. Main300(2025-01-01–2026-12-01exclusive):6include/19uncertain/275exclude. Focused20sameprompt:11include/4uncertain/5exclude; no overlap/technicalpending. Main sample190Russia-context/4direct/66cross-market/40outside controls; focused20adds absent rate decisions and material-action/status controls. Inputs allshared-loader validated:508827raw/410170eligible window; selected20reverified20/20eligible.17HTTP200requests,1post-plan correction plus localstraynumericIDrecovery;252.7s across requests including gap;reportedtokens24180prompt/16243completion/16384cached separatecounters,currencycostunreported. All17actualAPIpayloads ID/fulltext only. Seven targeted tests pass.
+
+
+
+
+
+Source review:all25maininclude+uncertain,69systematically sampled/directexclusions and all20focused. All5ratecuts kept withoutprice responses; gastransithalt/broadsanctions kept, unchangedrate/price-onlyindexrise/dividendagenda excluded. Five includes need more materiality evidence:632869/632855(namedGoldman-Balchug transfer),581781('some'tankers),974542(project-specificlicense),1006305(foreignTotalEnergiesbenefit). No hand relabeling: model decisions immutable.1068746uncertain rationale incorrectly treats Russia as damaged location instead of attacker;955111reason saysforecastaloneinsufficient but decisionuncertain.595496FXswapcut borderline exclusion; don't invent 'routine'. Namedweakcases not newprompt instructions.
+
+
+
+
+
+Decision:modular two-route design works for majorfacts but tighten source-supported asset-level scale/beneficiary and actor/location/status binding before scaling/defaults. BroadRussia retrieval is necessary; country mention is not sufficient economic admission. NoCBR cases inmain300necessitated exposed focusedpanel; not unbiasedprecision/recall/OODorreturnperformance. No matchedpreviousMXbaseline. Counts messages notuniqueevents; multipleJan10sanctions stories overlap. Activeconfiguration/publicationmaps unchanged; noGoldfallback,download,servicechange orpublication. mark_run_used attempted; activeMXabsentproduces localwarning, notGoldusage or defaultactivation. [Report](../research/background_selection/mx/universal_v1_marketfeed_20261203/REPORT.txt) · [Assessment+originalheadlines](../research/background_selection/mx/universal_v1_marketfeed_20261203/assessment.json) · [All320decisions](../research/background_selection/mx/universal_v1_marketfeed_20261203/all_decisions_with_originals.jsonl) · [Executionmetrics](../research/background_selection/mx/universal_v1_marketfeed_20261203/execution_metrics.json).
+
+
+
+
+
+## 2026-12-03T11:12:21.450438Z — Unified MX Background / MarketFeed-only pilot prepared
+
+
+
+
+
+User authorized first unified Background selection test for MX, explicitly excluding MarketTwits. Shared universal-background-selection-v1 core plus explicit MX/IMOEX profile, observed_response and material_development routes, no price-response requirement for material economic actions. New research runner freezes shared-loader eligibility, full original text/hash inventories, profile/template/settings/runtime and numerical-ID/text-only model payload. Existing Relay admission/Python API, batch20, GLM-5.3 Low; automatic local recovery and up to3 corrective attempts inherited. Gold settings, publications and services untouched.
+
+
+
+
+
+Cached MarketFeed2025-01-01–2026-12-01:508827raw/410170eligible; initial literal index aliases found one headline. Initial preparation preserved with zero requests; r2 adds Russian-stock/equity aliases, benchmark ambiguity safeguard and higher Russia-context diagnostic weight. 300 deterministic stratified sources; controls are evaluation sampling, not production admission quotas. Full dates/content retained locally. Seven offline sampling/profile/payload/recovery checks pass. r2 preparation pending at this checkpoint; no inference yet. [Design/provenance](../research/background_selection/mx/universal_v1_marketfeed_20261203/design_protocol.json) · [Preparation revision](../research/background_selection/mx/universal_v1_marketfeed_20261203/preparation_revision.json) · [Research configuration](../config/workflow_configurations/mx_background_universal_v1_pilot_r2.json).
+
+
+
+
+
+## 2026-12-03T09:46:30.970406+00:00 — universal-worldview-v1-draft / MX modular design prepared, not executed
+
+
+
+
+
+Question: share construction reasoning across assets while preserving benchmark identity and source/market mechanics.
+
+
+
+
+
+Draft lineage: Gold light-worldview-v2.5.15 evidence/grouping rules plus the earlier compact generic+asset-profile architecture. Shared construction/refinement core, common schema5.4-compatible cards/privateauditv2, explicit MX profile, bilingual private direct-asset retrieval and other-asset scope options. No fixed topic roster/count or inherited High-pattern/grade rules. MX is RUB IMOEX/MX exposure; separate RTS/company/component returns and mechanical ex-dividend effects. Structural profile considerations are not observations or mandatory topics. Preserve unmeasured versus muted/unclear distinctions and self-contained name+mechanism projection. Draft retains v15 standalone-response gate and its latent-mechanism coverage limitation.
+
+
+
+
+
+Read earlier MX opening-v2 (96sampled +2supplemental originals,6cards,24source corrections), BTC, SI, Oil and NQ experiments; use source/benchmark lessons without replaying legacy raw-SQL/quota/excerpt samplers. Modern active settings212 currently configure Gold only; constructor1.19/construction_v20 enforces single-channel unique numeric IDs. Proposed mixed-source adaptation requires a new frozen runner/input-layout version, per-channel shared-loader readiness and full originals, unique run-local numeric evidence IDs mapped to original channel/message/hash locally; no implicit Gold defaults. No implementation or inference launched.
+
+
+
+
+
+Old Nasdaq experiment targets NQ/Nasdaq-100, while current user saysIXIC; old USD experiment isSI/USD-RUB, notDXY. Separate profile options retained pending asynchronous clarification, no silent equivalence. Legacy other-asset snapshots are registered; modern explicit default map currently selects onlyGoldv15. Parent artifacts/defaults unchanged. Twelve exposed direct-MX alias/near-miss cases pass the actual inflection matcher; core rendering/field-set checks pass. This does not establish semantic quality or recall. Backend/cutoff notselected, zero model calls/downloads/publication/service operations; active files unchanged. [Design](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/design_review.txt) · [Core](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/construction_core.txt) · [Refine](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/refinement_core.txt) · [MX profile](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/asset_mx.json) · [Bundle/hashes](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/bundle.json) · [Offline checks](../research/worldview_construction/shared/universal_worldview_v1_draft_20261203/offline_verification.json).
+
+
+
+
+
+## 2026-12-03T09:15:00.559529+00:00 — Remaining Gold v2.5.15 builds and same-cutoff comparison completed
+
+
+
+
+
+
+
+
+
+
+
+Question: apply current general attribution/strength/grouping rules to the remaining actual cutoffs, and distinguish prompt packaging from evidence changes.
+
+
+
+
+
+
+
+
+
+
+
+Four remaining actual cutoffs are source-reviewed, refined, accepted, registered and live MCP verified under unchanged `light-worldview-v2.5.15` prompts (parentv14), schema5.4/private auditv2. GLM-5.3 Max/ZCode at every stage; new runs freeze settings207/harness1.19/construction_v20, six calendar months before exclusive00:00UTC, Backgroundv4-evidence-v629-v35-20230101-r2/shared-loader include+uncertain. Counts377/346/253/247 (1223 window records,915 distinct complete originals reviewed); final topics9/10/9/7. Seven earlier preferred v15 dates throughJuly2025 remain unchanged. Actual availability is December3,2026, never the historical cutoff.
+
+
+
+
+
+
+
+
+
+
+
+Eleven unique actual requests (8 planned +3 bounded corrective refinements), allHTTP200; no fallback, uncertain replay, download or service action. Existing shared Relay1.9.1/PID100224/PythonAPI budget inherited without a pilot cap. Reported324014prompt/818406completion/91648cached-input tokens (separate counters), currencycostunreported;51.9min model span/59.4min through live verification. Independent drafts use original sources; planned refinements bind strictly earlier July2025 only after drafting. No same-cutoff old model outputs/future source text used causally. One original October2025 feedback line names a later CME ID solely as an exclusion with no original text, date, direction or size; scope audit preserved and final citations contain no future case.
+
+
+
+
+
+
+
+
+
+
+
+Final source feedback uses general criteria, not named keep/drop/count commands. GLM retains October2025 regional buyer swings with physical/fund composition and ETF overlap explicit; February splits conflict from financial stress and collateral rules from physical tax measures. June folds ETF support into the accumulation topic after correcting inconsistent omission logic. October demotes its quiet-only external-FX case and unclear-benchmark policy/access case; official/physical attributed responses qualify despite unreported numerical size. Local review preserves final economic topics/dispositions, qualifying source claims and grammar. Completed raw responses remain immutable; citation/family/audit-envelope repairs are local and logged. June reviewv2 repairs a private investment-flow alias while preserving reviewv1.
+
+
+
+
+
+
+
+
+
+
+
+Four adjacent pairs reviewed (451pairwise exact-source overlaps,10candidate flags), not451independent episodes.43live MCP checks pass: new dates, all4publicmodes, cutoff eves, original7v15preferred dates,10old-version IDs, reaction summaries and recursive private-field exclusion.560protected original artifact/input hashes unchanged; frozen settings/runtime/finalgates valid. Defaultfamilyremainsv15, now11preferred dates throughOct2026. Registration updates scoped publication pins; metadata-only readiness212 corrects stale July-unregistered/November-only notes without changing execution choices, bindings or other instruments. Existing data hot-loads; no restart needed.
+
+
+
+
+
+
+
+
+
+
+
+Comparison against primary v10/v13/v14: October2025 7→9; February2026 8→10; June2026 7→9; October2026 5→7. October2025 andFebruary2026 add98/82sources; old sources remain identical. June andOctober2026 complete evidence/local records are byte-identical tov14(253/247); modelGLMMax held, but harness/review/randomness still confound pure prompt effects. V15 more consistently separates unknown magnitude from weak/unclear reaction; increased counts are not independently validated causal forces. Octoberregional/ETF overlap remains a packaging weakness. Oldv10 named a conditional physical/China-topic caution, not a categorical ban; v15 uses general criteria. No prediction/held-out recall test. Exposed matcher panels are development checks; absent unsupported mechanisms remain gaps.
+
+
+
+
+
+
+
+
+
+
+
+Decision: accept source-bounded reference snapshots and complete standing registration, preserving all older versions. Do not equate topic count or source acceptance with market prediction quality. [Report](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/REPORT.md) · [Comparison](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/COMPARISON.md) · [IDs/hashes/reviews](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/series_manifest.json) · [Text](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/WORLDVIEWS.txt) · [Verification](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T08:44:49.174263+00:00 — weekly Gold context comparison and selected prompt pipeline completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Both22-week Background/keyword sets complete under matched Sonnet5.5High. Choose
+
+
+
+
+
+
+
+
+keyword source context for source coverage/recency, not return accuracy:158vs8378
+
+
+
+
+
+
+
+
+messages, direction agreement10/22, Background insufficient5weeks. Promptv2 fixes
+
+
+
+
+
+
+
+
+hypothetical inversions and ambiguous grade/rollup semantics. Selected22-week
+
+
+
+
+
+
+
+
+release20SonnetHigh+2explicitSol6.1High quota fallbacks; all source/time/quote and
+
+
+
+
+
+
+
+
+numeric-contract checks pass. No OOD fit or production promotion. Accepted outputs
+
+
+
+
+
+
+
+
+not replayed;3earlier optional checks excluded (2complete,1cancelled/held).
+
+
+
+
+
+
+
+
+MCP-first helper uses originalraw_text, not normalizedtext;1-week exact equivalence
+
+
+
+
+
+
+
+
+proof1405originals/271keywordmatches,0downloads/inference. Shared loader remains
+
+
+
+
+
+
+
+
+eligibility verifier. Sonnetquota stop untouched; no services/default changes.
+
+
+
+
+
+
+
+
+[Report](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/research/gold_news/weekly_gate_news_release_v2_20261203/REPORT.md), [completion](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/research/gold_news/weekly_gate_news_release_v2_20261203/completion_audit.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T08:11:32.061035+00:00 — Remaining four Gold v2.5.15 cutoffs prepared, comparison authorized
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User requests remaining actual cutoffsOct20,2025/Feb20,Jun20,Oct20,2026 and comparison with prior versions. Four new shared-loader/Backgroundv4r2 runs freeze active207, v15prompts/auditv2/schema5.4, selectedharness1.19/construction_v20, ZCodeGLM-5.3Max/128000/PythonAPI/existingRelay. Six-calendar-month exclusive windows; sourcecounts377/346/253/247 (282+95,254+92,197+56,181+66). No backendfallback, worker/capoverride, download or service action. Independent drafts use originalsourcesonly; refinements bind strictly earlier acceptedJuly2025 after draft, final adjacent audit required. Allsame-cutoffpreferredpreviousv7/v9/v10/v13/v14 artifacts are local comparisons, not model causal inputs; exactsourceidentity and model/harness differences will be measured. Sevencompletedearlyv15cutoffs remainimmutable. [Batch/runs/baselines](../research/worldview_construction/gold/gold_v2515_remaining_cutoffs_glm_max_20261203_v1/batch.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T08:01:24.758736+00:00 — Gold v2.5.15 seven-cutoff GLM series completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: apply the attributed-unmeasured/primary-process pipeline consistently across the authorized historical schedule without rebuilding completed v15dates.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All seven scheduled Gold cutoffs through July1,2025inclusive now use `light-worldview-v2.5.15`: Jul/Nov2023, Mar/Jul/Nov2024, Mar/Jul2025. Six calendar months, four-month steps/two-month overlap, exclusive00:00UTC; Backgroundv4-evidence-v629-v35-20230101-r2/sharedloader. Source counts60/69/60/52/72/218/358; final topic counts1/2/2/4/5/8/9. Five new runs freeze settings198, unchanged v15prompts/schema5.4/privateauditv2/harness1.18, ZCodeGLM-5.3Max at both stages,128000output, PythonAPI/existingRelay1.9.1PID100224. Current harness1.19 was selected concurrently for future runs; these frozen jobs were not rebased. Five complete payload/local source sets are byte-identical to their v13baselines; all760new-window records reviewed. July2023 is adopted unchanged through a separately authorized acceptance record (old research-only review retained); November2023 reused unchanged.0additional calls for reused views.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Five drafts/refinements complete with10actual requests, no429/outputcaps/timeouts/transportretry or backendfallback. Reported194005prompt/711898completion/46592cached-input tokens (separate counters), currencycostunreported;41.2min modelspan/48.4min throughlivechecks. Refinements bind strictly earlier November2023 only after independent drafting; final six-adjacent-pair audit reviews241pairwise exact-source overlaps/23candidateflags. Source-based differences explained, no named keep/drop/count command. GLM demotes March2025positioning amplifier9→8because original moves are credited to catalysts, not measured positioning. Julyretains9withexplicit China/ETF/trade/confidence/haven overlaps; counts are not independent forces or predictive quality.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Source/grammar corrections are logged in new sealed copies, preserving final model topicIDs and candidate dispositions. ETF-specific Julyreaction corrected to attributed_unmeasured; equity-spillover-2.5% is not ETF liquidation calibration. First three new dates use reviewv2 keyword aliases; July2025reviewv2 adds generic policy-rate/easing-path grammar. Its earlier registeredreviewv1 remains immutable and exact-ID accessible; new hash-bound preference selectsreviewv2. Native and earlier review files remain unchanged. Remaining lexical controls concern absent economic mechanisms, not grounds to invent topics; panels do not establish full-news recall. Reaction summaries survive in mechanism text; every public mode excludes private keywords/audit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+49final liveMCP checks pass (plus49preserved prerevision checks), all7dates/cutoff-eve boundaries/4publicmodes/5oldv14IDs;226protected original files unchanged, prior preferences retained, frozen manifests/finalgates valid. Defaultfamilyremainsv15; standing completion helper adds dated preferences and scoped publication pins, current active revision207. No downloads/newbackground/headlinejudging/services/restart. These are retrospective views actually available December3,2026. Date-only v15requests later thanJuly2025 select that cutoff until morev15dates exist; other saved versions remain explicit-version/ID accessible. Supersedes earlier November-only/July-unregistered current-state guidance, preserving that history. [Report](../research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/REPORT.md) · [IDs, hashes, runs and reviews](../research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/series_manifest.json) · [Worldviews text](../research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/WORLDVIEWS.txt) · [Verification](../research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Comparison limit: the old five v13final refinements used Sol; model/harness differences and stochastic variation confound a pure prompt-effect estimate. Increased counts are not independent causal discovery. Native verbosity remains above the soft whole-card target in several outputs.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T07:11:41.163970+00:00 — Gold v2.5.15 series through July 2025 prepared
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User requests every scheduled cutoff through July1,2025inclusive. Seven dates: Jul/Nov2023,Mar/Jul/Nov2024,Mar/Jul2025. Reuse accepted Julyv15 source-reviewed research result via a new publication-acceptance record (no artifact mutation/inference), and existing registered Novemberv15. Five new runs freeze currentsettings198, unchanged v15prompts/auditv2/harness1.18, Backgroundv4r2/sharedloader, ZCodeGLM-5.3Max/128000 via existingRelay/Python. Counts60/52/72/218/358; complete payload/local records byte-identical to their v13baselines. No fixed historical runner, topic roster/count or backend fallback. Shared Relay admission inherited, no separate pilot/concurrency cap; five independent jobs may run concurrently. Drafts see original sources only; all refinements bind the accepted strictly earlier November2023 reference; final audit must compare adjacent accepted cutoffs before publishing new results. Preserve every model attempt and old snapshot. No new services/downloads/headlinejudging. [Batch/runs](../research/worldview_construction/gold/gold_v2515_historical_through_20250701_glm_max_20261203_v1/batch.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T06:59:23.839419+00:00 — November 2023 v2.5.15 retains the attributed unmeasured haven driver
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: does the general attribution/size distinction resolve the earlier Hamas-case omission? User-authorized November1,2023build,May1six-month start, unchanged July-tested v15prompts/auditv2/harness1.18, identical69v4r2/sharedloader records to v14baseline. GLM-5.3Max construction and refinement bothreturn2cards versus v14's1: monetary policy/yields/USD and geopoliticalhaven demand.448653 is attributed_unmeasured in the independent draft, before feedback; the attack appears only once in source text, absent from general instructions. No named keep/drop or topic-count command. Julyv15 earlier researchcopy supplies nonbinding continuity only after draft;26sharedsources/fourcandidate-level flags resolved. No same-cutoff v14 or future worldview sent.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Source review accepts the distinct haven path with one higher reopening, unknown magnitude/instrument/window/persistence, no measured portfolio flows or observed energy/rate offset. Monetary reactions preserve$10NFP decline,0.6%last mark (notdecisionreturn), levels versus returns and unknownCPI/JOLTSsurprises. Five gap candidates lack attributed global responses. Local11worldview/4auditedits preserve all model topic/candidate choices and native artifacts. Narrative compression remains weak (native480→517and335→338words); edited copy is source-qualified, not an entirely automatic model result. One execution and baselineharness1.16/65536vs1.18/128000 prevent isolatedprompt-effect or predictive-quality claims.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2GLM calls,0caps/429/fallback,20556prompt/72726completion/8192cached fields,currencycostunreported,13.8minmodelspan/17.9minthroughverification. Existing51targetedharnesschecks carried forward; actualschema/frozen/source/grouping/omissiongates pass.14liveMCPcalls/all4modes,5oldv14IDs,532protectedfiles unchanged. Registered `gold/gold-light-worldview-v2.5.15-source-reviewed-v1_cutoff_2023-11-01_d3dc89ee86b6`; v15 default under standing build-completion rule, onlyNovemberpublic; Julyteststillunregistered. Oldcutoffs require explicitolderfamily/ID; no services/downloads/judging. [Report](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/REPORT.md), [comparison](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/comparison.json), [independent draft proof](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/independent_draft_assessment.json), [text](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/WORLDVIEW.txt), [usage](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/usage_summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T06:38:11.051888+00:00 — Gold November 2023 v2.5.15 build prepared
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User-authorized construction for May 1–November 1, 2023 exclusive, unchanged v2.5.15 prompts/public schema5.4/private auditv2/harness1.18, ZCode GLM-5.3 Max via existing Relay/Python API, output128000 and no backend fallback. Backgroundv4r2/shared loader freezes60include+9uncertain; complete evidence payload and local source records byte-identical to v14November. Original448653 is present. No topic-count/retention command; independent construction sees only original sources. Earlier Julyv15 reviewed research copy may supply nonbinding continuity after drafting; same-cutoff v14 and future views remain local comparisons only. Gold-scoped settings196 selects the July-tested v15 constructor; current publication staysv14 until source acceptance, then standing accepted-build rule registers/promotes the new dated view. July remains research-only.357prior review/frozen files protected. [Protocol](../research/worldview_construction/gold/gold_v2515_20231101_glm_max_20261203_v1/build_protocol.json), [bundle](../config/worldview_construction/worldview_light_v2_5_15.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T06:22:55.166175+00:00 — July2023 v2.5.15 eligibility test: one topic remains defensible within frozen evidence
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: did rejecting clearly attributed but unmeasured responses cause the single monetary card? User-authorized one-window GLM-5.3Max test, Jan1–Jul1,2023exclusive, identical60Backgroundv4r2/shared-loader records. v15/harness1.18/auditv2 separates attribution from magnitude, preserves process grouping and flags missing-size exclusions. Both independent draft and refinement return1card, as v14. ECB417743 explicitly becomes attributed_unmeasured but was already inside the monetary card;7nonmonetarygap candidates have no attributed global response, not merely absent magnitudes. No topic-count command or earlier/later worldview sent; baseline read locally only. This narrow test supports July's one-card packaging, not global completeness or demonstrated coverage improvement. The earlier haven448653 case is outside this cutoff and was never supplied.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Native refinement corrected drafterrors but remains447narrativewords, and key stance/window caveats sitoutside mechanism. Separate source-reviewed copy logs12worldview/3auditfield changes, no model topic/disposition changes; one portable inflation alias repair. Source/grouping/omission gate accepted researchcopy, not predictivevalidation. Exposed lexicalpanelsraw11/24+4/8→reviewed12/24+4/8 include out-of-scopeeconomicgaps and remain development checks.2GLMcalls complete,no429/caps/fallback;18536prompt/81959completion/8192cached tokens, costunreported,14.6min modelspan/20.7min throughreviewverification.43expandedtestsplus8earliercompatibilitychecks pass;196protectedhashes/allstandingworkflowresources unchanged. Candidate194frozen thenrestored195 beforeprocessing; currentconstructor/MCPdefaultv14, no registration/services/downloads/headlinejudging. [Report](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/REPORT.md), [comparison](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/comparison.json), [native/refined/source-reviewed provenance](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/test_protocol.json), [usage](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/usage_summary.json), [text](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/WORLDVIEW.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T06:00:42.535776+00:00 — Gold v2.5.15 July2023 research test prepared, not executed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Parentv2.5.14 retained. New construction/refinement prompts separate clear attributed but unmeasured Gold responses from muted/unclear evidence; no prescribed topics/counts. Public schema remains5.4; private auditv2 adds independent mechanism support, attribution clarity, magnitude availability and contrary IDs; omission/equal-treatment flags and sealed review. New frozenharness1.18/construction_v19, sharedRelay/PythonAPI, ZCodeGLM-5.3Max, output128000.16offline tests pass. Jan1→Jul1,2023exclusive, Backgroundv4r2/sharedloader,43include+17uncertain. Evidence payload AND local source records byte-identical to acceptedv14July. Candidate selection194 existed only for snapshot preparation; standingconstructor/default restored to v14(settings195) before inference. User requested test only; no publication/default change authorized. Actual output pending. [Protocol](../research/worldview_construction/gold/gold_v2515_july2023_glm_max_test_20261203_v1/test_protocol.json), [bundle](../config/worldview_construction/worldview_light_v2_5_15.json), [runner](../worldview_create/construction_v19.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T05:47:35.126865+00:00 — Gold v2.5.14 GLM grouping pilot accepted and MCP verified
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Parent v2.5.13 and all original outputs preserved. Construction/refinement v2.5.14 adds six balanced synthetic examples with decision reasons, primary-process grouping, uniform discovery/inclusion separation, private family/candidate/shared-episode audit, strictly earlier-cutoff exact-source feedback and final hash-bound grouping acceptance. Public schema remains v2.5.4. Five six-month Background v4 r2/shared-loader builds completed with ZCode GLM-5.3 Max only; no Sol fallback. Actual frozen pilot harness v1.16/construction_v17. Source-qualified local review preserved final model topic IDs/counts; one extra June GLM source correction reconsidered demand attribution without prescribing topic drops. Topic counts 1/1/1/7/5. Shared 448653 is gap/indeterminate in both Nov2023/Mar2024; three other candidate-level flags have documented nonblocking resolutions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+13 actual GLM requests: 10 complete, three terminal 65,536-token caps; complete local recovery or audited same-GLM 128,000-output continuations, with all attempts/frozen inputs preserved. One failed local preparation made no API call; no provider429. Reported token fields 146651 prompt/750507 completion/137472 cached, currency cost unreported; 60.6min model span/78.1min through verification. 28 initial checks plus three normalization tests pass; five native-response normalizer replays. Future selected harness v1.17/construction_v18 adds deterministic private-shape recovery and default128000 output; offline/replay verified only, zero inference under that successor. Gold settings now revision193 after scoped publication pin updates; pilot settings remain187.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+39 live MCP calls pass: five snapshots/all four public modes, 11 prior exact IDs, 175 unchanged protected files, keyword-field/private-audit exclusion, reaction-summary projection, source/grouping gates and other-workflow/instrument preservation. Accepted family light-worldview-v2.5.14 is now default under standing promotion instructions. Only five pilot cutoffs exist: date-only intermediate requests choose the latest eligible pilot (2025-10-20 selects Mar2024); use explicit older family/ID for other saved cutoffs. No service changes/restart. More auditable grouping is established, not independent recall/predictive superiority. Early evidence identical but old March refinement used Sol; 2026r2 adds51/50 sources, so no isolated prompt-effect claim.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Report](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/REPORT.md), [IDs/provenance](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/series_manifest.json), [usage](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/usage_summary.json), [verification](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/verification.json), [prompts](../config/worldview_construction/worldview_light_v2_5_14.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T04:47:39.001863Z — v2.5.14 GLM pilot: two source-accepted, three stages pending
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+July/Nov2023 final reviewed copies accepted (one card each), not yet registered pending whole-batch consistency. March2024 GLM refinement running against November preceding-cutoff audit; June2026 refinement running against latest completed July2023 reference, with final adjacent-pair audit required. October2026 construct hit terminal65536cap with no usable economic JSON; explicit128000-output sameGLMMax continuation on byte-identical frozen inputs is running. InstalledGLM5.3 last option permits128000, context1m; global defaults still65536. June cap response contained complete worldview/families/candidates; only complete overlap objects recovered locally for planned refinement. Native schema variants (noncard overlap notes, trigger string/list) recovered without changing topic decisions; raw responses preserved. Candidate harnessv1.17/construction_v18 adds deterministic audited normalization, three new safetytests plus five native-response replays pass; remains unselected while frozen jobs run. No Sol, services or publication changes. [Checkpoint](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/batch.json), [same-backend continuation](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/prepare_larger_output.py), [normalization replay](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/normalization_replay.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T04:22:33.724724Z — Gold v2.5.14 grouping pipeline prepared, GLM pilot authorized
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Parentv2.5.13 retained. New construction/refinement prompts include primary-process boundaries, six balanced synthetic worked examples with decision reasons, and one explicit discovery-versus-inclusion rule. Public schema remains5.4; new private grouping-auditv1 and harnessv1.16/construction_v17 add family/candidate validation, exact-source preceding-cutoff feedback and mandatory final grouping acceptance.28offline checks pass; model quality untested. User-authorized five-window GLM-5.3Max pilot: Jul/Nov2023,Mar2024,Jun/Oct2026. All new preparations bind Backgroundv4r2/shared loader; baseline input identity will be measured, not assumed for old r1 views. Gold-scoped settings187 selects new workflow; other workflows/instruments/default publication remain unchanged pending acceptance. No model requests or services from promotion. [Batch](../research/worldview_construction/gold/gold_grouping_v2514_glm_max_20261203_v1/batch.json), [bundle](../config/worldview_construction/worldview_light_v2_5_14.json), [runner](../worldview_create/construction_v17.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-03T04:00:27.529039Z — Gold topic grouping audit reveals cross-snapshot inconsistency
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User-requested read-only comparison of11series snapshots. Most retain data/decisions/guidance as one monetary card, but June2026 separates dollar sentiment and haven/energy paths; October2026 merges those paths again under the same GLM/v2.5.13. Source448653 identical in Nov2023 and Mar2024 (Gold begins higher after Hamas attack) qualifies a November GLM haven card but fails March Sol material-reaction eligibility; March GLM draft had kept it. Context/model confounded, no isolated model-effect claim. Prior review missed comparative granularity/eligibility consistency. Recommend stable family IDs, explicit split/merge reasons and shared-episode acceptance checks; no automatic topic count or named keep/drop instruction.0models, no saved worldview/publication changes. [Comparison](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/packing_review_v1/REPORT.md), [details/hashes](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/packing_review_v1/review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T21:37:06.702429Z — Historical Gold series completed with approved Sol fallback
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Approved six-month lookback/four-month steps, first cutoff Jul1,2023. Seven new cutoffs Jul/Nov2023, Mar/Jul/Nov2024, Mar/Jul2025 use sealed Backgroundv4r2 and shared-reader frozen inputs,60/69/60/52/72/218/358 sources.25 retained topics/106 stored observations, not independent episodes. v2.5.13/harnessv1.14/schema5.4; GLM-5.3 Max/ZCode Python transport primary.14GLM attempts:8complete, five terminal65536-token caps, one provider429/code1302 recovered by one bounded same-backend retry. User-approved Sol6.1Medium supplied five unresolved final refinements on identical frozen evidence;5/5complete, explicit per-stage lineage. Completed GLM results and partial attempts preserved; no blind replay. A local pre-dispatch import failure made no inference request. No comparative model-quality claim from this recovery exercise.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Final source review preserved model topic choices; local portable keyword repairs within retained mechanisms sealed as saved reviewv2, with no causal additions or named keep/drop directives. Earlier sparse windows retain fewer mechanisms under the general reaction-evidence criterion; absent responses do not prove absent effects.45live MCP calls pass; all4public detail modes keyword-free, summaries survive.103older artifact files exact. Four later approved views reused at actual Oct20,2025 / Feb20,Jun20,Oct20,2026 cutoffs, no relabeling; first remainsv2.5.10. Global backend/default prompt unchanged. GLM reported136294prompt/694795completion tokens; Sol182617/27817, subscription currency cost unreported.44.5min model-execution span,53.0min through verification. Retrospective research reference, no independent predictive validation; local prices, levels, inventory/valuation and incomplete windows remain qualified. [Report](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/REPORT.md), [series/IDs/models](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/series_manifest.json), [usage](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/usage_summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T21:24:46Z — gold-success-metrics-v1 completed, modest score gains remain inconclusive
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TACR original Gold model payoff classifier (>+2% success, <-1% failure, inclusive
+
+
+
+
+
+
+
+
+neutral), separate from prior return regression and published headline judging.
+
+
+
+
+
+
+
+
+Frozen generic prompt, original IDs/text only, preceding local weeks; GLM-5.3 Low
+
+
+
+
+
+
+
+
+through shared Relay. All975 messages reconciled,137 covered windows/10 empty.
+
+
+
+
+
+
+
+
+Parent283 total attempts including a separately sealed rate continuation:282
+
+
+
+
+
+
+
+
+HTTP200, one explicit429/1302 rejection. About20.7min processing;117877 prompt,
+
+
+
+
+
+
+
+
+236995 completion tokens reported; monetary cost unmeasured. Local reconciliation
+
+
+
+
+
+
+
+
+retains original echoes, exact evidence mappings and ordinal scores; handles
+
+
+
+
+
+
+
+
+numeric-ID JSON syntax, punctuation/hashtags/omission fragments and one literal
+
+
+
+
+
+
+
+
+source-bound PRODUCTION→PRODCTION correction. No uncertain request was replayed.
+
+
+
+
+
+
+
+
+Targeted source-only checks still find certainty/remaining-pressure ambiguity.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exposed research18/later8 OOD Brier0.8908/1.0729 becomes0.8486/1.0157 with news;
+
+
+
+
+
+
+
+
+paired intervals include zero. Action-only research0.7029 is stronger; both OOD
+
+
+
+
+
+
+
+
+variants make zero failure argmax predictions and correctly identify zero success
+
+
+
+
+
+
+
+
+argmax events. Complete retrospective research, inconclusive utility, no promotion.
+
+
+
+
+
+
+
+
+Source/checkpoint vintages and historical live availability remain uncertified.
+
+
+
+
+
+
+
+
+Active judge/worldview selections and services unchanged; mandatory snapshot usage
+
+
+
+
+
+
+
+
+metadata updated by processing. Published7-field judge quality is not tested here.
+
+
+
+
+
+
+
+
+[Report](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/research/gold_news/gold_success_news_v1_20261202_reconciled/REPORT.md), [reconciliation](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/research/gold_news/gold_success_news_v1_20261202_reconciled/reconciliation.json),
+
+
+
+
+
+
+
+
+[verification](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/research/gold_news/gold_success_news_v1_20261202_reconciled/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T21:24:41Z — Historical batch recovery and three accepted snapshots
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User explicitly authorized Sol6.1Medium only for unresolved stages after bounded GLM recovery, retaining completed GLM artifacts and per-stage lineage. Batch observed one provider429/code1302 (same-backend audited retry completed) and five terminal HTTP200/max_tokens65536 failures, not an account outage. Local complete-topic recovery preserved partial July2024/July2025 construction responses without replay. July2024 final GLM draft also retained unresolved local/mild-response eligibility issues. Two2023 GLM snapshots registered (1/8 and2/9 topics/observations); Mar2024 GLM→Sol result registered (1/5), with all stage identities explicit. Four other Sol stages running on identical frozen inputs. Recovery packaging repaired stale installed CLI path and local import/interface issues before successful native dispatch; failed preparation folders preserved. CurrentCLI0.171.0-alpha.13.2 verified under shared Relay, no service management. [Batch checkpoint](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/batch.json) · [Relay diagnosis](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/relay_diagnosis.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T20:42:31Z — Seven historical Gold worldview constructions started
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User approved the seven-new/four-reused plan. All seven fresh settings/runtime/input snapshots prepared with v2.5.13, GLM-5.3 Max/ZCode Python transport and Background r2; current shared loader gated originals and froze archive/selected eligibility. Source counts 60/69/60/52/72/218/358 for Jul/Nov 2023, Mar/Jul/Nov 2024 and Mar/Jul 2025. Settings174 changes only Gold construction's Background reference from r1 to r2. Seven finite construct jobs dispatched through existing Relay; no services started. Existing snapshots hashed for preservation, four later GLM IDs explicitly retained. Next: per-draft factual source/retrieval review, refinement, final source review and accepted registration. [Durable batch checkpoint](../research/worldview_construction/gold/gold_historical_glm_max_20261202_v1/batch.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T20:38:56Z — Revised Gold plan: six months, four-month steps, GLM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User replaced the proposed quarterly plan with six-month windows every four months and GLM; clarified that the first full-window cutoff is Jul 1, 2023. Plan only, no inference authorized/started. Seven proposed new v2.5.13/GLM-5.3 Max ZCode builds through Jul 1, 2025, explicitly binding Background r2. To honor avoiding rebuilds, propose reusing existing Oct 20, 2025 and Feb/Jun/Oct 20, 2026 GLM snapshots for the nearby remaining four grid slots. This date-cadence exception is explicit and still subject to the user's plan acceptance: strict first-of-month targets would require eleven new builds because none exactly matches existing cutoffs. Preserve actual snapshot hashes/cutoffs; October 2025 retains v2.5.10 and needs its exact-ID/version binding. Source counts recorded; no downloads/settings/publication changes. [Revised plan](../research/worldview_planning/gold_20230101_20261202_four_month_v2/plan.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T20:29:56Z — Proposed quarterly Gold worldview windows on expanded Background
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read-only audit of sealed v4-evidence-v629-v35-20230101-r2: 1,098 include/358 uncertain/4,366 exclude, Jan 1, 2023 inclusive to Dec 2, 2026 exclusive. Six-calendar-month lookback with a three-month step yields 14 proposed cutoffs, Jul 1, 2023 through Oct 1, 2026. First six windows have 52–69 include+uncertain sources; recent windows are denser. Counts are records, not independent episodes or reaction quality. Proposed pilots Jan 1, 2024; Jul 1, 2025; Jul 1, 2026, with a same-cutoff Jan 2024 twelve-month sensitivity comparison (122 records versus 62 for six months). Following-quarter evaluation keeps test news after each cutoff; overlapping construction windows are dependent and reconstruction is retrospective. Active constructor still pins old r1 covering Mar 2025 onward; any authorized historical builds must explicitly bind/freeze r2 and use shared-loader eligibility. No model calls, downloads, settings changes or builds. [Counts and proposed periods](../research/worldview_planning/gold_20230101_20261202_quarterly_v1/periods.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T20:23:39.417466+00:00 — Gold aliases verified inFeb1–May1,2024window
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Candidatev3.5/profilev3.0 recognizesXAU/XAUUSD/XAU/USD,bullion,precious/yellowmetal,Russiangoldstems,GC1!,GLD/GLDM/IAU/SGOL. Shared-reader and liveMCP checks:20XAUfamilyraw(18withoutliteralGold)→15digest+1duplicateexcluded→4judged(1include/3exclude). Selected494600Mar21ETF/centralbankbuyingreport. All20matchreferencepattern. Preciousmetal3raw/2include,yellowmetal1/1include;otherconfiguredgroups0inwindow. StandaloneGC_F/GC=F/$GCnotconfigured:2GCvariantsfound,only1unmatchedeligible484528Feb5generalstockrecap,nousefulGoldfact. NoadditionalunmatchedvariantfromcheckedXAUcurrency/ETF/GoldUSDlists. Countsnotadditive;candidate/promptaliaslistsdistinct,ETF-onlymappinguntestedbecause0sources. No actualalias-drivenmaterialomissiondemonstratedinthiswindow;notuniversalaliascompleteness.0models/downloads/settingschanges. [Audit](../research/background_reviews/gold_alias_audit_20240201_20240501_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T17:53:14.486098+00:00 — Published1098-message Gold Background and verified live default
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User explicitly authorized publication. Versionedv2publisher CASselectedimmutablev4-evidence-v629-v35-20230101-r2,retainingpreviousv4r1(652)inregistryhistory. ScopeJan1,2023–Dec1,2026;5822judged/1098include/4366exclude/358uncertain,0pending. Pipelinecandidatev3.5/runner2.1,promptv6.2.9/fullGLM-5.3Low. ExistingliveMCPget_asset_background with omittedversion returnsall1098exactsourceIDs/originaltext/originaljudgmenttimes,completecoverage,duplicatecountavailable;0newmodels/downloads/restarts. Publicationtime is distinct from preserved source/judgmenttimes. No activeworkflow/frozenrun/explicitconstructorjudgebindingsmodified; oldartifactsretained. [Live verification](../research/mcp_checks/gold_background_1098_published_20261202_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T17:45:44.461140+00:00 — Gold high-recall2023–2026 processing complete, publication-ready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User-authorized v3.5/profileGoldv3.0 andrunner2.1 completed5822sources overJan1,2023→Dec2,2026exclusive:4339exact cached judgments reused,1483newjudged. Combined1098include/4366exclude/358uncertain;new214/1111/158;0pending/holds. Old884includes(all652published+232historical)preserved;0cachedAPI submissions.31checks pass; original IDs/text/date/hash and reused decisions/request/availabilityexact.82HTTP200requests,581.86s,reported140754input/86899output/84480cache-readtokens; monetarycostunmeasured. One seedIDfix+6post-plan corrections resolvedtechnicalcases;314newweekendquote-boardsall excluded. Recovered targetmechanism events verified; semanticspotcheckonly. ExactfullGLM-5.3Low/payloadallowlist audited. v2publisherdryvalidationpasses:accuratepipeline/lineagetags,currentpublished652unchanged,new1098immutableconsolidationready; no fullLLMrebuildneeded. Goldonly readinesspromotion173/169 recordscompletedstatus; runactuallyusedfrozen172/168,originalsunchanged. No publication/service/worldview rebuild. [Report](../worldview_judge/results/gold/background_v629_high_recall_20230101_20261201_glm53low_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T15:45:54.516089+00:00 — Gold candidate-gate impact on2025/2026, offline
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Frozen active profilev2.9/candidatev3.4 and sharedloader; no inference/flagchanges.2025:1978→2625candidates(+647,+32.7%);2026Jan1–Dec1:1430→1862(+432,+30.2%). Both3408→4487(+1079,+31.7%). Exact published652scopeMar2025→Nov4,2026:3035baseline matches all3035savedjudgedIDs;proposal3986(+951,+31.3%),0additionalalreadyjudged,all652includesretained. Reuseoldjudgments,only951newwouldneed48batches20. Countdeltaisnotselecteddelta. Representative manualscreen confirms omittedChinaimportquotas,tariffexemptions/shipments,Goldfundflows,Turkey58tons soldORswapped921435,Indiaimportcurbs956603,Korea$250mGoldETFbuy1017554 andChinaquantitychanges. Some themesalreadycovered (13includedAug7–11,2025tariffreports). Noise substantial:85/647extra2025 and219/432extra2026carryweekendquote-boardmarker;35extraresultfromremovingnonpricesubjectguard. Retainingthatguard alone wouldyield2614/1838. Allcounts exhaustive; semanticinspection representative,not1079independentqualitylabels. Recommendhighrecallroutebutjudgeadditions,keepcurrenteligibility/promptandavoidpredictingselectedgain. Snapshot/copiedloader/profile/sourcehashesverified;currentdefaults/publicationunchanged. [Report](../research/background_reviews/gold_candidate_gate_2025_2026_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T15:35:08.763481+00:00 — Gold low-count manual audit: upstream coverage omission confirmed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Reviewed all281LLMexclusions+14uncertain,all125asset-referenced pre-LLM rejects,29Gold-reference duplicate/anchor pairs for Jan2023–Apr21,2024 v3.4/v6.2.9/fullGLM5.3Low.51digest exclusions only sampled,79includes/no-reference corpus not exhaustively audited. Major finding: brittle candidate movement OR(mechanism AND development) cue gate rejected42quantifiedfundflow reports and9other material action/response candidates,plus12borderline. Misses includeRussia3.63t sale373021,Chinaquantityreservechange414677/430626,Turkeyimportquota430622,sanctions453257,Goldresponse498139. These are candidate-admission findings,not automatic includes.3LLMexclusions recommendrestore395109/461166/497439;2outcome-bearing after headlines need boundaryclarification423981/493854.3priority fuzzy pairs414685/421464/441533lose addedGold facts. Recommend retaining shared eligibility then judging all499asset-references vs374(+125,+33.4%,19→25batches),with versioned duplicate material-addition guard and small whole-source/release-outcome prompt clarification. Finalincludecountunknown;79shouldnotbeacceptedcompletecoverage. Prior0changedflags meant policy-equivalent execution,not coverage quality; earlier736reviewwasLLMonly. No production changes,classification edits,publication or newmodelcalls. Originalrunhashes unchanged. [Review](../research/background_reviews/gold_v629_20230101_20240421_manual_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T15:28:44.484740+00:00 — Gold Background Jan2023–Apr2024 extension completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User authorized new-history processing. Active promptv6.2.9/fullGLM-5.3Low, candidatev3.4/profileGoldv2.9, frozenBackgroundrunner2.0; run-only supportedrunner projection/demandceiling10 preserves economic choices and sharedRelay8/10.135875raw→121693eligible→499assetreferences→374candidates. All374judged:79include/281exclude/14uncertain,0pending/holds.19HTTP200requests (seed+18initial),158.41s,reported35961input/21308output/18432cache-readtokens; monetarycostunmeasured. Actualoutboundfullmodel/loweffort and numericID+textallowlist checked; originalID/text/time/hashes and seals exact, nooverlap with adjacent April22run. Technical validation, no independent semantic audit. Settingsusage recorded by runner; no defaults/publication/servicechanges. [Report](../worldview_judge/results/gold/background_v629_20230101_20240421_glm53low_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T15:22:22.630913+00:00 — New 2023–early2024 MarketFeed history filtered and ready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User authorized digest filtering/deduplication. Replayed724848fullchannel rows with unchanged structuraldigestv2/Fuzzy80%/120m, explicit backfill driver;347.52s preparation.135875new historical rows→121693eligible/13874duplicates/308digests (2023:99741/12125/190;early2024:21952/1749/118).135897new flags include22recenttail;0existing decisions/references changed. Archived previous flags/state/runtime; atomic prefix+policy verification, full audit0missing/stale/orphan, pending/fences0. Other channel flags/state/runtime exact. Shared load_messages validates full new-history ID/text inventory; live MCPfiltered count121693 matches with0downloads and newbuildvisible without restart. No LLM/default/publication/service changes. [Report](../research/filters/marketfeed_from20230101_reconciliation_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T15:12:45.287178+00:00 — MarketFeed 2023 acquisition complete after user restart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Live MCP floor2023-01-01 confirmed; resumed saved finite acquisition through existing endpoint.112056raw2023messages acquired in53weekly chunks, all53fetched counts exactly match datetime SQLcounts;365days nonempty. Priorphase23819early2024rows retained. Continuous coverage2023-01-01→2026-12-02T15:11:57Z,tailrefresh19messages,totalMarketFeed724848,quick_checkOK,fences0,gaps0. No LLM/publication/service management. Standard filter state reconciliation_required after historical inserts; reconcile before eligible preparations. Deleted/non-text/inaccessible posts not independently reconstructed. Partial-phase evidence preserved. [Completion audit](../research/downloads/marketfeed_from_20230101_20261202_v1/completion_audit.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T14:49:50.465019+00:00 — MarketFeed Jan2023 request: 2024 gap filled; restart required for 2023
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User requested history from2023-01-01. Live list_channels reveals server floor2024-01-01, settings loaded once at startup. Changed only config.yaml MarketFeed history_start to2023-01-01; semantic compare confirms all other settings unchanged, previous config/hash retained. No service managed. Existing MCP downloaded23819raw messages Jan1–Apr21,2024 in16weekly requests plus zero-message tail closure. Continuous coverage fromJan2024,612770raw within frozen cutoff,quick_checkOK,fences0,cachedchecksfetch0. Remaining2023calendar year blocked by running floor until user restarts MCP. Resumable finite script rechecks floor/coverage; no LLM/publication. Historical filter reconciliation remains required before new eligible-input preparations. [Checkpoint](../research/downloads/marketfeed_from_20230101_20261202_v1/README.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T14:42:29.986015+00:00 — Historical MCP completeness audit, all 112062 rows
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apr22,2024–Feb28,2025: running MCP returned all112062raw messages in113cursor pages, exact IDs/order/original text vs read-only SQL;0omitted/duplicate IDs,0downloads/models/service management.45weekly fetched totals match actual datetime counts, coverage continuous,0empty days,0download fences,quick_checkOK. IDspan112559 contains497absent IDs in264gaps,largest2; reasons not source-verified. No evidence of page/downloadcap; cached agreement does not independently prove Telegram completeness. Found weekly fractional-bound lexical count defect:522727(Japan bank lending) stored atSept8 23:59:59Z but omitted by23:59:59.999999Z SQLpreview; no acquisition or Gold-candidate loss. Production unchanged. [Evidence](../research/mcp_checks/marketfeed_20240422_20250228_completeness_20261202_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T14:37:43.955423+00:00 — Manual review of 736 historical Gold Background exclusions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All 736 excluded original candidate texts from Apr22,2024–Feb28,2025 read in full against v6.2.9/full GLM-5.3 Low. Recommend 3 include (524427, 533311, 563762), 4 uncertain (513600, 535977, 538543, 584944), retain729 exclusions. Misses: retrospective price explanation inside forecast/anticipation-led text and explained flatness after strong jobs data. Proposed only:153→156 include,41→45 uncertain,736→729 exclude. Baseline accepted/uncertain, candidate retrieval and pre-LLM eligibility exclusions not audited. This is assistant assessment, not independent human labeling or external source verification. No inference, dataset/prompt/default/publication changes. All736 IDs/text hashes verified; original results/config hashes unchanged. [Review](../research/background_reviews/gold_v629_20240422_20250228_excluded_manual_20261202_v1/review.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T14:28:34.810625Z — Gold Background April 2024–February 2025 complete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User authorized historical processing after pre-run model confirmation. Active v6.2.9/fullGLM-5.3Low, candidatev3.4, batch20, supported frozenBackgroundrunner2.0 with run-only10demand ceiling and sharedRelay8/10.112062raw→99025eligible→930candidates, all930accepted after localJSON/corrections:153include/736exclude/41uncertain,0pending/holds. Exact IDs/text hashes match frozen inputs, actual model auditGLM5.3Low. Requestedscope Apr22,2024inclusive→Mar1,2025exclusive complete.0rawmessages in7m51s bridge to old saved dataset's first source time. Accepted descriptor and selectedJSONL saved; MCPpublication unchanged. [Verification](../worldview_judge/results/gold/background_v629_20240422_20250228_glm53low_20261202_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T14:10:58.702770Z — Historical MarketFeed eligibility ready for Gold preparation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+112062new archived messages April22,2024–Feb28,2025 recomputed with unchanged structuraldigest/Fuzzy80/120 across complete588885MarketFeed prefix.99025eligible,209digest,12828duplicate.0olddecisions changed; prior table/state archived; otherchannel exact. Fullaudit0missing/changed/orphan;sharedreader verifies. No LLM calls or Background selection. [Evidence](../research/filters/marketfeed_backfill_reconciliation_20261202_v2/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T13:44:07.885573+00:00 — MarketFeed history acquired from April 22, 2024
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User requested acquisition through running MCP.45 sequential weekly search_messages calls collected 112,062 messages through February28,2025inclusive. Full-window final call closed45 microscopic coverage boundary gaps with0additionalmessages. Verified SQLcount, continuous coverage into existing March2025archive and no active download fences. Earliest actual 2024-04-22T00:24:56Z. Historical insertion triggers reconciliation_required; new shared-reader preparations require audited filter reconciliation. No models or service management. [Verification](../research/downloads/marketfeed_20240422_20250228_20261202_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T13:29:05Z — TACR Gold-only OOD/news prediction pilot: baselines complete, scoring blocked
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User authorized testing available Gold background with OOD features for next-week
+
+
+
+
+
+
+
+
+Gold performance. New research-only gold-news-metrics-v1 prompt contains a fixed
+
+
+
+
+
+
+
+
+generic seven-driver worldview, ordinal directional/mechanism, persistence,
+
+
+
+
+
+
+
+
+priced-in, conflict and stress measurements plus exact evidence spans. No later
+
+
+
+
+
+
+
+
+worldview snapshot, saved LLM reason, OOD position or outcome is sent to extraction.
+
+
+
+
+
+
+
+
+Each planned request contains only messages from one preceding decision week.
+
+
+
+
+
+
+
+
+Backend GLM-5.3 Low; configured Gold Relay demand/admission retained. No inference
+
+
+
+
+
+
+
+
+has run: shared load_messages rejects current MarketFeed status stale while an
+
+
+
+
+
+
+
+
+owner-managed 2024 backfill advances (latest observed October7–13,35096 reconcile
+
+
+
+
+
+
+
+
+records). Do not clear the fence, rewrite flags or bypass the reader for this test.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Separate TACR baseline uses complete prior-week background coverage, March2025
+
+
+
+
+
+
+
+
+onward:31/47/63/76 earlier training weeks at the four frozen fit dates. Gold-only
+
+
+
+
+
+
+
+
+fixed ridge with8 OOD features versus historical mean;45 research/10 later weeks.
+
+
+
+
+
+
+
+
+OOD MAE2.702%/3.692%, mean2.718%/2.591%; direction55.6%/20% versus53.3%/30%.
+
+
+
+
+
+
+
+
+These are exploratory new baselines, not performance of the original hybrid.
+
+
+
+
+
+
+
+
+News-only and combined results remain pending. Ten chronology/isolation tests pass.
+
+
+
+
+
+
+
+
+New model calls/cost:0. No publication, selected configuration or service changes;
+
+
+
+
+
+
+
+
+one unprocessed workflow settings snapshot exists in the TACR output folder.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Status](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/gold_direct_news_v1/status.json),
+
+
+
+
+
+
+
+
+[prompt](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/gold_news_prompt_v1.txt),
+
+
+
+
+
+
+
+
+[settings](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/configs/gold_direct_news_v1.json),
+
+
+
+
+
+
+
+
+[baseline evidence](D:/PY/03_py_RUN.TACR/202603_ood_meta_V2/outputs/gold_direct_news_v1/baseline_summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T07:43:45Z — Empty selection is verified completion, offline only
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: can Gold Dec2[03:00,04:00)UTC advance after13 inputs yield no matching
+
+
+
+
+
+
+
+
+headline, without treating missing/unready data as empty? Baseline selected
+
+
+
+
+
+
+
+
+runner2.18 stops with No eligible headlines matched the worldview or direct Gold
+
+
+
+
+
+
+
+
+keyword rules. Saved reader retains13/13, literal routing matches0/13, frozen
+
+
+
+
+
+
+
+
+June20 worldview4afc61f3edbe and GLM-5.3 Low settings remain intact; no model
+
+
+
+
+
+
+
+
+protocol/runtime/checkpoint or dispatch exists. New versioned proof replays those
+
+
+
+
+
+
+
+
+exact rules from sealed settings and validates complete saved source/flag evidence.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Opted-in new preparations finish verified empty work automatically; an existing
+
+
+
+
+
+
+
+
+failed request uses durable local CAS/apply under the same identity. Isolated
+
+
+
+
+
+
+
+
+exact-case apply returns completed/coverage.complete with valid zero-byte normal
+
+
+
+
+
+
+
+
+artifacts, preserving raw count13 and all original failure evidence.80 offline
+
+
+
+
+
+
+
+
+compatibility checks and final22 empty checks pass; unchanged Wind Gate output
+
+
+
+
+
+
+
+
+verification accepts the clone. New model calls/cost:0; no semantic judgments or
+
+
+
+
+
+
+
+
+quality measurements. Production apply/live adoption remain separate. Existing
+
+
+
+
+
+
+
+
+active settings, recipes, Relay and services are unchanged.
+
+
+
+
+
+
+
+
+[Evidence](../research/mcp_checks/empty_headlines_20261202_v1/verification.json),
+
+
+
+
+
+
+
+
+[guide](../docs/agent_windgate_empty_headlines.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T06:18:02Z — Durable commit of topic repair, isolated verification
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: can Wind Gate consume the valid local repair of source1087635 without
+
+
+
+
+
+
+
+
+rewriting89 accepted judgments or reopening an exhausted3/3 budget? Implemented
+
+
+
+
+
+
+
+
+standalone external-headline-recovery-v1 over unchanged runner2.18/GLM-5.3 Low,
+
+
+
+
+
+
+
+
+judge2.9.16/validator2.9.1 and June20 worldview4afc61f3edbe. Baseline remains
+
+
+
+
+
+
+
+
+89/90 with Invalid topic names. New plan binds latest ownership, raw response,
+
+
+
+
+
+
+
+
+frozen prefix/reference/validator and complete source/accepted inventories.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Synthetic durable jobs and an exact production-job copy verify immutable merged
+
+
+
+
+
+
+
+
+90/90 output, unchanged original rows/checkpoint, crash/idempotency behavior,
+
+
+
+
+
+
+
+
+unknown/protected holds and actual receipt availability. The original model's
+
+
+
+
+
+
+
+
+Medium/positive conditional-threat assessment is retained, not re-evaluated.
+
+
+
+
+
+
+
+
+No new model calls/cost or inference-quality measurement. Production local apply
+
+
+
+
+
+
+
+
+was not performed; its read-only plan and authorization template are in the audit.
+
+
+
+
+
+
+
+
+Decision: durable local interface is available for separate activation and Wind
+
+
+
+
+
+
+
+
+Gate adoption. Exact validator-feedback prevention still needs its separate
+
+
+
+
+
+
+
+
+future runner; current defaults, recipes, Relay and services remain unchanged.
+
+
+
+
+
+
+
+
+[Verification](../research/mcp_checks/headline_recovery_20261202_v1/verification.json),
+
+
+
+
+
+
+
+
+[guide](../docs/agent_windgate_headline_recovery.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T08:11:03Z — Wind Gate verified-empty production completion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Agent-windgate independently passed80 upstream checks and84 downstream checks,
+
+
+
+
+
+
+
+
+plus exact isolated empty-output/coordinator handoff. Applied the original failed
+
+
+
+
+
+
+
+
+Gold03:00–04:00 UTC request
+
+
+
+
+
+
+
+
+`gold-jun20-reuse-online-v1-headlines-e8cd928a8392ec40c67f` through the public local
+
+
+
+
+
+
+
+
+completion action: raw13/filter-eligible13/routed0/accepted0/unresolved0, no model
+
+
+
+
+
+
+
+
+calls. Receipt74c9b9d3a150 available08:11:03.430279Z. All164 original files and
+
+
+
+
+
+
+
+
+forensic failure preserved. New downstream preparation opt-in is implemented
+
+
+
+
+
+
+
+
+separately, pending operator-managed worker switch. No service/default/Relay,
+
+
+
+
+
+
+
+
+publication, budget reset or trading action.
+
+
+
+
+
+
+
+
+[Operational evidence](D:/PY/202607_algo_llm/agent-windgate/runs/20261202_empty_headline_integration_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02T06:41:42Z — Wind Gate production local headline repair committed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Agent-windgate independently verified72 offline checks and the exact recovery
+
+
+
+
+
+
+
+
+plan, then applied the zero-inference local repair under existing operator
+
+
+
+
+
+
+
+
+recovery/online shadow authority. Request
+
+
+
+
+
+
+
+
+`gold-jun20-reuse-online-v1-headlines-f23929421be2deb56bc1` exposes90/90 through
+
+
+
+
+
+
+
+
+sealed receipt fd07d078f789, actual availability2026-12-02T06:41:41.998568Z.
+
+
+
+
+
+
+
+
+Original89 accepted rows, all948 original files, exhausted source1087635 and3/3
+
+
+
+
+
+
+
+
+corrections preserved. The unmodified Wind Gate adapter accepts the result;
+
+
+
+
+
+
+
+
+isolated coordinator repeated adoption retains receipt and rejects earlier clocks.
+
+
+
+
+
+
+
+
+No service, publication, default, Relay or trade action. Local recovery calls0;
+
+
+
+
+
+
+
+
+the already-authorized shadow worker may continue new catch-up calls separately.
+
+
+
+
+
+
+
+
+[Operational evidence](D:/PY/202607_algo_llm/agent-windgate/runs/20261202_headline_recovery_review_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-02 — Wind Gate topic-label exhaustion: offline recovery proof
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gold Nov30–Dec1 external cohort:89 accepted, source1087635 exhausted3/3 corrections.
+
+
+
+
+
+
+
+
+Frozen June20 worldview4afc61f3edbe, judge2.9.16, validator2.9.1, runner2.18,
+
+
+
+
+
+
+
+
+GLM-5.3 Low, backup disabled. All four completed answers selected the valid topic
+
+
+
+
+
+
+
+
+“Geopolitical escalation and safe-haven flows” and its subtopic “Equity and banking
+
+
+
+
+
+
+
+
+stress”; generic correction prompts omitted actual error/allowed values. Local
+
+
+
+
+
+
+
+
+candidate removes the redundant child only; reason/direction/kind/strength remain.
+
+
+
+
+
+
+
+
+54 offline checks passed and831 production frozen-file hashes verified, with all
+
+
+
+
+
+
+
+
+accepted records and consumed budgets unchanged. New model calls/cost:0; no fresh
+
+
+
+
+
+
+
+
+inference or measured quality improvement. Decision: candidate is viable for a
+
+
+
+
+
+
+
+
+versioned durable recovery extension, not active or committed. Current held row
+
+
+
+
+
+
+
+
+remains unchanged; no publication/default/service action.
+
+
+
+
+
+
+
+
+[Evidence](D:/PY/202607_algo_llm/agent-windgate/runs/20261202_stable_headline_recovery_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-01 — Wind Gate GLM opt-in and compact Background boundary
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Operator requested all new Wind Gate LLM calls GLM-5.3 and model interchangeability,
+
+
+
+
+
+
+
+
+with original prompt/pipeline/model identity retained per processed item. Added
+
+
+
+
+
+
+
+
+`windgate-gold-glm-v1` (headline GLM Low, backup disabled), additive selector/binding
+
+
+
+
+
+
+
+
+v2, reference-aware unattended runner2.18 and capabilities. Original named profile,
+
+
+
+
+
+
+
+
+v1 selector hash, active defaults and frozen jobs preserved. Construction remains
+
+
+
+
+
+
+
+
+unused/inherited. No service, publication or default promotion actions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read-only `background-view` verifies the canonical accepted snapshot within MCP
+
+
+
+
+
+
+
+
+and returns a2,813-byte deterministic projection plus original artifact hash and
+
+
+
+
+
+
+
+
+actual availability. The119,588,410-byte original and234,162-message audit remain
+
+
+
+
+
+
+
+
+MCP-owned; the view has its own hash and never replaces an accepted identity.
+
+
+
+
+
+
+
+
+Only explicit external_bound_background may be a hashed reference in2.18.
+
+
+
+
+
+
+
+
+71 focused tests passed with delivery disabled. The operator separately authorized
+
+
+
+
+
+
+
+
+agent-windgate live GLM processing through the existing shared Relay. The40-source
+
+
+
+
+
+
+
+
+Background recovery has completed under its prior finite extension; the optional
+
+
+
+
+
+
+
+
+local production audit now accepts the completed state without changing the saved
+
+
+
+
+
+
+
+
+pre-recovery evidence. No old unknown delivery or consumed allowance was reset.
+
+
+
+
+
+
+
+
+[Guide](../docs/agent_windgate_model_views.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-01T10:46:12Z — Background frozen recovery diagnosis, offline only
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question: can Wind Gate safely recover the 40 held sources in Gold Background
+
+
+
+
+
+
+
+
+`gold-jun20-online-v2-background-520793cb8c5cab1efcf4` without replaying accepted
+
+
+
+
+
+
+
+
+work? Frozen v6.2.9 / GLM-5.3 Low, scope 2025-12-20 through 2026-12-01T08:00Z,
+
+
+
+
+
+
+
+
+contains 1471 candidates and 1431 accepted decisions. Baseline frozen resume
+
+
+
+
+
+
+
+
+returns the partial summary; two correction outcomes label not_sent connect
+
+
+
+
+
+
+
+
+failures unknown. Complete request/result/source and all six child connection
+
+
+
+
+
+
+
+
+records prove safe pre-send for these exact requests, without model responses.
+
+
+
+
+
+
+
+
+Each exhausted its three-connection allowance; zero corrective submissions were
+
+
+
+
+
+
+
+
+consumed for those failures. New extension proposes one additional connection
+
+
+
+
+
+
+
+
+per batch under explicit new authorization, preserving cumulative budgets.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Isolated durable fixtures verify recovery and original-row preservation, saved
+
+
+
+
+
+
+
+
+responses, protected/rejected/unknown cases, crash holds and deduplication.
+
+
+
+
+
+
+
+
+Read-only checks also passed in the actual sealed parent runtime. No production
+
+
+
+
+
+
+
+
+recovery, model calls, cost or processing-quality measurement; no publications,
+
+
+
+
+
+
+
+
+defaults, services or Relay changes. Decision: interface is available; production
+
+
+
+
+
+
+
+
+activation remains blocked on explicit inference/additional-allowance authority.
+
+
+
+
+
+
+
+
+[Evidence](../research/mcp_checks/background_recovery_20261201_v1/production_plan.json),
+
+
+
+
+
+
+
+
+[guide](../docs/agent_windgate_background_recovery.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-18T23:20Z — June GLM worldview Judge run completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 GLM-5.3 Low completed 12,294 judgments and Sonnet 5.5 Low resolved all 140 held originals. All 12,434 selected headlines have valid outputs and final audits passed, with zero technical unresolved. Local export has 12,418 rows after 16 policy exclusions: 768 High, 3,399 Medium, 5,942 Low, 2,277 ungraded and 32 semantic pending. The Medium 2+ reprint queue contains 179 cases. Frozen scope June 20–October 19, 2026 UTC, prompt v2.9.16, preferred June GLM worldview hash 4afc61f3edbe. Export completed at 2026-11-18T23:19:27Z. Saved judgment fields, original texts and pool hashes verified. [Manifest](../worldview_output/gold_judge2916_glm2513_glm53_low_20260620_20261019_20261119_v1/manifest.json). Both June-period experiments now have validated local exports. MCP registration is pending.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-18T23:03:20Z — Selected Terra High review
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Purposive eight-item review of the June Sol/Terra Low dataset against frozen complete source texts and v2.9.16 calibration. All eight original text hashes verified. Agree High for 1039484 (official Fed hike projections), 1060315 (79-tonne official demand estimate versus 17-tonne historical average), 1023915 (record futures positioning increase), 983411 (reported loss-coverage liquidation), and 1005349 (attributed halt to strikes). Prefer Medium for 1023940 (taking note of tariff threat) and 1020927 (possible strikes assessed). 1008843 (army claims base damage) is borderline, leaning Medium, with weakly grounded energy/rates transmission. This sample cannot estimate overall precision. 950 of 1,250 Highs carry both conflict and rates topics; shared tagging requires no independent-vote interpretation. Review source grounding is distinct from external factual verification. [Full texts and decisions](../worldview_judge/results/gold/gold_judge2916_sol2513_terra61_low_20260620_20261020_20261119_v1/selected_high_review.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-18T22:55Z — Terra Low Judge with June Sol worldview completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Terra completed all 4,887 routed headlines at 2026-11-18T22:09:29.948125Z, about 29m46s after start. Exact IDs, original text, frozen Sol binding and Terra 6.1 Low provenance verified. Zero technical pending, holds or exhaustion. Counts are 1,250 High, 1,870 Medium, 1,056 Low, 133 semantic pending, 528 ungraded and 50 policy exclusions. Validated local export has 4,837 public judgments. 80 Medium reprint cases queued. 255 logical requests and 249 cache hits, with 2,985,856 cached input tokens; cost unavailable. [Manifest](../worldview_output/gold_judge2916_sol2513_terra61_low_20260620_20261019_20261119_v1/manifest.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-18T22:55Z — Terra Low Judge with June Sol worldview completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Terra completed all 4,887 routed headlines at 2026-11-18T22:09:29.948125Z, about 29m46s after start. Exact IDs, original text, frozen Sol binding and Terra 6.1 Low provenance verified. Zero technical pending, holds or exhaustion. Counts are 1,250 High, 1,870 Medium, 1,056 Low, 133 semantic pending, 528 ungraded and 50 policy exclusions. Validated local export has 4,837 public judgments. 80 Medium reprint cases queued. 255 logical requests and 249 cache hits, with 2,985,856 cached input tokens; cost unavailable. [Manifest](../worldview_output/gold_judge2916_sol2513_terra61_low_20260620_20261019_20261119_v1/manifest.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T22:04Z — June GLM worldview and GLM Low Judge run started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Separate frozen cohort alongside the Terra/Sol run. Same June 20–October 19, 2026 inclusive UTC scope, shared digest/duplicate filter, direct Gold fallback, prompt v2.9.16 and weekly Background v4. The exact preferred June GLM v2.5.13 snapshot (`4afc61f3edbe`) selected 12,434 originals versus 4,887 for Sol, so future quality comparison needs to distinguish matched IDs and worldview routing coverage. Same 67,035 eligible archive originals. GLM-5.3 Low primary and configured Sonnet 5.5 Low recovery via Relay, with per-source provenance. Current Gold workflow settings restored after freezing the dated binding. First seed running. Finite command exports a new local dataset only after full successful completion; MCP registration remains separate. [Run](../worldview_judge/results/gold/gold_judge2916_glm2513_glm53_low_20260620_20261020_20261119_v1/run/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T21:40Z — Terra Low Judge on the Sol June worldview started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Frozen window June 20 00:00 to October 20 00:00 UTC exclusive, 2026. Used the explicit published Sol Medium v2.5.13 worldview, June 20 cutoff, available 2026-11-18T21:10:32.490360Z. The current shared eligibility and Sol retrieval rules plus direct Gold fallback selected 4,887 headlines from 67,035 eligible originals. No source IDs overlap the prior v2.9.16 dataset ending June 19. New v2.16 harness integrates Terra 6.1 Low into the existing seed/Relay/checkpoint/correction workflow. Same prompt v2.9.16, batch cap 20, inherited 8/10 workflow settings and weekly Background v4. Freeze all execution resources, restore ordinary active Gold selection after preparation, then run Terra-only and preserve technical holds. Offline adapter tests passed. One historical Flash-fixture seed continuation test failed separately and was recorded in the Judge tracker. [Run](../worldview_judge/results/gold/gold_judge2916_sol2513_terra61_low_20260620_20261020_20261119_v1/run/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T21:25:17Z — Live optional-ID verification after restart
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-restarted MCP serves reader v5. Gold June 20 v2.5.13 requests return GLM without worldview_id and Sol Medium with its ID. Twelve live calls passed, including all four detail modes and three expected constraint errors; 106 protected hashes unchanged. Closes prior restart-pending status. No model calls, downloads or service management. [Evidence](../research/mcp_checks/worldview_optional_id_restarted_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T21:22:00Z — Verify identical dated requests with optional Sol snapshot ID
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 June 20, 2026 Gold requests can now retain identical asset/date/v2.5.13 fields, with optional worldview_id selecting the Sol Medium snapshot. Reader v5 rejects mismatched instruments, explicit construction families and future evidence cutoffs. Sixty-seven targeted tests passed in 9.17 seconds; seven in-process MCP reads of the real GLM/Sol snapshots passed with private-field exclusion in all four detail modes. All 106 protected snapshot/configuration hashes unchanged. Live server remains on v4: combined request rejected, existing GLM date and Sol exact-ID reads preserved. User restart pending; no inference, publication changes or service management. [Evidence](../research/mcp_checks/worldview_optional_id_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T21:11:41Z — Sol June comparison made available through MCP
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested a separately accessible Sol version alongside GLM. Final offline source review checked all 25 observations and mechanism summaries against 31 cited frozen originals. Accepted unchanged for research inspection, with raw routing gaps and unquantified/shared-reaction limits disclosed; no live judging approval or further inference. Registered Sol-labeled revision under the original v2.5.13 construction identity via the register-only helper. Seven live MCP reads passed, including private-rule exclusion in four detail modes. Existing GLM date preference and active settings unchanged. [Review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/final_review.json) · [Verification and exact ID](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/outputs/mcp_sol_medium_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T21:04:05Z — Clarified June keyword regression score interpretation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The frozen suite identifies 24 synthetic development examples: 20 expected any-topic matches and four expected exclusions. Sol's 18/24 comprises 14 positive routes and all four exclusions. Expectations span broader scope than some model-selected cards. Correct earlier "withheld" wording: the eight confirmation examples are previously exposed regression cases (four synthetic, four real), not fresh independent holdout validation. Numerical results and frozen artifacts are unchanged. [Clarification](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/keyword_checks_clarification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T19:34:09Z — Gold June GPT-6.1 Sol Medium comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same June v2.5.13 frozen 202-source Background v4 evidence, byte-identical Codex construction messages, six factual findings and six original routing examples as the Terra comparisons. Two completed Medium calls via the sealed exact-path Codex adapter and Relay 1.8.0. Schema-valid refinement returned seven drivers and 25 observations; Sol folded its separate dollar draft into other mechanisms without a topic-drop directive. Raw development matcher 18/24, withheld 4/8 and 8,772 archive nominations. Five of six real review examples routed; original CME margin slump 855763 still missed. Source caveats distinguish last marks, forecasts, overlapping catalysts and incomplete windows. Model-call time 369.7 seconds; 68,394 input including 9,856 cached, 16,366 output including 660 reasoning tokens. Cost and downstream Wind quality unmeasured. No editorial repairs or publication. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_sol_medium_comparison/COMPARISON.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T19:16:48Z — Gold June GPT-6.1 Terra Max comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same June v2.5.13 frozen 202-source Background v4 payload and Terra construction messages, factual review findings and six routing examples. Two completed Max calls through the sealed exact-path Codex adapter and Relay 1.8.0. Schema-valid refinement returned eight drivers and 24 observations, adding a currency card. Raw development matcher 14/24 and withheld 5/8, with 14,199 archive nominations. Missed original reviewed nomination 878134 and margin slump 855763; recovered reopening 978219. Model-call time 1,416.5 seconds. Codex reported 259,773 input including 200,448 cached, 76,788 output including 52,690 reasoning tokens. Max improves causal distinctions but leaves weak driver-specific rate examples and routing gaps. No publication, editorial repairs or Wind evaluation. Cost unavailable. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_max_comparison/COMPARISON.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T12:19:34Z — Gold June GPT-6.1 Terra Extra High comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Research comparison on same June v2.5.13 evidence, 202 Background v4 sources, byte-identical Terra construction messages, factual findings and six routing examples. First attempt resolved the workspace adapter and ran two Low calls; audit preserved and separated. Exact-path sealed adapter then completed two Extra High calls via Codex CLI and Relay 1.8.0. Schema-valid refinement retained seven drivers and 22 observations. Extra High separates margins and liquidation but keeps conflict channels together. Development 21/24, withheld 4/8 and 6,689 archive nominations versus original Terra Low 21/24, 7/8 and 7,476. Extra High adapter time 259 seconds, 66,828 input and 13,296 output tokens, zero cached input. Cost and downstream quality unavailable. MCP preference unchanged. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_xhigh_comparison_run2/COMPARISON.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T11:54:33Z — Gold June GPT-6.1 Terra comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Research-only matched v2.5.13 run for Dec 20 inclusive to Jun 20 exclusive UTC. Same 202 Background v4 inputs, system content, six routing examples and diagnostics as June GLM run2. Two Terra Low calls via Codex CLI and Relay 1.8.0. Six drivers and 17 observations after refinement versus ten and 49 before GLM's editorial edits. Terra refinement 21/24 development and 7/8 withheld versus 23/24 and 5/8. Archive nominations 7,476 versus 16,843. Terra adapter took 191 seconds combined, with 65,946 input including 9,856 cached and 9,939 output tokens. Different reasoning, CLI envelope and provider accounting limit causal comparison. Cost and downstream quality unmeasured. MCP preference unchanged. [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_terra_low_comparison/COMPARISON.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-18T11:36:15Z — Matched June Gold v2.5.13 rebuild
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Evidence payload matched accepted June v1 byte for byte. Model retained the same ten broad drivers, with reviewed reaction observations increasing from 38 to 40. Thirty-eight field edits qualified move windows, shared catalysts and rules. Raw refinement 23/24 development and 5/8 withheld; edited replay 24/24 and 8/8 on exposed cases. Two GLM-5.3 Max calls took about 21 minutes combined, excluding local review, and used 46,222 input and 89,815 output tokens. Cost unavailable. Default family unchanged; preferred June revision updated. No comparative Wind quality measured. [Review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4_run2/outputs/reviewed_v2/final_review.json) · [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4_run2/outputs/reviewed_v2/prior_comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T17:39:00Z — Gold v2.9.16 February-cutoff dataset completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Feb 21–Jun 19, 2026 inclusive UTC. All 12,993 candidates accepted: 12,893 GLM-5.3 Low in 716 logical requests, 100 Sonnet 5.5 Low in five backup requests via Relay. Zero technical pending. 801 High, 3,992 Medium, 5,945 Low, 2,174 ungraded, 36 semantic pending and 45 digest/policy exclusions. 358 Medium 2+ reprint candidates queued. Existing offline story rules used four February topic aliases and read-only prior context, returning five linked stories and two in-scope Highs with earlier reports. Every exported source ID, judgment and model binding matched its audited pool. The 12,948-row local dataset is contiguous with the prior v2.9.16 publication, with no overlapping IDs or UTC dates. Elapsed 1h 18m including backup; cost unavailable. MCP registration and Wind replay were outside the run. [Manifest](../worldview_output/gold_judge2916_world2513_20260221_20260619_20261116_v1/manifest.json) · [Audit summary](../worldview_judge/results/gold/gold_judge2916_world2513_20260221_20260620_20261116_v1/verified_summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T16:20:47Z — Gold v2.9.16 February-cutoff continuation started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Frozen scope Feb 21 00:00 to Jun 20 00:00 UTC exclusive, 2026. The prior v2.9.16 publication covers the full Feb 20 UTC day. The new run includes 108 routed headlines from the remainder of that week and shares no source IDs with the prior publication. The shared loader found 88,459 archived rows, 72,395 eligible originals, and 12,993 worldview/direct-Gold candidates (453 fallback-only). All 18 weekly Background v4 prefixes passed coverage checks. Bound the published Gold v2.5.13 Feb 20 snapshot by hash, repacking all 42 reviewed observations from eight topics in the prior impact layout. Prompt v2.9.16, active implementation of runner v2.15, GLM-5.3 Low via Relay in batches up to 20, Sonnet 5.5 Low recovery and the Medium 2+ reprint queue. The run's dated binding was frozen and active settings were restored. Continue through seed validation, judging, recovery and final accounting. [Frozen protocol](../worldview_judge/results/gold/gold_judge2916_world2513_20260221_20260620_20261116_v1/run/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T16:06:31Z — October 2026 Gold v2.5.13 construction and routing review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same prompt/harness as June with a shifted six-month window. Draft and refinement returned six drivers. The reviewed result omitted one with only local or unspecified global reaction evidence. Retained fiscal/long-dated buybacks with a reported 3.6% day and shared rates/dollar channels. Raw matcher checks scored 22/24 development and 3/8 withheld. Edited replay scored 22/24 and 8/8; the development misses cover trade-specific cases outside retained scope. A real hotter-inflation headline remained fallback-only. Two GLM-5.3 Max requests used 44,330 input and 78,553 output tokens. Cost unavailable. No Wind evaluation or typical return estimates. [Review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20261020_max_v4/outputs/reviewed_v1/final_review.json) · [Routing](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20261020_max_v4/outputs/reviewed_v1/routing_review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T15:41:38Z — June Gold v2.5.13 construction and routing review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same prompt/harness as February with a shifted six-month evidence window. The draft and refinement each contained ten topics, including distinct conflict haven and energy-inflation/rates paths. Source feedback supplied evidence and routing facts. Raw refinement scored 24/24 development and 4/8 withheld matcher cases; reviewed exposed replay scored 24/24 and 8/8. Two requests used 48,504 input and 83,320 output tokens. Cost unavailable. Model-selected topics retained, with reported-response limitations for private and official demand and exchange rules. No downstream Wind evaluation. [Review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4/outputs/reviewed_v1/final_review.json) · [Routing](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260620_max_v4/outputs/reviewed_v1/routing_review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T15:07:48Z — February Gold v2.5.13 construction and routing review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared with October v2.5.10, both the evidence window and selection instructions differ. February draft and refinement each contained eight drivers. Reserve accumulation survived model selection; qualified reports support a demand path but do not isolate price sensitivity. Source feedback supplied evidence and routing facts without a keep/drop directive. Raw refinement passed 23/24 development and 6/8 withheld cases. Edited replay passed 24/24 and 8/8. The four user-supplied missed headlines route to actual topics and separately match the offline fallback. Two requests used 55,295 input and 62,562 output tokens over about 16 minutes combined. Cost unavailable. Downstream judgment effects untested. [Review](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260220_max_v4/outputs/reviewed_v1/final_review.json) · [Routing](../research/worldview_construction/gold/gold_light_worldview_v2_5_13_20260220_max_v4/outputs/reviewed_v1/routing_review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T07:51:29Z — Anchor relevance audit for Gold v2.9.16
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Live MCP baseline returned unrelated crypto and old Fed shutdown reports for the BofA crowding and Fed minutes anchors. Added event cues and conservative fallback overlap. The in-process MCP audit exercised all 246 Highs, checked 946 returned source/cutoff pairs, and tested expected and excluded hits on ten anchors. For the October 29 CPI commentary, recovered October 24 US core CPI reports (original 0.2%, commentary 0.23%) through a comparable reading. Payrolls retained five earlier eligible archive reports. The baseline host was still running the old search before restart. No model or Telegram calls. [Results](../research/reviews/gold/story_collection_relevance_audit_20261116_v1/all_high_in_process.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-16T07:17:47Z — Audit Gold v2.9.16 semantic story collection
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only audit of 14 story tags and 3,201 unique assigned messages. The three China fight-to-the-end reports share a tag, and the BofA original and recap share a tag. The 22 unassigned Highs include the US shutdown resolution and four headlines about the same South Korea tariff announcement. Applying current archive keyword groups to semantically tagged Judge text matched 251/379 China trade reports, 230/633 Russia–Ukraine reports, 27/595 US data reports and 14/53 Gold positioning reports. This is a keyword coverage check against model assignments. Twelve tagged Highs have all assigned tags discovered after the headline and consequently lose those tags at the default historical cutoff. Proposed next work is development linking within stable tags, OR branches for archive retrieval, and targeted review of unassigned Highs. No inference, publication, or Wind change. [Story artifacts](../research/reviews/gold/story_collection_2916_sonnet55_20261116_v1/).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T22:51:36Z — Gold story metadata and offline archive search pilot
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 All 235 published Highs from the preferred mixed v2.9.9/October v2.9.16 snapshot were submitted to Haiku 5.5 Low via Relay with batch cap 20. In 12 initial and six corrective requests, 233 passed exact-source validation. Offline source-exact field repairs recovered the last two. Provider telemetry recorded zero cache read tokens across the 18 requests. Search inspected 136,727 eligible headlines and returned 887 earlier candidate rows across 83 anchors, with 150 empty searches and two anchors with insufficient identity. Verified the reported publication cutoff for every candidate and spot-checked October Gold crowding, the Warsh preparation and official nomination, February payrolls and Fed minutes. The September 25% crowding comparison was not found. Candidate links remain unverified except for spot checks. [Search audit](../research/reviews/gold/story_metadata_haiku55_all_high_20261116_v1/search_v2/summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T22:48:51Z — Gold v2.9.16 full-range processing completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 10, 2025–Feb 20, 2026 inclusive UTC. All 7,923 routed originals passed final accounting, source-text and provenance checks; 7,831 GLM-5.3 Low and 92 Sonnet 5.5 Low via Relay. The separate backup recovered all 91 held and one exhausted primary cases. Totals: 246 High, 1,954 Medium, 3,608 Low, 2,051 ungraded and 64 semantic pending. No technical unresolved. The main job took about 41 minutes including backup; no verified cost was reported. The 137 Medium reprint-review cases are queued. Deterministic story recovery found 11 linked stories and 31 Highs with earlier reports. The 809219 recap kept its High grade and linked to the 803730 High with the Oct 14 material clock. Its negative direction is conditional in its rationale and differs from the previous week run's mixed direction. CME headline 855763 is High/negative with reported selloff distinct from potential forced leverage reduction. No publication or Wind replay. [Verified summary](../worldview_judge/results/gold/gold_judge2916_world2510_20251010_20260221_20261116_v1/full_run_summary.json) · [Stories](../worldview_judge/results/gold/gold_judge2916_world2510_20251010_20260221_20261116_v1/story_context.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T22:12Z — Gold v2.9.16 full-range processing started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 10, 2025–Feb 20, 2026 inclusive UTC. The shared loader and v2.5.10 keyword/direct Gold filter routed 7,923 MarketFeed originals across three frozen bindings: Oct 10–12 (187), Oct 13–19 (642), Oct 20–Feb 20 (7,094). The user explicitly accepted Oct 20 cutoff look-ahead for Oct 10–12 in addition to the earlier approval for Oct 13–19. The first Oct 10–12 preparation failed before inference because the authorization was outside the asset settings. Its record was preserved and the successful preparation has the exact approved scope. Active Gold workflow settings were restored. All three runs validated seeds with GLM-5.3 Low via Relay, batch cap 20 and contiguous weekly Background v4 coverage. Continue through primary correction rounds, eligible Sonnet backup and the Medium 2+ reprint queue, then reconcile each processed pool. [Run directory](../worldview_judge/results/gold/gold_judge2916_world2510_20251010_20260221_20261116_v1).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T22:02:59Z — Gold v2.9.16 full-range readiness check
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only check for Oct 10, 2025–Feb 20, 2026 inclusive UTC. Shared MarketFeed reader found 91,427 locally archived rows, 74,584 eligible originals, and 7,923 candidates under the frozen v2.5.10 topic rules plus direct Gold fallback (861 fallback-only). Candidate scope: Oct 10–12 187, Oct 13–19 642, Oct 20–Feb 19 6,912, Feb 20 182. Active v2.9.16 still binds the Oct 20 worldview cutoff; earlier Oct 10–12 dates are outside the prior exact Oct 13–19 look-ahead acceptance. No inference or settings changes. [Active workflow](../config/active_workflows.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T21:34:18Z — Gold Judge v2.9.16 full October 20 week
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 20–26, 2025 UTC. Same 549 sources, repacked v2.5.10, frozen Background v4 and batch cap 20 as the v2.9.15 repacked run. 529 GLM-5.3 Low and 20 Sonnet 5.5 Low via Relay; all accepted, two semantic pending and zero technical unresolved. High 16 to 14, nine retained, five added and seven removed. 809219 moved Medium to High/mixed. October 14 original 803730 was outside the scope. Two Canada rationales cite slight FX reactions in Background despite the frozen week's zero observations. No publication or Wind replay. [Comparison](../worldview_judge/results/gold/gold_judge2916_world2510_week20251020_20261116_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T19:44:04Z — Story recovery on the full saved Gold Judge dataset
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Script-only run over Oct 13, 2025–Feb 20, 2026 UTC. Scanned 2,288 Medium/High rows from the combined MCP publication. Recovered 11 linked stories across 62 reports and earlier context for 20 of the 236 original Highs. Verified exact High IDs and grades, publication cutoffs, and the Warsh and China tariff clocks. The rule set covers selected event families. No LLM calls, publication changes or Wind replay. [Summary](../research/reviews/gold/story_rules_saved_judge_full_20261115_v1/summary.json) · [Stories](../research/reviews/gold/story_rules_saved_judge_full_20261115_v1/stories.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T12:31:29Z — February 16 episode story keyword cutoff check
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Replayed controlled topic and headline keys over published Medium/High evidence at the February 18 01:55 and 19:55 UTC decision cutoffs. Both recovered five Warsh and four payrolls reports. The minutes were absent at 01:55 and yielded three eligible reports at 19:55. The February 13 Warsh repeat retained January 30 at 11:49:26 as the material-update clock. No LLM calls, prompt or Wind changes. [Cutoff check](../research/reviews/gold/story_keywords_feb16_cutoffs_20261115_v1/cutoff_check.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T12:22:52Z — Script-only Gold story recovery two-week pilot
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Used existing combined MCP Judge rows and controlled topic/subtype keys. Oct 20–26: 7/15 in-week Highs linked; Feb 16 week through Feb 20: 1/22 and three recognized carry-in Highs. Verified original tariff, survey, payrolls and Warsh clocks, CPI repeated component suppression, separate flow windows and no post-anchor evidence. October GLM comparison: one new linked High and four omitted linked Highs. Zero model calls; no active Judge, publication or Wind changes. [Report](../research/reviews/gold/story_rules_two_weeks_20261115_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T12:03:15Z — High-anchored Gold story reconciliation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 20–26 UTC: expanded retrieval covered all 15 published Highs within 154 in-week Medium/High targets. Final GLM-5.3 Low run returned 119 verified verdicts with no unresolved pairs. Offline v1.4 reconciliation prioritizes direct repeats and keeps each timeline as of the anchor. Ten Highs linked, up from two. China tariff 810248 and 813166 share the Oct 20 material clock; standalone inflow measurements remain separate. CPI cross-branch component novelty remains a limitation. Five focused tests passed. No grade, publication or Wind changes. [Report](../research/reviews/gold/story_verify_week20251020_20261115_v4/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T11:49:24Z — Separate Gold story verification via Relay
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 20–26 UTC pilot on 154 published Medium/High judgments with 192 earlier-context rows. GLM-5.3 Low verified 29 pairs; v1.1 corrected the initial split of CPI components and accepted 28 links, rejected one. Twenty anchor timelines, two attached to the original 15 Highs. Survey 809219 repeats 803730 and retains the October 14 clock. All pair quotes and chronology validated; two focused tests passed. No regrading, publication or Wind replay. [Report](../research/reviews/gold/story_verify_week20251020_20261115_v2/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T11:36:40Z — Gold Judge v2.9.16 October 20 positioning check
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 October 20, 2025 UTC only. 681 eligible originals, 78 routed including 12 fallback-only. Active v2.9.16, repacked v2.5.10 and weekly Background v4, batch cap 20, all 78 accepted by GLM-5.3 Low via Relay after recovery. Against the matching v2.9.15 week subset, High rose from three to four, retaining all three. 809219 alone moved into High; its negative direction disagrees with its rationale that the spot effect direction is unsupported. No technical pending, publication or Wind changes. [Comparison](../worldview_judge/results/gold/gold_judge2916_world2510_day20251020_20261115_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T11:23:33Z — Gold Judge worldview expected-impact layout v1
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold settings revision 152 selects a derived v2.5.10 reference grouping all 46 historical observations and limits alongside conditional impacts. Judge prompt v2.9.15 and accepted worldview unchanged. Paired Oct 20–26 UTC reruns used identical 549 sources, weekly Background and batch cap 20, each 529 GLM-5.3 Low and 20 Sonnet backup. All accepted with zero technical unresolved. On 529 same-GLM pairs, High 13 to 16, six added and three removed, 396 identical grades. 809219 stayed Medium; 812227 and 812231 were High in both. No publication or Wind change. Eleven focused offline tests passed. [Comparison](../worldview_judge/results/gold/gold_judge2915_world2510_week20251020_impact_layout_20261115_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T11:03:55Z — Sonnet 5.5 Low comparison for Gold v2.9.14 October 20 week
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Sonnet 5.5 Low via Relay and Claude CLI judged all 549 Oct 20–26 UTC articles. Identical inputs, worldview v2.5.10, frozen weekly prefix, Background v4, batch cap 20 and 8/10 settings. Four High, 88 Medium, 317 Low, 136 ungraded, four semantic pending and zero technical unresolved. On 529 direct GLM pairs, exact grade agreement 345, four shared Highs, five GLM-only Highs, zero Sonnet-only Highs. Survey 809219 Medium/unclear, inflow comparison 812231 Medium/mixed, selloff 810137 Low/negative. No publication or Wind change. [Comparison](../worldview_judge/results/gold/gold_judge2914_world2510_week20251020_sonnet55_low_20261115_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T10:58:50Z — Gold v2.9.14 October 20 weekly judge run
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oct 20–26 2025 UTC: 4,137 eligible originals after shared filters and 549 after retrieval, including 71 fallback-only. Frozen Gold v2.5.10 and weekly Background v4 (zero observations at cutoff), runner v2.15, seven fields, batch cap 20 via Relay. 549 accepted (529 GLM-5.3 Low and 20 Sonnet 5.5 Low), zero technical unresolved. Nine High, 132 Medium, 236 Low, 160 ungraded, 12 semantic pending. On 548 matched published rows, High fell from 15 to 9. Survey 809219 remained Medium/mixed and 803730 is outside the window. Five Medium reprint-review cases queued. No publication or Wind run. [Comparison](../worldview_judge/results/gold/gold_judge2914_world2510_week20251020_20261115_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T10:10:14Z — Gold story scan restricted to Medium and High
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Scanned 2,288 Medium/High judgments from the combined MCP dataset. Four linked stories, 107 unverified candidates, and 236 baseline versus 235 candidate Highs. The earliest eligible Fed minutes report moves to 19:02:56 UTC after excluding the 19:00:11 Low. Verified both sides of the candidate links use only Medium/High. No inference, publication, or Wind replay. [Summary](../research/reviews/gold/story_review_medium_high_gold_20261115_v1/summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T10:08:10Z — Full Gold story-review scan
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Scanned all 7,728 judgments in the current combined v2.9.9/v2.9.13 MCP dataset. Three reviewed seed stories, eight additional exact-repeat groups, and 296 unverified near matches. The offline replay files contain 236 baseline Highs and 235 candidate Highs (adds payrolls 886097, suppresses Warsh repeats 878134 and 887803). Five prior manual reviews reused; eight further queue entries pending. Verified deterministic artifacts, strictly prior candidate evidence, and exact full-feed differences. No LLM calls, publication or Wind replay. [Report](../research/reviews/gold/story_review_full_gold_20261115_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T10:05:46Z — Separate Gold story-review pilot for February 16
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read the immutable combined v2.9.9/v2.9.13 MCP publication and three existing linked stories. Verified 13 source timestamps, strictly earlier evidence per packet and deterministic artifacts. Five manual Medium/Low reviews proposed one replay-only High (886097); the candidate suppresses two Warsh repeat triggers (878134, 887803) and preserves the original Fed minutes clock. No model calls, Judge publication changes or Wind replay. [Pilot report](../research/reviews/gold/story_review_feb16_20261115_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T08:38:32Z — Gold judge v2.9.13 immediate importance rerun
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Parent v2.9.12. Added source-grounded action/reaction/transmission separation and immediate-horizon High calibration; settings 147 selected it and 148/149 froze and restored the scoped warmup authorization. Same 848 inputs (71 warmup, 777 main), v2.5.10 worldview, weekly Background v4, seven fields, batch cap 20 and GLM-5.3 Low via shared Relay. Eleven focused offline checks passed. All 848 accepted by the primary model after recovery; eight semantic pending, zero technical unresolved. High 8 to 14 (seven added, one removed), Medium 102 to 95, Low 224 to 239, ungraded 506 to 492. CME 855763 stayed Medium/negative with an inferred unwind expressed conditionally; rationale still omits why it is below High. No publication or Wind change. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_13_draft.txt) · [Comparison](../worldview_judge/results/gold/gold_judge2913_world2510_fallback848_20261115_v1/RESULT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T08:20:04Z — Gold v2.9.12 rerun of the 848 fallback headlines
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 All 848 accepted (71 retrospective Oct 13–19 warmup, 777 Oct 20–Feb 20 UTC); identical frozen inputs, Gold worldview v2.5.10 and weekly Background v4 to the v2.9.9 supplement. Batch cap 20, shared Relay, GLM-5.3 Low accepted every judgment after automatic corrections. High 16 to 8 (seven retained, one added, nine downgraded), Medium 111 to 102, Low 141 to 224, ungraded 528 to 506, semantic pending 52 to 8. Zero technical unresolved. Gold settings revisions 145/146 apply and restore the scoped warmup authorization. No publication or Wind changes. [Comparison](../worldview_judge/results/gold/gold_judge2912_world2510_fallback848_20261115_v1/RESULT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T08:01:52Z — Gold v2.9.12 single-headline survey check
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 GLM-5.3 Low via Relay accepted 809219 on its first request with Gold worldview v2.5.10 and the October 20 weekly Background v4 binding. v2.9.9 and v2.9.12 both returned Medium/mixed. The new rationale explicitly considered the publication's potential to prompt positioning adjustments, with perceived crowding distinguished from measured holdings in its qualification. One case, no publication or Wind changes. [Judgment](../worldview_judge/results/gold/gold_judge2912_809219_glm53_low_20261115_v1/processed_pool/judgments.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15 07:13 UTC — Manual review of ungraded Gold fallback headlines
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Screened the 528 null-strength rows from the 848-candidate v2.9.9 supplemental run
+
+
+
+
+
+
+
+
 (bound to worldview v2.5.10), then read shortlisted texts and saved reasons.
+
+
+
+
+
+
+
+
 The strongest coverage gap was reported record-pace official-sector buying
+
+
+
+
+
+
+
+
 (813146). A completed XAUT purchase (803795) and a jump in Australian gold
+
+
+
+
+
+
+
+
 shipments (821783) carry narrower flow information. The 2.9% follow-through
+
+
+
+
+
+
+
+
 after the 6.3% rout (810766) is useful positioning evidence. No clear
+
+
+
+
+
+
+
+
 standalone High was identified in the reviewed examples. No inference,
+
+
+
+
+
+
+
+
 regrading, publication or Wind change. [Saved judgments](../worldview_judge/results/gold/gold_judge299_world2510_fallback848_20261115_v1/judgments.jsonl)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T07:09:52.892946Z — Gold v2.9.9 judges 848 direct-mention fallback candidates
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Scoped runner v2.15 admits direct Gold fallback after the shared filter, alongside v2.5.10 topic matching. v2.5.13 alias list, v2.9.9 prompt, weekly Background v4, batch cap 20, GLM-5.3 Low and existing Sonnet backup through Relay. All 848 audited: {'low': 141, 'ungraded': 528, 'medium': 111, 'pending': 52, 'high': 16}. Model origins {'primary': 848}. 71 authorized retrospective Oct 13–19 warmup and 777 Oct 20–Feb 20 inclusive UTC. Temporary settings 139/140 restored in 141. Supplemental results remain unpublished. [Results](../worldview_judge/results/gold/gold_judge299_world2510_fallback848_20261115_v1/RESULT.json) · [Runner](../worldview_judge/unattended_v26.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-15T06:54:50.316895Z — Gold v2.5.13 direct mention fallback coverage audit
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Applied the construction bundle alias rules offline after current shared MarketFeed eligibility and the active v2.5.10 Gold judge topic rules. October 13, 2025 through February 20, 2026 UTC: 89,799 archived, 73,195 eligible, 6,888 topic matches; full fallback adds 848 unique absent IDs (71 warmup, 774 main, three Feb 20), for 7,736 candidates. v2.5.12 alias list adds 821; the five v2.5.13 additions yield 27 further IDs (23 precious metals, three precious metal, one bullion). Includes silver-only and trade-statistic matches. No inference, settings, or publication changes. [Fallback](../config/worldview_construction/worldview_light_v2_5_13.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T20:59:08.361590Z — Gold Medium one-reprint review research
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed 325 additional original Mediums with exactly one linked reprint under review prompt v2, judge v2.9.9, frozen v2.5.10 and weekly Background, GLM-5.3 Low via Relay. 306 accepted (8 High, 204 Medium, 94 Low); 18 uncertain after HTTP 500 with no saved response, one exhausted after three corrections (invalid topic names). No blind retries. Final audit passed; 29 requests. Highs 816070, 848811, 855769, 855943, 864945, 869086, 886098, 808372. Prioritize 816070, 848811 and 869086 for event-level verification. Payrolls and Gaza already have High coverage; Powell probe/JPM reaction overlaps; Russian counterstrike and Powell replacement reports require careful status review. No publication or settings changes. [Report](../worldview_judge/results/gold/gold_judge299_glm53_medium_one_reprint_20261114_v1/run/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T20:47:50.895144Z — Gold original Low headlines with two or more linked reprints
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Research replay of 171 original Low grades using GLM-5.3 Low via Relay, review prompt v2, frozen judge v2.9.9 and weekly v2.5.10/Background context, first two or three linked texts per headline. All accepted in 20 requests. Exactly two links: 122 reviewed, zero High, 29 Medium, 89 Low, four ungraded. Three or more: 49 reviewed, one High (891856), nine Medium, 39 Low. The sole High treats a statement of possible embargo authority as a fresh threat; original gives no target or policy action and broader alternative tariff tools already have High coverage. Keep original Low outside Wind. No publication or settings changes. [Report](../worldview_judge/results/gold/gold_judge299_glm53_low_two_plus_reprints_20261114_v1/run/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T20:40:59.483502Z — Gold reprint review v2 threshold-two research
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed 93 additional original Mediums with exactly two links before February 21, 2026 UTC, using GLM-5.3 Low via Relay, judge v2.9.9, frozen weekly v2.5.10/Background v4 contexts and the same review prompt v2. All accepted, 20 requests, six High, 58 Medium, 29 Low, audit passed. Highs 816722, 876582, 880685, 880686, 886115, 886213. Prior 3+ run yielded three Highs from 45. Two House reports are one passage milestone preceding already-High signing; China tariff overlaps the trade-deal cluster; payroll revision is a component of earlier covered jobs release; CBO is a long-horizon forecast. 880686 reason imports immigration negotiations absent from original. No publication or settings changes. [Judgments](../worldview_judge/results/gold/gold_judge299_glm53_two_reprints_20261114_v1/run/high.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T20:29:32.037115Z — Gold reprint review prompt v2 replay
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 GLM-5.3 Low via Relay reviewed the same 45 originals, first three linked texts and frozen weekly v2.5.10 context as the prior review, using v2.9.9 and the revised review addendum. All 45 valid in 16 requests. High 805479 (funding vote), 822205 (official tariff notice; rate scope unresolved), 888665 (reported assurance; overlaps High 888674). Prior Highs 864983 and 877870 both Medium. One replay with a tailored funding-vote example; no quality or novelty claim. Results saved for review; no registry or Wind changes. [Prompt](../config/worldview_judging/gold_medium_reprint_review_prompt_v2.txt) · [Comparison](../worldview_judge/results/gold/gold_judge299_glm53_reprint_review_20261114_v1/REVIEW_PROMPT_COMPARISON.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T13:51:33.345798Z — GLM decides Gold reprint-review High promotions
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 All 45 original Medium candidates accepted by GLM-5.3 Low through Relay. Frozen v2.9.9 / worldview v2.5.10 weekly prefixes reused with a review instruction and first three reprints per source. Manual decisions withheld. GLM marked 864983 and 877870 High, while 805479 remained Medium under the High-only overlay. Published 6,883 judgments and 213 High under preferred explicit dataset `gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1`; prior manual revision retained. Live MCP verification and 28 publisher tests passed. Wind and Gold default unchanged. [Publication audit](../worldview_output/gold_judge299_world2510_20251013_20260221_20261114_glm_reprint_review_v1/publication_audit.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T13:07:51.652762Z — Gold v2.9.9 review of 45 Medium headlines with three or more reprints
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed 45 cases with frozen linked evidence before February 21, 2026 UTC. Proposed High for Senate funding rejection 805479 on its own facts (retrospective October warmup). Existing Highs cover Swiss tariffs and the reported assurance on Iran strikes. The ceasefire call 810904 stays Medium, with fuller reports of oil sanctions earmarked for separate assessment. Retain the other Mediums. No new inference or publication. [Review](../research/reviews/gold/judge299_medium_reprint_review_20261114_v1/REVIEW.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-14T12:49:05.734388Z — Gold v2.9.9 linked reprints as a High review signal
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only audit of the extended 6,883-row v2.9.9 dataset, October 13, 2025 through February 20, 2026 UTC, including authorized retrospective warmup. Reused the MCP count helper with current MarketFeed build marketfeed_structure_v2_20261104_v2 and exclusive February 21 cutoff. At 3+ linked reprints: 6 High, 45 Medium, 49 Low, 12 ungraded and 1 semantic pending. At 4+: 4/15/17/7/0. At 5+: 3/7/6/3/0. At 6+: 3/3/3/2/0. At 9+: one High, one Medium and one Low. Spot checks: 861179 has nine reprints of one CNBC interview; 863697 has seven links including separate Citi and Morgan Stanley forecasts; 859467 links stories about two different depots; 860049 includes several remarks around a single conditional security-guarantee development. Counts measure coverage, not unique sources or events. Use 3+ Medium for a 45-row review queue, prioritizing the 15 with 4+. Inspect original and linked material, record actual escalation only for supported consequence, and timestamp prospective decisions at evidence availability. No grade, Wind, model or publication changes. [Dataset](../worldview_output/gold_judge299_world2510_20251013_20260221_20261112_v1/manifest.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T07:45:32.516019Z — Full v2.9.9 versus v2.9.8 Wind readiness
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Matched all 6,138 identical sources across full completed pools. Strength 4,842/6,138 and direction 5,076/6,138 agreed. v2.9.8 High 192, v2.9.9 High 180, shared 110, 82 removed and 70 added. All nine new Sonnet Highs are two developments: two Warsh nomination accounts and seven December PPI accounts/components. Sonnet output reviewed for source grounding and eligibility on all nine; seven PPI rows enter High, nomination rows already High. New run restores delivered Fed cut and shutdown signing, but downgrades major labor surprises and infrastructure disruption for single-release/ongoing rationales. Timing-only Fed succession headline 870546 is a likely false High. Dataset complete and auditable; hold production Wind cutover until event-level consolidation and review of material missing events, with High-only policy preserved. No inference, Wind or publication. [Comparison](../worldview_judge/results/gold/gold_judge299_world2510_glm53_sonnet55_20251020_20260220_20261112_v1/WIND_READINESS_REVIEW.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T07:41:26.833051Z — Full Gold v2.9.9 GLM/Sonnet rerun complete
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2025-10-20 inclusive through 2026-02-20 exclusive UTC, identical 6,138 MarketFeed originals and 18 weekly worldview/Background suffixes to v2.9.8. Active settings 132/128 select v2.9.9, v2.5.10 source-reviewed-v1 (cutoff 2025-10-20; actual availability 2026-11-11T22:44:11.865073Z), retrospective Background v4, runner v2.13.1, batch cap 20 and seven-field validator v2.9.1-digest-v3. GLM-5.3 Low via Python/Relay accepted 5,998; Sonnet 5.5 Low via Claude CLI/Relay accepted 140 (40 primary content rejects and 100 uncertain deliveries). Final pool hash/source/provenance checks and both runner audits passed, 6,138 accepted, zero unresolved. 180 High (171 GLM, nine Sonnet), 1,746 Medium, 2,592 Low, 85 semantic pending, 1,535 ungraded. 352 primary and eight backup requests, 45m23s, 231 and two cache hits; dollar cost unavailable. No quality adjudication, Wind run or MCP publication. [Pool](../worldview_judge/results/gold/gold_judge299_world2510_glm53_sonnet55_20251020_20260220_20261112_v1/run_v2_13_1/processed_pool/SUMMARY.json) · [Primary report](../worldview_judge/results/gold/gold_judge299_world2510_glm53_sonnet55_20251020_20260220_20261112_v1/run_v2_13_1/REPORT.md) · [Sonnet report](../worldview_judge/results/gold/gold_judge299_world2510_glm53_sonnet55_20251020_20260220_20261112_v1/run_v2_13_1/sonnet_backup/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:38:53.184471Z — Sonnet 5.5 Low versus Haiku on the 72 Gold holds
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same original headlines (40 GLM content-rejected, 32 uncertain delivery), 2025-10-20 through 2026-02-20 exclusive UTC, v2.9.8, v2.5.10 source-reviewed-v1 and byte-identical weekly Background v4, seven-field contract and runner v2.11. Sonnet 5.5 Low via Claude CLI and shared Relay, 72/72 accepted in four requests/66s, zero technical holds. Sonnet 0 High, 12 Medium, 36 Low, 0 semantic pending, 24 ungraded versus Haiku 4/24/25/10/9. Grade agreement 40/72; kind/direction/grade agreement 32/72. Fed pause moved High to Medium, consistent with prior manual review. Three overlapping US–Taiwan deal reports moved High to Low, omitting or compressing material trade scope. Prior manual review supported one High event across those reports. No grade accuracy claim on the full 72, no change to original GLM dataset, no publication. [Comparison](../worldview_judge/results/gold/gold_judge298_world2510_sonnet55_72_diagnostic_20261112_v1/COMPARISON.json) · [Report](../worldview_judge/results/gold/gold_judge298_world2510_sonnet55_72_diagnostic_20261112_v1/run/REPORT.md)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:33:30.740304Z — Source review of the four Haiku High judgments
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed the original headlines against v2.9.8 calibration and Gold v2.5.10. 868214 supports a conditional negative Fed-path mechanism, but the unattributed summary supplies no prior expectations, decision, repricing or specific changed guidance. Own grade Medium. 887443/887444/887445 support High at the US–Taiwan trade-agreement event level, with differing corroboration of sector and tariff breadth. 887443 omits units from both purchase figures; 887444 states billions; 887445 says eliminate or reduce 99% of tariff barriers, not a 99% rate cut. Conditional negative haven unwind for the deal, magnitude unmeasured. These are three overlapping accounts of one signed agreement. Treat as one event for Wind; original Haiku judgments and MCP publication unchanged. [High records](../worldview_judge/results/gold/gold_judge298_world2510_haiku55_72_diagnostic_20261112_v1/run/high.jsonl)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:32:04.113571Z — Haiku 5.5 Low diagnostic on 72 unresolved Gold headlines
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Separate user-authorized test on exact originals from the October 20, 2025 to February 20, 2026 exclusive UTC v2.9.8 dataset. Same v2.9.8 prompt, v2.5.10 source-reviewed-v1 and byte-identical weekly Background v4 prefixes, seven-field contract, v2.11 runner. Haiku 5.5 Low through Claude CLI and shared Relay, settings 126/122. 72/72 accepted, 40 from GLM content-rejected batches and 32 from uncertain deliveries, 4 High, zero holds. {'correction': 1, 'initial': 4} requests, 101s, 2 cache hits. Cost unavailable if provider did not report it. Contract validation only; does not identify the original rejection trigger or establish comparative quality. Original GLM run and MCP dataset unchanged. [Report](../worldview_judge/results/gold/gold_judge298_world2510_haiku55_72_diagnostic_20261112_v1/run/REPORT.md) · [Diagnostic](../worldview_judge/results/gold/gold_judge298_world2510_haiku55_72_diagnostic_20261112_v1/RESULT.json)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:26:33.546113Z — Gold judge v2.9.9 three-arm test complete
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Added v2.9.9 (parent v2.9.8) numeric-role, attribution/status and consequence-based downgrade instructions. No local number checker. All 40 identical eligible matches (20 per week, 2026-02-23 through 2026-03-09 exclusive UTC) accepted per arm. Bound v2.5.10 source-reviewed-v1, 2025-10-20 cutoff and actual availability 2026-11-11T22:44:11.865073Z, byte-matched weekly Background v4 suffix, seven fields, runner v2.11, GLM-5.3 Low through Relay. Baseline20/revised20/revised10 respectively captured 3/5/3 of six source-reviewed clear Highs, one below-High false call each, 3/3/6 identified factual grounding issues. Requests 3/3/6, elapsed 121/109/119 seconds, cache hits 1/0/6, dollar cost unavailable. Sequential order confounds cache. Revised20 restored both Core PPI Highs; revised10 missed both but captured ISM. Keep revised20 as candidate for further validation. Active ordinary settings restored at revision 125, no Wind or publication changes. [Design](../worldview_judge/results/gold/gold_judge299_world2510_three_arm_20261112_v1/DESIGN.json) · [Comparison](../worldview_judge/results/gold/gold_judge299_world2510_three_arm_20261112_v1/COMPARISON.json)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:09:38.268001Z — Version-masked Gold High-gate source review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed 29 matched v2.9.7/v2.9.8 items: all 13 High disagreements, six shared Highs and ten hash-sampled shared Mediums. Exact source text assessed first, then randomized A/B reasons, then unmasked. Prior familiarity with some cases precludes independent blindness. Twelve clear High, five borderline and twelve below High. v2.9.7 captured 9/12 clear Highs, called High on 3/12 below-High items and had 3/29 material source-fact issues. v2.9.8 captured 8/12, called High on 1/12 below-High items and had 5/29 fact issues. Both called two borderline cases High. v2.9.8 was more selective on this enriched set but missed delivered Fed cut 815981, material PPI surprise 878226, and shutdown onset 878690. CPI 887876 shows peer leakage in v2.9.7 and a wrong comparator in v2.9.8. Keep v2.9.8 experimental. Verify numeric role, attribution and event status separately from High calibration, then retest on a held-out source-reviewed panel before Wind use. No inference, settings, or publication changes. [Case-level audit](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/BLIND_QUALITY_REVIEW.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T06:06:28.054143Z — Gold v2.9.8 full-run quality comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Matched 293 of 300 v2.9.7 pilot IDs to full v2.9.8 judgments under the same v2.5.10 worldview and weekly Background v4. Seven unavailable (four content rejected, three partial). Agreement: kind 269/293, grade 219/293, direction 229/293. High membership: six shared, eight removed, five added. Source review of all 13 High disagreements found defensible gains (873897 broad power disruption, 879696 tariff/oil deal), a defensible downgrade (864289 options briefing), and calibration regressions (878226 single-print rationale despite 0.5% versus 0.2%, 815981 delivered Fed cut with missing guidance). 832436 no longer infers a payrolls result, but 865772 infers soft-inflation relief from futures alone, and 887876 changes the stated CPI forecast from 2.5% to 2.6% despite dropping its previous peer citation. Different batch peers and no blinded labels limit attribution. On the published v2.9.4 October segment, 3,307 shared judged IDs have identical text. High intersection 52, old-only 50 and new-only 118 on the shared set. Different worldview, retrieval and context confound that comparison. Decision: keep v2.9.8 experimental and require a reviewed matched test focused on factual grounding and High precision/recall before changing Wind inputs or publishing. No inference or settings changes. [v2.9.7 pilot](../worldview_judge/results/gold/gold_judge297_world2510_glm53_low_300_20261112_v1/run/judgments.jsonl) · [v2.9.8 reconciled run](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/judgments_reconciled.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-12T00:22:38.698258Z — Full Gold v2.9.8 October–February job completed with audited reconciliation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The full MarketFeed window 2025-10-20 inclusive through 2026-02-20 exclusive UTC yielded 6,138 v2.5.10 keyword matches. Used judge v2.9.8, worldview v2.5.10 source-reviewed-v1 (cutoff 2025-10-20, actual availability 2026-11-11T22:44:11.865073Z), 18 retrospective Background v4-evidence-v629-r1 weekly prefixes, seven-field validator v2.9.1-digest-v3, runner v2.11, and GLM-5.3 Low over Python API through Relay. Runner final audit passed: 6,058 accepted and 80 held. Two HTTP 400/code 1301 batches contributed 40 rejected headlines. Two timed-out HTTP 200 streams contributed 40 uncertain headlines, with eight complete records validated offline by exact ID and frozen schema. Separate reconciled export has 6,066 judgments including 192 High, 1,724 Medium, 2,631 Low, 101 semantic pending and 1,418 ungraded. Remaining 72 are 40 content-rejected plus 32 unresolved partial deliveries. No replay, original frozen records retained. 320 initial and 34 correction requests, 29m29s, 255 cache hits and 2,832,640 cache-read tokens. Dollar cost unavailable. No reviewed quality baseline, Wind run or publication. [Results](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/RESULT.json) · [Run report](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/run/REPORT.md) · [Reconciliation](../worldview_judge/results/gold/gold_judge298_world2510_glm53_low_20251020_20260220_20261112_v1/PARTIAL_RECONCILIATION.json)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T23:48:50.320749Z — Gold judge v2.9.8 source-grounding pair completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New v2.9.8 prompt (parent v2.9.7) requires source-local facts and leaves unknown data surprises unresolved. Frozen worldview v2.5.10 source-reviewed-v1 (cutoff 2025-10-20, actual availability 2026-11-11T22:44:11.865073Z), weekly Background v4 suffix identical to prior pilot, seven-field contract v2.9.1-digest-v3, runner v2.11 and GLM-5.3 Low via Relay. Targeted 14-case replay across nine weeks of the 2025-10-20 to 2026-02-20 exclusive UTC scope. Both 14/14 accepted, 3 High each, 10/14 agreement on kind/strength/direction. Known CPI peer leak absent in both; two market-reaction-only probes still implied surprise when batched. High membership changed on PPI and shutdown. Batched 9 requests/29s/0 cache hits, single 14/36s/14 hits; batched-first cache warm-up confounds comparison. Cost unavailable. Default restored, Wind untouched, unpublished. [Prompt](../config/worldview_judging/light_worldview_judge_v2_9_8_draft.txt) · [Comparison](../worldview_judge/results/gold/gold_judge298_world2510_source_grounding_pair_20261112_v1/COMPARISON.md)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T23:44:17.114879Z — Source review of Gold judge v2.9.7 pilot for High-only Wind
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed all 14 High judgments and targeted borderline outputs from the 300-headline GLM-5.3 Low / worldview v2.5.10 / weekly Background v4 pilot. Single releases, substantive unconfirmed developments and material easing can reach High (878226, 824225, 813471). Confirmation/implementation was still used as a Medium rationale (815064, 816745); the evidence permits Medium when scope is unresolved. 828765 is a reversal calibration case. 864289 and 878487 warrant High precision review. Verified batch evidence leakage: 887876 invoked the firmer-services fact from 887898, published 4m44s later and in the same initial request. The frozen weekly prefix lacks that wording. 832436 inferred a strong payroll print from equity futures alone. 813347/813471 cover overlapping trade-consensus facts and should be reviewed for shared event identity before Wind aggregation. Prior reversal keyword misses remain an upstream recall issue. Recommend frozen-case comparison of multi-headline vs single-headline requests and tighter source grounding before changing thresholds or scaling. No model calls, regrading or settings changes in this review. [Pilot](../worldview_judge/results/gold/gold_judge297_world2510_glm53_low_300_20261112_v1/run/REPORT.md) · [Judgments](../worldview_judge/results/gold/gold_judge297_world2510_glm53_low_300_20261112_v1/run/judgments.jsonl)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T23:42:37.396280Z — Gold v2.9.7 / worldview v2.5.10 300-headline Relay pilot
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 MarketFeed, 2025-10-20 inclusive to 2026-02-20 exclusive UTC. Sixty evenly spaced keyword matches per calendar month from 6,138 total, worldview gold-light-worldview-v2.5.10-source-reviewed-v1 (cutoff 2025-10-20, actual availability 2026-11-11T22:44:11.865073Z), judge v2.9.7, validator v2.9.1-digest-v3, numeric ID and original text, 18 UTC weekly prefixes with retrospective Background v4-evidence-v629-r1. GLM-5.3 Low via ZCode Python and shared Relay, frozen runner v2.11, settings 116/112. Final audit passed: 300 accepted, 14 High, 87 Medium, 123 Low, 5 semantic pending, 71 ungraded, 0 technical/held. 22 initial and 7 corrective requests, about 162 seconds, 9 cache hits, 99,776 cache-read tokens. Cost unavailable. No matched baseline, source-quality evaluation, Wind replay or publication. Ordinary judge binding restored. [Report](../worldview_judge/results/gold/gold_judge297_world2510_glm53_low_300_20261112_v1/run/REPORT.md) · [Sampling](../worldview_judge/results/gold/gold_judge297_world2510_glm53_low_300_20261112_v1/sample_selection.json)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T22:44:11Z — Gold v2.5.10 reaction summaries built and reviewed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Matched v2.5.9 evidence payload and filters byte for byte. Draft nine topics, refinement seven. Mine supply and physical balance, China physical/session demand, and reserve accumulation excluded as standalone drivers because the reported Gold response was unclear or shared with other mechanisms. All seven retained name/mechanism projections include reported reaction magnitude and material caveats. Raw refinement 23/24 development and 6/8 withheld. Reviewed checks 23/24 and 8/8 after exposed fixes, with the legacy PBOC reserves positive intentionally excluded. Local rules restore the retrospective terse Fed nomination route. Two GLM-5.3 Max calls took about 16.5 minutes combined, excluding reviews/scans. Reported 34,632 new input tokens, 22,016 cache-read input tokens and 90,031 output tokens. Cost unavailable. No measured expected-return calibration or Wind judgment evaluation. [Final review](../research/worldview_construction/gold/gold_light_worldview_v2_5_10_20251020_max_v4/outputs/reviewed_v1/final_review.json) · [Corrections](../research/worldview_construction/gold/gold_light_worldview_v2_5_10_20251020_max_v4/outputs/reviewed_v1/corrections.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T22:02:15Z — October v2.5.9 Gold construction and refinement complete
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same cutoff as reviewed v2.5.7, with both the prompts and Background changed. Two GLM-5.3 Max requests used the same frozen 279-source system prefix, with source review and nine eligible real retrieval examples for refinement. Roughly 13 minutes across the two model requests, excluding local review and scans. Provider reported 35,424 new input tokens, 21,696 cache-read input tokens and 79,723 output tokens. Cost was not reported. Development routing improved 14/24 to 24/24. Raw refinement passed 7/8 withheld checks and missed the terse confirmed Fed nomination. After two logged routing edits, the exposed regression suite passed 24/24 and 8/8, and eligible nomination 878134 routed to Fed leadership while digest 878196 remained excluded by shared policy. The 26 total editorial edits also corrected attribution and kept the shutdown dollar/limited-impact paths in mechanism text. Ten topics and 41 reported observations accepted. No measured price calibration or Wind evaluation. [Source review](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/outputs/source_review.json) · [Routing comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/outputs/reviewed_v1/routing_review.json) · [Corrections](../research/worldview_construction/gold/gold_light_worldview_v2_5_9_20251020_max_v4_run2/outputs/reviewed_v1/corrections.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T21:25:51Z — Gold v2.5.7 mechanism text and reaction evidence review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Inspected the registered October, February and June cards (28 topics, 116 observation entries) against both v2.5.7 prompts and the user's name-and-mechanism Wind projection. October shutdown loses dollar/limited-impact qualifications in that projection; June conflict preserves competing paths and reversal. All cards have reported observations, with mixed benchmarks, windows and attribution. Propose a mechanism-only acceptance check, held-out tests through the production matcher, and a separate pre-cutoff price-response pilot using matched event windows and distinct episodes. Compare Background evidence routes on matched scope before changing the constructor's pinned v6.2.1 input. Wind execution and price data were outside this static review. [Registered cards](../worldview_create/results/gold) · [Construction prompt](../config/worldview_construction/worldview_light_construct_v2_5_7.txt)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:48:35.018419Z — Gold Background review clarification for message 877858
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User accepts the reported 2.5% Gold decline as observed-response evidence because the headline attributes it to the Fed-chair rumor. Preserve that attribution and the rumor's unconfirmed status. Supersedes the prior false-inclusion assessment of this ID. No prompt, classification or publication changes. [Review correction](../research/reviews/gold/background_v629_full_comparison_20261111_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:44:38.396224Z — Gold Background v6.2.9 complete, compared with 850 prior includes
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Active Gold revision100. All 3,035 IDs and source texts identical to v6.2.5. Full GLM-5.3 Low, ZCode Python via Relay1.5.0, batches20, 2,891 first-pass valid and all 3,035 accepted after recovery/20-source rate-limit continuation. 162 HTTP200 and one HTTP429, 534.58s first send to last response. 652 includes (546 retained, 106 added), 304 former includes removed (280 exclude,24 uncertain). Positive controls12/12, weak controls8/10, Turkey proposals2/2 uncertain and reported sale retained. Cited election/FX policy/remarks recovered; residual rumor, asset attribution, reserve revaluation and overstrict payrolls case require review before publication. MCP snapshot stays r5. [Review](../research/reviews/gold/background_v629_full_comparison_20261111_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:32:44.235770Z — Claude Haiku 5.5 Low on matched Gold v6.2.9
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Native Claude Pro CLI via shared Relay1.5.0, matched original/earlier 600 and 21 March Turkey candidates, same rendered prompt and batches20. All 621 valid first pass, 32 successful native invocations, zero corrections. First-send-to-last-response 59.48/54.61/19.56s for original/earlier/Turkey. Haiku 129 include/437 exclude/34 uncertain on 600 vs full GLM132/431/37 and Flash156/418/26. Haiku 13/14 positive controls (Canadian Mint uncertain due to unspecified scale), 20/20 targeted negatives. Against full GLM, 112 shared includes, 17 Haiku-only, 20 full-only. Spot review found Haiku timing-only payrolls 989469 outside the controls and strict uncertainty on reported Gold-market access changes such as Hong Kong clearing 989943. Both Turkey proposals uncertain; 921123 sale included with bankers attribution. Upstream Turkey misses unchanged. Different provider/transport and single trials limit speed comparison. No settings or publication changes. [Comparison](../research/reviews/gold/background_haiku55_v629_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:21:52.602895Z — Full GLM-5.3 Low versus Flash Low on matched Gold v6.2.9
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Identical original/earlier 600 and separate 21 Turkey-window messages, rendered prompt, 20-message initial batches, ZCode Python via Relay1.5.0 and recovery v1. Full initial 532/600 valid vs Flash 598/600; both final 621/621. Full required an audited final correction of 20 after explicit HTTP500/1234, preserving prior attempts and splitting final correction into two tens. Full 132 includes vs Flash 156; 118 both, 14 full-only, 38 Flash-only. 536/600 labels agree. Full kept 14/14 positives and excluded 20/20 targeted negatives vs Flash 14/14 and 18/20. Full still admitted generic Mideast tensions example 994278. Both marked Turkey proposal/swap uncertain and 22-tonne reported sale include; separate candidate/duplicate misses remain. Original/holdout/Turkey API windows 381.82/67.19/16.68s including provider stall and later continuation. No selection or publication changes. [Comparison](../research/reviews/gold/background_glm53_v629_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:10:58.398994Z — Gold Flash Low v6.2.9 matched 600 and Turkey review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same original/earlier 300 and 300 plus 21 eligible March 24–26 candidates. Flash Low through direct ZCode Python/Relay1.5.0, 20 per batch, recovery v1. All 621 valid after one correction batch, 33 HTTP200 calls. Compared with v6.2.8 on exact 600: 120 selected retained, 36 added, 17 dropped (137→156). All 14 positive controls retained, 18/20 negatives correctly excluded. Restored conditional ceasefire and kept Treasury-buyback chain; higher-yields-only and rate-bets-only regressions fixed. CPI timing-only 996633 and unrelated Gold attribution 1033227 remained false inclusions; additional CPI/ADP timing examples also admitted. Turkey 919119/919219 uncertain; 921123 include with bankers attribution and no price-effect claim. 921435 candidate gate and 961184 duplicate gate still block other reports. No activation or publication. [Matched review](../research/reviews/gold/background_flash_v629_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T20:00:43.817225Z — Gold Background v6.2.5 versus served r5 publication review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Matched 553 served to 850 new includes by exact ID/text: 471 retained, 379 additions (17 after old cutoff), 82 drops (56 uncertain, 26 excluded; all judged). Screened drops and 53 additions, with full-text verification of cited cases. New mechanism coverage improves (measured flows, reserve changes and margin policy). Timing, intermediate-only and rumor inclusions remain; explicit election/FX-policy examples were lost. Turkey 919219 uncertain, 921123 included with source-attribution qualification, 961184 shared duplicate loss and 921435 separate lexical-gate loss. Hold publication pending targeted review. No inference, settings or service changes. [Report](../research/reviews/gold/background_v625_publication_review_20261111_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T16:49:59.696324Z — Gold Background full filtered archive classified with v6.2.5
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold active settings99, candidate v3.4, prompt v6.2.5, full GLM-5.3 Low via ZCode Python and shared Relay1.5.0. Archived MarketFeed from 2025-03-01T00:07:51Z to 2026-11-04T21:05:26Z inclusive; 459,098 raw, 368,166 eligible, 3,035 candidates, initial batches of 20. 2279 valid on initial pass. Recovery and audited continuation for one 20-message HTTP429/1302 batch yielded all 3,035 decisions: {'exclude': 1753, 'include': 850, 'uncertain': 432}, zero pending. HTTP outcomes {'200': 199, '429': 1}, 659.2s from first send to final response. Final ID and source text/hash verified. No publication or service changes. [Result](../worldview_judge/results/gold/background_v625_full_filtered_20261111_v1/consolidated/summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T16:31:55.687580Z — Gold Flash Low matched v6.2.8 timing and causal-chain regression review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same frozen 600 inputs, Flash Low via ZCode Python/Relay1.5.0, batches of 20, recovery v1. Original/earlier cohort first pass 253/279; final 300/300 each. 20/19 HTTP200 calls, 149.23/140.07s. Included 63/74 vs v6.2.7 55/70. Both target cases fixed: CPI timing-only 996633 excluded and Treasury-buyback chain 1023436 restored. Retained all 13 positive controls, excluded 18/19 targeted negatives. New rate-expectations-only 990303 and yields-only 1060686 false includes, and explicit conditional-ceasefire example 969633 downgraded. Keep active prompt pending further calibration. [Matched evidence](../research/reviews/gold/background_flash_v628_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T16:19:50.509986Z — Gold Flash Low v6.2.7 original and holdout tests
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ran the same original 300 plus 300 disjoint earlier eligible candidates (2026-05-20T23:59:18Z to 2026-08-06T16:02:08Z exclusive). Flash Low via ZCode Python/Relay1.5.0, 20 per batch, recovery v1. 600 valid. Original/holdout first-pass 295/282, API calls 17/16 all 200, 91.72/132.44s from first send to final response. Original 83→55 includes vs v6.2.6; holdout 70 includes. Original 13/13 target excludes and 6/6 positive controls. Holdout 5/6 target excludes and 6/6 positives. Remaining timing-only CPI false include 996633 and Treasury-buyback chain false exclude 1023436. Keep default pending further correction. [Comparison](../research/reviews/gold/background_flash_v627_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T16:10:23.968392Z — Gold Flash Low matched prompt v6.2.5 versus v6.2.6
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same exact 300 messages, dates and output contract; Flash Low, Relay1.5.0, 20 per batch, recovery v1. Revised 275 first-pass valid, 18 HTTP200 calls including three correction calls, 300 final valid. Counts include/exclude/uncertain moved 105/159/36 to 83/183/34. Six of ten targeted borderline inclusions removed and all six positive controls retained. PPI temporal/divergence cases, standalone weak dollar and rate expectations survived; two new awaiting-event false positives appeared. Partial improvement. Active Gold remains v6.2.5. [Paired comparison](../research/reviews/gold/background_flash_v626_20261111_v1/comparison.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T14:11:24.724531Z — Paired Gold Background GLM-5.3 Low versus Flash Low
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fresh runs on the exact same frozen 300 MarketFeed candidates and identical rendered v6.2.5 prompt, batches of 20, direct ZCode Python API, shared Relay1.5.0 and Background recovery v1. Full/Flash first pass 213/279 valid; after seven/two corrective calls both 300 valid, 22/17 HTTP200 calls and no rate limits. Measured first send to final response 169.17/118.02 seconds. Full 79 include/166 exclude/55 uncertain; Flash 105/159/36. 227 agree, 73 differ, with 70 shared includes, 35 Flash-only and nine full-only. Both keep $1B ETF inflows, China 20-tonne reserve addition and the Canadian Mint offering. Spot review favors full on awaiting-data and speculative profit-taking headlines; Flash preserves Iran–Oman oil/yields/Gold chain full excluded. Both can treat a weaker dollar alone as sufficient. Flash is operationally faster and more format-reliable on this pair; judgment quality remains case-dependent. No activation or publication. [Comparison](../research/reviews/gold/background_glm53_flash_comparison_20261111_v1/comparison.json) · [All disagreements](../research/reviews/gold/background_glm53_flash_comparison_20261111_v1/disagreements.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T13:45:43.929428Z — Gold Background v6.2.5 pilot selection quality review
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Exact ID/text match against saved v6.2.1. 218 matched validated judgments, three validated without old judgments, 79 pending. 19 matched old includes got valid decisions: 11 retained, six uncertain and two excluded. Twelve old excludes became includes; two further includes lacked old judgments. Manual review of those 14 inclusions supports eight (two with qualifications), marks two uncertain and rejects four weak observed-response additions whose headlines supply only intermediate market drivers. Positive examples include measured ETF inflows, reserve purchases and the Royal Canadian Mint bullion offering. Chinese July reserve headlines likely cover the same purchase; sanctions rerouting and Japan restriction have unclear benchmark materiality. At least one old included report on Iran–Oman talks explicitly links oil, yields and Gold and was downgraded too readily. Offline review only, no inference or settings changes. [Matched review](../research/reviews/gold/background_relay_300_20261111_v1/selection_quality_review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T13:05:18.270186Z — Gold Background Relay pilot continued after API connectivity restored
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 TLS probe succeeded in 1.02s. Same frozen Gold settings99, 300 sources, GLM-5.3 Low over direct ZCode Python HTTPS and shared Relay1.5.0 8-start/10-cap. Prior three pre-send failures preserved. New seed HTTP200 validated19/20. One corrective request resolved the missing ID, then all 14 follower batches were sent. 221 valid, 79 unresolved ({'source_schema_failure': 53, 'missing_source_decision': 5, 'rate_limited': 20, 'duplicate_source_decision': 1}), {200: 15, 429: 1} HTTP results including the single seed correction, 8 peak overlapping requests and 122.0s from first send to final response. API connectivity verified. No publication or service changes. [Audit](../research/reviews/gold/background_relay_300_20261111_v1/retest_summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T12:55:28.881099Z — Gold Background 300-message Relay backend pilot blocked at connect
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold settings99, candidate3.4, prompt6.2.5, ZCode GLM-5.3 Low via dedicated Python and live Relay1.5.0 (8 start/10 cap). Froze 300 eligible MarketFeed candidates (2026-08-06T16:02:08Z through 2026-10-20T11:44:14.977930Z), 15 batches of 20. Seed acquired three separate leases for bounded proven-pre-send attempts, all ETIMEDOUT at connect to api.z.ai, with zero confirmed sends or HTTP responses. Independent unauthenticated network probe resolved DNS and timed out. Seed failed after 113.46s, 0 judgments, 280 untouched and concurrency unexercised. Attempt counter records connections initiated. No reported token usage. Existing service and backend settings retained. Next step is to restore outbound connectivity before an audited continuation. [Delivery evidence](../research/reviews/gold/background_relay_300_20261111_v1/delivery_verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T12:46:05.848766Z — Gold Background intake factors under fixed shared eligibility
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 v3.4 added 32, removed zero. Audit only: 391 duplicate-skipped and 374 digest-skipped rows matched v3.4 retrieval rules on the same dates. May 961184 demonstrates lost Gold-specific information; repeated WGC forecasts and Venezuela relocation headlines show potential reductions. Blocked lexical matches do not estimate recoverable rows. No policy changes or inference. [Report](../research/reviews/gold/background_mechanism_20261111_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-11T12:29:32.967241Z — Gold Background mechanism-evidence offline intake comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same 359,716 eligible MarketFeed messages over the saved March 2025–October 2026 window. v3.3/6.2.4 would send 2,954 candidates and v3.4/6.2.5 would send 2,986 (+32, +1.08%). Both March Turkey cases reached the rendered prompt input and already passed the old lexical gate. May report 961184 was skipped by accepted duplicate flags against 961178, whose text omits the Gold sale. No model calls or measured inclusion quality. [Verification](../research/reviews/gold/background_mechanism_20261111_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-04T21:58:51.280108+00:00 — MCP filtered headlines and temporary asset_twits removal
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized filtered=true on get_messages/search_messages (raw false default) and disablingasset_twits. Added paginated shared-readiness adapter with one SQL transaction, original hashes, filtering before counts/pages, Unicode literal search and full raw_text. Filtered cursors bind mode/limit/policy/build/result inventory; changes/missingflags fail clearly, legacyrawcursors compatible. asset_twits unregistered, internal saved-view readers/data preserved; MCP instructions/AGENTS/README updated.117tests pass incl68preservedcachedviewchecks; actualstored183->142(41duplicate) read0.110s. Activeworkflows102valid, no flags/snapshots/backend/inference/service changes. Userrestartrequired; notperformed. [Evidence](../research/filters/mcp_filtered_messages_20261105_v1/REPORT.md), [guide](../docs/mcp_filtered_messages.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-04T21:44:57.279590+00:00 — Shared message eligibility implementation and finite validation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold active settings102/98; selection prompt6.2.4 and worldview2.5.7/judge2.9.5/schema/backend choices unchanged. New candidatev3.3/constructor1.13/headline runner2.9 enforce master digestv2-structure and Fuzzy80/120 instead of independent prep gates.114tests; preserved parent backend fixtures explicitly pinned. Actual six-month construction ending2025-10-20:266->233(181include/52uncertain),17digest/16duplicate exclusions. Full review archive160779->122262; excluded rows cannot enter structured refinement examples. Latest183-source judge input->142; saved Background619->553matchesExcel/r5. Reader timings initially0.122s/183 and0.734s/619, before no-scorer dependency fix. Initial failed dedicated-runtime preparation preserved; freshv3 verified in isolated frozen bootstrap.0modelcalls/cost; fullSQLaudit0gaps, no historical flag rewrites, publication/service operations or usage marks. Offline correctness only; no new model-quality claim. [Evidence](../research/filters/shared_message_loader_20261105_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-04T21:13:18.359091+00:00 — Background/construction/judge source-path audit
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User asked SQL versus MCP. Verified active Gold: constructor_v13 consumes pinned old saved evidence include+uncertain and SQL archive verification; evidence_candidates_v3_2 reads raw SQL with old digestv3/48hcopy filters; unattended_v18 consumes caller-providedJSONL. None automatically joins new message_filters_current. MCP Backgroundr5 is a separately frozen553-message view. Active Background reader pin stillr4 and current readerhash mismatch means freshsnapshot preparation needs auditedsettingspromotion. No processing/settings/publication changes. Reusable details in [digest knowledge](knowledge/digest_filtering.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-04T21:08:21.740121+00:00 — Restarted MCP combined filter live validation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized new download/validation. Existing MCP fetched183MarketFeed messages and automatically processed all:142keep/41duplicate/0digest. Full new-batch replay exactly matched saved fields;574430historical flags unchanged. Full audit0missing/stale/orphan; no pending/fences/errors. Positive offline digest controls629145/718917 excluded and821550kept; incremental digest/no-anchor regression passed. Live batch had no positive digest, so no live digest exclusion claimed.84.11seconds download+processing. No inference/services. [Evidence](../research/filters/incremental_live_check_20261105_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Research journal
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T18:55:13.904898Z — Simplified structure-only MarketFeed digest policy installed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized simplification after questioning region/company/topic keywords. Active configschema2 now format headings+two counts only; digestv2-structure removes region, issuer, earnings/CEO and domain/reaction-word lists. Headings must occur as headings; separate narrative sections/ticker-led reports required, session labels need structured lists; quotes/tags/single-event/ambiguous cases protected. Old sources/frozen results preserved. Eighteen explicit reviewed additions;580previous reviewed decisions retained. Seven false-positive regression controls preserve prose at market open, option anecdote/promos and quote-board commentary. No otherasset rules/defaults or inference/publication changes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 All458,915MarketFeed rows rebuilt:368,024eligible/89,513dup/1,378digest;336newdigestexclusions/2ambiguousreportsrestored. Allchangedexclusionsstructurallychecked, riskcases/fullcontrols reviewed; not whole-set semantic certification.141tests including combinedmastermigration/rollback; allhashes and89,513pairsverified, installed0gaps/pending,574,430totalrows. MarketTwits115,515fullrows/policystateunchanged. Old canonicalflags/state/runtime/queue archived; ordinaryincremental processing retained.229.329s finitecalculation; no raw/model/network/serviceoperations. Userrestartneededfornewhandler, notperformed. [Evidence](../research/filters/marketfeed_structure_v2_20261104_v2/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T18:04:56.545483Z — Digest vocabulary moved to filter_digest.json, no decision changes
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized the settings-file move. Added strict filter_digest_settings loader/compiler and config/filter_digest.json with existing vocabulary/stems/domain groups/headings/housekeeping and18structural thresholds. Complex matching/guards/decision logic remain code; reviewed580exception registry separate; duplicate80/120fileunchanged. Combined pipelinev1.1-config loads one snapshot per batch, validates full accepted settings/hash in SQL, freezes bothconfigfiles/loader; unaccepted changes holdMarketFeedwork, otherchannelsunaffected.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Frozen-parent replay458,915storedtexts+580reviews:0decision/reason/details/version changes,62.813s.144tests pass. Proof-gated known-parent metadata handoff rebinds458,915MarketFeed policy references and processor pins only; all574,430decisionrows excludingpolicyhash identical bySHA256. Audit0missing/changed/orphan/pending, bothreadinesspass. Old metadata/affectedIDs and source/config frozen; original acceptedrun untouched. No raw/inference/service operations. Userrestartneededtoloadsettingsreader. [Evidence](../research/filters/digest_settings_move_20261104_v1/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T17:13:39.074110Z — MarketFeed digest+duplicate SQL master installed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized reconciled digest rules, asset-independent MarketFeed scope and one shared table. New `message_filters_current` has separate digest and duplicate decisions/reasons/version/details plus generated skip_processing. Digest skips are not_evaluated_digest for duplication and never anchors. Existing v1.3.1Fuzzy80%/2h/config preserved. MarketTwits115,515duplicate results and policy state unchanged; other channels digestnot_applied. Legacy names are read-only compatibility views, no research run selectors. New combined pipeline/hash-bound580review registry, quote-board/common-catalyst/reaction-summary protections; sharedv3/conservative Background structure, no author/length/line-only exclusion. No inference/active workflow settings or published snapshots changed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Staged historical MarketFeed458,915 ->368,292eligible/89,579duplicate skips/1,044digest skips;61old duplicate skips restored/11old keeps newly duplicate skipped under unchanged accepted fuzzy tolerance. Draftv1preserved; reaction906096protection reduced draft1046digests to1044. Final129tests/580review cases pass; all candidate input hashes and89,579pairs validated; installed full audit0missing/changed/orphan/pending/fences, total574,430rows. Previous master/state/runtime/queue archived atomically. Incremental100real messages0.1499s with identical replay decisions. User restart needed for new storage/download dispatch; no process management or Telegram/model calls. [Evidence](../research/filters/marketfeed_digest_duplicate_20261104_v2/REPORT.md), [guide](../docs/marketfeed_message_filters.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T16:41:32.545381Z — Digest logic reconciled for a proposed shared filter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Read active digestv3, historicalv1/v2, superseded Background headlinev1 and corrected single-storyv2/r4, plus287judge/119Background/194curated review records. Offline comparison: sharedv3 catches44/178known judge digests; Backgroundv2 catches150/178; naiveunion161/178 but falsely excludes retained price board883635. Backgroundreview36/36exclusions caught,83/83restores preserved. CuratedBackgroundunion189/194. Collected580unique exact texts with review provenance; one conflict810072(short USMarketWrap headline) resolved to later explicit keep(Oct28 13:59 vs prior generic exclusion09:19), not silently blacklist. Resolved catalog{'skip': 388, 'keep': 192}. Proposal: sharedv3+Background structural coverage, reviewed hash-bound keep/skip precedence, price-board and single-story/common-catalyst protection, no label/length-only exclusion, conservative handling of unseen formats. These cohorts are reviewed examples, not full-feed accuracy proof. No production code/SQL/settings/publication/inference/service changes. Digest must precede duplicate anchors; future integration needs audited duplicate-policy reconciliation, not just hiding digest rows. [Comparison](../research/reviews/digest_reconciliation_20261104_v1/comparison.json), [resolved catalog](../research/reviews/digest_reconciliation_20261104_v1/resolved_review_catalog.json).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T16:31:39.631084Z — Duplicate threshold/window moved into filter_duplicate.json
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Per user naming/scope, created `config/filter_duplicate.json` with only threshold_percent80/window_minutes120. Strict shared loader consumed by baseline builder and incremental v1.1-config; other settings remain code. File values must match accepted SQL policy, no fallback/silent drift. New build settings frozen under config/. Known-parent processor metadata handoff preserves all574,430flags, policy state and checkpoints/hash chains (full hash comparison); audit0missing/changed/orphan/queued.100tests pass. No recalculation/services/model/download calls. User restart needed to load new Python settings reader. [Evidence](../research/dedup/filter_duplicate_config_20261104_v1/REPORT.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T15:50:20.863395Z — Restarted MCP live incremental download verified
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User restarted MCP and authorized checking the next update. Used its existing HTTP/MCP get_messages endpoint (no separate Telegram client/service) to extend MarketFeed from prior covered cutoff to2026-11-04T15:48:18.234091Z. Fetched2,159messages; observed1,000queued with active fence and0processed batches during download, then automatic5batches processed all2,159on completion:1,785keep/374skip. No manual drain needed. Verified all new text hashes and skipped-pair anchors/scores/guards/windows; original456,756MarketFeed flag rows unchanged by full-row hash. Queue/fences0, last_errornull, channelcurrent; both-channel cold audit0missing/changed/orphan. No recurring download schedule added; existing download completion triggers filtering. [Evidence](../research/dedup/sql_incremental_live_check_20261104_v1/REPORT.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T15:38:52.038353Z — Incremental duplicate queue and download-completion processing enabled
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized replacing minute-frequency full recalculation with append-only batches. Added `duplicate_filter_incremental_v1`: transactional raw-change queue, pinned runtime/watermark/hash chain, active/interrupted download fences,500-message serialized batches with2hretained context, explicit audit/requeue and downstream readiness helper. New chronological arrivals append flags only; edits/deletions/older backfills hold reconciliation and preserve historical decisions. Legacy full replacement blocked. `sync.py`/`storage.py` hooks drain after all downloaded ranges complete (not newest-first500-row commits), recover after interruptions/cache hits and report filtering errors without losing committed downloads. No daemon/scheduler/models; existing judge selection/digest eligibility unchanged.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Live migration0.958s; all572,271historical result rows byte-content hash unchanged. Cold audit0missing/changed/orphaned/queued.153tests pass including replay equivalence, concurrency, transaction rollback, reverse multi-batch ordering and interrupted download resume.100real archived headlines replayed in isolated SQL in0.0855s, matching full-history decisions/anchors. Queue triggers active now; user must restart existing MCP/collector for Python hook reload, not performed. [Evidence](../research/dedup/sql_incremental_rapidfuzz80_2h_20261104_v1/REPORT.md), [guide](../docs/current_duplicate_filter_sql.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T15:15:29.530496Z — Current SQL duplicate filter installed: RapidFuzz80 / 2h
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested the first operational duplicate table after selecting Fuzzy80%/2h. Added finite `twits_mcp.duplicate_filter_store`, current table `message_duplicates_current`, per-channel policy/coverage `message_duplicate_filter_state`, and consumer view `message_duplicates_ready` in existing `data/market_twits.sqlite3`. One keep/skip result per raw key; hashes/reasons/earlier retained IDs/scores/gaps/policy/build provenance. Fixed accepted policy has no research scorer/threshold overrides. Complete staged calculation installed atomically with raw-digest and initial-master-state conflict detection; later rebuilds archive old master outside SQL. Raw inserts/deletes/text/time/key changes invalidate affected channel; view-count updates do not. Stale/missing flags are not keeps. Initial implementation is finite full rebuild, not automatic incremental ingestion. No digest gate, downstream/MCP reader changes, inference or service operations; no restart needed for direct SQL use.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Full archive572,271messages: MarketFeed456,756 ->367,233keep/89,523skip; MarketTwits115,515 ->114,826keep/689skip. Total482,059keep/90,212skip;291.102s build/install. All572,271text hashes/raw channel digests,90,212pair scores/guards/time gaps, retained anchors and complete counts verified;89focused tests pass including invalidation, archive, source conflict and rollback. Accepted known semantic error level remains. [Installed evidence](../research/dedup/sql_current_rapidfuzz80_2h_20261104_v1/REPORT.md), [SQL guide](../docs/current_duplicate_filter_sql.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T14:31:47.874034+00:00 — Review of marginal RapidFuzz80 3-hour exclusions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 713new skips/41restored(net672); all713anchor/time/score/guard checks pass.183normalized-Counter matches; reproducible100-of530nonidentical random sample:69acceptable same-story skips,16distinct/new-development keeps,8borderline,7unwanted digests (separate eligibility, not duplicates). No whole-set semantic certification. Sole extra Background644856quotes old$3,270headline but adds new$3,280milestone and should remain. User accepts priorRF80error level; this incremental review leans2h for preserving updates, no default change. [Full evidence and sampled pair decisions](../research/dedup/rapidfuzz80_3h_timing_20261104_v1/delta_review/REPORT.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T14:28:14.164466+00:00 — RapidFuzz80 3-hour runtime measurement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User accepted the discussed RF80 false-association level and requested 3h timing. Same archived577background/259,585fullfeed inputs and v1.3.1 script hashes verified; only window120→180minutes. Background0.346s/17skipped vs prior0.192s/16; fullfeed203.053s/45,116skipped vs prior145.556s/44,444 (about39.5%slower;672net extra skips). Single-run wall timings include local input/filter/output work, not retrieval or manual review; machine-load variation remains. No default/production integration or inference/services. [Evidence](../research/dedup/rapidfuzz80_3h_timing_20261104_v1/REPORT.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T13:59:07.446492Z — Modest formatting cleanup implemented; RapidFuzz fully evaluated
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Authorized cleanup and library evaluation completed in new standalone `overlap_dedup_v13.py`, final `word-containment-dedup-v1.3.1-formatting`. Decodes HTML entities, removes zero-width/BOM, normalizes &→and, strips anchored BREAKING/JUST IN/ICYMI and normalizes explicit publisher spacing. Keeps articles/possessives/meaning-bearing words and financial identifiers. Default stays80%word overlap/2h/plurals; RapidFuzz token_set_ratio is explicit optional scorer. RapidFuzz3.14.6 optional extra/lock added and locally installed; all existing locked package versions unchanged. Old modules/runs preserved; no MCP/inference integration or restart.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Same577background/259,585marketfeed throughNov1covered archive. Final background retained/skipped:overlap80=565/12;RF80=561/16;RF90/RF95=565/12. Fullfeed:overlap80=221,615/37,970;RF80=215,141/44,444;RF90=222,060/37,525;RF95=225,802/33,783. Formatting alone165newskips/52restored(net113). FirstRF95review found changed actual CPI/index values scoring100because sets ignore repetitions; audited refinement preserves literal short-text guard and adds numeric-Counter conflict check forRF, keeping these cases. Parent results/runtime unchanged. Four different-claim/location controls allkeptatRF95; RF80wronglymerges a Chinese official's Mexican-counterpart meeting with WestinghouseCEO meeting. No universal accuracy claim. Recommend RF95 as conservative explicit alternative; overlap80remains selected.81tests,lockcheck, all8final output ID/text/anchor/score/window/guard/hash checks and frozenRF replay pass. New561-messageRF80Background Excel with16skipped pairs supports review. No models/source writes/services. [Report](../research/dedup/formatting_rapidfuzz_evaluation_20261104_v1/REPORT.md), [guide](../docs/word_overlap_dedup.md).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T13:11:07.755219Z — Punctuation/connectors and short-text matching library pilot
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested common normalization/library options. Researched official RapidFuzz/scikit-learn docs and tested RapidFuzz3.14.6 in isolated research environment. Current selected80%/2h/plurals filter unchanged. Ordinary punctuation already ignored; trial HTML/invisible cleanup, &→and, anchored feed wrappers and publisher-spacing fixes. Trial a/an/the removal protects $A/$AN; meaning-bearing connectors retained. Possessive removal crosses a real12-token guard boundary, restoring782921; leave it out.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Background577: selected/format/protectedarticles all565kept/12skipped; RapidFuzz token_set_ratio80 gives561/16,95gives565/12; token_sort_ratio95gives574/3. User positives caught1/5→2/5atRF80; score not comparable to original80%word overlap. Inspected4newbackground matches. Fullfeed protected formatting+articles259,585→221,699kept/37,886skipped;587newskips/558restored, net29more than selected.20sample review includes wrong BeitLif923239/DeirSaryan923220association; article removal not approved wholesale. Full source/score/anchor checks pass, production code hashes unchanged. No fullfeedRapidFuzz run, model calls, service operations or default changes. Decision: formatting cleanup is a small candidate; RapidFuzz is relevant for calibrated similarity trials; keep chosen filter until explicit implementation. [Report](../research/dedup/normalization_library_pilot_20261104_v1/REPORT.md).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T12:55:16.606416Z — Dictionary plural normalization and fragment-guard reruns
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User accepted prior removal behavior for evaluation and requested plural normalization with80%/2h. Added standalone `overlap_dedup_v12.py`, final v1.2.1-plurals, and `noun_plurals_v1.py` with hash-pinned WordNet3.0 English noun dictionary/license; unknown/ambiguous forms and ticker/tag IDs preserved. No runtime model/dependency download. Defaults80%/120min; old v1.1 module/runtimes/output immutable. Initial full pass38,016skips exposed AT CLOSE→complete-close-headline containment after closes→close; audited continuation adds identical-Counter requirement below4tokens. Final background577→565kept/12skipped; fullfeed259,585→221,728kept/37,857skipped. Same-guard no-plurals37,483skips; net374plural effect.69tests and exhaustive ID/text/anchor/score/guard/window checks pass; final frozen runtime verified. Package data includes dictionary/license. New565-message Excel matches final contents. No LLM calls, publication, inference settings or services changed; no restart needed for standalone script. [Report](../research/dedup/plural_overlap_80pct_2h_20261104_v1/REPORT.md), [guide](../docs/word_overlap_dedup.md).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T12:37:26.714675Z — Full-feed skipped-message correctness audit: neither complete set certified
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested validation of skipped messages. Audited every saved skip in both 90%/1h (32,645) and 80%/2h (37,553) against unchanged 259,585-source marketfeed corpus, Oct20,2025–Nov1,2026. All source/text/provenance/earlier-anchor/window/score/guard/partition/accounting checks pass; that is not semantic equivalence. Ordered-text certificates identify current10,735copies+2,932covered excerpts. Risk-selected manual review146current pairs+2additional candidate pairs gives current90acceptable repetitions,32material additions recommended retained,9unmarked ticker corrections,15ambiguous detail expansions;18,832others not individually verified. Current verified-text/reviewed-repeat subset13,757;remaining18,888require retention/review. Candidate13,786verified,30material additions/9ticker corrections/13ambiguous/2different-claim errors,23,713not individually verified.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Important examples:909679adds two injured sailors to909675fire report;931884adds core PCE to931876personal-spending figure;814809changes$SMFT→$MSFT.100%shorter-text containment can suppress substantial fresh facts, so raising threshold cannot solve it.2,057current skips add numerical tokens;763repeat old passage while adding numbers (risk flags, not error counts). No representative precision estimate. Prior90%/1h recommendation is **comparatively safer, not a certified full removal set**; do not activate either complete set without further protection/review. Exhaustive status files and148full-text adjudications saved. Production filter/defaults/snapshots/database/MCP outputs unchanged;0model calls/service operations. Five validator self-checks and full replay passed after fixing validator-only double-normalization assertion; failed empty output retained. [Report](../research/dedup/word_overlap_validation_20261104_v1/fullfeed_skip_correctness_audit_v1/REPORT.md), [reviewed cases](../research/dedup/word_overlap_validation_20261104_v1/fullfeed_skip_correctness_audit_v1/REVIEWED_CASES.md).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T12:23:54.030527Z — 80%/two-hour deduplication comparison; default retained
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Compared all four90%/80%×1h/2h settings on unchanged577background and259,585frozenmarketfeed messages (Oct20,2025–Nov1,2026). Background kept566/566/565/565; full-feed skipped32,645/36,935/33,097/37,553. Lowering threshold alone has no background effect with existing safeguards. Longer window suppresses687042→686913 at100%/100.65min although later text adds newer3433.16price alongside old3416.73quote. Combinedfullfeed5,061newskips/153restored(net4,908extra) includes false958970Qeshmvs959020Isfahan association at83.33%/~95min;1063273/1063274past-vs-futureMuskclaim falsematch also persists. Reviewed20seededextendedwindow pairs; full accounting/text/anchor/score/guard checks performed. Decision: recommend retaining90%/1h; no default/code/data/export/service changes, no inference. [Report](../research/dedup/word_overlap_validation_20261104_v1/background_80pct_2h_assessment/REPORT.md).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-04T10:35:02.065897Z — Word-overlap dedup baseline, safeguard refinement and threshold trial
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Question: can shorter-text lexical containment skip later repetitions across any asset without event dictionaries? Offline only, no backend/model/worldview inference; saved background is Gold reader r4 on unchanged v6.2.1 evidence. Frozen background577 and raw marketfeed259,585 messages from2025-10-20T00:00:00Z through2026-11-01T18:46:13Z (coverage complete; latest message18:15:44Z). Snapshot97 is context only, not marked as workflow use. Default60min/90%; optional asset partitions, full-feed comparisons source-only.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Background plain12→final11skips. Full feed plain36,249→refined32,737→final32,645; final226,940retained. Numeric/date parser corrected after failed initial full attempt; completed versions/runtimes retained. Final safeguard rules are generic conflicting-numeric-set, negation/correction changes and100%required for shorter texts<12tokens. Full pass58.454s; no model/API costs. Reviewed65seeded matches and30nonexact pairs;40extra80%matches include clear distinct-claim error1063274vs1063273 (future conditional speech vs no conversation yet). 80%skips36,935; rejected as default. Lexical90detects only1of5user examples (other scores79.31/44.44/55.56/66.67%). No event-specific exceptions or semantic-quality claim.61tests/full accounting audit pass. Decision: retain standalone90%/60min refined default; no active inference settings, publication, database or service changes. [Evidence/report](../research/dedup/word_overlap_validation_20261104_v1/REPORT.md), [protocol](../research/dedup/word_overlap_validation_20261104_v1/protocol.json).
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-03T17:22:17Z — Haiku5.5Low native and live Relay connectivity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Question: can installed native Claude execute Haiku5.5Low and can Relay1.2 admit/release it? Instrument/date window/worldview/judge prompt:none; transport-only minimalJSON diagnostics, no headline corpus or model-quality comparison. User authorized realcall and oldRelaystop. Directtest returned{"ok":true} in6.928s; distinct post-cutover routedtest returned{"relay_ok":true} in3.364s. Both CLIresults reportclaude-haiku-5-5/end_turn/one turn;0automatic retries,2total modelinvocations. Nativeclaude.exe network, dedicatedPythonorchestration; activePro/noextrausage checks retained. Routed audit bindsactualRelay1.2/instance29203e51-c8f9-45a6-a7a5-4d443a4bec29/profilehash;0leasesafter, ZCode learned6/8 preserved. Native nominalAPIvaluations$0.0001227/$0.000126, actualsubscriptioncost/quotaunmeasured. Tiny different prompts/two samples establish connectivity only, not speed comparison, VPNegress, quality or8–10live concurrency. Decision: Relay1.2 active; GLM defaults/publications unchanged; no further inference launched. [Report](../research/reviews/gold/relay_cutover_20261103_v1/REPORT.md), [routedsummary](../research/llm_benchmarks/claude_haiku55_relay_20261103_v1/SUMMARY.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-02T07:53:44.581738Z — Current Gold publication extended with copied legacy warmup
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User-authorized immutable revision `gold_judge294_world257_dated_with_legacy_warmup_20261102_v1` is registered/preferred under the current main configuration. Copies 1,016 Oct10–19 judgments/61 High unchanged, retaining judge v2.8/worldview v2.5.4 per-row and segment provenance. Main 39,871 rows unchanged except dataset ID; totals 40,507 judged/2,992 High/380 opt-in held. Earlier snapshots preserved. Explicit retrospective segment cannot bypass as_of cutoff/strict availability; no general future-cutoff relaxation. 54 tests and full source-field/ID/accounting comparisons passed; later-period counts unchanged. Live reader still returns zero warmup until one manual MCP restart for this code extension. No inference/services. [Report](../research/reviews/gold/judge_mcp_legacy_warmup_20261102_v1/REPORT.md), [evidence](../research/reviews/gold/judge_mcp_legacy_warmup_20261102_v1/VERIFICATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-02T07:36:35.892386Z — Versioned judging MCP registry, dated eligibility and Gold default published
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Implemented publicationv2/list_judge_datasets and versioned get_judged_messages: explicit per-instrument configuration default, immutable dataset selection, dated segments, as_of00:00UTC with exclusive headline bound, historical_cutoff versus strict_available(worldview/judgment/export/registration), no cross-version/future fallback, pinned pagination and allowlisted public metadata. New validated build/register/promote CLI uses atomic asset-scoped CAS updates and append-only publication journal; oldv2.8snapshot preserved. Default gold-judge294-world257-glm53-low → gold_judge294_world257_dated_20261102_v1; active inferencev2.9.5 unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Three exactv2.5.7-reviewed-v1 cutoff bindings exported: Oct8713judged/100held/229High,Feb15537/140/1512,Jun15241/140/1190. Total39491judged+380held;372explicit policy/digest exclusions omitted from39863acceptedsourceoutputs. No new inference or live keyword filtering.51tests passed,fulluniqueIDpagination/per-periodbinding/old10643results/cursor-default-swap/privacy/strictdates/CAS verified.4actualMCPreadcalls confirmhotdefault39491/2931High; one manualMCPrestart stillrequiredfornewtool/schema, futurepublicationsneednone. No servicemanagement. [Report](../research/reviews/gold/judge_mcp_versions_20261102_v1/REPORT.md),[offline](../research/reviews/gold/judge_mcp_versions_20261102_v1/OFFLINE_VERIFICATION.json),[live](../research/reviews/gold/judge_mcp_versions_20261102_v1/LIVE_COMPATIBILITY.json),[guide](../docs/judged_messages_mcp.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-02T00:12:38.977528Z — All three Gold judging periods completed; June repairs audited
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Junev3_relay_renewed completed2026-11-01T23:48:25Z:15375/15515accepted,1190High,0technical/0exhausted/0untouched,140held(40providerrejected+80uncertaindelivery+20retainedparentbackendstopholds).440importsbyte-identical andneverresent;all60parentheldretainedandneverresent.15375exportsverifieduniqueID/exactoriginaltext/checkpointmatch;allfinalauditspassed. Corrections34round1taskgroups/1round2;671sourcesoneattempt,2twice.440semanticuncertainacceptedoutputsremain,nottechnicalfailures. ExactJun20worldv2.5.7-reviewed-v1/dd4438fd0255,judgev2.9.4/GLM-5.3Low/Relayclient2.2 unchanged.3h8m56scontinuation,14935nativeaccepted;781cachehits/5748224readtokens/6834804knowninput,1154unreportedusage,costunknown.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Chaintotals39863/40243accepted,2931High,380held;October8735/8835(229High,100held),February15753/15893(1512High,140held),Juneabove. DisjointsourceIDs,all0technical/exhausted,allfinalauditspassed. No semanticaccuracyclaim,publication,activationormergedMCPexport.30minheartbeatdeletedafterverification;servicesunchanged. [Report](../research/reviews/gold/relay_june_followon_20261101_v1/COMPLETION_REPORT.md),[chain](../research/reviews/gold/relay_june_followon_20261101_v1/CHAIN_COMPLETION.json),[verification](../research/reviews/gold/relay_june_followon_20261101_v1/FINAL_VERIFICATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T20:40:19.745466Z — June recovery allowance explicitly renewed; Relay continuation launched
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Human answeredRenewallowanceandcontinue. Newv3_relay_renewed scope[2026-06-20,2026-11-01T18:46:13Z),15515sources=15491frozenparent+24selectedtailfrom176raw;historicalrows retained,currenttailfilterandboundarydedup,coveragecomplete. ExactJun20worldv2.5.7-reviewed-v1SHAdd4438fd0255/available2026-10-31T23:33:49.605408Z,judgev2.9.4/sevenfield2.9.0/GLM-5.3Low,Relayclient2.2 unchangedsemantics.440acceptedbyte-identical/all60heldpreserved,20technical/14995untouched;allsourcebudgets/historyretained. Strongerholdpreservationoverrides20genericunsent-releasecandidateswithauditedproof,noterasure. Newscopeimporterv1.1guardsparenttext/IDs/metadataandtaildates;3testspassed,preparedaccountingauditpassed.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Renewedone-hourno-progressallowancestartsonceatactuallaunch2026-11-01T20:39:27.611680+00:00,initialdeadline2026-11-01T21:39:27.611680+00:00;oldparentexpireddeadlinepreserved. Owner114240/nativeNode123984observed,first20-sourcenativeseedrunning,globalRelaycapacity8/cap10,no protectedstop. Existingheartbeatreactivated30min;legacyJuneheartbeatstaypaused. Ordinaryactivejudge2.9.5restored,currentrevision86. No publication/services. [Report](../research/reviews/gold/relay_june_followon_20261101_v1/RENEWAL_REPORT.md),[launch](../research/reviews/gold/relay_june_followon_20261101_v1/RENEWAL_LAUNCH.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T20:34:43.990652Z — October judging and repairs completed; June blocked on expired allowance
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Octoberexact-v1/SHA2e636df5d96c correctedrun completed2026-11-01T20:21:03Z:8735/8835accepted,229High,0technical/0exhausted/0untouched,100held. Allfinalaudits passed;34round1+5round2+1round3correctiontaskgroups done. Cache472hits/4198912read/4868773knowninputtokens;636unreportedrequestusage,costunknown. No publication/activation. [Completion](../research/reviews/gold/relay_october_followon_20261101_v1/OCTOBER_COMPLETION.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Junecontinuation has440verifiedcompatibleaccepted/60held/20technical/14971untouched butold1h native-progressdeadlineexpired2026-11-01T09:11:11.217858Z; no newdeadlineorresumewasinferred. FilledremainingarchivegapusingexistingMCPrawsearch,176messagesfetched,coveragecomplete throughfrozen2026-11-01T18:46:13Z;no servicemanagement. No Junepreparation/inference launched. Chainmonitorpausedfor explicitrenewalofrecoveryallowancebeforeauditedRelaycontinuation;retainallsourcebudgetsandholds. [Blocker](../research/reviews/gold/relay_june_followon_20261101_v1/BLOCKER.json),[archivefetch](../research/reviews/gold/relay_june_followon_20261101_v1/ARCHIVE_TAIL_FETCH.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T18:47:29.559650Z — Planned June-cutoff continuation after October repairs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User requested June20→current after October completion/repair. Frozen requested endpoint2026-11-01T18:46:13Z(21:46:13Istanbul), notrolling. Verified accepted Goldv2.5.7-source-reviewed-v1/Jun20hashdd4438fd0255 and earlier June exactbinding. Earlier terminal plan has440accepted/60held/20technical/14971untouched; plan reuses compatible accepted with provenance and retains held/attempt/correction/rate/deadline evidence. Judge2.9.4/GLM-5.3Low retained forcontinuation, activeRelayclient atfuturepreparation; currentsettingsremainunchanged. No newrun/snapshot/inference now. Existing chain heartbeat extended ratherthanduplicated; legacyJuneheartbeatstaypaused. Expiredparentdeadline mustbereconciledexplicitlybeforefuturelaunch; no silentreset orblindresume. [Plan](../research/reviews/gold/relay_june_followon_20261101_v1/PLAN.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T18:04:21.737248Z — February judging completed; exact October-v1 follow-on launched
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Februaryv5_relay finished2026-11-01T17:49:02Z: **15753/15893 accepted**,1512High,0technical/0exhausted/0untouched,140held(80provider-requestrejections+60historicaluncertaindelivery). Finalaccounting/ID/text/correction/noaccepted-replay audits allpassed;2565imported judgments verifiedbyte-identical,13188newnative. Technicalpostpass completed50round1taskgroups+1round2;990sourcesusedonecorrection,5usedtwo. Cache702hits,5798912read/6834915knowninputtokens;1469requestusagerecordsunreported, costunknown. Savedfullresults/pending/held/provenance; no publication.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Verified chain/preparation/worldview/prefix/launcherhashes andonce-onlygate; launched8835-sourceOctober20,2025–February20,2026exclusive plan via frozenRelayclient2.2,GLM-5.3Low,judgev2.9.4,exactOctober**source-reviewed-v1 SHA2e636df5d96c**,availability2026-10-31T21:10:29.960689Z. DistinctfrompreferredOctoberreviewed-v2;publication/defaultunchanged. Newowner119068/nativeNode105544observed;initial20-source seedexecutingbeforefollowers.30minheartbeatcontinuesontheOctoberjob;noexpiredparentrestartoraccepted/heldreplay. [Completion](../research/reviews/gold/relay_october_followon_20261101_v1/FEBRUARY_COMPLETION.json),[launchrecord](../research/reviews/gold/relay_october_followon_20261101_v1/FOLLOWON_LAUNCH.json),[monitorstate](../research/reviews/gold/relay_october_followon_20261101_v1/MONITOR_STATE.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T16:38:14.125495Z — Thirty-minute Relay monitor and exact October-v1 follow-on queued
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized monitoring current Februaryv5_relay through local JSON recovery and post-plan technical corrections, then an October20,2025–February20,2026exclusive run. Reactivated/updated existing heartbeat `gold-february-to-june-judging`,30min; no duplicate or service management. Exact requested October worldview **v2.5.7-source-reviewed-v1**, SHA2e636df5d96c (actualavailability2026-10-31T21:10:29.960689Z), selected instead of preferred reviewed-v2; publication unchanged. Prepared8835/82598sources using currentdigestv3 plus v1rules/inflections/Goldfallback/1%control/48hcopygate;171curated+25automaticdigestexclusions,506copies,noarchivegaps. No compatible prior worldview-hash plan; no incompatible reuse. Judgev2.9.4/sevenfield2.9.0/GLM-5.3Low/Relayclient2.2 batch20/cache/validatedseed frozen; ordinaryactivev2.9.5 restored. Zero queued LLM calls. Safe launch helper requires predecessorcompleted/finalauditpassed/noeligibletechnicalorexhausted and durableonce-onlylaunch;3safetytests passed, livegate returnedwaiting. Monitor reports blockers andpausesratherthanreplayingheldsources/resettingbudgets; deletesafterbothcomplete. [Report](../research/reviews/gold/relay_october_followon_20261101_v1/REPORT.md), [prepared](../research/reviews/gold/relay_october_followon_20261101_v1/PREPARED.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T14:25:15.276850Z — Relay is the one active scheduler
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-authorized **Relay / relay-1.0.0** now runs as one singleton local service, selected only in `config/relay.json`. Stable `relay-rpc-v1` clients freeze workflow prompts/model/validation/tasks/recovery, without embedding or choosing a scheduler release. Judge client2.2 (`unattended_v12`) and constructor client1.6 (`construction_v7`) selected; judging semantics and worldview construction prompts unchanged. Shared per-key state/cooldowns retained, configured8-start/10-cap/1s; actual provider-adjusted capacity7 preserved. RPC decisions/receipts commit atomically and actual release is recorded per native request.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 43 checks passed; construction266-source preparation verified with0 model calls. February parent drained and audited continuation `v5_relay` imports2565 accepted/60 held/175 technical/13093 untouched, preserving seed, task eligibility,40 rate counters, correction budgets and native-progress deadline. Frozen judgev2.9.4/Feb20 worldview hash227504494776/GLM-5.3Low unchanged; ordinary active judgev2.9.5 restored. Live owner/request audit verified7 occupied slots. Relay process explicitly started; no startup task, other service, publication or expired-job restart. Speed/quality improvement not yet established. [Report](../research/reviews/gold/relay_scheduler_20261101_v1/REPORT.md), [verification](../research/reviews/gold/relay_scheduler_20261101_v1/VERIFICATION.json), [workflow](../docs/relay_scheduler.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T14:09:32.827520Z — Workflow/recovery separated from shared API scheduling; live February cutover
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Selected judge processing2.1(unattended_v11)/workflowtasks1.1 and constructor1.5(construction_v6), shared scheduler1.0 with immutable profile config/backend_scheduler_v1.json. Workflow plans source batches/local JSON recovery/post-plan corrections; scheduler fairly admits eligible API tasks across cooperative jobs,8initial/10aggregatecap,1s starts, actualHTTPleases, shared1302/Retry-After/auth protection. SQLite transaction state, task-local30sconnect/5-15sretry/3attempts/600sdelay; no health prerequisite or task-wait occupying API leases. Boundprefetch avoids registeringwholejob beforedispatch; stop checkedimmediatelybeforeadmission. Fullschema/IDrecovery andunchanged-bindingdurableseed retained.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 54automatedchecks pass incl3OSclients/fairaggregatebudget, retrylocality, JSONpostpass, unknownholds, nativeguardrelease, profileconflict, expiredowner andstop/prefetch. Constructor266-source preparationverified0LLMcalls. Februaryparentdrained; finalv4_scheduler imports1692accepted/60held/128technical/14013untouched,701taskeligibilities/counters andoldnativeprogressdeadlineverifiedexact. Judgev2.9.4/Febworld227504494776/GLM-5.3Low frozenunchanged; activeordinaryjudge2.9.5/Octworldv257 restored. Real1302loweredglobalcapacity8→7;14:08:29UTCsnapshot1970accepted(+278native),7leasesfilled. Underlyingnetworkresets notclaimedfixed. Flashterminal579/600 andotherexpiredjobsnotrestarted; pausedheartbeatnotreactivated. No services/publication/semanticpromptchanges. [Report](../research/reviews/gold/shared_task_scheduler_20261101_v1/REPORT.md), [verification](../research/reviews/gold/shared_task_scheduler_20261101_v1/VERIFICATION.json), [workflow](../docs/light_unattended_workflow_v11.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T13:37:48.715662Z — Shared-key scheduling review: mixed runtimes and queue-counted capacity
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-onlyreview: February10runningrequests but2streams/8queuedbeforeHTTP; shared30spacing requires300s+10cleansuccesses andlegacytransporterrorsresetit. Perjob8start/10cap isnotaggregatekeycapacity. Learnerstarts saturationatsubmitbeforepacing, soqueuedworkinflatesutilization. Flashfixedseed/requestlocalguard butsupervisorstill600swaits onanyreleasedbatch; pilotterminal12:28:43UTC at579accepted/21technicalpending. October/Junestopped;Februaryactive;noactiveconstructorobservedamonginspectedjobs. Proposedoneversionedsharedadmission/fairness/controllerpolicy, reason-codednetwork/rate/authscopes, actualHTTPleases, failed-cycle-onlypause, preservedattempts/deadlines and honestmetrics. Nojob/settings/stop/service/inferencechange. [Plan](../research/reviews/gold/shared_key_recovery_concurrency_20261101_v1/PLAN.md), [evidence](../research/reviews/gold/shared_key_recovery_concurrency_20261101_v1/EVIDENCE.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T13:33:12.081294Z — Observed Flash generation speed slower on saved route
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only timing audit, identical frozen judge2.8/world2.5.4 prefix, initial20-source completedHTTP200/end_turnresponses touching600sample; deduplicatedrequestID. RegularGLM5.3Low n364:medianresponse-header-to-stream-end44.45s, lastconnectionstart-to-end48.17s,82.25reportedoutputtokens/s,3649outputtokens. FlashLow n29:80.07s/82.42s/57.24tokens/s/4273tokens. Flash1.80xstreamtime,30.4%lowertokenrate,17.1%moreoutput. Excludes startup, failedconnections, pacing/probe/cooldownwait. This is observed routeperformance,notintrinsicGPUdecode or controlled same-time model comparison: dates/load/batchcontents differ; cachehits360/364versus3/29, andpostheaderinterval includesreasoning/network/providerqueue. Updates prior 'no speed advantage established' with measured observational disadvantage; no causalcache/modelattribution. No inference/settings/jobchanges. [Metrics](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/GENERATION_TIMING_SUMMARY.json), [requestevidence](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/GENERATION_TIMING_REQUESTS.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T11:41:03.126744Z — Flash Low suitability assessment: do not replace final judge
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Frozen579/600paired outputs (21technicalpending), samejudge2.8/worldv2.5.4/modelLow originalfull-windowbaseline. Flashstrengthagreement385/579(66.5%),kind516/579(89.1%),direction472/579(81.5%),topics503/579(86.9%);allfour305/579(52.7%). OriginalHigh144→84retained/60downgraded;Flash90Highincl6new. Medium51/142→Low. Highoversampled, differentbatches/stochasticity andnetwork; disagreement isnot accuracy. All60Highlosses/6adds inspected plus diagnosticgroups;25caseverdicts saved. Clearregressions:832071largecutoddsrepricing cappedwithoutGoldresponse/usespeers;878231broadPPIcappedasmonthly/noobservedGoldreaction;810324nationwideoutagesdiscountedongoing;846502meaningfulPowellguidance→Low. SomeFlashcorrections better:809024155%tariffthreat→High,801809largefuel-outputconsequence→High,807547unsupportedGoldopinion→unrelated;841430baselineHighunsupported. Twoof6baselineHighdirectCPIprints→Medium isdebatable,notmainfailure.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Own decision: materialdegradation for High-gated windcontext, retainGLM-5.3Low asfinaljudge; notclaimFlash41.7%lessaccurate. No validationofcurrentjudge2.9.5/worldv2.5.7 or uncontrolledspeed/costadvantage. Flashdraft/mechanicalroles requireseparatetests; FlashHigh-onlysecondpasswouldretainmisses. Immutable579pairs/matrices/caseassessments/hashseal saved. No inference/settings/prompt/publication/servicechangesforthisreview; authorizedcorrectionjobcontinues. [Assessment](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/ASSESSMENT_579.md), [cases](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/ASSESSMENT_579_CASES.jsonl).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T11:25:55.500151Z — Flash seed validation survives transport recovery
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized fixing repeated serialization. Added light-durable-seed-validation-v1.0 and runner light-unattended-flash-fast-v1.1-durable-seed, with versioned supervisor/continuation. Persist a fully validated native batch receipt bound to model/reasoning/backend/provider, exact prefix/reference/worldview, input/output layout and validator hash. Receipt retains source IDs/request/result hash; changed binding, corrupted evidence, incomplete/non-native output or errors cannot establish/reuse it. Migration independently replays frozen native source/output evidence read-only; no parent rewrite. Transport-only engine recovery restores the receipt and uses learned capacity immediately, without another serial seed. Rate/cooldown/held delivery and budget guards unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Old v3 coordinator drained/exited. v4_seed imports519accepted unchanged (63warmup+456main),21technical and60eligible original transportheld sources with positive no-delivery proof. Exact600sample/judgev2.8/worldv2.5.4/GLM-5.3FlashLow remain;9learned/cap10, old native-progress deadline/cooldown/corrections preserved.29offlinechecks pass, including concurrent remaining batches on first resumed dispatch, immutable accepted reuse, binding invalidation, unknown/auth protections and owned reconciliation. No ordinary active judge/default promotion, publication or services. [Plan](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/plan.json), [verification](../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/VERIFICATION.json), [seed helper](../worldview_judge/seed_validation_v1.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T10:56:28.857267Z — User rolled back keyword-exclusion settings; include-only v2.5.7 restored
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Active Gold settings68 restores exact pre-exclusion construction/refinement promptv2.5.7, original include-only schema/helpers and judge preparation pipeline1.8. Removed scoped-negative matcher resources from selected workflows. New compatibility constructor1.4-direct-key-include-only (construction_v5.py) preserves1.3direct-key/request-local recovery without changing its controls; old runner1.0 would have lost these fixes and was not reselected.25offline checks passed; active schema validates acceptedv257 and rejects include/exclude/unless objects.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Judge prompt2.9.5, seven-field contract/calibration, GLM choices,8-start/cap10 adaptive concurrency, digestv3/background, accepted MCP worldview/prefix/publication and every frozen run remain unchanged. No inference, rerun, publication or service action. V2.5.8 prompts/candidate, prior runtimes and comparison evidence remain preserved as unselected research; failures were not erased or relabeled. [Verification](../research/reviews/gold/keyword_exclusions_settings_rollback_20261101_v1/VERIFICATION.json), [compatibility workflow](../docs/worldview_construction_v5.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T10:52:06.827254Z — Flash pilot fast request-local transport implemented and restarted
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized faster recovery and restart. New runner light-unattended-flash-fast-v1.0, adapterzcode_fast_v1/guard/controllerfastv1 and supervisorv1 remove credential-free health prerequisites and key-wide transport-only stop mutations. Connect-only30s timeout,5/15s local backoffs, maximum3connections per logical request. Source-bound no-delivery proof required; generic/partial delivery held. Protected auth/quota/server cooldowns and shared pacing retained; legacy transportstop ignored by this request-local mode without erasing it. Three consecutive failed logicalrequests drain this job into600sfailedcyclewait;3600snative-progress deadline survives migration. Other jobs/services/frozenruntimes unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Adaptivev2 coordinator drained/exited; v3_fast imports123accepted unchanged,20technical completedJSONfailures and457untouched (20previousheld positively provenunsent). Exact600sample, judgev2.8/worldviewv2.5.4/prefix/validator/GLM-5.3FlashLow unchanged; start8/cap10 and realvalidatedseed preserved. Temporary settings selection restored before inference.16offlinechecks passed: real engine transport recovery, unknown hold, authstop, cap/backoff and priorownedrecovery/accounting regressions. No old delivery budget/deadline reset, accepted replay, publication or service operation. [Plan](../research/reviews/gold/glm53_flash_low_same600_20261101_v3_fast/plan.json), [verification](../research/reviews/gold/glm53_flash_low_same600_20261101_v3_fast/VERIFICATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T10:51:23.848285Z — Candidate readiness recorded without clobbering concurrent settings
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Initial metadata promotion correctly rejected a concurrent configuration change. Re-read current Gold settings66, changed only construction readiness, and promoted viaCAS to67. Executed run remains frozen62/constructor1.3. Accepted worldview file546acd6e8803 unchanged;24candidate output files sealed; frozen preparation reverified. High omissions checked directly: all23fail include-only patterns, zero High exclusion-only removals; LaborMinister801564waspreviousLow. [All23full texts](../research/reviews/gold/worldview258_direct_key_20261101_v1/filtering/OMITTED_HIGH.md). No further inference or publication.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T10:47:30.398815Z — Goldv2.5.8 built and filter-tested; retain as research candidate
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Same266sources/Apr20–Oct20,2025exclusive; promptv2.5.8, constructor1.3-direct-key, frozen62, GLM-5.3Max. Two successful first-connection calls,0new transport retries/0health probes;25984cached tokens reused by refinement,59282output tokens, request elapsed441.844s/328.094s, subscription cost/quota unreported. Parents and inherited cooldown/deadline retained; no accepted/uncertain request replay. Source review17findings/12pre-cutoff examples; no later evaluation input. Nine topics/38observations/55cited sources; no semantic manual edits.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Filtering91427raw headlines Oct10–Feb20inclusive: reviewedv25710275; newinclude-only13632; scoped12897(+25.5%vsbaseline). Negatives save735versus their own include-only candidate, but broader positives dominate. Frozen14152cohort10130→10216;31negative-only removals.76earlierHigh sources recovered,23previously retainedHigh lost, net+53source IDs; grades diagnostic, not ground truth. Negative Labor wrongly drops military801564; bareFED/FED'S and basic auction-demand wording still missed; CBP/SwissPPI/nonUStrade scope leaks remain. Lexical20/24+6/8; all nine cards200–250narrativewords. Causal/citation fixes improved draft but source/conditional limitations remain.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Decision `revise_not_accepted`: no accepted snapshot registration/default change, headline judging, publication or services. Existing acceptedv257/worldview bindings unchanged. [Assessment](../research/reviews/gold/worldview258_direct_key_20261101_v1/ASSESSMENT.md), [worldview](../research/worldview_construction/gold/gold_light_worldview_v2_5_8_20251020_max_20261101_v3_direct_key/outputs/WORLDVIEW.md), [telemetry](../research/reviews/gold/worldview258_direct_key_20261101_v1/COMPLETION.json). Models executed under1.3; later status metadata does not relabel that harness.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T10:47:09.569037Z — Flash ECONNRESET latency review
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Offline combined parent/adaptive audit:12transportfailures,allECONNRESET/safePreSend=true,median81.61s(81.315–98.037s);8HTTP200responses,median2.21stoheaders(notcompletion).20dispatchslots all30s degraded spacing;647.432s aggregatewaitoverlaps andisnotwalltime. Oldjudgegate adds60/120/240s probe waits,up45schecks and600sfailedcyclecooldown; CAS/shared changes can consume claims without usable observation. Construction alreadyhasrequest-local transportvariant preserving global auth/quota andproviderpacing. Recommend connect-only30s timeout, shortboundedpre-delivery retries, distinguish transportfrom1302,realeligiblework insteadofGET prerequisite;retain3attempt/600sfailedcycle/3600snativeprogress/unknownholds. Suggestions only, no running/frozen/runtime/sharedstopchanges or modelcalls. Rootcause not established. [Evidence](../research/reviews/gold/flash_transport_latency_20261101_v1/DIAGNOSIS.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T10:09:01.865547Z — Direct-key construction; network failures now request-local
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User clarified actual requests/dynamic capacity adjustment should drive processing. Implemented new request-local guard/controller and ZCode transportv2; no mandatory health probe or transport-only key-wide circuit in this constructor. Historical transport stop bytes remain preserved; canonical authentication/quota stops and shared pacing/Retry-After are still enforced. Network failures schedule local bounded retries without setting global transport failure counts or blocking other jobs. Headline judging adaptive8-start/cap10 is untouched; construction stages remain sequential.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 25Python+4Node checks pass, covering ignored transport-only versus protected auth/quota stops, no shared mutation on local failures, inherited cooldown/counters/deadline, frozen generic runner and source output. Active construction revision62 selected viaCAS. New [run](../research/worldview_construction/gold/gold_light_worldview_v2_5_8_20251020_max_20261101_v3_direct_key) uses same266 sources, prompts2.5.8/schema and GLM-5.3Max; parentv1.2attempts allprovenunsent (onegateblock, threepreTLSconnections across later logical attempts). Constructor121132 was drained in waiting_next_cycle with0children and stopped for audited handoff; no user-managed service or other job touched. Newowner105604 launched once; imports3consumed attempts and nextcycle10:13:23UTC, deadline10:19:31.998UTC unchanged. No timer/counter reset or uncertain replay. Accepted worldviews/judging publications unchanged. [Verification](../research/reviews/gold/worldview258_direct_key_20261101_v1/VERIFICATION.json), [workflow](../docs/worldview_construction_v4.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:55:22.012278Z — Construction runner1.2 fast recovery implemented and launched
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly authorized recovery fix and resumed GoldOctober20,2025 worldview formation. New constructor1.2, supervisor1.0 and fasttransportv3 preserve v2.5.8 prompts/schema/266sources/GLM-5.3Max. Gate-clear dispatch skips redundant probes; eligible stop checks immediately after actual cooldown with10s spacing,3/cycle,15s timeout,600s failed-cycle wait and3600s native-progress deadline. Capture state at actual check dispatch, log observations beforeCAS, preserve auth/quota/newer stops and use sameNode/fetch/Undici/sanitized environment. OS owner lock and atomic saved attempts/nextcycle/deadline own progress; unknown/content/schema failures never blindly replay. Old helpers/runtimes unchanged; legacy concurrent recovery leases remain respected.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 21Python+6Node checks pass;30legacy compatibility checks pass. Active Gold construction settings61 promoted viaCAS; judge/other-workflow choices untouched. New [audited continuation](../research/worldview_construction/gold/gold_light_worldview_v2_5_8_20251020_max_20261101_v2_fast_recovery) proves both parent attempts unsent, exact source/prompt/body equality, seals13parentfiles and inherits deadline2026-11-01T10:19:31.998Z without reset. Launched once using stablejob launcher; owner121132. Initial gate-clear check0probes/~0.34s; another shared stop appeared during request-slot wait and supervisor reconciled its own zero-dispatch failure automatically. No construction output yet; actual model quality/filter effects pending. No headline judging, publication or services. [Verification](../research/reviews/gold/worldview258_fast_recovery_20261101_v1/VERIFICATION.json), [workflow](../docs/worldview_construction_v3.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:45:49.699577Z — Construction recovery latency diagnosis; reachability overclassified
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Goldv2.5.8 Oct20construction: pre-TLS ECONNRESET/noHTTP, not a prompt/model rejection; fault owner unproven. Two recovery cycles took7m31/7m45, fourteen minutes total deliberate60/120/240s waits versus~76s checks/overhead. Shared degraded pacing added31.4s; actual failed connection81.6s. Second cycle startedfatal=null despite FlashHTTP20009:30:40, another20009:33:47. February transport updates during backoff/probes invalidated CAS evidence. State baseline is captured before multi-minute wait; observation is omitted on state_changed, consuming a probe attempt without useful diagnostics. Preserve newer-stop protection, but recommend fresh state at probe start and logging all outcomes, shorter within-cycle waits and fresh-success-aware dispatch. Construction manual supervision did not complete approved outer10min/1h recovery loop; one-hour deadline was not exhausted. Read-only diagnosis, no inference/probes/config/code/service changes. [Evidence](../research/reviews/gold/worldview258_scoped_exclusions_20251020_20261101_v1/TRANSPORT_DIAGNOSIS.md).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:44:41.460086Z — Judging pilots inherit selected adaptive concurrency; Flash handoff
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Standing user preference: always use the currently selected instrument concurrency logic for new judging jobs, including comparison pilots. Gold settings already select8-start/cap10; no separate pilot cap. Added toAGENTS.md and recovery knowledge. New comparison preparer v1.1-settings-concurrency overrides only model; freeze selected shared adaptive controller/resources. Legacy preparer/runtime and all frozen runs preserved.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Current Flash pilot drained via stop_after_active markers and its old coordinator exited. New audited continuation at gold_judge28_world254_flash_low_same600_20261101_v2_adaptive reuses40accepted byte-identically;23warm-up+537main remain eligible. Prior20held sources have source-bound positive unsent proof and are safely released; no unknown-delivery source or accepted source replay. Exact600sample/normalizedinputs/judgev2.8/worldv2.5.4/prefix/validator unchanged; only concurrency2→8/cap2→10. Cumulative correction/rate cooldowns retained, parent's native-progress deadline copied; former2-cap learned state intentionally not imported. Each child still requires a real validated seed.16 offline checks passed before launch. Temporary bindings restored via settings utility. No publication/activation/services. [Plan](../research/reviews/gold/glm53_flash_low_same600_20261101_v2_adaptive/plan.json), [new driver](../research/llm_benchmarks/gold_flash_comparison_v2.py), [migration](../worldview_judge/concurrency_continuation_v1.py).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:40:28.298778Z — v2.5.8 construction blocked after bounded same-backend recovery
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Supersedes the earlier preparation-only checkpoint: active Gold revision56, frozen October20,2025/266source/GLM-5.3Max plan preserved. Gate-blocked attempt0connections; sealed continuation one ECONNRESET beforeTLS, proven not_sent. No delivered/completed inference, draft or refined worldview. Two credential-free recovery cycles/six claimed probes; first briefly recovered, second exhausted with timeout/shared-state changes. Next eligible2026-11-01T09:48:34.705000Z; no automatic process remains. Original one-hour recovery boundary retained, not reset. Second sealed continuation unexecuted; must recover connectivity before dispatch.72 unique focused checks +13digest checks; six prior hashes unchanged. Legacy lane smoke-check14152/91427inputs changed0selections; candidate filter benefit remains unmeasured. [Blocked report](../research/reviews/gold/worldview258_scoped_exclusions_20251020_20261101_v1/REPORT.md), [checkpoint](../research/reviews/gold/worldview258_scoped_exclusions_20251020_20261101_v1/STATUS.json). No headline judging, accepted worldview promotion/publication or services.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:24:53.621854Z — Scoped negative retrieval implemented; Gold October build awaiting transport
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized prompt refinement, fresh October20,2025 construction and filtering checks. Saved v2.5.8 generic include/exclude/unless rules with rule-local scope, inclusion prerequisite and narrow disambiguation only; preserve ambiguous/cross-market events and causal detail. Prepared new frozen runner1.1 using same266 pre-cutoff sources and GLM-5.3Max; no later headlines enter construction/refinement. Active Gold revision56 selected, prior artifacts/running jobs preserved. Seventy-one focused tests passed across new matcher/schema/frozen execution/recovery/comparison and existing publication paths;13 digest tests also passed during initial validation (one malformed test fixture corrected).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Shared transport_exhausted prevented dispatch; saved attempt has0model requests/0connections and no output. Audited continuation proves no delivery without resetting the shared stop. Credential-free bounded probes are active; no completed worldview or measured filtering benefit yet. Comparison tooling separates positive-coverage drift from exclusion ablation on14152 frozen sources and the full raw window. [Review](../research/reviews/gold/worldview258_scoped_exclusions_20251020_20261101_v1/REPORT.md), [run](../research/worldview_construction/gold/gold_light_worldview_v2_5_8_20251020_max_20261101_v1). No headline judging, default/worldview registration, publication or services. Cost/quota unavailable; completed model inference0.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:13:54.512642Z — Flash pilot waiting on existing backend transport stop
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 0/600 Flash judgments; no model request sent. Verified process tree alive and shared transport_exhausted retained; credential-free probes failETIMEDOUT. Frozen bounded recovery is active; equivalence remains untested. No duplicate launch, reset, publication or services. [Status](../research/reviews/gold/glm53_flash_low_same600_20261101_v1/STATUS.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T09:02:23.831965Z — GLM-5.3 Flash Low 600-source pilot launched
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User approved a600-source pilot from completed Oct10,2025–Feb20,2026 data. Original published judgev2.8/worldviewv2.5.4 hashb99045ca1da8 retained byte-identical; latestv2.9.4 continuation lacks full-window accepted results, so it is not substituted. Sample150High/150Medium/150Low/50price_only/75unrelated/25uncertain;63warm-up+537main. Flash Low viaZCode, numericID/originaltext only, batch20/twoworkers/validatedseed/shared1spacing, existing owned recovery/corrections. New isolated runner light-unattended-flash-benchmark-v1.0 permits explicit Flash; parent1.7 preserved. Settings temporarily scoped to baseline then restored to ordinary judgev2.9.5 before inference; no other workflow changes.14 offline checks passed, including model-only payload difference, exactprefix and recovery regressions. Prepared prefixes/inputs/settings/runtime sealed. Partial preparation missing legacy manifest resolved offline; failed folder preserved, zero requests before launch.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Status launched, no quality claim yet. Agreement measures labels/topics rather than exact reason wording; High oversampled and changed peer batches/stochasticity limit model attribution. No publication/activation/services. [Plan](../research/reviews/gold/glm53_flash_low_same600_20261101_v1/plan.json), [run](../worldview_judge/results/gold/gold_judge28_world254_flash_low_same600_20261101_v1).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-11-01T08:57:47.039198Z — Digest v3 selected; long multi-company mover lists excluded
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Added versioned sharedpolicy `news-digest-exclusion-v3`, preserving oldv2module/behavior. New path requires explicit moverheading,800chars/120words/4paragraphs,3ticker-ledcompanies and2company-update sections; grids/shortnews/common-event reports remain eligible. Added the approved single clarification to backgroundv6.2.4 and judgev2.9.5. Same seven outputfields/High-Medium-Low calibration; validatorv2.9.1-digest-v3, processingv1.8, runner1.8. Construction/refinement promptsv2.5.7 unchanged; newcompanion processingbundle only, no worldview rebuild. Active Gold settings promoted viautility to49; savedbackground v6.2.1 remains original.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 68 unique offline checks passed, including frozen subprocess3exclusions/0requests, all109previous manual-retainexamples, legacy policy dispatch and owned recovery. Construction preparation checked without calls. Replay adds3October(878196/884416/887841),3February(900505/942515/951119),0June exclusions. Seven parentfiles andthree acceptedworldview hashes preserved; new cookedOctober prefix changes only approvedinstructions, not reference. No frozenjob/publication/service changes or modelcalls; futureselection does not rebase livejobs. [Report](../research/reviews/gold/market_mover_digest_v3_20261101_v1/REPORT.md), [verification](../research/reviews/gold/market_mover_digest_v3_20261101_v1/VERIFICATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T08:40:30.985372Z — Full October filter hardening: large cuts lose High coverage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Offline replay of14152 frozen sources. Simplecurrent-keyword/Gold-only gate removed4817 butlost100priorHigh/8currentHigh sources; do notdeploy. Strictfiscal-onlyscope gate89 removals alsoincludesvalidBessentTreasury-demand/rateguidanceandUSconstructiondata, qualifyingearlierprecision recommendation. Moreconservativecandidate153 removals(1.08%):105bareprice-onlytemplates,45normalizedcopieswithin15min,3explicitlongmarket-movercompilations;0.65%sourcebyte saving. Copygroups retain4oldHigh/1newHighasduplicates;1oldHighdigestcontainsWarshstory,whoseoriginalreportshouldremain. Moving763actualaudititems loses4oldHigh,soauditshrinkingisnotzero-recall-cost.18predicate/normalizationchecks passed; no model/filter/settings/livejob/publication changes. Outputtext echo is28.74%ofpriorserializedJSONbytes (notatoken-costmeasurement). Recommendation:smallvalidatedbypasses,fixcoverage,thenvalidatedeventgroupingforlargerreductions. [Report](../research/reviews/gold/october_filter_hardening_20261101_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T08:18:39.581796Z — October keyword expansion: useful coverage plus verified scope leaks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Baseline10721→14152(+3431/32.0%).3427additions came viaworldviewrules,4viaaudit,0Goldfallback; only4matcholdruleswithsamematcher. Addedtopic-hit counts(overlap):USdata/Fed1047,trade967,conflict822,US–China341,fiscal222. Manualfiscalfalsematches:ChineseTreasuryauction800603,ByteDanceAIspending854087,UStradedeficit870715. Warm-up347judgedadditions:9High/140Medium/159Low/39unrelated;partialnon-random,notindependentquality. Conclusion:broadercausalcoverageaddsusefulitems butsomeunscopedrulesneedtightening;32%isnotanerrorrate. No filtering/judgeprompt or frozenjob changed. [Diagnostic](../research/reviews/gold/owned_transport_recovery_20261101_v1/RETRIEVAL_EXPANSION.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T08:17:15.502723Z — Recovery ownership bug fixed; three audited continuations resumed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Selected runner `light-unattended-runner-v1.7-owned-recovery` (`unattended_v8.py`, parent v1.6), supervisor v2.1 and reconciliation v2.0. Releases are atomic, skip released tokens and require the latest submitted request to own each held ID. Its own outcome and source-bound positive no-delivery proof must agree. Correction counters decrement once; ledger and source updates roll back together. Historical unknown deliveries/rejections remain quarantined, including when a newer request was unsent. No prompt, seven-field schema, model, cache prefix or 3-attempt/600s-wait/3600s-progress policy changed. 58 Python and17 Node offline checks passed, including the exact repeated-correction failure, latest unknown ownership, migration quarantine and rollback.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fresh snapshots preserve all parent failures/attempts and reconstruct consumed corrections from actual delivery evidence. Parent checkpoints/runtimes were not patched; continuation audits explicitly cover new processing and immutable imports, not historical replay claims. October imported1315 accepted/60held and passed its completed warm-up audit without calls; main12777 entered processing. February imported877accepted/20held/63technical and14933untouched (200 proven-unsent released); June imported440accepted/40held/20technical and14991untouched. Total2632accepted judgments reused unchanged; unresolved historical delivery proof stays held. Exact source cohorts, dates, worldviews, cutoff/availability, reference/prefix bytes and validators verified identical. Settings revision42 selects fix; child snapshots42/43/45/47; ordinary settings restored48.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Finite continuations launched once: OctoberPID6520, FebruaryPID14088, JunePID99372. Shared transport stop is being verified/recovered by unchanged bounded same-backend policy; network cause remains unresolved. Allthree30minute monitors restored against newpaths. No services managed or results published. [Fix/tests/migrations](../research/reviews/gold/owned_transport_recovery_20261101_v1/REPORT.md), [workflow](../docs/light_unattended_workflow_v8.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T02:35:08.675361Z — February judging stopped at recovery audit; final active monitor removed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 No matchingPython/Nodeprocess. Job gold_light_judge294_world257_20260220_20260620_low_20261101_v1 stopped02:05:29UTC:877accepted/94High,220held(200backendstop/20uncertain),63technical,14733untouched;128requests/45cachehits. Judgev2.9.4/Februaryview227504494776/cutoff2026-02-20/GLM-5.3Low/runner1.6 binding intact. Finalauditfailedno_held_retry andattempt_accounting; accepted-replay/canonicaltext/sourceaccounting/budget/cap checks passed. Same recovery-ownership failure class asJune;allattempts/checkpointjudgments retained,staleexports notoverwritten. No restart,counterreset,publication orservices. AllthreeauthorizedGoldruns nowblocked atfinalaudits; continuation requiresnewtested idempotentlatest-attempt-owned releases,notfrozenruntimepatch. Februaryheartbeatdeleted perterminalinstructions. [Checkpoint](../research/reviews/gold/dated_judge_jobs_20261101_v1/february/STOPPED_CHECKPOINT.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T02:07:00.338343Z — June judging stopped: retry-ownership audit failure
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 No matchingPython/Nodejobprocess remains. FrozenJuneviewhashdd4438fd0255/judgev2.9.4/GLM-5.3Low/runner1.6 retained440accepted/20High,40held,20technical,14991untouched;54requests/21cachehits. Finalaudit01:44:43UTC failedattempt_accounting andno_held_retry; noacceptedreplay/sourceaccounting/canonicaltext failure.20IDs(representative981827) hadolder proven-unsent attempts e087fbb/78fcd83 markedreleased, thennewer6bc38aca/597cc643 attempts withdelivery_not_proven_absent. Reconcilerusedolderproof toreleasecurrentlyheldIDs withoutlatest-requestownership, permittinganother unproven replay. This extendspriorcounterbugdiagnosis: release mustbeidempotent AND boundtocurrentowningrequest. Savedattempts/judgments preserved; norestart/auditbypass/publication. SamehelperexistsinrunningFebruary frozenjob; fixrequiresnewtestedversion/auditedcontinuation,notpatchingfrozenruntime. Juneheartbeatremoved forterminalblocker. [Checkpoint](../research/reviews/gold/dated_judge_jobs_20261101_v1/june/STOPPED_CHECKPOINT.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T00:23:55.635943Z — October continuation stopped at final correction-accounting audit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Heartbeat verified no liveprocess. Warm-up1315accepted(1158imported+157new),55High,60held(40contentreject/20uncertain),0technical; main12777untouched. Final audit failed onlyattempt_accounting, preserving stale exports ratherthanrewriting unverifiedresults. IDs806684/806687 have2delivered corrective attempts butcounter1: reconcile_unsent revisitedpreviouslyreleased transport-stop requestwhenlaterrequestheldsameIDs, decrementingtwice. Originalattempts/acceptedjudgments retained;no acceptedreplay orsourceaccounting failure.10cachehits/13newlogicalrequests; transportrecovery succeeded. No restart,publication orcounterpatch. Requiresnewidempotentreconciliationversion andauditedcontinuation. Otherdatedjobs stillusefrozenv1.6;thisfinding isoperational,notjudgingquality. Terminalheartbeatremoved perinstructions. [Evidence](../research/reviews/gold/transport_recovery_cycles_20261101_v1/FINAL_AUDIT_BLOCKER.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-01T00:07:46.360990Z — Two dated Gold judging jobs and autonomous schedulers launched
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Userauthorized two additional periods with highautonomy. February worldview hash227504494776/actualavailability2026-10-31T22:47:48.021041Z/cutoff2026-02-20exclusive bound to[Feb20,Jun20)2026:89317raw→15893selected,168automatic+7curateddigestexclusions,853wordingcopies. June worldview hashdd4438fd0255/available2026-10-31T23:33:49.605408Z/cutoffJun20 bound to[Jun20,2026-10-31T23:57:23Z):87494raw→15491selected,194digestexclusions,572copies. End freezesrequesttime(1Nov02:57:23Istanbul),notrolling. ExistingMCPsearchfetched3959missingtailmessages;coveragegap-free throughfrozenend;no service launch/restart. Existingdigestgate/worldviewrules/Goldfallback/1%control/48hfullwordingdedup;originalnumericID/fulltext only toLLM;noLLMdedup/storyreconstruction.47filter/matcherchecks passed. Artifactseals, acceptedreview, publicationpreference, preparedprefix/ref/judgehashes and disjointjobIDs verified. No compatiblepriorjob reused underdifferentworldviews. Commonoverlapnote inJune selectionJSON is genericboilerplate applicableonlytoFebruary; explicitdates/hash areauthoritative. Octoberoriginalplan'sFeb20overlap retained separately,notmerged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Unchangedjudgev2.9.4/sevenfieldv2.9.0, runner1.6,GLM-5.3Low,batch20,realvalidatedseed,adaptive8-start/cap10perjob/shared1spacing/cacheprefix.3attempts/cycle,600swaitafterfailure,3600swithoutnativeacceptedprogress;auth/quota/uncertaindeliveryprotected. Settingsbindings temporarilyselected/frozen38and40,restored39and41; ordinaryOctoberbinding andotherworkflows retained. Februarylaunched00:04:39UTC/PID120284;Junelaunched00:06:46UTC/PID73800;eachhas30minuteheartbeatandboundedprocess-lossresume withinpersisteddeadline,no duplicatejobs. Runtimehandles recovery/corrections withoutchatpolling. Notcompleted/published;costunknown. [Launch/status](../research/reviews/gold/dated_judge_jobs_20261101_v1/LAUNCHED.json),[report](../research/reviews/gold/dated_judge_jobs_20261101_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:52:37.353201Z — Recovery v1.6 cycles implemented and Gold continuation launched
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Userselected3attempts/cycle,10minfailed-cyclewait,1hwithoutsuccessfulstart/progress. New runnerlight-unattended-runner-v1.6-recovery-cycles/unattended_v7 parentv1.5, supervisorv2/CJSv2; sharedstartup andtransportcyclebudgets separate. Nativeaccepted responses reset durable3600sclock; healthprobes, imports andprocessrestarts do not. After3failedprobes wait600s; sharedlock/lease/CAS/cooldowns preserved. Atdeadline stopnewdispatch,draininflight andsaveevidence. Auth/quota/content/partial/unknownholds unchanged.47Python+17Node checks passed(64),0network/modelcalls offline. Settingsscoped34→35,mainfreeze35/warmup36/currentrestored37. Onepreparationfailedoffline onupdatedmanifestpinbefore anychild/inference andispreserved under_v3_recovery_cycles_preflight_failed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 New `gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v3_recovery_cycles` keeps judgev2.9.4/sevenfields, OctoberGoldv2.5.7source-reviewed-v2/hash546acd6e8803/cutoff2025-10-20exclusive/availability2026-10-31T21:11:16.619009Z,GLM-5.3Low,numericID/fulltext,identical14152cohort,Oct10,2025–Feb20,2026,batch20/adaptivestart8-cap10/cacheprefix. Imported1158accepted unchanged,155positivelyunsenteligible,60held(40contentreject+20unknown)preserved,2technicalwith0priorcorrections preserved;main12777untouched. Semanticsettings/input/reference/prefix/validator identityandparentfileimmutability checked;preparationfinalauditpassed. Finiteorchestratorlaunchedonce23:52:07UTC/PID74164;requiredhealthcheckbeforeseed. Newonehourallowancebeginsactualprocessing;nofrozenparentcountersreset. Thirtyminuteheartbeat restoredtonewrun. Notcomplete/published; no service management. [Run](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v3_recovery_cycles/protocol.json),[migration](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v3_recovery_cycles/inputs/parent_migration.json),[workflow](../docs/light_unattended_workflow_v7.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T23:40:25.342963Z — Recovery continuation stopped; process absence verified
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Userrequested livenesscheck. No matchingPython/Node continuation process remains; orchestration stopped2026-10-31T23:31:50.561517Z/exit3. Warm-up1158accepted(260reused+898new),215held,2technical,0untouched; main12777untouched. Repeatedpre-TLSECONNRESET hittransport_exhausted; supervisorconsumed3epochs andcanonicalsharedprobebudget returnedrecovery_exhausted. Allsavedaccepted results retained; notcompleted/published. No restart/reset/replay performed. Next:review exactdelivery evidence and budgetstate; useauditedcontinuation for changed frozen recoveryallowance, not silentbudgetreset. [Checkpoint](../research/reviews/gold/judge294_world257reviewed_recovery_20261101_v2/STOPPED_CHECKPOINT.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T23:36:17.492935Z — June Gold worldview constructed and source reviewed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Question: build Gold at cutoff20June2026 under current settings without replacing other dates. Input235complete texts (190include/45uncertain), December20inclusive2025–June20exclusive2026, reused correctedv6.2.1 selection. Promptv2.5.7/runner1.0, frozenrev32/Gold28, GLM-5.3Max via ZCodeCLI. Original gate rejection68.45s/0connections/0requests; another job restored shared gate automatically. Exact-body continuation415.71s and refinement436.09s completed on two HTTP200/one-connection calls; elapsed includes approximately142s/145s shared pacing waits.851.80s completed-call total excludes archive scans/review. Construction tokens34470prompt/24570completion; refinement10411prompt/30151completion/34432cached; subscription cost/quota unreported.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 All7draft cards/55citations reviewed with22findings and12retrieval-only examples. Final8cards/28observations/62cited after29logged local corrections, with exact replay proof and raw outputs intact. Later-window finding: energy/inflation/rate/dollar effects can outweigh war haven demand; diplomacy can support gold through relief. Source limits remain conditional, local discounts distinct from global returns, purchases distinct from holdings and margin constraints distinct from observed forced selling. Seven explicit8hour digests and podcast/market-open overlaps remain in frozen selected input, not independent confirmations. Exposed lexical22/24+7/8 is not accuracy; auction, bank-funding and fund-redemption examples remain gaps. Accepted June snapshot registered under unchanged construction default;29livechecks/445protectedhashes pass. No new headline judging, backtest or service action. [Report](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260620_max_20261101_v1/outputs/REPORT.md), [completion verification](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260620_max_20261101_v1/outputs/completion_verification.json), [29 live MCP checks](../research/reviews/gold/worldview_20260620_construction_20261101_v1/LIVE_VALIDATION.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:13:26.827640Z — June construction resumed after automatic shared recovery
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User reported judging resumed. Fresh read confirmed shared fatal=null and transportFailures=0; this task did not clear or modify the gate. Launched sealed continuation once against unchanged June run/settings/body after original0-delivery attempt. Parallel judging is supported; previous blocker status is historical and superseded. Construction in progress, not accepted or published. [Resumption](../research/reviews/gold/worldview_20260620_construction_20261101_v1/RESUMED.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:09:26.581656Z — June construction held by shared backend transport stop
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold cutoff2026-06-20 run is prepared with235sources but construction stopped before delivery. Actual0inference_requests/0connections, no rate_slot/model_request and explicit acquire rejection establish not_sent; original adapter unknown flag and attempts preserved. Shared transport_exhausted atMs1793488041946 belongs to concurrent judging recovery; existing recovery lease/budget left intact. Sealed construction-shared-gate-continuation-v1.0 preserves the exact frozen body and refuses any shared fatal. No stop reset, provider fallback, services, model output or publication.445historicalfile hashes and publication map unchanged. User asked once to confirm backend connectivity/recovery restoration. Pending:construct, source review, refine, acceptance, June registration and date validation. [Checkpoint](../research/reviews/gold/worldview_20260620_construction_20261101_v1/CHECKPOINT.json), [continuation](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260620_max_20261101_v1/outputs/construction_gate_continuation_v1/plan.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:06:13.285847Z — Gold June worldview preparation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold June20 construction prepared and authorized: cutoff2026-06-20exclusive, start2025-12-20inclusiveUTC;235fulltexts(190include/45uncertain) reused from correctedv6.2.1 selection. Frozen active revision32, promptv2.5.7/schema2.5.4/constructionrunner1.0, ZCodeCLI/GLM-5.3Max/65536tokens/1200s. New run preserves October/February and445historicalfiles; no parent worldview is an input. User request authorizes construction/refinement and accepted completion registration under standing policy. Current publication default remains construction versionlight-worldview-v2.5.7; add June dated snapshot only after acceptance. Prepared, not yet model-executed. [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260620_max_20261101_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:04:53.869269Z — Recovery continuation passed real seed and entered concurrent judging
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Credential-free probe1timedout;probe2succeededHTTP401with no credentials/modelinput. The continuation then validated20/20real seed. Currentwarm-upcounts{'accepted': 280, 'held': 40, 'running': 200, 'untouched': 855};260accepted imported unchanged; main12777stilluntouched;11newlogicalrequests/actualpeak10dispatch. Resumed savedcapacity current10/previousconfirmed9; freshstart8/hardcap10settings preserved. Autonomous sequentialsegments/recovery/corrections/comparison running; notcompleted/published. No duplicatejob or held-requestreplay. [Checkpoint](../research/reviews/gold/judge294_world257reviewed_recovery_20261101_v2/RUNNING_CHECKPOINT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:04:15.230948Z — Default semantics corrected after user clarification
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The preceding February promotion used a dated-snapshot default. User clarified that the default is the construction prompt/workflow version and MCP must receive a date. Implemented publication v3/reader v4 without inference: Gold defaults to light-worldview-v2.5.7, covering unchanged October and February accepted snapshots. Source-review suffixes remain output revision labels. Tests confirm another construction version with a later cutoff cannot override the selected default; an explicit version overrides the default but cannot import future evidence. Missing dates are rejected. 56 offline tests, 26 successful in-process calls and 21 live calls after user restart passed; 424 historical/frozen files and existing judging bindings unchanged. No model cost or processing experiment incurred. [Verification](../research/mcp_checks/worldview_construction_defaults_20261101_v1/verification.json), [live validation](../research/mcp_checks/worldview_construction_defaults_20261101_v1/live_verification.json), [publication contract](../docs/mcp_worldview_publication.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T23:00:33.039613Z — Gold judging resumed in audited transport-recovery continuation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User instructed continuation. New research run `gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v2_transport_recovery` freezes unattendedv1.5/settings main29 and retrospectivewarm-up30 (restoredcurrent31), unchangedjudgev2.9.4/seven-fieldv2.9.0/GoldOctober20source-reviewed-v2 SHA546acd6e8803/available2026-10-31T21:11:16.619009Z. GLM-5.3Low/ZCodeCLI, numericID/fulloriginaltext, identical14152sourcecohort/windowOct10,2025–Feb20,2026, batch20/start8-cap10/shared1s prefix caching. The newer February default worldview is not substituted. Parent semanticbindings, copied input/reference/prefix bytes, validatorhash and every frozen parameter verified identical. Imported260accepted unchanged with nested originalprovenance and availability; released140positively provenunsent; preserved40held (20contentreject,20unknown delivery).935old untouched +140released warm-up and12777main remaineligible. Parentfiles/checkpoints unchanged. Prepared checkpoint audit passed,0inference duringpreparation; initialcredential-free healthprobe required before first modelcall. Durablefinite orchestrator launched once, PID124920; sequential warm-up/main, persegment validatedreal seed, bounded recovery/corrections and automatic final comparison. Not completed; confirm native seed before calling fullrun healthy. MCPpublishedresults untouched; no services managed. [Frozenprotocol](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v2_transport_recovery/protocol.json), [migrationaudit](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v2_transport_recovery/inputs/parent_migration.json), [livephase](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v2_transport_recovery/orchestration_state.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T22:53:38.835952Z — February Gold construction accepted and live in MCP
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Question: form Gold worldview at2026-02-20exclusive without overwriting October or its frozen judging job. Six-month277texts(205include/72uncertain), reused correctedv6.2.1; frozenrev25, promptv2.5.7/runner1.0/ZCodeCLI/GLM-5.3Max. Construction476.61s+refinement278.38s;2HTTP200 calls/2connections; original shared-gate attempt147.94s/0delivery retained. Authorized exact transport-stop reconciliation only; otherjudge notresumed. Reported construction tokens36312prompt/43526completion; refine14928prompt/28677completion/36224cached, cost/quotaunreported. Accepted9topics38observations67cited after21logged local corrections, raw preserved. Main coverage addition versus October: supported purchase-tax/access and margin/capacity mechanisms, without forced-selling claim. Exposed diagnostics23/24+8/8; unsupportedauction gap, no independentaccuracy/backtest. Default advanced toFebruary while October preference-by-cutoff/exactID and234protectedhashes remain unchanged;15livechecks passed. Newv2.9.4prefix prepared only. [Report](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/outputs/REPORT.md); [completion verification](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/outputs/completion_verification.json); [15 live MCP checks](../research/reviews/gold/worldview_20260220_construction_20261101_v1/LIVE_VALIDATION.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-31T22:53:37.599542Z — Unattended judge v1.5: bounded transport-stop recovery
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested automatic recovery after the Gold job stopped on pre-delivery network errors. New runner `light-unattended-runner-v1.5-recovering` (`unattended_v6.py`, parent v1.4) adds a finite supervisor and serialized credential-free same-Node connectivity checks. Settings: maximum3 recovery epochs, 60/120/240-second waits, 15-second probes; shared key budget3 probes/hour. Clear only an unchanged transport_exhausted/no-HTTP-status stop after connectivity succeeds; preserve cooldown/degraded pacing, authentication/quota stops, provider rejections and uncertain delivery. Release held IDs only from hash-validated, source-bound positive no-delivery evidence. Accepted judgments are never replayed. Existing initial-pass/schema corrections, batch20, start8/cap10, GLM-5.3Low, stable system prefix, numericID/fulltext input and seven output fields remain unchanged.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 41 Python checks and11 Node checks passed, including end-to-end safe-unsent recovery, concurrency/CAS protection and cumulative budgets; no network/model calls. A broader historical suite also exposed older fixtures bound to superseded prefixes/runner versions, recorded separately; no claim that it passed. Gold settings promoted through the utility (revision29); other workflows/instruments unchanged. Earlier frozen runtimes, attempts, 260 accepted Gold judgments and MCP publications unchanged. No live recovery, judging resume, publication or service management occurred. The stopped legacy experiment needs an audited continuation before adopting v1.5; never run it with injected new code. [Verification](../research/reviews/gold/transport_recovery_supervisor_20261101_v1/REPORT.md), [workflow](../docs/light_unattended_workflow_v6.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:29:26.799440Z — Parallel constructor did not create the observed judging connection load
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Compared frozen audit/results: judging seedstarted22:06:48UTC/recoveredHTTP20022:09:22afterpre-TLSreset, before eight-workerdispatch. Februaryconstructor attemptstarted22:17:15UTC, finishedblocked22:19:43 with0inference_requests/0connections/no rate_slot/model_request; sharedtransportfatal at22:19:42. Thus constructor contributed no providerrequests to thisincident; the sharedstop caused constructorblockage, not viceversa. LocalIstanbultimes areNov1 01:06/01:09/01:17/01:19. Actual source of resets(network/VPN/intermediary/provideredge) remainsunisolated. Current8/10capacitycontrol isperjudgingjob; canonicalkeygate sharespacing/cooldowns/fatalstate but hasno aggregateinflight semaphore, so futureparallelconstruction must not be assumed to share a ten-total worker ceiling. Separatechat laterrecordedauthorized same-Node401probe and conditionaltransport-onlyfatalclear at22:26UTC; thischat didnotchangegate orresumejudging. No model/service/configchanges.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:26:37.035554Z — February construction resumed after authorized transport reconciliation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User explicitly asked to proceed after shared-stop explanation. Credential-free same-Node provider probe returned401/921ms. Under sharedstate lock,compared exact recorded transport_exhausted(atMs1793485182342/nullHTTP),then clearedonlyfatal;transportFailuresalready0,allcooldowns/degradedpacingretained. Auth/quota stops nottouched. Original stoppedjudge evidence remains;no otherjob was restarted. Frozen Februaryconstructor resumed via sealed construction-gate continuation with identical request and explicit resume;original0-deliveryattempt retained. [Reconciliation](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/outputs/shared_transport_reconciliation_v1/restoration.json),[continuation](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/outputs/construction_gate_continuation_v1/plan.json). Pending:construction/source-review/refinement/acceptance,Februarypublication andOctoberpreservation/livevalidation. No services managed.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:23:23.563826Z — February build held by unrelated shared gate; inputs and prior artifacts intact
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 February frozenrunv2/rev25 has277sources but no model request was sent. Constructor acquire rejected after unrelated sharedZCode transport_exhausted stop;inference_requests0/connection_attempts0/no rate_slot/model_request and explicit stderr prove not_sent despite generic adapter unknown flag. Originalattempt retained; unrelatedstopnotcleared. Prepared/sealed construction-shared-gate-continuation-v1.0 consumes identical frozen request and refuses any sharedfatal;guardchecked. User asked once whether owningjob has reconciled stop.234protectedfilesverifiedunchanged;Octoberdefault unchanged. Independent safeguard: quickpromotionv1.1/publicationv2 preference-by-cutoff andlookupv3 preserve an explicit October choice afterglobaldefaultmoves toFebruary;38offline tests pass. No realmap/pin/default change;newreaderwillneedmanualMCPrestartbeforelivehistoryvalidation. [Checkpoint](../research/reviews/gold/worldview_20260220_construction_20261101_v1/CHECKPOINT.json),[continuation plan](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/outputs/construction_gate_continuation_v1/plan.json). Remaining:owner resolves stop,construct/refine/source-review,acceptedpublication/livevalidation. No services managed.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:23:02.299762Z — New Gold experiment blocked after260valid; prior running checkpoint corrected
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 The immediatelypreceding livecheckpoint overlapped shutdown; actual finalstatusblocked_backend. Warm-up260valid/33High,180held(20request-specific1301+160backendstop),935untouched; main12777untouched.22logicalrequests/20connections/13HTTP200/12cachehits/805.84s. Repeatedpre-deliveryECONNRESET exhausted canonicalsharedtransport recovery; sharedfatal retained, no auth/quota response or backendfallback. Actualpeakdispatch9; learnedlimit reached10/confirmedhealthy9 beforestop, but10simultaneous notobserved. Allaccepted rows preserved; partialcommoncohortcomparison saved, notrepresentative; CPI/crowding/margin/taxmaincases nottested. Currentsettingsrev24 valid; originalMCPresults unchanged. No service management. ResolveNodeconnection/VPN/providerpath and reconcile sharedstop beforeexplicit frozenresume; neverduplicate preparation orblindreplayunknowns. [Report](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v1/REPORT.md); [checkpoint](../research/reviews/gold/judge294_world257reviewed_capacity_20261101_v1/BLOCKED_REPORT.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:20:49.988171Z — Adaptive Gold judging live checkpoint
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Native seed recovered afteroneproven-pre-delivery ECONNRESET andvalidated20/20; eight actual workerbatches dispatched, capacity subsequentlygrewtonine afterconfirminghealthy8. Hardcap10 remainsenforced. Warm-upcounts{'accepted': 260, 'held': 180, 'untouched': 935}; ordinarycontentrejection20heldwithoutreplay. Canonicalkeygate currentlyappliesrecoverypacingafterconnectionerrors; nofatalreset/bypass. Sequential1375warm-up/12777main experimentadvances andwritescomparisonautomatically;MCPjudgments remainoldbaseline. Thisisrunning,notcompleted. Inspect savedcheckpoints/ownerlockbeforeanyresume; nevernewduplicate. [Checkpoint](../research/reviews/gold/judge294_world257reviewed_capacity_20261101_v1/RUNNING_CHECKPOINT.json); [live phase](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v1/orchestration_state.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:18:29.694586Z — February20 Gold construction started; construction companion binding repaired
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Userauthorized February20Goldbuild/promotion. Newsettings-drivenrunner v1.0 snapshotrev25/Gold21:277sources(205include/72uncertain),Aug20inclusive2025–Feb20exclusive2026UTC,v2.5.7construct/refine,GLM-5.3Max/ZCodeCLI/65536tokens/1200s. Initial v1 preparation stopped offline on companionbundle mismatch: construction role incorrectly followed activeOctober-paired judge bundle. Scopedpromotion24→25 selects separate construction_companion_judge_bundle genericv2.9.4matching immutableconstructionbundle; activejudging/background workflows unchanged. Failedprep preserved; newv2 frozen,constructioninprogress.234existingOctober/registered/judgesettingsfiles hashed beforework. Next:source/retrievalreview,plannedrefinement,source-reviewed acceptance,immutableMCPregistration/defaultpromotion and preservation/livevalidation. No service management or oldartifactrewrite. [Run](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20260220_max_20261101_v2/protocol.json),[binding correction](../research/reviews/gold/worldview_20260220_construction_20261101_v1/binding_correction.json),[protected files](../research/reviews/gold/worldview_20260220_construction_20261101_v1/protected_before.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T22:08:03.343025Z — Gold judge v2.9.4/new worldview adaptive experiment launched
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized setup and inference after plan. Bound Goldsource-reviewed-v2/hash546acd6e8803/cutoff2025-10-20exclusive/actualavailability2026-10-31T21:11:16.619009Z to unchangedjudgev2.9.4/sevenfieldv2.9.0. New unattendedv1.4-adaptive usesexistingfive-minute capacitylearner: realvalidatedseed, start8/hardcap10, one-slot ordinary1302cuts/burstgrouping/RetryAfter/freeze, threefailedprobeslock; rate attemptsmax4 separatefrommax3schema corrections. Quota1308/auth/uncertaindelivery guards retained.43distinctofflinechecks incl9adaptive cases; bothprefixformats supported. Settingspromotedthroughutility; finalcurrentrevision24 after freezing exact-window retrospectivewarm-up acceptance.91427raw/nocoveragegaps;14152union sources(10721frozenbaseline+3431newretrieval),13extraactualdigests manuallyexcluded;196known curated exclusions preserved. Sequentialwarmup1375/main12777, learnedcapacitycarryforward; no old-worldview judgmentreuse. Frozen experiment launched, seedinflight; no oldMCPresultreplacement. Automatic comparison saves commoncohort separately fromnewcandidates and targetedHigh/CPI/crowding/margin/tax cases. Newworldview stillmarks somepolicy/fundingmechanisms unevidenced; no guaranteeofHigh. No services managed. [Protocol](../worldview_judge/results/gold/gold_light_judge294_world257reviewed_20251010_20260220_low_20261101_v1/protocol.json); [offlineverification](../research/reviews/gold/judge294_world257reviewed_capacity_20261101_v1/OFFLINE_VERIFICATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T21:45:40.613749Z — Restarted MCP: reviewed Gold v2.5.7 access/default validated
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User-restarted MCP verified with11finite read-only calls at127.0.0.1:8020/mcp. Default/list marker resolves gold-light-worldview-v2.5.7-source-reviewed-v2,sha546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41,11topics/50observations. Quickpromotion recheck returnedalready_default withoutconfiguration/revision changes(active20). All4publicdetailmodes match localreader andexcludeprivatekeyword/retrievalfields. Date-v2 defaulttie andexclusiveOct20boundary pass;Aug20hasnoeligibleview;actualavailability remains2026-10-31T21:11:16.619009Z,notbackdated. Oldv2.5.4exactID/explicitversionfilter stillwork. Allregisteredartifacthashes,source/settings/publicationbytes unchanged. No inference/fetch/servicesmanaged. Supersedes prior manualrestartpending status. [Verification](../research/mcp_checks/worldview_quick_promotion_restarted_20261101_v1/verification.json),[live responses](../research/mcp_checks/worldview_quick_promotion_restarted_20261101_v1/live_responses.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T21:42:43.183008Z — Gold v2.5.7 MCP access/default verification
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Implemented worldview-quick-promotion-v1 CLI/helper: exact accepted-content/source-review/diagnostic hashes, observed-strength schema and sealed pre-cutoff source validation; immutable registration; default CAS/lock/intent-applied-failed journal; scoped activepublication-pin promotion with owned-pointer rollback on uncommitted pin failure. Shared-other-instrument pins fail before pointer mutation. --keep-default preserves existingselection; repeat same acceptedresult is idempotent. MCP list adds is_default/defaults; date lookupv2 uses configureddefault only amonglatesteligiblecutoffties without explicitversionfilter; nofuturefallback andoldIDs preserved. Promoted gold/gold-light-worldview-v2.5.7-source-reviewed-v2_cutoff_2025-10-20_546acd6e8803,sha546acd6e880383267d2c4a4389a720b7475ad567bb7fe11d8cea7531a97fce41,11topics; previousGoldreviewedv2.5.4exactaccessverified. File revision19→20;onlyworldview_publicationresourcepinchanged,workflowchoices/usage/sourceartifactunchanged. 52targetedtests+26postpromotionreadregressions pass; strengthenedsource-schema rejection11tests pass. LiveMCP already lists/servesnewdefault11topics; liveoldreadercode stillhas no default flag/dateambiguity(restartneeded). No inference/fetch/servicesmanaged. User must manuallyrestart MCP toload newlist/datecode; no restartneeded for already-visible default data. [Report](../research/mcp_checks/worldview_quick_promotion_20261101_v1/REPORT.md),[verification](../research/mcp_checks/worldview_quick_promotion_20261101_v1/verification.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T21:14:17.277922Z — Gold v2.5.7 construction/refinement complete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Completed gold-light-worldview-v2.5.7-source-reviewed-v2,prompt light-worldview-v2.5.7,parent raw v2.5.7 refinement and reviewed-v1; actual reviewed availability 2026-10-31T21:11:16.619009Z. Gold/GC1!/marketfeed Apr20inclusive–Oct20exclusive2025(00:00UTC),6months,266sources(205include/61uncertain),corrected v6.2.1 selection provenance. ZCodeCLI/GLM-5.3Max/65536cap/1200s; snapshot harnessv1.1/presend continuationv1.1/schema v2.5.4; original frozen rev18/Goldrev14. 11topics/50observations/62citedsources reviewed;2completedmodelcalls then23loggedlocalcorrections,not a pure unedited model result. Raw retrieval17/24development→23/24 plus6/8confirmation; reviewed24/24+8/8 after exposed local alias/verb/fund fixes,not independent accuracy. Qualified custody versus buying,positions/flows,conditional profit-taking,formal-rule inference,unknown downgrade/auction issuers and unspecified China gold benchmark. Residual WGC654161 trade/market-rule/fiscal overnominations explicitly retained as known lexical limitation; no semanticprecision/backtest claim. Four pre-deliveryTLSfailures/6totalconnections; original failed refinement not_sent,one exact-owned-stop restoration after connectivity proof,allattempts/rawresponses retained; no completed construction replay. Measured requests1241.92s(20.7min),40266uncachedinput+25664cache-read,69792outputincludingreasoning,1cachehit;cost/quotaunknown. Active settings independently promoted torev19 during run; no rebase/promotion here. Publication registries verified unchanged;MCP remains old reviewedv2.5.4. v2.9.4judgeprefix prepared only against new exacthash; no judging or services. [Report](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/REPORT.md),[cards](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/WORLDVIEW.md),[worldview](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/reviewed_v2/worldview.json),[finalaudit](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/completion_verification.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T21:00:30.940284Z — Generic construction runner offline validation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Question:can one versioned runner serve configuration-only changes instead of date/prompt-specific code? Baseline snapshot-constructionv1.1 hard-coded Gold/cutoff/v2.5.7; candidate Registered user-requested worldview-construction-runner-v1.0 under Gold worldview_creation.runner_resource=construction_runner; stable launcher python -m worldview_create.job. File revision19/Goldrevision15; promptv2.5.7,GLM-5.3Max,6months/65536tokens/1200s unchanged. Explicit transport settings3connect attempts/10000ms preserve existing construction adapter defaults. Asset/source/profile/evidence/prompt roles and operational values come from frozen configuration; cutoff is an explicit run argument, start derives from calendar lookback. No hard-coded Gold/date/prompt version in runner. Pure observed-strength contract extracted unchanged from legacy validators; historical drivers are not imported/executed. Selected runner/dependencies/bootstrap copied and sealed; isolated verify/status/construct/refine/resume/finalize use saved code/settings, not active choices. 54offline tests pass, including another asset,changed dates/two prompt versions/Low→High/output cap/lookback,wrong contracts,hash tamper,source allowlist,mocked full construction/refinement/acceptance and judge binding. Real Goldpreparation yields266sources(205include/61uncertain); outside-project isolated status passes; no requests. 23protected original files,background/judge settings,other instruments and usage metadata unchanged; existing active legacy construction was not touched/rebased. Runner/model quality untested; no inference/publication/services or restart. [Guide](../docs/worldview_construction_runner_v1.md),[verification](../research/reviews/gold/construction_runner_v1_20261031_v1/verification.json),[prepared smoke run](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_settings_runner_20261031_v1/README.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T20:59:17.298595Z — Audited pre-send continuation v1.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Continuation v1.1 now started after final credential-free probe401/16900ms. V1.0 preflight incorrectly required audit emission timestamp to equal earlier locked state timestamp(1ms difference);it made no reset/request. New ownership check binds3safe-pre-send failures,exact final rate-slot,lastRateLimit/fatal state clock,cooldown duration and bounded<=1s audit-write latency.2targeted tests pass;auth stops,foreign slots/counts and uncertain delivery rejected. Locked restoration actually completed now:only fatal/transportFailures changed;cooldown/degraded pacing retained. Identical refinement payload/GLM-5.3Max/65536 reused;max3additional connections. [Frozen plan](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/refinement_continuation_v2/plan.json),[before/after](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/refinement_continuation_v2/scoped_transport_restoration.json). Earlier continuation evidence and original refinement failure preserved. No publication/services.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T20:56:30.039041Z — Correction: continuation preflight stopped; shared gate unchanged
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Correction to the preceding continuation checkpoint: stop restoration was PLANNED, not performed. The fresh continuation probe timed out(UND_ERR_CONNECT_TIMEOUT/20765ms), so its preflight aborted before reset/inference;no scoped_transport_restoration.json exists. Shared stop remains intact. Earlier credential-free probe had401/837ms, showing intermittent connectivity rather than durable recovery. Saved failed probe as [attempt01](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/refinement_continuation_v1/connectivity_probe_attempt_01.json). One final credential-free probe is permitted before holding refinement;no additional model request has been sent.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T20:55:58.368605Z — Gold v2.5.7 construction complete; bounded pre-send refinement continuation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Construction completed11topics/schema valid,408.67s/25718input/31102outputtokens/no cache;all51citedsources reviewed,22findings+10retrievalexamples frozen. Original refinement failed3pre-TLS ECONNRESET attempts,delivery_status=not_sent/noHTTP/nooutput;owned shared transport_exhausted. Credential-free same-Node probe reached401(837ms), confirming recovered TLS path. Prepared worldview-refinement-presend-continuation-v1.0 with identical frozen refinement body, completed construction reused, max3additional connections/one exact-owned-stop restoration only. Locked compare verified fatal timestamp/count belonged to original3failures; cleared only fatal/transportFailures, retained cooldown/degraded pacing. No auth/quota/unrelated stop removed. Continuation frozen under original run outputs/refinement_continuation_v1;no active settings rebase or parent edits. [Plan](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/refinement_continuation_v1/plan.json),[restoration](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/outputs/refinement_continuation_v1/scoped_transport_restoration.json). Refinement in progress;next source review/final acceptance. No publication or services.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T20:37:55.732199Z — Authorized Gold v2.5.7 construction started
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User explicitly authorized LLM construction with frozen ZCode CLI/GLM-5.3 Max profile. Run [v3](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/protocol.json), active revision18/Goldrevision14, 266sources, Apr20–Oct20exclusive2025,65536token cap/1200s. Actual-use recorded; constructor in progress. Next:source review, planned refinement and final acceptance. No publication or services.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-31T20:36:22.495127Z — Gold v2.5.7 six-month construction preparation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Prepared Gold/GC1!/marketfeed worldview light-worldview-v2.5.7, window 2025-04-20 inclusive to 2025-10-20 exclusive (00:00 UTC), snapshot active revision18/Gold revision14. Reused corrected v6.2.1 selections without new selection calls:205include+61uncertain=266;870excluded in window pool. All source text seals/archive texts match; coverage continuous within saved candidate inventories, not archive-wide semantic recall. GLM-5.3 Max/ZCodeCLI,65536output tokens,1200s,planned construction+refinement; schema v2.5.4/companion judge v2.9.4. New snapshot harness v1.1 freezes prompts, full evidence,160779pre-cutoff review messages, dependency closure and external Python/Node/ZCode/undici hashes; retains original shared credential pacing/stops and explicit resume. No historical driver executed. 25offline tests pass; frozen verify also passes outside project directory; active settings/usage byte-identical. No model calls or worldview result, publication or services. Actual availability must be assigned after reviewed construction, never backdated. [Prepared run](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/README.md),[verification](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/verification.json),[protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_7_20251020_max_20261031_v3/protocol.json). v1 preparation stopped on ambiguous generic/specific context rules; corrected specificity; v2 preserved, superseded by complete external dependency pinning in v3. Next:explicit frozen construct execution, source/retrieval review, refinement and final acceptance; publication separate.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T07:24:32.383166Z — Broad policy cost/access/capacity prompts: worldview v2.5.7 / judge v2.9.4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User approved broadening the existing margin paragraph and explicitly excluded downstream repeat-clock work. Saved light-worldview-v2.5.7 construction/refinement(parentv2.5.6), light-worldview-judge-v2.9.4-draft(parentv2.9.3), processing bundlelight-digest-workflow-v1.6; promoted Gold settingsrevision18. Government/major asset exchange rules can change cost, incentives, access or capacity to buy/hold/trade/supply: taxes,rebates,subsidies,duties and financingrequirements(includingmargin/collateral/leverage). Preserve product/participant/market scope; no assumed realizedflows or fixed priceeffect. Judge assesses stated reach/consequences without requiring measured demandloss/selling/price reaction forHigh; policylabels/dramaticwording alone do not establishHigh. Unresolvedtransmission staysuncertain, notprice_only. Existing crowding/digest wording retained; no newclock logic, fields, thresholds, schemas, validator/runtime/model/cache changes. Exact replacement/suffix checks and65prior-file hashes passed; settingsvalidation and1mocked copied-runner check(1.74s)passed. Newcooked Goldprefix preserves oldreviewedv2.5.4reference/cutoff2025-10-20exclusive/actualavailability2026-10-27T23:16:21.295723Z. v2.5.7notbuilt; no model-qualityclaim, inference, regrading, publishedresultchange or services. [Verification](../research/reviews/gold/policy_cost_prompt_clarification_20261029_v1/VERIFICATION.json); [construction](../config/worldview_construction/worldview_light_construct_v2_5_7.txt); [refinement](../config/worldview_construction/worldview_light_refine_v2_5_7.txt); [judge](../config/worldview_judging/light_worldview_judge_v2_9_4_draft.txt).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T07:17:54.913530Z — China gold-tax cluster: importance versus event clock
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Verified818428(Nov1 02:18:46),819167(Nov2 23:39:07),819190(Nov3 00:23:54),all2025UTC: originalv2.8returnsdriver_information/medium/negative, flowtopic. Earlier source cites scrapping long-standing incentive in majorbullionmarket; reason limits grade for unspecifiedlostdemand. Later sources add price/commentary, not clearlynewpolicy. User's wind-context omission/firstlongtiming supplied as externaltrace; tax_original_anchor_trace.json not found locally. Distinct from CME855763wrongkind: taxdriver recognized but broad policyconsequences may be underweighted; do not require quantifiedlostflows automatically. Recommend generic cost/access/capacity policy-rule mechanism (tax/benefits/duties plus marginconstraints), preserve segment/benchmark scope; no universalHigh. Event linking/earliestknownpublication and no repeat-clock-reset belong downstream, keeping sevenfields/sourcegrade independent. Official MOF announcement confirmsNov1effective date; Nov7WGCclarification says jewellery/distribution costs affected differently from investmentchannels. Later clarification is retrospective research, not facts to inject into earlierjudge orOct20worldview. Sources:https://szs.mof.gov.cn/zhengcefabu/202510/t20251031_3975421.htm and https://www.gold.org/goldhub/gold-focus/2025/11/you-asked-we-answered-what-are-implications-vat-reform-china . No prompt edits, inference, regrading or publication changes.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T07:14:17.177590Z — Major asset exchange margin guidance: worldview v2.5.6 / judge v2.9.3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User approved the generic additions, explicitly including requirements set by major asset exchanges. Saved light-worldview-v2.5.6 construction/refinement(parentv2.5.5), light-worldview-judge-v2.9.3-draft(parentv2.9.2), processing bundlelight-digest-workflow-v1.5; promoted Gold settingsrevision17. Margin/collateral/financing/leverage requirements alter capacity to maintain positions; distinguish additional collateral/reduced exposure from automatic liquidation and positioning surveys. Judge preserves concrete rule changes as potential driverinformation, uses uncertain rather thanprice_only for unresolved transmission, retains existing High criteria without requiring observed liquidation, and never derives effective dates/repetition from recap wording. All prior positioning/digest fixes retained. NumericID/fulltext input, sevenfields/validatorv2.9.0, High/Medium/Low definitions, observed-strength schema, model/cache/runtime defaults unchanged. Only approved paragraphs added;65prior files unchanged. Cooked Goldprefix preserves original reviewedv2.5.4reference/cutoff2025-10-20exclusive/actualavailability2026-10-27T23:16:21.295723Z; v2.5.6worldview notbuilt. Exact inverse text/suffix checks, settingsvalidation and one mocked copied-runner test(1.74s) passed; semantic quality nottested. No inference, regrading855763, publication or services. [Verification](../research/reviews/gold/margin_prompt_clarification_20261029_v1/VERIFICATION.json); [construction](../config/worldview_construction/worldview_light_construct_v2_5_6.txt); [refinement](../config/worldview_construction/worldview_light_refine_v2_5_6.txt); [judge](../config/worldview_judging/light_worldview_judge_v2_9_3_draft.txt).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T06:57:37.083817Z — CME margin headline 855763 misclassified as price_only
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Saved Dec29,2025 15:06:31UTC text: 'ICYMI:GOLD AND SILVER PRICES SLUMP AFTER CME RAISES MARGIN REQUIREMENTS - WSJ.' Originalv2.8 returnsprice_only/null citing an explicit positioning/margin coveragegap. Actual reviewedv2.5.4reference gap concerns positioning/options, not marginrequirements; no explicit margin/margins/collateral/leverage mechanism exists. Judge conflated a concrete trading-funding rule change with unsupported positioning data, then wrongly erased the driver fact via price_only. Under strict worldview-only interpretation unresolved mechanism warrants uncertain, not a bare-price label. Mechanism: higher requiredcollateral can require additionalfunds or reduced exposure; liquidation conditional, not universal/immediate; no guaranteed bearishsign from margins alone. CME primary explanations consulted: https://www.cmegroup.com/education/courses/understanding-the-benefits-of-futures/the-benefits-of-futures-margins and https://www.cmegroup.com/education/articles-and-reports/understanding-margin-changes . ICYMI establishes recap status only, not effective date or prioravailability; cacheabsence is not provennovelty. Generic financing/trading-capacity coverage should be distinguished from crowding surveys. No inference, prompt edits, source relabeling or publication change.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T06:55:37.291440Z — Concise positioning guidance: worldview v2.5.5 / judge v2.9.2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User approved the short wording. Saved light-worldview-v2.5.5 construction/refinement (parentv2.5.4) and light-worldview-judge-v2.9.2-draft (parentv2.9.1), processing bundlelight-digest-workflow-v1.4; promoted Gold settings revision16. Distinguish crowding/positions from flows and survey percentages from capital allocations; retain supported conditional vulnerability before selling; no assumed unwind/timing/fixed sign. Judge assesses potential driver information under unchanged importance criteria; survey/largepercentage alone assigns neither grade nor direction. NumericID/fulltext input, observed-strength schema, seven judgefields/validatorv2.9.0, High/Medium/Low definitions, model/cache/runtime settings unchanged. Exact inverse-text checks verify only approved additions; 65previous files unchanged; cooked Goldprefix uses identical reviewedv2.5.4reference/cutoff2025-10-20exclusive/actualavailability2026-10-27T23:16:21.295723Z. v2.5.5worldview has not been built. Settings validation and mocked copied-runner check(1test/1.81s) passed; no model-quality claim. No inference, regrading, published-result changes or services. [Verification](../research/reviews/gold/positioning_prompt_clarification_20261029_v1/VERIFICATION.json); [construction](../config/worldview_construction/worldview_light_construct_v2_5_5.txt); [refinement](../config/worldview_construction/worldview_light_refine_v2_5_5.txt); [judge](../config/worldview_judging/light_worldview_judge_v2_9_2_draft.txt).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-29T06:48:10.642623Z — BofA crowding survey 809219: Medium driver, not price-only
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Saved v2.8 judgment for2025-10-20T19:37:11Z: BofA43%most-crowded longGold vs39%Mag7, driver_information/medium/negative, mapped toGold ETF and retail flow episodes. Reason recognizes liquidation/profit-taking vulnerability but notes survey perceptions, not realized selling, and a positioning evidence gap. Prompt has no survey ceiling and explicitly permits High risk announcements/measurements without execution; negative direction is separate from importance. Worldview gap says positioning/options mentions lack established flow-versus-price causality; this is not proof of no risk mechanism. Comparable850235(29%Goldcrowding) and889442(50%) are uncertain/pending on that gap, indicating inconsistent coverage treatment. A High-only wind selection would omit809219 duegrade, not price_only; external wind selection code not inspected. Medium defensible absent prior-level/actualexposure/trigger detail; must not upgrade from later peak hindsight. No source regrading, prompt changes, model calls or publication changes. [Saved source](../worldview_output/gold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1/messages.jsonl); [prompt](../config/worldview_judging/light_worldview_judge_v2_8_draft.txt).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T15:52:45.724382Z — Warm-up High-rate assessment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 61/1016(6.00%) vsmain333/9627(3.46%). Concentration largelyOct10:25/118(21.19%); other9days36/898(4.01%). ActualseedweekOct13–19:29/783(3.70%), close to mainrate. Jan12has38/186(20.43%). Originalsystemprefixbytes identical; no High calibration change.55/61warmupHigh cite tariff/conflict; differently worded same-event reports count separately, no semantic event reconstruction. Found questionable Highs805708/807082(generic trade-war statements),805794(price-plus-broad-conditions),808242(scope-free Gaza attack). Retrospective worldview reinforcement plausible but not isolated. No new calls/regrading/publication changes. [Assessment](../research/reviews/gold/judge28_warmup_high_rate_20261028_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T15:49:08.498521Z — Extended Gold publication verified live; unattended recovery succeeded
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 29HTTP MCP queries confirmed10721unique sources/10643valid/394High/78originaltechnicalpending overOct10,2025–Feb20,2026. Newwarmup1016valid/61High/0technicalpending; priorOct13–19Highseed29forOct20. All183excluded compilation IDs absent,14old shortwraps retained, every old judgment unchanged. Initial64technical failures all recovered in4batched requests/one post-plan round with no manual repair or accepted replay.55requests/54cachehits(98.2%)/404544cache-readtokens/1453.8s; costunknown.11runner tests and31MCP/worldview regressions passed. Exact retrospective riskacceptance recorded; originalv2.8/Goldv2.5.4 provenance retained, currentv2.9.1 settings restored. Publication hot-loaded, no service restart or management. Both firstweek evaluation windows and daily seed/pending diagnostics recorded; gate-return backtest not run. [Live validation](../research/reviews/gold/judge28_warmup_20251010_20261028_v1/LIVE_VALIDATION.json); [report](../research/reviews/gold/judge28_warmup_20251010_20261028_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T15:44:04.948551Z — Gold October10–19 warm-up completed and published
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User-authorized retrospective warm-up, original judgev2.8/reviewed Goldv2.5.4 (cutoff2025-10-20exclusive, actualavailability2026-10-27T23:16:21.295723Z), ZCodeCLI/GLM-5.3Low, unattendedv1.3/v2.7.0validator/numericID+text layout. Added1016valid/0pending/61High from1016selected/7971raw;5roundups excluded,64copies skipped. Zero compatible reuse. Initial/recovery/post-plan retry phases automatic; 55requests/54cachehits/1453.7789081004448s, costunknown. Existing9627valid/78pending preserved byte-for-byte. New snapshotgold_light_judge28_with_warmup_20251010_20260220_low_20261028_v1, combined{'judged': 10643, 'technical_pending': 78}, selected through separate publication registry; no service management. First-week seed diagnostics and both evaluation windows recorded; no gate-performance claim. [Report](../research/reviews/gold/judge28_warmup_20251010_20261028_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T15:23:05.794481Z — Authorized Gold warm-up started unattended
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User accepted later-worldview retrospective risk. Gold/marketfeed Oct10–19,2025 (endOct20exclusive), original judgev2.8/reviewedworldv2.5.4,cutoffOct20/available2026-10-27T23:16:21.295723Z, GLM-5.3Low/ZCodeCLI. Archive7971raw/no coveragegaps →1016selected,64wordingcopies skipped,3automatic+2manualactual roundups excluded. Prior compatiblev2.8outputs checked:0reusable IDs. New unattendedv1.3 records exact asset/window/worldhash/useracceptance; default future-cutoff rejection remains.10authorization tests passed; all parent functions except preparation unchanged by AST comparison. Temporarily selected originalv2.8 through logged promotions to freeze job, restored currentv2.9.1 before inference. Frozenvalidatorv2.7.0/numericID+text/sharedprefix/realvalidatedseed/twoworkers/batch20/1sspacing/max3post-plan corrections. Seed passed,60accepted atcheckpoint; process advances automatically. Finite completion step waits for finalaudit then merges/publishes without rejudging existing rows; no service management. [Run](../worldview_judge/results/gold/gold_light_judge28_warmup_20251010_20251020_low_20261028_v1/protocol.json); [preparation](../research/reviews/gold/judge28_warmup_20251010_20261028_v1/preparation_evidence.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T14:41:54.953494Z — Restarted MCP live validation passed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Queried user-restarted http://127.0.0.1:8020/mcp: get_judged_messages registered;27read-only calls/20pagination pages verified9705unique sources,9627valid/333High/78technicalpending. All seven judgment fields match cleaned source;178excluded IDs return0,14retained short titles remain. UTC date/offset handling passed. Original judgev2.8/reviewed Goldv2.5.4 provenance confirmed. No model/Telegram calls or service management. [Live evidence](../research/mcp_checks/gold_light_judged_messages_20261028_v1/LIVE_VALIDATION.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T14:39:09.773632Z — Published digest-cleaned Gold light judgments through MCP
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized exposure. New get_judged_messages reads pinned immutable gold_light_judge28_no_digests_20261028_v1 via config/judge_publication.json:9627valid/333High/78technicalpending;178actual digest IDs excluded,14short wrap titles retained. Original judgev2.8/reviewed Goldworldviewv2.5.4/GLM-5.3Low/ZCodeCLI; unchanged seven judgment fields plus allowlisted UTC source/status/availability metadata. Window2025-10-20–2026-02-20inclusive, worldviewcutoff2025-10-20exclusive/actualavailability2026-10-27T23:16:21.295723Z; retrospective. Separate from old v2_glm53_low; active judgev2.9.1 not applied retroactively. Exact grade/kind/topic/ID, publication dates, status filters, snapshot/query-bound cursor, SHA validation and no new filtering/fetch/inference. Technical failures stay separate with null judgment/availability; semanticuncertain remains valid judged. Source seals and prior artifacts preserved.31offline tests/5.67s incl in-process FastMCP call and existing worldview regressions. No services started/restarted; user must restart/reconnect their server to load the tool. [Usage](../docs/judged_messages_mcp.md); [publication](../config/judge_publication.json); [verification](../research/mcp_checks/gold_light_judged_messages_20261028_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T14:31:48.546998Z — Digest prompt clarification: background v6.2.3 / judge v2.9.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Saved generic_asset_v6_2_3_draft (parentv6.2.2) and light-worldview-judge-v2.9.1-draft (parentv2.9), processing bundlelight-digest-workflow-v1.3; promoted Gold settings revision12 for future preparation. Exclude confirmed multi-story compilations; preserve short digest/wrap-labelled headlines, single-event bullet reports, related asset drivers and ambiguous cases. Judge labels alone never lower importance. Background's observed-response/catalyst rules, judge High/Medium/Low blocks, seven-field contract/validatorv2.9.0, ID/text input, model/cache/pacing/defaults and digestfilterv2 unchanged. New cooked Gold prefix uses unchanged reviewedv2.5.4 world/reference, cutoff2025-10-20exclusive, actual availability2026-10-27T23:16:21.295723Z; prompt availability is this timestamp. All 62 prior selected resources preserved. Exact text/suffix comparisons, settings validation and one copied-runner mocked short-wrap check passed; model quality untested. No inference, saved-run changes, publication or services. [Report](../research/reviews/gold/digest_prompt_clarification_20261028_v1/REPORT.md); [background](../config/worldview_construction/asset_evidence_select_v6_2_3_draft.txt); [judge](../config/worldview_judging/light_worldview_judge_v2_9_1_draft.txt); [cooked prefix](../config/worldview_judging/light_worldview_judge_v2_9_1_gold_v2_5_4_20251020_system_prompt.txt).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T14:19:33.455376Z — Conservative digest filter v2 protects short real news
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized the filter fix; prompts remain unchanged pending the requested comment. New news-digest-exclusion-v2 keeps messages below120words OR800characters regardless of digest/wrap labels; longer exclusion requires compilation structure and three separate topic-specific blocks. Gold profilev2.7/preparationv3.1 and processing bundlelight-digest-workflow-v1.2 selected via promotion utility; originalv1 detector/profiles/bundles and frozen results preserved. Manual replay287examples:109/109 retained survive,44/178 known digests detected,134 remain eligible. Favor recall of real news; no complete digest-removal claim. Existing curated output remains authoritative. Economic judgev2.9/output contract/Goldworldview/backend unchanged. Prompt clarification recommended for both background/judging because their broad roundup wording can still cause LLM exclusions; no prompt edits, model calls, publication or services. [Report](../research/reviews/gold/digest_filter_short_news_20261028_v2/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T14:01:58.042062Z — Manual actual-digest exclusion from latest Gold judging output
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User authorized clearing digest compilations before MCP exposure and clarified that short keyword matches are not necessarily digests. New data revision gold-light-judge-manual-digest-exclusion-v1, parent gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3_recovery_v2; original sealed run unchanged. Manually reviewed287 candidates; removed178 actual multi-story compilations (166 session roundups,9 explicit8-hour digests,3 continuations):176 judged+2pending. Cleaned output9627 valid/78technicalpending/9705source inventory;333High/3486Medium/3868Low, 1252unrelated/576price_only/112validsemantic-uncertain. Removed21High/103Medium/23Low and29 other valid rows; no grades/text/provenance changed among retained rows. All14short wrap titles retained, including12 current-filter matches; ordinary digest verbs, compact asset reports and single-event bullet releases/statements preserved. Current news-digest-exclusion-v1 flags12retained titles and misses all178 excluded full compilations: diagnostic gap only, live filter unchanged. Future MCP preparation must use the cleaned file and curated exclusion IDs, not reapply the live keyword rule to retained messages. Source window2025-10-20 through2026-02-20inclusive; original judge v2.8/reviewed Goldv2.5.4/GLM-5.3Low/ZCodeCLI remain original, not v2.9 inference. Manual revision availability is current UTC; original classification availability retained. 146 parent sealed files unchanged; ID/text/byte preservation and complete accounting verified. No model calls, active-settings changes, publication, services or activation. [Cleaned output](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_no_digests_v1/combined_judgments.jsonl), [report](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_no_digests_v1/REPORT.md), [manual audit](../research/reviews/gold/light_judge28_digest_cleanup_20261028_v1/manual_review.jsonl).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T13:38:04.111380Z — Settings-driven unattended job integration v1.2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Active Gold revision5/file revision9 selects light-unattended-runner-v1.2, statev1.1, config-validatorv1.0, stable worldview_judge.job launcher. Parent runner/state/runtime versions preserved. Operational values come from frozen effective settings; concurrency1..2, batch_max_bytes and cumulative correction budget are applied; capability manifest declares limits rather than defaults. Unknown/missing/unsupported fields fail before calls. Workflow runner_resource explicitly selects each instrument runner; new jobs resolve it, resume/status use frozen code without active lookup. Reports include applied parameters, overrides, revisions/resource hashes and peak dispatch. Shared settings v2 adds positive batch_max_bytes and validates explicit runner references. Existing model/batch/pacing/High-Medium-Low/output fields and judgev2.9/reviewed Goldv2.5.4 unchanged; no new worldview or model-quality claim. 149 tests/127.79s; three-source preparation only, zero model calls, unchanged usage metadata. 14381 protected parent files +146 sealed result files unchanged. No publication, services, automatic scheduling or restart. [Guide](../docs/light_unattended_workflow_v3.md), [report](../research/reviews/gold/light_unattended_settings_20261028_v1/REPORT.md), [bundle](../worldview_judge/versions/light-unattended-v1_2/bundle.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T13:05:23.274945Z — Unattended headline runner v1 implemented and offline verified
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Implemented light-unattended-runner-v1.0 / light-unattended-state-v1.0 / light-unattended-recovery-v1.0, parent manual batch20 recovery workflowv3. One finite prepare/run/resume/status entry point snapshots active settings, complete source bytes and selected harness runtime; uses the selected judge validator, SQLite checkpoints, single-owner OS lock, validated seed then two workers, batch<=20/50KB, stable prefix/shared pacing. ID-authoritative original-text joining and bounded syntax recovery precede calls for unresolved technical sources only; full initial pass first, maximum3 cumulative corrections, immutable accepted rows, held rejection/uncertain delivery without replay, backend stops/drain/final reports. Frozen resume recovers saved completed outputs before scheduling; no backend fallback or fatal reset. Active settings revision7 selects the compatible light-unattended-runner-v1.1 (unattended_v2.py) for future jobs; parentv1 preserved; economic judge remains v2.9-draft and seven output fields/calibration are unchanged. 136 offline regression checks passed; parent35 checks include new instrument-settings compatibility; 45 current selected-runner/instrument-settings checks passed. Mocked model/cache data establish workflow behavior, not model quality. A real three-source preparation-only container verifies76 frozen files, with all3 untouched and zero execution requests. Gold reviewedv2.5.4 binding unchanged: cutoff2025-10-20exclusive, actual availability2026-10-27T23:16:21.295723Z, SHA b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59. Backend default ZCode CLI/GLM-5.3Low; no live inference or worldview construction. 14,381 prior protected files and146 sealed final-result files remain unchanged. No publication, services, watcher or scheduled task; no restart needed. [Report](../research/reviews/gold/light_unattended_runner_20261028_v1/REPORT.md), [Workflow](../docs/light_unattended_workflow_v1.md), [Frozen component](../worldview_judge/versions/light-unattended-v1/bundle.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T12:04:40.876253Z — Gold through 20 February completed with batch20 recovery
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Completed ID-authoritative batch20 continuation through 20 February 2026 inclusive UTC. Judge light-worldview-judge-v2.8-draft / reviewed Gold v2.5.4-observed-reviewed-v1, cutoff 2025-10-20 exclusive, actual reference availability 2026-10-27T23:16:21.295723Z, SHA b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59; ZCode CLI / GLM-5.3 Low. Processing light-seven-field-recovery-v2.0 + light-post-plan-batch-correction-v3.0 + light-postprocess-batch20-v3.0; unchanged economic prompt, calibration and seven output fields. **9,803 valid = 9,203 new + 600 unchanged reused; 80 held technical pending (60 HTTP400/code1301, 20 uncertain completion), zero retry-budget exhaustion.** 354 High / 3,589 Medium / 3,891 Low; 1,260 unrelated / 595 price-only / 114 valid semantic-uncertain. Original archive 83,456, selected/dedup-kept 9,735; combined target 9,883 because 148 reused sample rows lie outside that kept selection. Old single-source correction phase drained completely before stopping; 459 saved correction responses, no in-flight interruption. Recovered 67 locally (9,006→9,073) without calls, then accepted all 130 remaining eligible sources in seven batch20 requests, first pass, 580.9s. Two workers after a valid seed, cumulative maximum3 including prior corrections; no accepted/held replay. 7/7 cache hits, 52,800 cached-input tokens, known input including cache63,183/output25,551; cost unknown. Network resets/DNS failures used bounded proven pre-delivery recovery and shared cooldowns, no backend switch/fatal reset. 86 tests and real final audit passed; 14,381 protected prior files unchanged. All 600 reused, 9,006 prior accepted and 9,073 locally accepted rows unchanged. No v2.9 digest rules retroactively applied; no accuracy/promotion claim, publication, activation or services. [Report](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3_recovery_v2/REPORT.md), [audit](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3_recovery_v2/FINAL_AUDIT.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T11:52:32.225695Z — ID-based recovery and batch20 continuation prepared
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User requested ID-authoritative recovery and batch20 corrections. New processing versions light-seven-field-recovery-v2.0, light-post-plan-batch-correction-v3.0, light-postprocess-batch20-v3.0; economic judge v2.8, seven output fields, High/Medium/Low calibration and reviewed Gold v2.5.4 unchanged. Gold cutoff 2025-10-20 exclusive; actual reference availability 2026-10-27T23:16:21.295723Z; reference SHA256 b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59. Source window 2025-10-20 inclusive through 2026-02-20 inclusive, ZCode CLI / GLM-5.3 Low. Old scheduler paused, all in-flight requests drained, finite old runner stopped with zero unfinished requests; preserved 459 corrective outputs and all previous versions. Exact unique expected IDs now join canonical original text locally, including changed/missing echoes; all other judgment checks retained. Saved-response recovery 9006→9073 valid new judgments (+67 without calls), 130 eligible pending, 80 held; 600 original judgments retained unchanged. Up to20 sources/50k payload bytes, two workers after validated real seed, stable prefix/ephemeral marker, normal1s shared spacing plus existing cooldowns/fatal stops. Cumulative maximum3 corrections includes old attempts; no accepted/held replay. 86 tests passed. Prepared for already authorized continuation, not yet executed at this entry; no publication, activation or services. [Protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3_recovery_v2/protocol.json), [workflow](../docs/light_worldview_judge_workflow_recovery_v3.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28T10:45:05.395014Z — Gold through 20 February: initial pass complete; recovery active
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Frozen judge v2.8 / reviewed Gold v2.5.4 / GLM-5.3 Low continuation v3 completed all 465 initial batches (7 inherited, 458 newly sent), covering 9,283 new sources. Initial validation accepted 5,369; bounded local recovery accepted 8,595 (+3,226 without inference). Post-plan corrective rounds are active for 608 eligible sources, maximum three attempts each. Hold 80 sources without replay: three HTTP400/code1301 batches (60 sources), plus batch321 with uncertain completion (20). All 600 prior judgments are reused unchanged. No v2.9 digest-gate changes applied to this frozen run; no publication or activation. Final accounting and integrity audit remain pending. [Initial summary](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3/summary.json), [recovery checkpoint](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3_recovery_v1/summary.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28 09:58 UTC — Light judge digest-gate offline replay
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Userrequested same digestpolicy for worldviewjudging,codeonly/noLLM/no saved
+
+
+
+
+
+
+
+
 artifactchanges. Preparednewjudgev2.9/contractv2.9/workflowv1.0 withshared
+
+
+
+
+
+
+
+
 explicitdigestgate before allretrievallanes,reuse,batching andcorrection
+
+
+
+
+
+
+
+
 eligibility. Newexcludedkind isungradedcompletedpolicyexclusion. Unchanged
+
+
+
+
+
+
+
+
 Goldv2.5.4reviewedreference andgradeblocks;newpairedprefixnotexecuted.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Frozen20Oct2025–20Feb2026inventory83456sources contains48markedroundups,
+
+
+
+
+
+
+
+
 36previouslynotselected. Newreplay9735→9723selected,600→597reusable,
+
+
+
+
+
+
+
+
 9283→9274new;12removed IDs exactlydigestmatches,non-digestselections/reused
+
+
+
+
+
+
+
+
 judgments unchanged.53tests in90.69s plus2finalpinchecks;987historicalfiles
+
+
+
+
+
+
+
+
 verified againstfrozenhashes. This verifiesfilter/contractbehavior,not model
+
+
+
+
+
+
+
+
 accuracy. Actualv2.8run/results retain originalscope/versions andwerenot
+
+
+
+
+
+
+
+
 changed. No inference,backend/serviceactions orpublication.
+
+
+
+
+
+
+
+
 [Report](../research/reviews/gold/light_judge_v29_digest_exclusion_20261028_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-28 09:23 UTC — Manual digest exclusion applied to Gold evidence
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-approved corrected snapshot excludes188namedMarketNewsDigests and6explicit
+
+
+
+
+
+
+
+
 marketwraps. Of194auditedrows,113alreadyexclude;63include+18uncertain changed
+
+
+
+
+
+
+
+
 toexclude. All3479sources retained;final619include/2691exclude/169uncertain,
+
+
+
+
+
+
+
+
 0pending. Originaltexts,LLMjudgments/availability and fullcache/runprovenance
+
+
+
+
+
+
+
+
 preserved;manualdecisionavailability/audit added. Non-digest rows identical;
+
+
+
+
+
+
+
+
 originaldataset/runartifacts unchanged.744028video promotion remainsunchanged,
+
+
+
+
+
+
+
+
 not incorrectly categorized as a news-digest heading.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 No newinference:originalgenericv6.2.1/GLM-5.3Low savedjudgments plusmanualpolicy.
+
+
+
+
+
+
+
+
 Genericv6.2.2preparedonly;profilev2.6/preparationv3add shared explicitdigestgate,
+
+
+
+
+
+
+
+
 backgroundreaderv3r2pins correcteddata plusdefense.277offline tests pass,
+
+
+
+
+
+
+
+
 including negatives forverbmarketsdigestFeddecision,legacyprofiles,preserved
+
+
+
+
+
+
+
+
 provenance,newcounts andnoincludedmarked digests. Aug24–30drops9→6messages.
+
+
+
+
+
+
+
+
 This is an instructed editorial policy change,not a measured LLMquality gain.
+
+
+
+
+
+
+
+
 No service/publicationmanagement;user restart pending. [Dataset](../worldview_judge/results/gold/gold_v6_2_1_consolidated_no_digests_20261028_v2/README.md),
+
+
+
+
+
+
+
+
 [offlineverification](../research/mcp_checks/background_v3_digest_exclusion_20261028_v1/verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 2026-10-28T08:52:52.677171Z — Live continuation checkpoint:326/465initialbatches accountedfor,3835newvalid/2685pending plus600unchanged reused. Newheldbatch321:HTTP200butnoend_turn marker,7684response-textbytes,40.1s;kept20sourcesasuncertain/partialdelivery withoutreplay. Subsequentuntouchedbatchescomplete,soinitialpasscontinues ratherthanabortingwholejob. Originalbatch6HTTP400/1301alsoheld20. Twoheldbatches/40sourcesexcludedfromlatercorrectivequeue;othercompletedJSON/schemaerrorsawaitpost-planrecovery.74checks,nosourceorphraseobfuscation,backendfallback orfatalreset. [Active outcomes](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3/validated/0321.json),[protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3/protocol.json).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-10-28 08:48 UTC — v6.2.1 digest inventory and standalone overlap
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested digest count and Gold-only counterparts in consolidated Gold
+
+
+
+
+
+
+
+
 v6.2.1. Explicit MarketNewsDigest/DigestedBy markers:188/3479sources,62include,
+
+
+
+
+
+
+
+
 108exclude,18uncertain.62/682accepted=9.1%;Aug24–30three ofnine. One additional
+
+
+
+
+
+
+
+
 includedBloombergGlobalMarketWrap1010791 outside named-digest count. All62Gold
+
+
+
+
+
+
+
+
 passages reviewed against nearby candidates;24conservative reviewed same-catalyst
+
+
+
+
+
+
+
+
 Gold-focused included counterparts recorded,not exhaustive redundancy counts.
+
+
+
+
+
+
+
+
 Full-message48hcopy/source-IDdedup does not remove passage/event overlap.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Separate false inclusion744028 promotes a monthly market-wrap video/newsletter;
+
+
+
+
+
+
+
+
 saved reason mentionsGold$3291/tariff response absent from owntext. Fullsource,
+
+
+
+
+
+
+
+
 reason/provenance preserved for future correction;no blame assigned to a specific
+
+
+
+
+
+
+
+
 upstream source. No LLM,newlabels orMCPchanges.15datasetfiles verified unchanged.
+
+
+
+
+
+
+
+
 [Report/evidence](../research/reviews/gold/v621_digest_overlap_20261028_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2026-10-28T06:55:02.768368Z — Continuation live checkpoint:86/465initialbatches accountedfor,1020newvalid/700pending(includingoriginal20providerrejected),600oldjudgmentsunchanged;no furtherproviderrejections. Initialpasscontinues beforelocalrecovery/correctiverounds. Newclassifier+initialrunner+postprocessor+roundbarrierintegration74testspass;v2workflowmanifest saved. No failedbatchresubmission,reset,fallback orpublication. [Active protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3/protocol.json),[workflow manifest](../config/worldview_judging/light_recovery_workflow_v2.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 2026-10-28T06:16:16.737123Z — **Prepared authorized continuation through2026-02-20inclusive**,newinitialharnessv1.2/rootv3,postprocessv2.0,request-failure-scopev1.0,correctiveroundsv2.0. Reuses7originalrequests(6HTTP200+1rejected400/1301)andall600samplejudgments;only458untouchedbatches/9143sourcesareeligibleforinitialinference. Original20rejected sources held,notresent. Furtherrequest-specificrejections/uncertaindeliveryheldwhileuntouchedworkcontinues;genuineauth/quota/backendwidestopsretained. Aftercompleteinitialpass:localrecovery;≤3isolatedcorrectiveroundsforeligiblefailures,rejectionduringcorrectionalsoheld. Judgev2.8/reviewedGoldv2.5.4/GLM-5.3Low/cacheprefixunchanged;72offlinechecks. Previousv2runandallrawattemptsprotected. [Protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v3/protocol.json),[workflow](../docs/light_worldview_judge_workflow_recovery_v2.md). No publication/activation/services. Earlierstoprecord is historical;this continuationisnowauthorized.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2026-10-28T05:44:01.847936Z — **Gold through2026-02-20 run interrupted by ZCode content rejection**,not complete. Initialharnessv1.1/judgev2.8/reviewedGoldv2.5.4/GLM-5.3Low;window2025-10-20inclusive→2026-02-21exclusive,9283new/465batches+600reused,target9883. Sevenrequests:6HTTP200+1HTTP400code1301(unsafe/sensitive content flag;sourceunspecified),requestmarkedfatal_backend;sharedstatefatalNone.60newvalid,60completedJSONpendingforpost-planrecovery,20providerrejected,9143untouched;combinedcheckpoint660valid preservesall600. No furtherrequests,fallback,replay,fatalreset orpost-plan corrections;initialplanincomplete.63tests,899protectedfiles unchanged.183.9sinitialphase,6cachehits/6HTTP200,44928cachedtokens,costunknown. Provider issue must be resolved or explicit backend choice beforecontinuation;preserve all completedresponses andfailedbatch evidence. [Checkpoint/report](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v2/REPORT.md),[failed20](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v2/batches/0006.json). No publication/activation/services.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 2026-10-28T05:39:01.481023Z — User authorized Gold judging through2026-02-20inclusive. Freeze20Oct2025reviewedGoldv2.5.4/judgev2.8,GLM-5.3Low,ZCodeCLI/cache setup;no publication. Complete archive83456messagesOct20–Feb20UTC;currentrules+nounmatcher+Goldfallback+deterministic1%control10320candidates,48hfullwordingdedup9735. Reuse600completed unchanged;9283new/465batches,target9883including148olderjudgedrowsoutsidecurrentkeptselection. Fullinitialpass beforelocalrecoveryand≤3isolatedcorrectiverounds.63checks;899protectedfiles. V1offlinepreparationpreserved;v2initialharnessv1.1addsstrictduplicate-keydecoding/per-requestdependencyguardbeforeinference,unchangedselection/prefix. [Protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_20251020_20260220_low_20261028_v2/protocol.json),[runner](../worldview_judge/light_gold_through20260220_v2.py). Processing starts;no services or defaultchanges.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2026-10-28T05:29:38.651337Z — **Completed v2.8/Goldv2.5.4 same600 recovery:600valid/0technicalpending.** New contract light-seven-field-recovery-v1.0,harness light-postprocess-v1.0;judge/worldview/calibration unchanged. Preserved all507original accepted rows and579localrecovery rows. Added72locally (33echo,19correctIDs,arraybatch11;20syntaxbatch16),then21isolatedsourcecorrections.20passedfirst;812040failedtextalignment twice andpassedthird;23requests/23connections,22cachehits,166080cachedinput,knowninput176186/output4526,169.8s,costunknown. Final18High/187Medium/248Low,81unrelated/59price_only/7semanticpending;validitynot accuracy. Priorv2.7paired507High16→13,overall18vs16differentcoverage. Workflow/AGENTS/README requirefinishallplannedinitialmessages,localrecovery,then≤3correctiveattempts per remainingtechnicalsource in roundbarriers;noaccepted/semanticpendingretry,auth/quota/unknown-deliveryreplay,fallback/fatalreset.59tests,470parentfilesunchanged;no publication/activation/services. Cutoff2025-10-20exclusive,available2026-10-27T23:16:21.295723Z,worldviewSHAb99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59;GLM-5.3Low/ZCodeCLI;sourcewindowOct20–Nov18. [Report](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_recovery_v1/REPORT.md),[audit](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_recovery_v1/FINAL_AUDIT.json),[workflow](../docs/light_worldview_judge_workflow_recovery_v1.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 2026-10-28T05:24:33.870908Z — Implemented recovery contract light-seven-field-recovery-v1.0 and harness light-postprocess-v1.0, parentcontractv2.7.0; judgev2.8/worldview/grades/sevenfields unchanged. After entire planned pass:canonicaltext via exactuniqueID,strict logged local syntax recovery,per-row salvage;then isolated-source corrections,up to3post-planrounds per technically unresolved headline. No semanticpending retries,auth/quota/unknown-delivery replay or fatalreset.55tests;originalsame600507judgments unchanged;localrecovery579valid/21pending. User authorized GLM-5.3 Low corrections of remaining21,cache setup retained. [Workflow](../docs/light_worldview_judge_workflow_recovery_v1.md),[manifest](../config/worldview_judging/light_recovery_workflow_v1.json),[recovery protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_recovery_v1/protocol.json). No publication/activation/services.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2026-10-28T05:13:34.456364Z — Offline same600v2.8 output recovery diagnosis, user requested plan/test. All33text mismatches pass other checks after canonicalIDjoin. Earlier40invalidJSON label corrected:batch11validarray butwrongID756 vs expected810756;19correctIDrows salvageable. Batch16fence+one malformedtextkey,localpunctuationkeyrepair restores20 strict-valid outputs withoutvalue/label/IDchanges. Batch21all20IDs presentonce buttextomitted,user requests correctivecheck. Potential579valid/21pending;not accepted migration. No LLMrequests,originalfilesunchanged. Plannewversioned recovery harness,per-rowvalidation,canonicaltextandoneexplicitcorrectiveattemptforunresolvedsources;nottransportrecovery. [Diagnostic](../research/reviews/gold/light_judge28_output_recovery_diagnostics_20261028_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 2026-10-27T23:44:40.196760Z — **Completed/reviewed judge v2.8 + Gold v2.5.4 observed-reviewed-v1, same600 once.** GLM-5.3 Low/ZCodeCLI; unchanged numeric-ID/full-text layout, seven-field contract v2.7.0; new experiment harness light-seven-field-same600-v28-envelope-v1. Gold cutoff2025-10-20exclusive/lookbackApr20; reviewed available2026-10-27T23:16:21.295723Z, worldview SHA b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59. Same frozen marketfeed sources2025-10-20→2025-11-18,not fullDec. 507valid/93technicalpending (33text,40invalidJSON,20missingtext);14High/161Medium/204Low,68unrelated/55price_only/5semanticpending. Previousv2.7/v2.5.3:507valid/93technicalpending/16High;438pairedvalidHigh10→11. PriorHigh3retained/7Medium/6technicalpending;8Medium→High plus3newlyvalidHigh. EightHighs are same CPI release;single-measure High rationales weak,one transfers historical>1%return. NationwidepowercutsMedium→High improves;conditional threat ceilings,peerborrowing,stock/flow and coverage rejection persist. Own56caseassessment:do not promote. Cache29/30 (same rate),217152cached;knowninput261723/output105671;892.2s(14.9min),costunknown.37checks;588priorfilesunchanged;30requests/30connections,no replay/fallback/fatalreset. No publication,activation,services or follow-up inference. [Assessment](../research/reviews/gold/light_judge28_world254reviewed_same600_20261028_v1/REPORT.md), [protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_v1/protocol.json), [audit](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_v1/FINAL_AUDIT.json). Frozen creation manifests retain their earlier offline-only states.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2026-10-27T23:26:46.292888Z — Authorized watcher received completed readiness for judge v2.8 + Gold v2.5.4 observed-reviewed-v1. Verified source-reviewed worldview SHA b99045ca1da87a6abc7640b1765becda805cf7d0a982a7038dccd49b3ca22f59, cutoff 2025-10-20 exclusive, actual availability 2026-10-27T23:16:21.295723Z; nine topics/31 observations. Preparing once-only same600 test vs completed v2.7/v2.5.3, GLM-5.3 Low/ZCodeCLI, same seven-field contract v2.7.0 and numeric-ID/full-text input. 37 offline checks; 588 prior files protected. Validated real seed then two workers, shared normal 1s pacing/cooldowns; no failed-source replay. No new filtering/dedup/publication/activation/services. [Protocol](../worldview_judge/results/gold/gold_light_judge28_world254reviewed_same600_low_20261028_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## 2026-10-27 23:18 UTC — v2.5.4 rebuilt; observed strength reaches judge v2.8
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same266causal sources,2025-04-20inclusive to2025-10-20exclusive;twoZCodeCLI/GLM-5.3
+
+
+
+
+
+
+
+
 Maxcalls65536output,oneconnectioneach.397.2sconstruct+405.6srefine=802.9s(13.4min),
+
+
+
+
+
+
+
+
 65362outputinclreasoning,36472uncached+25536cachedinput;costunknown. No replay,
+
+
+
+
+
+
+
+
 fallback/fatalreset/extraLLM.31observations/9families;68citedobservationtexts audited.
+
+
+
+
+
+
+
+
 Refinement fixedunsupportedceasefire−0.6,added0.1/−0.2/−0.3contrasts,restoredlastdown
+
+
+
+
+
+
+
+
 andco-drivers,avoidedGoldYTD46/50as shutdownreturns. Residualsourcewording corrected
+
+
+
+
+
+
+
+
 in new gold-light-worldview-v2.5.4-observed-reviewed-v1:19fieldedits/11issues,
+
+
+
+
+
+
+
+
 before/after/supportIDs recorded;rawmodel/frozenbundleunchanged. Corrections
+
+
+
+
+
+
+
+
 restoreon-trackweeklymodality,separatelater evacuation,moveWGCvolumestoeventcontext,
+
+
+
+
+
+
+
+
 removeunfoundedpositioning/size/legalconclusions,andqualifymixedreturns/basis.
+
+
+
+
+
+
+
+
 No keyword or importance-grade edits. Rawavailable23:15:16.700373UTC,reviewed
+
+
+
+
+
+
+
+
 23:16:21.295723UTC. Reviewed1568mechanism+1046observationwords;31observations.
+
+
+
+
+
+
+
+
 Judgev2.8parentv2.7 contextonly,sevenfieldcontractv2.7.0/gradeblocksunchanged;
+
+
+
+
+
+
+
+
 correctedobservationsretainedevent/response/limits,nestedIDsstripped.51tests,
+
+
+
+
+
+
+
+
 452protectedfilesunchanged. Rawlexical24/24development+5/8exposedconfirmation,
+
+
+
+
+
+
+
+
 22463/160779archivecandidates;not independentaccuracy/exclusivegateapproval.
+
+
+
+
+
+
+
+
 Source-reviewedkeywordsunchanged,samelexicalresults. Bothtrackersupdated;no
+
+
+
+
+
+
+
+
 newheadlinejudging,MCP/defaultpublicationorservicechanges. Earlierjudgev2.7
+
+
+
+
+
+
+
+
 run remains v2.7. This is freshMaxbuild+loggedsource-review,not verbatimmodel
+
+
+
+
+
+
+
+
 correctness or demonstrated downstreamjudging improvement.
+
+
+
+
+
+
+
+
 [Reviewed reference](../research/worldview_construction/gold/gold_light_worldview_v2_5_4_reviewed_20251020_v1/README.md),
+
+
+
+
+
+
+
+
 [build/audit](../research/worldview_construction/gold/gold_light_worldview_v2_5_4_20251020_max_v1/BUILD_REVIEW.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:54 UTC — Judge v2.7/Gold v2.5.3 same600 completed and reviewed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same600 original sources/30 batches, Gold/Market Feed actual20Oct–18Nov2025.
+
+
+
+
+
+
+
+
 Judge v2.7 + fresh Gold v2.5.3 (cutoff20Oct2025exclusive), GLM-5.3 Low/ZCode CLI.
+
+
+
+
+
+
+
+
 507 valid/93 technical pending;16High/201Medium/177Low,53unrelated/54price_only/
+
+
+
+
+
+
+
+
 6uncertain. Semantic pending6 is inside validated outputs, separate from technical93.
+
+
+
+
+
+
+
+
 Failures:52 text echoes,20 missing text fields(batch13),20 malformedJSON(batch19),
+
+
+
+
+
+
+
+
 1unrelated with topic. Strict raw evidence preserved, no field/semantic repair/replay.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 446 joint-valid vs priorv2.5/restored reference:High19->15,Medium151->179,Low171->157,
+
+
+
+
+
+
+
+
 null105->90,pending0->5. Overall High24->16:10 retained,9Medium,5technicalpending;
+
+
+
+
+
+
+
+
 5Medium->High promotions+1formerlypendingHigh. Five single-measure CPI misses and
+
+
+
+
+
+
+
+
 812428/432 repeat-penalty cases Low->Medium;four-measure812419 staysMedium,
+
+
+
+
+
+
+
+
 812417 technicallypending. Tariff threat/missile policy/weekly+fourmonthflows remain
+
+
+
+
+
+
+
+
 High; detailed sanctions/Canada rupture/Gaza preparations promoted. Powercuts
+
+
+
+
+
+
+
+
 High->Medium because ongoing conflict and France100aircraft High->Medium because
+
+
+
+
+
+
+
+
 aid rather than strikes remain inappropriate ceilings. Reserve-shareHigh, inferred
+
+
+
+
+
+
+
+
 bullion conversion/positioning,shutdown milestoneMedium and $1.5tnclaim persist.
+
+
+
+
+
+
+
+
 Some peer-language/BOKidentity borrowing remains; not proven source independence.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Unrelated escape works structurally; reasonable corporate rejects and six unresolved
+
+
+
+
+
+
+
+
 coverage/interpretation cases. LondonGold futures proposal rejected solely from gap,
+
+
+
+
+
+
+
+
 foreign-policy boundary needs review. Historicalother not auto-migrated. Review78
+
+
+
+
+
+
+
+
 cases incl all30old-or-newHigh sources,screen53unrelated; not600expert goldstandard
+
+
+
+
+
+
+
+
 or held-out accuracy. Both judge/reference changed, plural matcher bypassed. Keep
+
+
+
+
+
+
+
+
 research status, no blanket upgrade or activation.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 30requests/30connections/allHTTP200,29cachehits(96.7%),148480cachedtokens,5120/hit.
+
+
+
+
+
+
+
+
 One stable ephemeral prefix verified;first20fullyvalid real seed completed before
+
+
+
+
+
+
+
+
 all follower starts,2workers/shared normal1s with cooldowns/fatal preserved. No
+
+
+
+
+
+
+
+
 fallback/reset. Knowninput191043inclcache/output104071;writecounter absent,cost
+
+
+
+
+
+
+
+
 unknown.13.1min active/end-to-end.37 focused checks pass,683 prior files unchanged.
+
+
+
+
+
+
+
+
 No services/MCP/default changes. [Report](../research/reviews/gold/light_judge27_world253_same600_20261028_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [results](../worldview_judge/results/gold/gold_light_judge27_world253_same600_low_20261028_v1/judgments.jsonl), [audit](../worldview_judge/results/gold/gold_light_judge27_world253_same600_low_20261028_v1/FINAL_AUDIT.json),
+
+
+
+
+
+
+
+
 [paired comparison](../worldview_judge/results/gold/gold_light_judge27_world253_same600_low_20261028_v1/comparison.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:51 UTC — v2.5.4 observed-strength build prepared; judge v2.8 saved
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized worldview/judge prompt/schema changes and Gold2025-10-20Max build.
+
+
+
+
+
+
+
+
 Same266original causal sources205include/61uncertain,2025-04-20inclusive tocutoff
+
+
+
+
+
+
+
+
 exclusive. New observed_strength list preserves reported asset response,benchmark,
+
+
+
+
+
+
+
+
 period and uncertainty,separate event scale;representative/contrary cases,no
+
+
+
+
+
+
+
+
 automatic grading. Nested evidence IDs local,semantic observation text reaches
+
+
+
+
+
+
+
+
 judge;separate word counts. Judgev2.8parentv2.7 adds sensitivity guidance only;
+
+
+
+
+
+
+
+
 grade definitions/outputtail exactly unchanged,contractv2.7.0. 50tests pass.
+
+
+
+
+
+
+
+
 Two planned ZCode CLI/GLM-5.3 Max requests65536output each;isolated budget adapter,
+
+
+
+
+
+
+
+
 same pacing/cooldowns/6-12presendretry limits,no fallback/fatal reset. Real-headline
+
+
+
+
+
+
+
+
 preview,partial-invalid-rule handling,nounmatcher retained;previously exposed
+
+
+
+
+
+
+
+
 diagnostics marked regression,not freshvalidation. Old worldviews/later600texts
+
+
+
+
+
+
+
+
 not supplied. Both trackers updated;new judge prefix only after successful build,
+
+
+
+
+
+
+
+
 no headline judging/default/service changes.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_4_20251020_max_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:35 UTC — Judge v2.7/Gold v2.5.3 same600 run authorized and prepared
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same600 IDs/fulltexts/30batches from priorjudgev2.5 restoredreference run; actual
+
+
+
+
+
+
+
+
 sourcewindow2025-10-20–2025-11-18. User explicitly requests cache setup and comparison.
+
+
+
+
+
+
+
+
 GLM-5.3 Low/ZCode CLI,fixed32768output,2workers after fullyvalid real seed;
+
+
+
+
+
+
+
+
 partial source failures retained while next untouchedseed is validated sequentially.
+
+
+
+
+
+
+
+
 Sharednormal1s pacing/cooldowns/fatal retained,6/12proven-presendtransportpolicy;
+
+
+
+
+
+
+
+
 no fallback/fatalreset/deliveredfailedsource replay. Exact v2.7/candidatev2.5.3
+
+
+
+
+
+
+
+
 cookedprefix frozen;only numericID/fulltext usersources. No new filtering,plural
+
+
+
+
+
+
+
+
 matcher invocation,dedup or storyreconstruction. v2.7unrelated enum contract;
+
+
+
+
+
+
+
+
 historicalother labels not migrated. Both reference/judge change,known-case
+
+
+
+
+
+
+
+
 regression not isolated or heldoutaccuracy.37contract/envelopechecks pass;
+
+
+
+
+
+
+
+
 683priorfiles protected. No MCPpublication/serviceactions. [Protocol](../worldview_judge/results/gold/gold_light_judge27_world253_same600_low_20261028_v1/protocol.json),
+
+
+
+
+
+
+
+
 [runner](../worldview_judge/light_v27_same600.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:34 UTC — Readiness notification reviewed; judge v2.7 paired offline with v2.5.3
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User notified new Gold v2.5.3 and separate noun-inflection matcher readiness.
+
+
+
+
+
+
+
+
 Reviewed cards/build/source audit/profile. Useful narrower scope,global/private
+
+
+
+
+
+
+
+
 flow distinctions,new measurements/custody expectation and boundednounforms;
+
+
+
+
+
+
+
+
 remaining categorical/priced continuation,inferredcashselling,and Goolsbee future
+
+
+
+
+
+
+
+
 rate wording noted. Ninefamilies1603words is not proven judging upgrade. Retain
+
+
+
+
+
+
+
+
 hand-fixedpreferredbase;this is a candidate pairing,no promotion.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Prepared new immutable bundle: judge light-worldview-judge-v2.7-draft + exact
+
+
+
+
+
+
+
+
 v2.5.3 reference bytes,cutoff2025-10-20exclusive,available2026-10-27T22:19:06Z;
+
+
+
+
+
+
+
+
 local filterprofilegold-v253-noun-inflections-v1. Originalv2.6cookedprefix preserved.
+
+
+
+
+
+
+
+
 High/Medium/repeatprotections and seven fields retained;v2.7unrelatedenumvalidator
+
+
+
+
+
+
+
+
 pinned. Matcher excluded from modelinput;fixed600comparison would bypassretrieval.
+
+
+
+
+
+
+
+
 No inputscope or executionrunner prepared.53focusedtests pass;155previousfiles
+
+
+
+
+
+
+
+
 unchanged;Kyivpluralprobe confirmed. Sourcewindow/pretraininglimits unchanged,
+
+
+
+
+
+
+
+
 7/8exposedchecksnot independentaccuracy. No LLM/judging,worldviewedits,default/MCP
+
+
+
+
+
+
+
+
 activation or services. Creation-time waitingstatus in older manifests/docs is
+
+
+
+
+
+
+
+
 historical;newbundle manifest records pairing. [Bundle](../worldview_judge/versions/light-judge-v27-gold-v253-20251020-prepared-v1/README.md),
+
+
+
+
+
+
+
+
 [cooked prefix](../worldview_judge/versions/light-judge-v27-gold-v253-20251020-prepared-v1/judge_system_prompt.txt), [manifest](../worldview_judge/versions/light-judge-v27-gold-v253-20251020-prepared-v1/manifest.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:30 UTC — Filter-only noun singular/plural repair
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User asks to fix noun forms in filtering rather than rebuild worldview. New
+
+
+
+
+
+
+
+
 worldview-retrieval-noun-inflections-v1 uses16explicit common noun pairs;original
+
+
+
+
+
+
+
+
 context/AND/OR/word boundaries retained,no arbitrarystemming.16tests pass. Fixed
+
+
+
+
+
+
+
+
 650213RUSSIAN MISSILES AND DRONES TARGET KYIV IN BIGGEST ATTACK IN MONTHS. Existing
+
+
+
+
+
+
+
+
 exposedconfirmation6/8→7/8;development24/24,real10/10unchanged. RemainingGoolsbee
+
+
+
+
+
+
+
+
 rateswillbelowercase is not noun morphology. Same160779archive27622→28403candidates,
+
+
+
+
+
+
+
+
 781added,no old candidate/topic losses;792messagesgainroute. First8changedtexts
+
+
+
+
+
+
+
+
 spot-check6conflict/2routineauctions;candidate is not stress/Gold effect/importance.
+
+
+
+
+
+
+
+
 No population precision claim,no LLM calls,worldview/prompt rewrite or activeMCP
+
+
+
+
+
+
+
+
 change. Both trackers updated,separate researchfilterprofile,old reports preserved.
+
+
+
+
+
+
+
+
 [Report](../research/reviews/gold/v253_noun_inflections_20251020_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:21 UTC — v2.5.3 completed; useful preview, no wholesale replacement
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same266causal sources,2025-04-20inclusive–2025-10-20exclusive;10reviewed realtexts
+
+
+
+
+
+
+
+
 retrieval-only,4real+4synthetic freshconfirmation withheld. GLM-5.3 Max/ZCode CLI.
+
+
+
+
+
+
+
+
 Construct .0 partial-preview .1 output-budget-recovery/finalize .2 harness lineage;
+
+
+
+
+
+
+
+
 first complete draft malformed rule retained,planned refinement exhausted32768
+
+
+
+
+
+
+
+
 reasoning/no answer,one explicit65536semantic recovery succeeded. No transport
+
+
+
+
+
+
+
+
 replay/fallback/fatal reset/shared defaults changed. Final used27526outputtokens,
+
+
+
+
+
+
+
+
 so success not isolated evidence that cap alone fixed failure. Three calls866.8s,
+
+
+
+
+
+
+
+
 80387output incl reasoning,59136cachedinput;final33920cached+129uncached(99.6%).
+
+
+
+
+
+
+
+
 Costunknown.50tests pass;336protectedfiles unchanged. Final9topics1603words vs
+
+
+
+
+
+
+
+
 v2.5.2 7/1357 and hand6/864. Development24/24vs23/24vs18/24;freshconfirmation
+
+
+
+
+
+
+
+
 6/8vs5/8vs6/8;supplied realexamples10/10vs3/10vs7/10with manualscopecheck.
+
+
+
+
+
+
+
+
 Same160779archive matches27622vs32379vs19516;workload,not accuracy. Newmiss650213
+
+
+
+
+
+
+
+
 RUSSIAN MISSILES AND DRONES TARGET KYIV IN BIGGEST ATTACK IN MONTHS;bothbaselines
+
+
+
+
+
+
+
+
 retrieve,finalsingularaliases miss plurals. Allmiss647829Goolsbee rateswillbelower.
+
+
+
+
+
+
+
+
 27representative+4supportingpackettexts reviewed;custody/newmeasurement/guidance
+
+
+
+
+
+
+
+
 support improve,but categorical/priced continuation and inferred-liquidation
+
+
+
+
+
+
+
+
 phrasing remain. Fourcards182–187softoverruns. Retain hand-fixedpreferredbase;
+
+
+
+
+
+
+
+
 new workflow useful but no exclusive-gate/reference activation. Cookedprefixpins
+
+
+
+
+
+
+
+
 frozenjudgev2.6;separatev2.7notpaired;no judgecalls/service action. Bothtrackers
+
+
+
+
+
+
+
+
 updated,older artifacts immutable,finalmodelsemanticsunchanged.
+
+
+
+
+
+
+
+
 [Comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/COMPARISON.md),
+
+
+
+
+
+
+
+
 [source audit](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/source_audit.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:11 UTC — v2.5.3 refinement output budget exhausted; isolated recovery
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Planned refinement HTTP200,max_tokens,32768output entirely reasoning;zero answer
+
+
+
+
+
+
+
+
 characters,351.0s,one connection,25216cached tokens. Preserve failed request
+
+
+
+
+
+
+
+
 cc465d...c834;not transport failure and not replayed as transport recovery. Shared
+
+
+
+
+
+
+
+
 executor/CLI hard-code32768;installed ZCode GLM5.3 rule advertises128000output.
+
+
+
+
+
+
+
+
 User-authorized build continues with one explicit semantic recovery at65536,
+
+
+
+
+
+
+
+
 same GLM-5.3 Max,evidence/review/stable prefix,pacing/cooldowns/fatal policy.
+
+
+
+
+
+
+
+
 New isolated execution/adapter copies and harnessv2.5.3.2;shared code/defaults
+
+
+
+
+
+
+
+
 unchanged.50tests pass,including effective cap reaching CLI guard. Three total
+
+
+
+
+
+
+
+
 model requests including failed refinement;one additional semantic request max.
+
+
+
+
+
+
+
+
 Original prompts/protocol/failure preserved,extension and hashes recorded.
+
+
+
+
+
+
+
+
 [Recovery protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/budget_recovery_protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 22:03 UTC — v2.5.3 partial preview and planned refinement
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Construction239.6s,one connection,complete JSON but one four-level keyword group.
+
+
+
+
+
+
+
+
 Original draft unchanged;new frozen continuation harnessv2.5.3.1/helper omits
+
+
+
+
+
+
+
+
 only malformed rule for labeled partial preview,not a semantic repair.47tests
+
+
+
+
+
+
+
+
 pass. Archive160779messages;53148partial matches(workload,not accuracy). Human
+
+
+
+
+
+
+
+
 review selects10texts:4relevant/6scope controls,including one consequence from
+
+
+
+
+
+
+
+
 deterministic24unmatched sample. Other candidates found by targeted searches;
+
+
+
+
+
+
+
+
 not an accuracy sample. Source review independently checks mechanisms/citations.
+
+
+
+
+
+
+
+
 Original266causal IDs remain enforced;no extra texts become citations. Planned
+
+
+
+
+
+
+
+
 refinement started with full original draft/error,24not-run diagnostic cases
+
+
+
+
+
+
+
+
 and10reviewed examples. Fresh confirmation omitted. No repeat construction,
+
+
+
+
+
+
+
+
 fallback or additional inference stage. Original protocol/runner preserved;
+
+
+
+
+
+
+
+
 continuation and metadata correction saved alongside evidence.
+
+
+
+
+
+
+
+
 [Real review](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/real_headline_review.json),
+
+
+
+
+
+
+
+
 [continuation](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/continuation_protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:56 UTC — Judge v2.7 relevance escape and workflow saved; waiting for worldview
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested preparation while updated worldview is not ready. New judge
+
+
+
+
+
+
+
+
 light-worldview-judge-v2.7-draft,parentv2.6,explicit rejectiongate. kindother becomes
+
+
+
+
+
+
+
+
 unrelated prospectively with topics[]/unclear/null. Price-only separate,unresolved
+
+
+
+
+
+
+
+
 meaningful coverage remains uncertain/pending;Lowmeans little consequence,not
+
+
+
+
+
+
+
+
 unrelatedness. Exact High definition and Medium/source-independence blocks retained;
+
+
+
+
+
+
+
+
 seven field names/order unchanged but enum revision is a contract version change.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New pure validator light-seven-field-contract-v2.7.0,legacy frozenvalidators/runners
+
+
+
+
+
+
+
+
 unchanged.37focused tests pass(16new+21legacy);111prior files verified unchanged.
+
+
+
+
+
+
+
+
 No semantic accuracy claim or historicalother->unrelated migration. Workflow records
+
+
+
+
+
+
+
+
 simpletwo-call construction with proposedpre-refinement realexamples(precutoff,
+
+
+
+
+
+
+
+
 reviewedmatches/misses/wrongscope,diagnostic-onlyunlessexpanded evidenceauthorized),
+
+
+
+
+
+
+
+
 withheld confirmation and futurecandidate rejection. No constructionharness/prompt
+
+
+
+
+
+
+
+
 changes implemented in this judge task. No selectedworldview/newcombinedprefix or
+
+
+
+
+
+
+
+
 executionrunner. User notification pending;no automaticwatch/inference. No model,
+
+
+
+
+
+
+
+
 backend,processingwindow selected for this offline preparation,cost/timeinferenceN/A.
+
+
+
+
+
+
+
+
 [Prompt](../config/worldview_judging/light_worldview_judge_v2_7_draft.txt), [manifest](../config/worldview_judging/light_worldview_judge_v2_7_draft.json), [workflow](../docs/light_worldview_judge_workflow_v2_7.md),
+
+
+
+
+
+
+
+
 [checks](../config/worldview_judging/light_worldview_judge_v2_7_validation.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:54 UTC — v2.5.3 prepared; real-headline preview before refinement
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized prompts/harness,Gold Max rebuild and comparison vs v2.5.2/hand-fixed.
+
+
+
+
+
+
+
+
 Same266causal sources205include/61uncertain,2025-04-20inclusive–2025-10-20exclusive.
+
+
+
+
+
+
+
+
 Two planned ZCode CLI/GLM-5.3 Max calls,32768output incl reasoning;6/12presend
+
+
+
+
+
+
+
+
 recovery limits/cooldowns/no fatal reset/no fallback retained. Offline full-period
+
+
+
+
+
+
+
+
 archive scan plus small reviewed examples feeds refinement,allowlist ID/text/routes/
+
+
+
+
+
+
+
+
 finding;dates/channel/hashes stay local. Original citation IDs remain fixed;extra
+
+
+
+
+
+
+
+
 texts cannot guarantee zero semantic influence,so causal review remains required.
+
+
+
+
+
+
+
+
 Fresh suite24development+8confirmation frozen before inference,4synthetic/4real
+
+
+
+
+
+
+
+
 confirmation;realIDs disjoint original266 and future development. Old confirmation
+
+
+
+
+
+
+
+
 set exposed and only retrospective regression.44offline tests pass. No parent
+
+
+
+
+
+
+
+
 worldview or later evaluation headlines supplied,no judge/default/service changes.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_3_20251020_max_v1/protocol.json),
+
+
+
+
+
+
+
+
 [preview helper](../research/llm_benchmarks/worldview_preview_v1.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:38 UTC — Independent v2.5.2 review: real fixes, scope leakage persists
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read new7cards,prompts,checks,comparisons and source audit;spot-checked original
+
+
+
+
+
+
+
+
 650108ETF-liquidation/793042analyst profit-taking/666380PPI/692565guidance texts.
+
+
+
+
+
+
+
+
 Verified exact cooked judgev2.6/hash pairing. Improved broad flows,custody expectation,
+
+
+
+
+
+
+
+
 source-attributed risks,decision/guidance and several previous lexical misses.
+
+
+
+
+
+
+
+
 Exact-rule same600 scan:14/24previousHighs match(v2.5.1was9/24),not semantic recall
+
+
+
+
+
+
+
+
 or end-to-end coverage. Missile restrictions,Russia sanctions and Francearms still
+
+
+
+
+
+
+
+
 miss. CPI/goldflows/powercuts/India-pact now match. Feedback23/24 vs18/24baseline,
+
+
+
+
+
+
+
+
 withheld3/8vs5/8;confirms fit is not robust paraphrase coverage. BareCPI,appealscourt,
+
+
+
+
+
+
+
+
 custody,creditrating,contango cause wrong-scope candidate matches;currentharness
+
+
+
+
+
+
+
+
 scoresanytopic,not intendedscope. Deterministic/only-if/priced continuation,
+
+
+
+
+
+
+
+
 unmarked liquidation inference and inflation-coverage contradiction remain.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Decision agrees with preferredhand-fixedbase,selectively transfer useful newdetail;
+
+
+
+
+
+
+
+
 no wholesale defaultchange. Keep judgeHigh/fieldsunchanged;fix worldview/ruleconditions
+
+
+
+
+
+
+
+
 and strengthen negatives/topic-scope checks;rotate futurewithheld cases.81buildfiles
+
+
+
+
+
+
+
+
 unchanged,no LLM/judging. [Own assessment](../research/reviews/gold/light_worldview_v252_independent_review_20261028_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [same600rules diagnostics](../research/reviews/gold/light_worldview_v252_independent_review_20261028_v1/same600_lexical_checks.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:33 UTC — Gold v2.5.2 built and compared; hand-fixed remains preferred
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same266sources/six months to2025-10-20exclusive;no parent reference or later
+
+
+
+
+
+
+
+
 evaluation texts supplied. ZCode CLI / GLM-5.3 Max,construct/source-review/refine,
+
+
+
+
+
+
+
+
 two calls458.2s,one connection each,25216cached input tokens in refinement(~81%
+
+
+
+
+
+
+
+
 of its accounted input),40191output incl reasoning;USD cost unavailable.
+
+
+
+
+
+
+
+
 First complete HTTP200/end_turn JSON needed exactly one missing closing bracket;
+
+
+
+
+
+
+
+
 unique strict-schema-valid repair,all other characters unchanged,original failed
+
+
+
+
+
+
+
+
 record/text preserved. No replay/fallback/fatal reset;planned refinement valid.
+
+
+
+
+
+
+
+
 Seven families1357words vs hand-fixed6/864. Feedback lexical panel23/24vs18/24,
+
+
+
+
+
+
+
+
 withheld confirmation3/8vs5/8. Not semantic/judging accuracy;posthoc scope examples
+
+
+
+
+
+
+
+
 show common-word noise.40offline tests pass,253protected files unchanged.
+
+
+
+
+
+
+
+
 All21representative+7supporting/contrary source texts reviewed. Custody/purchases,
+
+
+
+
+
+
+
+
 ETF-liquidation attribution and decision/guidance improved,but restrictive
+
+
+
+
+
+
+
+
 continuation,unmarked liquidation inference,unsupported pricing assumptions and
+
+
+
+
+
+
+
+
 all7soft-budget overruns remain. Preserve unchanged model result for research;
+
+
+
+
+
+
+
+
 retain hand-fixed as preferred base,no default switch. Both trackers updated;
+
+
+
+
+
+
+
+
 new prefix pins unchanged judgev2.6,not run/published. Completion supersedes
+
+
+
+
+
+
+
+
 earlier in-progress checkpoint;creation-time manifests remain frozen.
+
+
+
+
+
+
+
+
 [Result/comparison](../research/worldview_construction/gold/gold_light_worldview_v2_5_2_20251020_max_v1/COMPARISON_WITH_HAND_FIXED.md),
+
+
+
+
+
+
+
+
 [source audit](../research/worldview_construction/gold/gold_light_worldview_v2_5_2_20251020_max_v1/source_audit.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:19 UTC — v2.5.2 prompts/checks saved; Gold Max build started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized combined prompt fixes,harness checks,two-stage Gold rebuild and
+
+
+
+
+
+
+
+
 comparison with hand-fixed mechanisms-v2. Generic v2.5.2 consolidates portable
+
+
+
+
+
+
+
+
 process scope,cross-field conditionality,claim support and event-class retrieval;
+
+
+
+
+
+
+
+
 same mechanism schema/judge-owned calibration. New diagnostics suite has24
+
+
+
+
+
+
+
+
 refinement cases plus8confirmation cases withheld from model feedback. Structural,
+
+
+
+
+
+
+
+
 word and lexical checks run before refinement;actual failures passed through an
+
+
+
+
+
+
+
+
 allowlist. Complete schema-invalid draft remains unchanged/unvalidated for the
+
+
+
+
+
+
+
+
 planned refinement,no guessed grouping or repeated construction request. Final
+
+
+
+
+
+
+
+
 schema validity required;remaining lexical gaps reported,not accuracy claims.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 32offline tests pass. Same266pre-cutoff sources(205include/61uncertain),2025-04-20
+
+
+
+
+
+
+
+
 inclusive to2025-10-20exclusive. ZCode CLI / GLM-5.3 Max,32768output including
+
+
+
+
+
+
+
+
 reasoning,stable historical prefix,two planned semantic calls.6/12proven-presend
+
+
+
+
+
+
+
+
 limits/shared cooldowns and fatal stops retained;no fallback/automatic reset.
+
+
+
+
+
+
+
+
 21:27UTC checkpoint:first call HTTP200/end_turn complete but invalid JSON from
+
+
+
+
+
+
+
+
 one missing keyword-array closing bracket. Exactly one strict-schema-valid
+
+
+
+
+
+
+
+
 single-character insertion before evidence_ids;all other characters/values
+
+
+
+
+
+
+
+
 unchanged,duplicate/nonfinite checks retained. Original failed execution/text
+
+
+
+
+
+
+
+
 preserved,no transport replay. Auxiliary bounded offline recovery reproduced;
+
+
+
+
+
+
+
+
 40combined tests pass. Draft13/24refinement checks;planned refinement now receives
+
+
+
+
+
+
+
+
 the11failures plus source review. Confirmation panel not supplied. Model calls
+
+
+
+
+
+
+
+
 remain2planned;no extra inference for recovery.
+
+
+
+
+
+
+
+
 Old worldviews and later evaluation headlines not supplied. Checkpoint:prepared,
+
+
+
+
+
+
+
+
 construction next. Judge v2.6 unchanged,frozen for offline final prefix;no news
+
+
+
+
+
+
+
+
 judgment or activation. [Bundle](../config/worldview_construction/worldview_light_v2_5_2.json),
+
+
+
+
+
+
+
+
 [protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_2_20251020_max_v1/protocol.json),
+
+
+
+
+
+
+
+
 [checks](../research/llm_benchmarks/worldview_checks_v1.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:04 UTC — Fresh v2.5.1 compared with hand-fixed mechanisms-v2
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested comparison with the manually restored reference,not mechanisms-v1
+
+
+
+
+
+
+
+
 or original importance-banded v2.4.1. Same266-source payload/window. Read both
+
+
+
+
+
+
+
+
 full semantic card sets and ran identical10lexical probes with explicit family
+
+
+
+
+
+
+
+
 mapping. Hand-fixed:6topics/864words/all6<=180/8of10probes. New:8topics/1699words/
+
+
+
+
+
+
+
+
 none<=180/6of10probes. New loses jobless-claims and Russian energy-strike forms;
+
+
+
+
+
+
+
+
 both miss cuts-rates/forward-guidance variants. These are diagnostics,not accuracy.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Own non-blind assessment:hand-fixed reference remains the better base. Useful new
+
+
+
+
+
+
+
+
 USD-steady political-risk qualification,court-policy durability and unresolved
+
+
+
+
+
+
+
+
 customs/basis detail can be reviewed selectively. New positive custody scenario
+
+
+
+
+
+
+
+
 conflicts with its own no-purchases caveat;peace intentions/persistent shutdown
+
+
+
+
+
+
+
+
 more readily become directional effects;crowded-ETF positioning is unsupported
+
+
+
+
+
+
+
+
 by listed examples. New topic splits mostly repackage monetary/trade material.
+
+
+
+
+
+
+
+
 Keep judge-owned calibration;do not replace reference wholesale. No prompt/view
+
+
+
+
+
+
+
+
 edits,default switch,raw-source rescoring or inference.13compared input files
+
+
+
+
+
+
+
+
 unchanged. Different cooked judge versions(v2.5/v2.6)preclude combined-system
+
+
+
+
+
+
+
+
 quality attribution;no new model classification test or accuracy claim.
+
+
+
+
+
+
+
+
 [Comparison](../research/reviews/gold/light_v251_vs_hand_mechanisms2_20261028_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [paired keywords](../research/reviews/gold/light_v251_vs_hand_mechanisms2_20261028_v1/paired_keyword_checks.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 21:04 UTC — Own review: fresh v2.5.1 architecture good; retrieval not ready
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read all8cards and24cited historical originals; verified cooked prefix is saved
+
+
+
+
+
+
+
+
 judge v2.6 and reference hashes/allowlist. Conditional channels and grading split
+
+
+
+
+
+
+
+
 mostly meet expectations;8families defensible.1699words/all8over180soft target
+
+
+
+
+
+
+
+
 is secondary to duplicated history/scenarios,not reason for destructive compression.
+
+
+
+
+
+
+
+
 Residual concerns:deterministic effect/continuation claims,soft-data/cut-size clause
+
+
+
+
+
+
+
+
 without stated expectation benchmark,crowdedETF/profit-taking claim not established
+
+
+
+
+
+
+
+
 by cited stress examples,representative fiscal citations not per-clause proof.
+
+
+
+
+
+
+
+
 GlobalETF flow scope too narrow/Asian-centric;past-country examples must not become
+
+
+
+
+
+
+
+
 eligibility rules. No claim these mechanisms are unsupported anywhere in266sources.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Offline exact-rule scan of existing600texts:9/24previousjudgev2.5High sources match
+
+
+
+
+
+
+
+
 any card. Not a semantic recall/accuracy measure:oldHigh errors,selected/nonblind
+
+
+
+
+
+
+
+
 sample,rules-only excludes escape lanes. Nonetheless810324powercuts,810799missile
+
+
+
+
+
+
+
+
 restriction,812227weekly8.7bn/812231fourmonth50bnflows,812413U.S.SEP.CPI,
+
+
+
+
+
+
+
+
 812422coreCPI,812417consumerprices and829814Jeffersonguidance miss.810188India
+
+
+
+
+
+
+
+
 pact misses while810181UStrade-deal wording hits. These are portability gaps.
+
+
+
+
+
+
+
+
 Accept as immutable research reference,not standalone live retrieval or measured
+
+
+
+
+
+
+
+
 judging upgrade. Suggest narrow keyword/globalflow/conditionality/support fixes;
+
+
+
+
+
+
+
+
 keep judgev2.6High/Medium/Lowownership. If testing reference effect,isolate same
+
+
+
+
+
+
+
+
 judge across old/new worldview;priorrun also changesjudge. No LLM calls or edits
+
+
+
+
+
+
+
+
 to77buildfiles. [Full assessment](../research/reviews/gold/light_worldview_v251_build_assessment_20261028_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [rules-only600 evidence](../research/reviews/gold/light_worldview_v251_build_assessment_20261028_v1/same600_lexical_checks.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 20:59 UTC — Gold v2.5.1 fresh model build completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-authorized cooking for2025-10-20exclusive fromsame266sources(205include/
+
+
+
+
+
+
+
+
 61uncertain),six-monthstart2025-04-20,ZCode CLI / GLM-5.3 Max.24offline tests
+
+
+
+
+
+
+
+
 pass. First complete JSON had9topics but invalid keyword nesting;raw object
+
+
+
+
+
+
+
+
 preserved byte-identically as unvalidated draft,no guessed AND/OR logic or replay.
+
+
+
+
+
+
+
+
 Planned refinement repaired shape and merged shutdown/fiscal families:8topics.
+
+
+
+
+
+
+
+
 Final schema/source IDs valid,accepted content equals refined,no local semantic
+
+
+
+
+
+
+
+
 or keyword edits. Source review/audit read all24unique final cited originals.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Mechanism-only,no grade fields;causal chains,decision/guidance and benchmark
+
+
+
+
+
+
+
+
 distinctions retained;forced-selling inference qualified. Narrative1699words,
+
+
+
+
+
+
+
+
 all8cards185–256over soft180target;all evidence limits<=40,summary53. Model's
+
+
+
+
+
+
+
+
 one-exception claim not used as budget proof. Residual source/attribution and
+
+
+
+
+
+
+
+
 continuation wording noted in audit. Full-flow9956/160779(6.19%)and6/10synthetic
+
+
+
+
+
+
+
+
 lexical probes pass;cut-rates/forward-guidance/jobless/energy-strike misses remain.
+
+
+
+
+
+
+
+
 Counts are workload/diagnostics,not semantic accuracy. No auto-promotion.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Two requests/two connections/HTTP200,581.869s summed model execution(9.7min),
+
+
+
+
+
+
+
+
 onecachehit25344tokens;56783accounted input,36378output including reasoning;
+
+
+
+
+
+
+
+
 cost unavailable.174parent files unchanged;new source/protocol and artifact hashes
+
+
+
+
+
+
+
+
 sealed. Availability2026-10-27T20:57:23.456525Z,not historical deployment. Fresh
+
+
+
+
+
+
+
+
 cooked reference paired offline with latest standalone judge v2.6;construction
+
+
+
+
+
+
+
+
 bundle's old companion pin unchanged. No headline judgments,publication or services.
+
+
+
+
+
+
+
+
 [Cards](../research/worldview_construction/gold/gold_light_worldview_v2_5_1_20251020_max_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [cooked prompt](../research/worldview_construction/gold/gold_light_worldview_v2_5_1_20251020_max_v1/judge_system_prompt.txt),
+
+
+
+
+
+
+
+
 [review](../research/worldview_construction/gold/gold_light_worldview_v2_5_1_20251020_max_v1/BUILD_REVIEW.md),
+
+
+
+
+
+
+
+
 [audit](../research/worldview_construction/gold/gold_light_worldview_v2_5_1_20251020_max_v1/FINAL_AUDIT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 20:43 UTC — Fresh Gold v2.5.1 construction started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested cooking the worldview with the updated construction prompt for
+
+
+
+
+
+
+
+
 2025-10-20cutoff. New isolated mechanism-schema runner validated by24offline
+
+
+
+
+
+
+
+
 tests. Same266 sources(205include/61uncertain),2025-04-20inclusive to2025-10-20
+
+
+
+
+
+
+
+
 exclusive;numeric ID/fulltext only. ZCode CLI / GLM-5.3 Max,32768output tokens
+
+
+
+
+
+
+
+
 including reasoning,construct -> source review -> refine. Existing worldviews,
+
+
+
+
+
+
+
+
 editorial references and later evaluation cases not supplied to model. Shared
+
+
+
+
+
+
+
+
 historical prefix retained for caching;bounded same-backend proven-presend6/12
+
+
+
+
+
+
+
+
 recovery,no fallback/automatic fatal reset. Checkpoint:prepared,construction next.
+
+
+
+
+
+
+
+
 20:50UTC checkpoint:complete first response has9topics but keyword_rules lacks
+
+
+
+
+
+
+
+
 the required AND/OR nesting,so construction validation stopped. Raw response
+
+
+
+
+
+
+
+
 preserved byte-identically as an explicitly unvalidated draft;all non-keyword
+
+
+
+
+
+
+
+
 schema fields/IDs pass. No rule intent guessed,local semantic edit or first-call
+
+
+
+
+
+
+
+
 replay. Planned second-stage refinement now running with13source-review findings,
+
+
+
+
+
+
+
+
 including explicit keyword schema repair and causal/source-attribution checks.
+
+
+
+
+
+
+
+
 Final reference will be paired offline with latest standalone judge v2.6;original
+
+
+
+
+
+
+
+
 construction-bundle companion pin unchanged. No headline judging or activation.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_5_1_20251020_max_v1/protocol.json),
+
+
+
+
+
+
+
+
 [runner](../research/llm_benchmarks/gold_light_worldview_v2_5_1_20251020.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 20:39 UTC — Judge v2.6 saved; Medium/peer fixes only, no inference
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested saving proposed fixes without judging. Parent judge v2.5; new
+
+
+
+
+
+
+
+
 light-worldview-judge-v2.6-draft adds meaningful Medium protection and source
+
+
+
+
+
+
+
+
 importance versus incremental novelty rules. Modest numeric/single-measure
+
+
+
+
+
+
+
+
 surprise does not alone establish Low; no automatic Medium floor. Neighbor-based
+
+
+
+
+
+
+
+
 repeat downgrades forbidden, not proven prevented in visible20-item batches.
+
+
+
+
+
+
+
+
 Exact High definition and entire kind/output tail retained; two additions only.
+
+
+
+
+
+
+
+
 Same seven fields.40prior prompt/Gold-reference files verified unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold mechanisms-v2 (cutoff2025-10-20exclusive) needs no semantic revision. Existing
+
+
+
+
+
+
+
+
 cooked system remains v2.5; new combined prefix must be versioned and pinned before
+
+
+
+
+
+
+
+
 v2.6 testing, reusing exact reference without model reconstruction. No new bundle,
+
+
+
+
+
+
+
+
 model/backend invocation, source processing, cost, publication or services. Both
+
+
+
+
+
+
+
+
 trackers updated; untested draft, not accepted upgrade. [Prompt](../config/worldview_judging/light_worldview_judge_v2_6_draft.txt),
+
+
+
+
+
+
+
+
 [manifest](../config/worldview_judging/light_worldview_judge_v2_6_draft.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 17:10 UTC — Judge v2.5/restored Gold same600 completed and reviewed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold/Market Feed fixed600/30batches, actual2025-10-20–2025-11-18. Judge v2.5 draft
+
+
+
+
+
+
+
+
 + editorial mechanisms-v2, cutoff2025-10-20exclusive; same GLM-5.3 Low/ZCode CLI.
+
+
+
+
+
+
+
+
 519valid/81technical pending, zero unsubmitted. Grades24H/163M/217L;44price_only,
+
+
+
+
+
+
+
+
 71other. Pending40text echoes,40malformed JSON(two batches),1missing expectedID;
+
+
+
+
+
+
+
+
 1extra ID preserved. Four whitespace restorations,eight exact-array wrappers;
+
+
+
+
+
+
+
+
 no punctuation/semantic repairs.30requests/30connections,allHTTP200,no source replay,
+
+
+
+
+
+
+
+
 fallback or fatal reset. Original partialseed18/2 retained; untouched sequential
+
+
+
+
+
+
+
+
 seeds until fullyvalidbatch3,then2workers; shared normal1s/degraded pacing retained.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 449joint-valid:High2->21(19new),Medium155->132,Low186->197,null104->99,pending2->0.
+
+
+
+
+
+
+
+
 Total24High includes3previously technical pending;both priorHighs retained.
+
+
+
+
+
+
+
+
 14High headlines cluster around155% China threat(7) and Russia sanctions(7),not
+
+
+
+
+
+
+
+
 14validated events. Nationwide cutsM->H;four-month$50bnflowsL->H;weekly$8.7bnHigh
+
+
+
+
+
+
+
+
 reason stops inventing net/ETF/persistence. Ceremony/SNAPaftermathM->L and oil
+
+
+
+
+
+
+
+
 sanctionsother->M improve. Five isolated CPI missesM->L regress,combinedCPI report
+
+
+
+
+
+
+
+
 remainsM;fullrelease812417technicalpending. Repricing812428/432downgraded as repeats
+
+
+
+
+
+
+
+
 using forbidden peers. Reserve-share/rally-implied flowHighs unsupported;sanctions
+
+
+
+
+
+
+
+
 High/M inconsistent. Own review59diagnostic cases includesall24Highs;not full600
+
+
+
+
+
+
+
+
 expert ground truth or held-out accuracy. Decision:research only,no general upgrade
+
+
+
+
+
+
+
+
 or promotion solely from moreHighs. Both judge/reference change;no causal attribution.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Cache28/30hits(93.3%),91,392readtokens,one frozenephemeralprefix verified. Previous
+
+
+
+
+
+
+
+
 25/29successfulhits(86.2%) is uncontrolled comparison,not optimal-policy proof.
+
+
+
+
+
+
+
+
 Knowninput133,953inclcache/output99,532;cache-write field absent,cashcostunknown.
+
+
+
+
+
+
+
+
 Activephase14.0min/requestspan14.6min.21focusedchecks pass;325prior files unchanged.
+
+
+
+
+
+
+
+
 No services/MCP/default activation. [Report](../research/reviews/gold/light_judge25_mechanisms2_same600_20261027_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [results](../worldview_judge/results/gold/gold_light_judge25_mechanisms2_same600_low_20261027_v1_untouched1/judgments.jsonl), [audit](../worldview_judge/results/gold/gold_light_judge25_mechanisms2_same600_low_20261027_v1_untouched1/FINAL_AUDIT.json),
+
+
+
+
+
+
+
+
 [comparison](../worldview_judge/results/gold/gold_light_judge25_mechanisms2_same600_low_20261027_v1_untouched1/comparison.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 16:53 UTC — Partial seed preserved; untouched v2.5 batches continuing
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Seed HTTP200/complete object,18 valid and2 rejected punctuation echoes (808631
+
+
+
+
+
+
+
+
 apostrophe substitution;808660 missing full stop). No semantic or punctuation
+
+
+
+
+
+
+
+
 repair/replay. Followers held as designed. New frozen continuation processes only
+
+
+
+
+
+
+
+
 580 previously unsubmitted inputs, sequential real seeds until a fully validated
+
+
+
+
+
+
+
+
 batch then2workers. Prompt/reference/schema unchanged; original stop/18accepted/
+
+
+
+
+
+
+
+
 2pending preserved. First seed cache-read0; no guarantee of subsequent hits.
+
+
+
+
+
+
+
+
 [Continuation](../worldview_judge/results/gold/gold_light_judge25_mechanisms2_same600_low_20261027_v1_untouched1/continuation.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 16:51 UTC — Judge v2.5/restored Gold same600 execution authorized
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Prepared exact600 IDs/fulltexts and same30 batches, Gold/Market Feed actual
+
+
+
+
+
+
+
+
 2025-10-20 to2025-11-18. Judge light-worldview-judge-v2.5-draft + editorial
+
+
+
+
+
+
+
+
 Gold mechanisms-v2 (cutoff2025-10-20 exclusive; actual availability2026-10-27
+
+
+
+
+
+
+
+
 16:05:58UTC). ZCode CLI/GLM-5.3 Low; validated real seed then2workers,
+
+
+
+
+
+
+
+
 shared normal1s with cooldowns/stops retained. Stable cooked prefix hash pinned,
+
+
+
+
+
+
+
+
 ephemeral marker via shared adapter; numeric ID/text only. Same partition and
+
+
+
+
+
+
+
+
 narrow complete-array wrapper recovery as prior experiment; no semantic repair,
+
+
+
+
+
+
+
+
 failed-output replay, fallback or fatal reset. Both prompt/reference change,
+
+
+
+
+
+
+
+
 so combined-system regression rather than isolated worldview or held-out accuracy.
+
+
+
+
+
+
+
+
 21 focused contract/envelope checks pass;325 prior files hash-protected.
+
+
+
+
+
+
+
+
 No MCP publication/services. [Protocol](../worldview_judge/results/gold/gold_light_judge25_mechanisms2_same600_low_20261027_v1/protocol.json),
+
+
+
+
+
+
+
+
 [runner](../worldview_judge/light_v25_same600.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 16:17 UTC — Preserve causal detail before compression
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed the judge chat's saved judge v2.5/restored Gold mechanisms-v2 pair.
+
+
+
+
+
+
+
+
 Restoration reinstates yield/dollar directions and opportunity cost,decision versus
+
+
+
+
+
+
+
+
 guidance,bullion-premium/spot distinctions,haven reversal,flow resumption and fiscal
+
+
+
+
+
+
+
+
 confidence/yield offsets without grading rules. Existing864-word reference/cooked
+
+
+
+
+
+
+
+
 prompt retained unchanged;not reconstructed or rejudged here.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Saved construction/refinement light-worldview-v2.5.1,parent v2.5,same schema:
+
+
+
+
+
+
+
+
 preserve causal chain,signed intermediate links,material asymmetries and reversals;
+
+
+
+
+
+
+
+
 deduplicate before deleting explanatory content.180words remains a target,not a
+
+
+
+
+
+
+
+
 hard cap;unsupported links stay qualified,not invented. Companion pins existing
+
+
+
+
+
+
+
+
 judge v2.5.17prior prompt/artifact hashes unchanged. Both trackers/knowledge
+
+
+
+
+
+
+
+
 updated. No raw source/database processing,LLM calls,service/default changes or
+
+
+
+
+
+
+
+
 model-quality claim. Offline hashes/layout/placeholder checks only.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_5_1.json),
+
+
+
+
+
+
+
+
 [restored reference](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/REPORT.md),
+
+
+
+
+
+
+
+
 [cooked prompt](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/system_prompt.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 16:05 UTC — Judge v2.5 and restored cooked Gold mechanisms saved offline
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested saving proposed judge/calibration safeguards and useful mechanism
+
+
+
+
+
+
+
+
 restorations, explicitly without judging. New judge light-worldview-judge-v2.5-draft
+
+
+
+
+
+
+
+
 (parent v2.4), paired with gold-worldview-v2.4.1-mechanisms-v2 (parent mechanisms-v1).
+
+
+
+
+
+
+
+
 High grounded in reported scale/consequences, qualitative support allowed; uncertainty
+
+
+
+
+
+
+
+
 and event focus retained without threat/ongoing/aggregate/speaker ceilings. Same seven
+
+
+
+
+
+
+
+
 fields. Restored original v2.4.1 causal chains/offsets, not importance bands or returns.
+
+
+
+
+
+
+
+
 Six topic identities/scopes/subtopics, exact retrieval file and local evidence IDs
+
+
+
+
+
+
+
+
 preserved. Gold cutoff 2025-10-20 exclusive, six-month start 2025-04-20; actual
+
+
+
+
+
+
+
+
 projection availability 2026-10-27T16:05:58+00:00. 792->864 narrative words; all cards 115–162 words.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Offline allowlist/layout/identity/budget/hash checks passed;172 prior files unchanged.
+
+
+
+
+
+
+
+
 No raw source/database reads, LLM calls, cost, headline test, accuracy claim or model
+
+
+
+
+
+
+
+
 build. Parent GLM-5.3 Max provenance retained; no backend used for projection.
+
+
+
+
+
+
+
+
 Decision: saved candidate only; future run must pin new judge/reference explicitly.
+
+
+
+
+
+
+
+
 Both trackers updated. Construction v2.5 prompts and earlier judging/defaults/MCP
+
+
+
+
+
+
+
+
 unchanged; no services managed. [Cards](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/REPORT.md),
+
+
+
+
+
+
+
+
 [changes](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/CHANGES.md), [validation](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v2_20251020/validation.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 15:55 UTC — Separate mechanism worldview from judge calibration
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized v2.5 prompts and editorial cooked-Gold rewrite from v2.4.1,
+
+
+
+
+
+
+
+
 explicitly without raw processing or LLM calls. Saved generic construct/refine
+
+
+
+
+
+
+
+
 v2.5 draft:remove all three importance bands and importance_evidence,add concise
+
+
+
+
+
+
+
+
 evidence_limits;retain mechanisms,conditional scenarios,offsets,neutral continuation
+
+
+
+
+
+
+
+
 and local evidence/retrieval. No v2.5 model construction occurred.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Created gold-worldview-v2.4.1-mechanisms-v1 and cooked system prompt with new judge
+
+
+
+
+
+
+
+
 v2.4 draft using the attached calibration. Judge alone owns grades;seven-field
+
+
+
+
+
+
+
+
 reason-first output unchanged. Editorial card rewrite preserves six identities,
+
+
+
+
+
+
+
+
 scopes/subtopics,keyword rules and local evidence IDs;removes embedded grade
+
+
+
+
+
+
+
+
 ceilings and numerical reaction history from model input.1320->792 narrative
+
+
+
+
+
+
+
+
 words(-40%);all6cards115–146words,limits<=40. Same evidence cutoff2025-10-20
+
+
+
+
+
+
+
+
 exclusive,projection available2026-10-27T15:52:26Z separately from parent14:07.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Offline packaging/identity/hash/layout checks pass;35prior files unchanged.
+
+
+
+
+
+
+
+
 Text reads limited to cooked parent worldview,old judge prompt/manifest and user
+
+
+
+
+
+
+
+
 attachment. No headline dataset/database opened,no selection/judging/inference or
+
+
+
+
+
+
+
+
 publication/service action. Keywords and historical source citations are not
+
+
+
+
+
+
+
+
 revalidated;no measured quality improvement. Both trackers updated. Full field
+
+
+
+
+
+
+
+
 edits/parent provenance retained;do not label the projection a v2.5 GLM result.
+
+
+
+
+
+
+
+
 [Cards](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v1_20251020/REPORT.md),
+
+
+
+
+
+
+
+
 [changes](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v1_20251020/CHANGES.md),
+
+
+
+
+
+
+
+
 [manifest](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_mechanisms_v1_20251020/manifest.json),
+
+
+
+
+
+
+
+
 [v2.5 bundle](../config/worldview_construction/worldview_light_v2_5.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 15:13 UTC — Own assessment: better driver separation, High ceilings still too rigid
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared worldview v2.3/judge v1 against v2.4.1/judge v2.3 on fixed600, both
+
+
+
+
+
+
+
+
 ZCode/GLM-5.3 Low.408 jointly valid: High8->2, Medium58->130, Low342->173;
+
+
+
+
+
+
+
+
 102 new non-driver-null and1semantic pending. All8 former Highs have valid new
+
+
+
+
+
+
+
+
 outputs; five overlapping cause-free selloffs account for5 removals, China155%
+
+
+
+
+
+
+
+
 threat H->M and four-month$50bn flows H->L account for2, weekly flow remains H;
+
+
+
+
+
+
+
+
 missile policy M->H. Thus fewer Highs partly corrects a causal-category error,
+
+
+
+
+
+
+
+
 but does not establish good calibration. CPI/forward guidance and day-count
+
+
+
+
+
+
+
+
 handling improve; conditional/ongoing/aggregate shortcuts still suppress High.
+
+
+
+
+
+
+
+
 Prefer High candidates for155% China threat, nationwide emergency power cuts,
+
+
+
+
+
+
+
+
 and exceptional aggregate flows (at least Medium); consequences/claim limits
+
+
+
+
+
+
+
+
 must remain explicit. Sanctions inconsistencies, peer references, aftermath
+
+
+
+
+
+
+
+
 regrading, invented net/ETF flow details and out-of-card dismissal remain.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Screened600 compact texts/transitions, detailed review40 selected cases including
+
+
+
+
+
+
+
+
 all9 sources High in either run. Selected verdicts20 improved/6 worse/3 mixed/
+
+
+
+
+
+
+
+
 8 unchanged problems/3 newly available; not an accuracy or prevalence estimate.
+
+
+
+
+
+
+
+
 Candidate89 technical pending excluded, previous122 pending likewise. No new
+
+
+
+
+
+
+
+
 model calls, costs, prompt edits, publication or services. Decision: retain
+
+
+
+
+
+
+
+
 research status; recommend consequence-based calibration, not a High quota.
+
+
+
+
+
+
+
+
 [Own assessment](../research/reviews/gold/light_wv241_judge23_same600_own_assessment_20261027_v1/REPORT.md), [complete reviewed cases](../research/reviews/gold/light_wv241_judge23_same600_own_assessment_20261027_v1/reviewed_cases.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 14:50 UTC — Same600 completed: worldview v2.4.1 + judge v2.3
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold / Market Feed, fixed600 sources (2025-10-20 to 2025-11-18), same30 batches;
+
+
+
+
+
+
+
+
 ZCode CLI / GLM-5.3 Low. All600 attempted exactly once: **511 validated,89 technical
+
+
+
+
+
+
+
+
 pending**. Kinds:385 driver_information,53 price_only,72 other,1 uncertain.
+
+
+
+
+
+
+
+
 Driver grades:2 High,173 Medium,209 Low,1 pending; uncertain adds1 semantic pending.
+
+
+
+
+
+
+
+
 Technical failures:48 changed source text,20 malformed JSON,20 provider HTTP500/
+
+
+
+
+
+
+
+
 code1234,1 topic-name mismatch. No failed request replay, fallback or fatal reset.
+
+
+
+
+
+
+
+
 After the received500, only220 never-submitted sources continued; the failed20
+
+
+
+
+
+
+
+
 remain pending. Original checkpoints preserved. Twelve complete arrays received
+
+
+
+
+
+
+
+
 only a results wrapper; nine whitespace-only echoes restored with audit evidence.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Known cases: all7 CPI/repricing examples Medium positive; all5 cause-free selloffs
+
+
+
+
+
+
+
+
 price_only/null. India810188 Medium negative. Remaining defects: weekly flow812227
+
+
+
+
+
+
+
+
 High reason adds net/sustained/ETF facts; aggregate812231 may be over-downgraded;
+
+
+
+
+
+
+
+
 shutdown aftermath829115 still Medium. Some rate-odds claims need conditional wording.
+
+
+
+
+
+
+
+
 This changes worldview, judge and contract together; known-case regression rather
+
+
+
+
+
+
+
+
 than held-out accuracy or isolated worldview improvement. No new filtering, dedup
+
+
+
+
+
+
+
+
 or story reconstruction. No MCP publication or promotion.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 46 focused offline checks passed. Final audit verifies427 protected files,
+
+
+
+
+
+
+
+
 600 exact input IDs/texts,30 requests/30 connections,zero duplicate source requests.
+
+
+
+
+
+
+
+
 Active phase walls15.8min; request span22.0min including diagnostic gaps. Reported
+
+
+
+
+
+
+
+
 input137,618 (including cache), output86,546; failed request usage/cash cost unknown.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1_envelope1_after500_untouched1/FINAL_REPORT.txt), [audit](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1_envelope1_after500_untouched1/FINAL_AUDIT.json),
+
+
+
+
+
+
+
+
 [results](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1_envelope1_after500_untouched1/judgments.jsonl), [comparison](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1_envelope1_after500_untouched1/comparison.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 14:29 UTC — Complete-array envelope recovered;new-judge test continuing
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Original real seed returned a syntactically valid complete JSON array of20 exact
+
+
+
+
+
+
+
+
 IDs/rows,not the requested results wrapper. Adapter called it invalid JSON and
+
+
+
+
+
+
+
+
 seed gate stopped. Offline wrapping alone validates all20,without text/label
+
+
+
+
+
+
+
+
 changes or another call. Original response/result/failed marker preserved.
+
+
+
+
+
+
+
+
 New envelope-v1 continuation freezes this narrow format recovery:HTTP200,
+
+
+
+
+
+
+
+
 end_turn,not timed out,entire strict JSON array,no duplicate keys/nonfinite data,
+
+
+
+
+
+
+
+
 all and only exact supplied numeric IDs once. No guessed IDs/topics or partial
+
+
+
+
+
+
+
+
 array repair. Missing/malformed outputs stay pending;transport/auth/quota/partial/
+
+
+
+
+
+
+
+
 unknown failures still stop. Nine targeted negative/positive cases pass;46 checks
+
+
+
+
+
+
+
+
 in focused envelope/contract/execution suite passed. Remaining29 requests only
+
+
+
+
+
+
+
+
 touch previously unsubmitted inputs;prompt and seven-field semantics unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 At80source outcomes:75valid/5pending. Pure Gold bounce receives price_only/null;
+
+
+
+
+
+
+
+
 not a completed quality finding. No fallback,fatal reset,publication or services.
+
+
+
+
+
+
+
+
 [Envelope protocol](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1_envelope1/envelope_protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 14:24 UTC — New judge v2.3/worldview v2.4.1 same600 test started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized downstream test on identical600 source IDs/fulltexts and30 peer
+
+
+
+
+
+
+
+
 batches. Gold/Market Feed actual sampleOctober20–November18 2025;no new filter,
+
+
+
+
+
+
+
+
 dedup,event reconstruction or original-run continuation. GLM-5.3 Low/ZCode CLI,
+
+
+
+
+
+
+
+
 two workers after real validated seed,1s shared normal pacing,6/12 proven-presend
+
+
+
+
+
+
+
+
 limits,no fallback/fatal reset. Frozen research runner supports seven ordered
+
+
+
+
+
+
+
+
 fields,exact topic names,kind/grade rules and full-text echo. Only whitespace-only
+
+
+
+
+
+
+
+
 restoration is permitted/audited;no words,punctuation,topics or labels guessed.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 42 focused tests passed;427 prior artifacts/input files and exact30batches verified.
+
+
+
+
+
+
+
+
 Reference retains all semantic v2.4.1 fields including three importance bands and
+
+
+
+
+
+
+
+
 evidence-summary prose;known source-note issues preserved,no worldview edits.
+
+
+
+
+
+
+
+
 Both judge/contract/validator and worldview change,so this is a combined-system
+
+
+
+
+
+
+
+
 comparison with both earlier runs,not isolated worldview accuracy. Complete
+
+
+
+
+
+
+
+
 HTTP200/end_turn malformed outputs stay pending without replay;other execution
+
+
+
+
+
+
+
+
 failures stop. Checkpoint:inference started;next finish and inspect CPI,price-only,
+
+
+
+
+
+
+
+
 India-deal,flow and ongoing-event cases. No publication/service changes.
+
+
+
+
+
+
+
+
 [Protocol](../worldview_judge/results/gold/gold_light_wv241_judge23_same600_low_20261027_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 14:10 UTC — v2.4.1 Gold rebuilt and compared with v2.3
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same266 pre-cutoff sources(205include/61uncertain),2025-04-20 to2025-10-20
+
+
+
+
+
+
+
+
 exclusive;ZCode CLI / GLM-5.3 Max,construction -> source review -> refinement.
+
+
+
+
+
+
+
+
 33offline checks pass. Both responses validate without ID/JSON recovery;accepted
+
+
+
+
+
+
+
+
 research content equals raw refined worldview,no semantic local corrections.
+
+
+
+
+
+
+
+
 Six families;bank-credit stress split from conflict. Medium explicit,price-only
+
+
+
+
+
+
+
+
 extremes background,flow/custody and ongoing-event consequence rules improved.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Not a complete upgrade:all6cards exceed180-word target(186–253),narrative1320
+
+
+
+
+
+
+
+
 versus857in v2.3(+54%). Read all27unique cited sources;some evidence summaries
+
+
+
+
+
+
+
+
 still misalign with exact IDs and reaction descriptions. Flow High can still be
+
+
+
+
+
+
+
+
 too structurally restrictive;some Medium/BAU event-type wording persists.17/17
+
+
+
+
+
+
+
+
 familiar paired probes pass versus14/17,but probes were supplied in review.
+
+
+
+
+
+
+
+
 Extra Fed cuts-rates/forward-rate-guidance forms still miss;US-company downgrade
+
+
+
+
+
+
+
+
 and non-US trade scope leakage remains. Full-flow19516/160779(12.14%)versus
+
+
+
+
+
+
+
+
 20382(12.68%),workload only,not measured semantic precision/recall.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Two requests/two connections/HTTP200,541.894s summed model time(9.0min),one
+
+
+
+
+
+
+
+
 cache hit25920tokens;57580accounted input,37423output including reasoning.
+
+
+
+
+
+
+
+
 Cost unavailable.158protected parent files and71initial sealed build files
+
+
+
+
+
+
+
+
 verified unchanged;reports/additional audit sealed separately. Actual worldview
+
+
+
+
+
+
+
+
 availability2026-10-27T14:07:02.864275Z,not historical cutoff. Revised prompts
+
+
+
+
+
+
+
+
 reflect later research;source-bound reconstruction is not strict prospective
+
+
+
+
+
+
+
+
 historical deployment. No downstream headline judgments,publication or activation.
+
+
+
+
+
+
+
+
 Decision:completed research candidate;core fixes mostly visible but no net
+
+
+
+
+
+
+
+
 judging-accuracy claim or automatic replacement. Keep raw issues explicit.
+
+
+
+
+
+
+
+
 [Cards](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_20251020_max_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [comparison](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_20251020_max_v1/COMPARISON.md),
+
+
+
+
+
+
+
+
 [source audit](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_20251020_max_v1/source_audit.json),
+
+
+
+
+
+
+
+
 [integrity audit](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_20251020_max_v1/FINAL_AUDIT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 13:50 UTC — v2.4.1 Gold build started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized runner adaptation, validation, two-call GLM-5.3 Max rebuild and
+
+
+
+
+
+
+
+
 comparison with v2.3. Separate finite v2.4.1 runner validates three importance
+
+
+
+
+
+
+
+
 bands/compact evidence and renders the new fields;31 offline tests pass. Same266
+
+
+
+
+
+
+
+
 pre-cutoff sources(205include/61uncertain),2025-04-20 to2025-10-20 exclusive.
+
+
+
+
+
+
+
+
 Model input remains numeric ID/fulltext only;earlier worldview and later review
+
+
+
+
+
+
+
+
 headlines are not supplied. Historical-data system prefix shared by both calls;
+
+
+
+
+
+
+
+
 32768 output tokens including reasoning,1200s timeout,6/12 proven-presend retry
+
+
+
+
+
+
+
+
 limits,shared stops/cooldowns/no fallback or automatic fatal reset retained.
+
+
+
+
+
+
+
+
 Checkpoint:prepared;construct -> source review -> refine -> final review and
+
+
+
+
+
+
+
+
 comparison. No downstream headline judging or live publication authorized here.
+
+
+
+
+
+
+
+
 13:59 UTC checkpoint:construction completed,5families,HTTP200/one connection,
+
+
+
+
+
+
+
+
 316.962s;no JSON/schema/ID recovery needed. Draft has all3bands but remaining
+
+
+
+
+
+
+
+
 flow/custody,ongoing-event,aggregation and keyword problems.12 source-review
+
+
+
+
+
+
+
+
 findings use only pre-cutoff sources and explicit synthetic diagnostics;refinement
+
+
+
+
+
+
+
+
 now running. Draft full-flow19309/160779(12.01%),not semantic precision/recall;
+
+
+
+
+
+
+
+
 all5cards over180-word target.33 offline tests now pass including audit counts.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_4_1_20251020_max_v1/protocol.json),
+
+
+
+
+
+
+
+
 [runner](../research/llm_benchmarks/gold_light_worldview_v2_4_1_20251020.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 13:38 UTC — Event-to-worldview inference made explicit
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User clarified the main downstream use: events such as policy/guidance changes
+
+
+
+
+
+
+
+
 and new conflict developments normally do not mention Gold. Existing prompts
+
+
+
+
+
+
+
+
 already waive an asset mention/response, but source-stated-catalyst language
+
+
+
+
+
+
+
+
 could be misread as requiring a reported Gold connection. Saved v2.4.1 construct/
+
+
+
+
+
+
+
+
 refine and full companion judge v2.1 draft: source establishes event facts;
+
+
+
+
+
+
+
+
 cards supply conditional mechanisms and expected direction/importance. No source
+
+
+
+
+
+
+
+
 Gold connection or observed reaction is required; quote evidence supports the
+
+
+
+
+
+
+
+
 event, not the inferred effect. Lack of Gold wording alone must not force Low
+
+
+
+
+
+
+
+
 or unclear. Preserve real mechanism ambiguity and fact/inference separation.
+
+
+
+
+
+
+
+
 Schema unchanged from v2.4; prior prompts preserved. No new LLM calls, built
+
+
+
+
+
+
+
+
 snapshot, model-quality claim, publication or activation. Offline packaging
+
+
+
+
+
+
+
+
 checks only; v2.4 runner/schema adaptation remains necessary before a build.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_4_1.json),
+
+
+
+
+
+
+
+
 [judge draft](../config/worldview_judging/light_worldview_judge_v2_1_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 13:25 UTC — v2.4 prompts following same600 assessment
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized saving the proposed construction revision, not another model
+
+
+
+
+
+
+
+
 run. Baseline v2.3 Gold cutoff2025-10-20 and downstream same600 assessment motivate
+
+
+
+
+
+
+
+
 separating causal-driver importance from observed reaction magnitude, preserving
+
+
+
+
+
+
+
+
 Medium and replacing historical/country shortcuts with incremental consequences.
+
+
+
+
+
+
+
+
 Saved generic v2.4 construction/refinement and a companion judge proposal.
+
+
+
+
+
+
+
+
 Three importance bands and compact evidence note replace the old strong/weak
+
+
+
+
+
+
+
+
 schema; existing runners need explicit adaptation before use. Price-only extremes
+
+
+
+
+
+
+
+
 are context/Low for driver selection; substantial actual flows remain eligible,
+
+
+
+
+
+
+
+
 subject to scope/period/baseline limits. Ongoing situations can contain new facts.
+
+
+
+
+
+
+
+
 No new LLM calls, time/cost measurements, built worldview or accuracy claims.
+
+
+
+
+
+
+
+
 Model intention remains ZCode CLI / GLM-5.3 Max for future authorized construction.
+
+
+
+
+
+
+
+
 Prior v2.3 artifacts and current judge unchanged; no publication/service action.
+
+
+
+
+
+
+
+
 Offline bundle/hash/schema/link checks passed; all84 protected prior files
+
+
+
+
+
+
+
+
 unchanged. These checks establish packaging consistency, not model quality.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_4.json),
+
+
+
+
+
+
+
+
 [judge proposal](../config/worldview_judging/light_worldview_judge_v2_proposal.md),
+
+
+
+
+
+
+
+
 [motivating review](../research/reviews/gold/light_v23_same600_own_assessment_20261027_v1/REPORT.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 12:11 UTC — Own assessment: v2.3 not a net judging upgrade
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested the assistant's own assessment. Read all90 materiality changes,
+
+
+
+
+
+
+
+
 29 directional examples and21 hash-selected unchanged-strength controls:139
+
+
+
+
+
+
+
+
 unique source texts with both reasons. No new external model requests,outcome
+
+
+
+
+
+
+
+
 lookup,worldview edits or publication. Non-blind subjective source-level review:
+
+
+
+
+
+
+
+
 35 improvements,37 regressions,18 unclear/tradeoffs;correlated fragments are not
+
+
+
+
+
+
+
+
 independent events or an accuracy estimate. Baseline isv1.1,notv2.2.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Useful:less routine rhetoric/narrow-tariff noise,AUM versus flows,some relevant
+
+
+
+
+
+
+
+
 sanctions/energy transmission retained without requiring Gold named. Problems:
+
+
+
+
+
+
+
+
 full below-consensus headline/core CPI becomesLow;large prospective India tariff
+
+
+
+
+
+
+
+
 cuts becomeLow by geographic prototype;cause-free selloff updates becomeHigh;
+
+
+
+
+
+
+
+
 shutdown day counts/aftermath can restart news clocks. Both versions use unsupported
+
+
+
+
+
+
+
+
 peer/repeat context. Jefferson sign reading improves,but unrelated/routine sources
+
+
+
+
+
+
+
+
 also gain unjustified directional signs. Two record-flow High upgrades are
+
+
+
+
+
+
+
+
 defensible but not proven improvements;direction risk does not reduce materiality.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Decision:keep compact five-family structure as a revision base,not current judging
+
+
+
+
+
+
+
+
 as a replacement. Preserve a meaningfulMedium band,separate causal-driver from
+
+
+
+
+
+
+
+
 observed-reaction importance,and use portable incremental-consequence rules rather
+
+
+
+
+
+
+
+
 than country/first-war/realized-return proxies.122pending versus113 old also gives
+
+
+
+
+
+
+
+
 no demonstrated operational improvement. Single rerun cannot isolate stochastic
+
+
+
+
+
+
+
+
 variation. [Report](../research/reviews/gold/light_v23_same600_own_assessment_20261027_v1/REPORT.txt),
+
+
+
+
+
+
+
+
 [all90 own reviews](../research/reviews/gold/light_v23_same600_own_assessment_20261027_v1/all90_materiality_reviews.jsonl).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 11:47 UTC — V2.3 exact600 judge comparison completed with122 pending
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 All600 same IDs/fulltexts/peer batches attempted once,ZCode CLI / GLM-5.3 Low;
+
+
+
+
+
+
+
+
 only semantic worldview reference changed(v1.1 ->light-worldview-v2.3,including
+
+
+
+
+
+
+
+
 new strength fields). No new filtering,dedup,event reconstruction or publication.
+
+
+
+
+
+
+
+
 478 accepted:8High/69Medium/401Low.122pending:42nonverbatim quotes,40missing/
+
+
+
+
+
+
+
+
 extra fields,18invented topic aliases(topic_2 vs2),20malformed-JSON container,
+
+
+
+
+
+
+
+
 2missing/duplicate IDs. No invalid-output replay or guessed ID/labels.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 416 jointly valid;326same strength,90changed:53Medium->Low,29Low->Medium,
+
+
+
+
+
+
+
+
 7Medium->High,1Pending->Low.127direction changes. Narrow Colombia tariff
+
+
+
+
+
+
+
+
 downgrades align with new weak guidance;not proven accuracy. Seven High upgrades
+
+
+
+
+
+
+
+
 include5cause-free selloff reports and2flow aggregates. Magnitude of observed
+
+
+
+
+
+
+
+
 Gold move must not be confused with a fresh causal driver;flow scope/period and
+
+
+
+
+
+
+
+
 novelty need review. One reason uses sibling headlines despite independence rule.
+
+
+
+
+
+
+
+
 Saved source/reason comparisons and six offline qualitative review cases.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 30logical requests/allHTTP200,31connections(one safe retry),28reported cache
+
+
+
+
+
+
+
+
 hits.121833inputtokens incl cache,76463output incl reasoning;952.274s summed
+
+
+
+
+
+
+
+
 phase execution(15.9min,excludes gap),cash cost unavailable.765protected source/
+
+
+
+
+
+
+
+
 artifact hashes unchanged;exact600,batching,prompt,minimalpayload,one request per
+
+
+
+
+
+
+
+
 source and all outcomes audited.43focused tests pass. No semantic model review,
+
+
+
+
+
+
+
+
 service action or promotion. Single convenience-sample rerun cannot isolate
+
+
+
+
+
+
+
+
 stochastic variation or establish precision/recall. Existing snapshots untouched.
+
+
+
+
+
+
+
+
 [Final report](../worldview_judge/results/gold/gold_light_v23_same600_low_20261027_v1_untouched1/FINAL_REPORT.txt),
+
+
+
+
+
+
+
+
 [all600 pairs](../worldview_judge/results/gold/gold_light_v23_same600_low_20261027_v1_untouched1/comparison.jsonl),
+
+
+
+
+
+
+
+
 [audit](../worldview_judge/results/gold/gold_light_v23_same600_low_20261027_v1_untouched1/FINAL_AUDIT.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 11:36 UTC — V2.3 malformed batch isolated;400 untouched sources continuing
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same600 run stopped at9 decoded batches:163 valid,17 source-validation failures.
+
+
+
+
+
+
+
+
 Batch7 HTTP200/end_turn contained invented trailing source_id809989x/placeholder;
+
+
+
+
+
+
+
+
 no safe intact JSON repair. Original failed request preserved,no replay or guessed
+
+
+
+
+
+
+
+
 ID/labels. Separate continuation holds all20 as pending and processes only400
+
+
+
+
+
+
+
+
 never-submitted sources under unchanged prompt/model/batching/validator. Exactly
+
+
+
+
+
+
+
+
 one v2.3 request/source remains the cap. Complete invalid-JSON responses can be
+
+
+
+
+
+
+
+
 isolated without resending;unknown/partial/timeout/auth/quota/transport failures
+
+
+
+
+
+
+
+
 still stop.43 focused offline tests pass. No fallback/fatal reset/services.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Preliminary paired findings:narrow Colombia tariff news oftenMedium->Low,while
+
+
+
+
+
+
+
+
 several cause-free Gold selloff reportsMedium->High. One reason explicitly uses
+
+
+
+
+
+
+
+
 "sibling headlines" despite independent-source instructions;not accepted novelty
+
+
+
+
+
+
+
+
 proof. No accuracy claim or worldview edit. Next:finish untouched work and audit
+
+
+
+
+
+
+
+
 paired changes,container/source failures and original-protected hashes.
+
+
+
+
+
+
+
+
 [Continuation](../worldview_judge/results/gold/gold_light_v23_same600_low_20261027_v1_untouched1/continuation.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 11:25 UTC — V2.3 judging on the exact stopped600 started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly requested new light-worldview-v2.3 on the same600. Frozen30
+
+
+
+
+
+
+
+
 completed old batches(0–22,100–106),600unique IDs/full texts/peer ordering;
+
+
+
+
+
+
+
+
 487 accepted old judgments and113 validation failures. Actual selected sources
+
+
+
+
+
+
+
+
 October20–November18 2025,not full October–December coverage. Excludes old failed
+
+
+
+
+
+
+
+
 and unknown-delivery requests;does not resume the stopped4,925-source job.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same source-only judge instructions,strict validator,ZCode CLI / GLM-5.3 Low,
+
+
+
+
+
+
+
+
 batch20,two workers after a validated seed,one-second shared normal pacing and
+
+
+
+
+
+
+
+
 6/12 proven-presend limits. V2.3 reference includes new subtopics,strong/weak
+
+
+
+
+
+
+
+
 conditions,evidence summaries/bases;keyword/audit ID arrays remain local. No
+
+
+
+
+
+
+
+
 new filtering,dedup,event reconstruction or automatic invalid-output retries.
+
+
+
+
+
+
+
+
 41 offline tests pass;exact600/batches/prompt checked,765 input/artifact files
+
+
+
+
+
+
+
+
 hash-protected. Comparison uses jointly valid rows with original failures explicit;
+
+
+
+
+
+
+
+
 single rerun cannot isolate stochastic model variation or establish accuracy.
+
+
+
+
+
+
+
+
 No publication/services/worldview edits. Checkpoint:started,next finish and audit.
+
+
+
+
+
+
+
+
 [Protocol](../worldview_judge/results/gold/gold_light_v23_same600_low_20261027_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 11:17 UTC — V2.3 Gold rebuild/comparison complete; core fixes improve, retrieval regresses
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Saved light-worldview-v2.3 prompts and built2025-10-20exclusive snapshot from same
+
+
+
+
+
+
+
+
 266sources(205include/61uncertain),April20six-month start,ZCode CLI / GLM-5.3 Max.
+
+
+
+
+
+
+
+
 Two calls,two connections,no transport retries/fallback/fatal reset;1131.921s
+
+
+
+
+
+
+
+
 combined requests(18.9min),slower thanv2.2's605.592s.57301inputtokens including
+
+
+
+
+
+
+
+
 25856cache-read;33873outputincludingreasoning;one cache hit,cost unavailable.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Raw refinement comparison:v2.2sixfamilies/1753narrativewords ->v2.3five/857(-51.1%).
+
+
+
+
+
+
+
+
 Monetary policy/data/independence merged without named aggregation hints. Summary
+
+
+
+
+
+
+
+
 47words,4/5cards<=180(one184),5/5evidence notes<=40. Measurement markers outside
+
+
+
+
+
+
+
+
 evidence notes7->0;main sign/magnitude confusion fixed. First draft still needed
+
+
+
+
+
+
+
+
 review,and some subtopic-strength inference remains broader than observed support.
+
+
+
+
+
+
+
+
 No semantic post-refinement edits;v2.2 final had13. Construction returned numeric
+
+
+
+
+
+
+
+
 topicIDs;stringified mechanically for local schema,raw answer/sourceIDs unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Full-flow160779beforecutoff:v2.3matches20382(12.68%)versusv2.2reviewed12904(8.03%),
+
+
+
+
+
+
+
+
 58%moreworkload. Three clear comparable misses(Fedcutsrates,USclaims,USTreasury
+
+
+
+
+
+
+
+
 auction),14/17pairedsynthetic probes. One old negative case legitimately matches
+
+
+
+
+
+
+
+
 merged rate-path family;excluded pairedscore with explicit rationale. No semantic
+
+
+
+
+
+
+
+
 precision estimate,no activation. Candidate sealed for research/comparison only.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 13offlinechecks(schema/boundary plus word audit)pass. Same evidence hash and
+
+
+
+
+
+
+
+
 minimalID/text input,old snapshots/templates retained;no later worldview supplied.
+
+
+
+
+
+
+
+
 Actualavailability2026-10-27T11:17:06.983968Z not backdated. No othercutoff builds,
+
+
+
+
+
+
+
+
 headline-judge continuation,publication or service action. Next improvement should
+
+
+
+
+
+
+
+
 target retrieval scope/action gates and recall forms separately from mechanisms.
+
+
+
+
+
+
+
+
 [Result](../research/worldview_construction/gold/gold_light_worldview_v2_3_20251020_max_v1/README.md),
+
+
+
+
+
+
+
+
 [comparison](../research/worldview_construction/gold/gold_light_worldview_v2_3_20251020_max_v1/COMPARISON.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 10:45 UTC — V2.3 prompts saved; same-evidence Gold rebuild starting
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized new prompts,Gold October20 2025 rebuild and comparison withv2.2.
+
+
+
+
+
+
+
+
 V2.3 adds generic aggregation preference,explicit sign/magnitude distinction,
+
+
+
+
+
+
+
+
 historical measurements only in evidence notes,source-explicit horizons or
+
+
+
+
+
+
+
+
 window unspecified,and60/180/40 word budgets. Schema unchanged;old templates/results
+
+
+
+
+
+
+
+
 preserved. New runner derived fromv2.2 with version/path changes only;validator
+
+
+
+
+
+
+
+
 equivalence checked and11 existing boundary/schema tests pass.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same frozen266sources,205include/61uncertain,April20–October20exclusive2025;
+
+
+
+
+
+
+
+
 numericID/fulltext only,no previous worldview sent. System79971UTF8bytes.
+
+
+
+
+
+
+
+
 ZCode CLI / GLM-5.3 Max,two construction/refinement calls,32768 output cap,
+
+
+
+
+
+
+
+
 1200s timeout,six safe presend attempts/shared12 threshold,no automaticfatal reset
+
+
+
+
+
+
+
+
 or fallback. Next:compare raw stages as well as reviewed final,so manual edits
+
+
+
+
+
+
+
+
 are not credited to prompt performance. No service/other-cutoff processing.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_3.json),
+
+
+
+
+
+
+
+
 [protocol](../research/worldview_construction/gold/gold_light_worldview_v2_3_20251020_max_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 10:39 UTC — Before/after audit: v2.2 fixes mostly applied, residual horizon wording
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared built v1.1 vs finalv2.2 and draft/refinement/local-edit stages,same266sources.
+
+
+
+
+
+
+
+
 Nine->sixfamilies;new strength bases present,main negative/weak confusion fixed.
+
+
+
+
+
+
+
+
 Generic aggregation did not merge Fed/data with independence;other three pairs
+
+
+
+
+
+
+
+
 aggregated. No v2.1 build exists,so not a controlledv2.1/v2.2 comparison. Prompts
+
+
+
+
+
+
+
+
 alone did not reliably achieve fixes;13 local field corrections remain part of result.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New finding:trade/independence strong-condition text still says intraday,and
+
+
+
+
+
+
+
+
 conflict says same-day,while evidence summaries correctly say exact windows
+
+
+
+
+
+
+
+
 unstated. Earlier final review missed this cross-field inconsistency. No accepted
+
+
+
+
+
+
+
+
 artifact rewritten. Detailedreport1782->2279words(+27.9%);quickview711->679.
+
+
+
+
+
+
+
+
 Keyword workload18923->12904(-31.8%),not measured precision. Source boundary
+
+
+
+
+
+
+
+
 unchanged. Recommend small documented horizon/editorial correction,no new LLM
+
+
+
+
+
+
+
+
 calls for this assessment. No process/service changes.
+
+
+
+
+
+
+
+
 [Assessment](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/BEFORE_AFTER_ASSESSMENT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 10:36 UTC — Gold light-worldview-v2.2 completed for October20 2025
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Same frozen April20 inclusive–October20 exclusive2025 evidence:205include+
+
+
+
+
+
+
+
+
 61uncertain=266 original sources. Two ZCode CLI / GLM-5.3 Max calls,32768output
+
+
+
+
+
+
+
+
 cap,605.592s combined request time;four connections(two safe presend resets on
+
+
+
+
+
+
+
+
 construction recovered within policy),one cache hit/two successful responses.
+
+
+
+
+
+
+
+
 31881uncached+25536cache-read=57417inputtokens;37577output including reasoning;
+
+
+
+
+
+
+
+
 cost unavailable. No backend fallback,fatal reset,headline-judge resume or services.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Six aggregate families:trade incl bullion tariffs;Fed independence;Fed/data;
+
+
+
+
+
+
+
+
 armed conflict;fiscal+bank-credit stress;official+private Gold flows. Generic
+
+
+
+
+
+
+
+
 aggregation did not force every related institution into one card. Positive/
+
+
+
+
+
+
+
+
 negative/business-as-usual and qualitative strong/weak fields preserved per family.
+
+
+
+
+
+
+
+
 First draft confused negative with weak effects and treated records/cumulative
+
+
+
+
+
+
+
+
 runs as magnitude evidence. Source review/refinement corrected main errors;
+
+
+
+
+
+
+
+
 13 audited local field corrections removed residual threshold/horizon/ranking
+
+
+
+
+
+
+
+
 overclaims and tightened three identity gates. Both model outputs unchanged.
+
+
+
+
+
+
+
+
 Strong basis observed for trade,independence,conflict and qualitative flows;
+
+
+
+
+
+
+
+
 macro/fiscal strength inferred;independence weak basis insufficient. No calibration.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Keyword full-flow160779 pre-cutoff headlines: draft6060(3.77%,but direct misses),
+
+
+
+
+
+
+
+
 refined13012(8.09%),accepted12904(8.03%). Earlier v1 rules18923(11.77%).18 targeted
+
+
+
+
+
+
+
+
 synthetic probes pass;counts/probes are NOT semantic precision/recall. Context
+
+
+
+
+
+
+
+
 noise/unfamiliar-event discovery remain;no live filter activation.11 offline
+
+
+
+
+
+
+
+
 boundary/schema tests passed. All75 result hashes and59 old-snapshot hashes
+
+
+
+
+
+
+
+
 verified. Same full evidence/system prefix across both requests;only numeric
+
+
+
+
+
+
+
+
 IDs/full text per source. No later worldview or post-cutoff source supplied.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Actual artifact availability2026-10-27T10:35:36.953921Z;not historically deployed
+
+
+
+
+
+
+
+
 availability. Finalized source-reviewed research JSON,short report,exact rules,
+
+
+
+
+
+
+
+
 source-strength audit and retained original responses. Other cutoffs not run.
+
+
+
+
+
+
+
+
 [Short view](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/QUICK_VIEW.md),
+
+
+
+
+
+
+
+
 [full report](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [local corrections](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/local_corrections.json),
+
+
+
+
+
+
+
+
 [full-flow audit](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/accepted_full_flow/summary.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 10:17 UTC — Gold light-worldview-v2.2 October20 construction starting
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested v2.2 build for2025-10-20 cutoff. New isolated finite runner,
+
+
+
+
+
+
+
+
 ZCode CLI / GLM-5.3 Max,two sequential construction/refinement calls,32768 output
+
+
+
+
+
+
+
+
 tokens each,1200s timeout. Same frozen266 original sources(205include/61uncertain),
+
+
+
+
+
+
+
+
 April20 inclusive–October20 exclusive2025;numericID/fulltext only. Previous
+
+
+
+
+
+
+
+
 worldview and later sources not sent. Full stable evidence/system prefix78046
+
+
+
+
+
+
+
+
 UTF8 bytes. Local installed context metadata and conservative byte preflight.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Runner schema adds subtopics and observed/inferred/insufficient strength evidence;
+
+
+
+
+
+
+
+
 11 tests pass for cutoff/minimal payload,routing and new schema/reference guards.
+
+
+
+
+
+
+
+
 Six bounded proven-presend attempts/shared12 threshold,no automaticfatal reset
+
+
+
+
+
+
+
+
 or backend fallback. Old runs/templates remain unchanged. Next:construction,
+
+
+
+
+
+
+
+
 pre-cutoff source/keyword/aggregation review,refinement and final acceptance.
+
+
+
+
+
+
+
+
 No headline-judge continuation or service action.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_v2_2_20251020_max_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 09:58 UTC — Light-worldview-v2.2 generic aggregation prompts saved
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requests aggregate topics without direct Fed hints. New version v2.2,
+
+
+
+
+
+
+
+
 parent v2.1: group related policy/market/risk developments into recognizable
+
+
+
+
+
+
+
+
 families; do not split merely by actor,event type,measurement or channel. Retain
+
+
+
+
+
+
+
+
 compact subtopics labels and conditional scenario/strength differences. Keep
+
+
+
+
+
+
+
+
 separate cards when a material distinction cannot be preserved concisely; no
+
+
+
+
+
+
+
+
 fixed count or merging solely on common price sign. Refinement audits this and
+
+
+
+
+
+
+
+
 records merged/retired IDs instead of preserving duplicate cards.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Precise subtopic AND rules stay separate OR alternatives; aggregation must not
+
+
+
+
+
+
+
+
 create one broad keyword bag or require all subtopics together. Original v2.1,
+
+
+
+
+
+
+
+
 strength guidance and built snapshot preserved. Generic placeholders and absence
+
+
+
+
+
+
+
+
 of Gold/Fed/Powell/FOMC examples checked; hashes recorded. No inference or
+
+
+
+
+
+
+
+
 activation. Before use,extend validator/renderer for subtopics plus strength fields.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_2.json),
+
+
+
+
+
+
+
+
 [tracker](WORLDVIEW_VERSION_TRACKER.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 09:31 UTC — Name light-worldview-v2.1 adopted; version tracker added
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User selected exact name light-worldview-v2.1. New canonical bundle and prompt
+
+
+
+
+
+
+
+
 paths preserve identical contents/hashes of the previous observed-strength draft;
+
+
+
+
+
+
+
+
 old files remain for historical references. Status still draft,not LLM-tested or
+
+
+
+
+
+
+
+
 activated; prior generated gold-light-worldview-v1.1 not relabelled. No model calls.
+
+
+
+
+
+
+
+
 Added WORLDVIEW_VERSION_TRACKER.md with lineage,status,paths,built snapshot and
+
+
+
+
+
+
+
+
 planned cutoffs; AGENTS.md now requires checking/updating it for worldview
+
+
+
+
+
+
+
+
 version changes and keeping draft/result/cutoff/availability distinctions.
+
+
+
+
+
+
+
+
 [Tracker](WORLDVIEW_VERSION_TRACKER.md),
+
+
+
+
+
+
+
+
 [bundle](../config/worldview_construction/worldview_light_v2_1.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 09:25 UTC — Light worldview v2 observed-strength prompt draft saved
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested qualitative strength inferred from historical event/Gold-move
+
+
+
+
+
+
+
+
 connections. New named prompt bundle light-worldview-v2-observed-strength-draft
+
+
+
+
+
+
+
+
 adds potentially_strong_when,usually_weak_when and compact strength_evidence.
+
+
+
+
+
+
+
+
 Strong/weak bases separately observed/inferred/insufficient; up to3 numeric IDs.
+
+
+
+
+
+
+
+
 Compare benchmark,horizon,attribution,multiple catalysts and contrary reactions;
+
+
+
+
+
+
+
+
 missing large-move reports are not weak-effect proof. No numerical return targets,
+
+
+
+
+
+
+
+
 fixed historical thresholds or future-price-confirmation requirement. Refinement
+
+
+
+
+
+
+
+
 audits these distinctions while retaining compact topic cards and cutoff rules.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Both generic template placeholders/added fields checked. Original v1 templates
+
+
+
+
+
+
+
+
 still match frozen first-build prompt content; existing worldviews,harnesses and
+
+
+
+
+
+
+
+
 the user-stopped judgment run untouched. No LLM calls or activation. Before future
+
+
+
+
+
+
+
+
 use,adapt schema validator/report renderer for new fields and freeze new scope.
+
+
+
+
+
+
+
+
 [Bundle](../config/worldview_construction/worldview_light_v2_observed_strength_draft.json),
+
+
+
+
+
+
+
+
 [construction](../config/worldview_construction/worldview_light_construct_v2_observed_strength_draft.txt),
+
+
+
+
+
+
+
+
 [refinement](../config/worldview_construction/worldview_light_refine_v2_observed_strength_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 09:04 UTC — Light Gold judge stopped by user; partial checkpoint
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User stopped the task and requested counts. Interruption left the finite parent
+
+
+
+
+
+
+
+
 runner active;stopped only its two task Python processes and two Node descendants.
+
+
+
+
+
+
+
+
 Final checkpoint:600 sources with validation results of4,925 candidates;487 valid
+
+
+
+
+
+
+
+
 (2High,104Medium,380Low,1 semanticPending),113 validation failures.31 terminal
+
+
+
+
+
+
+
+
 requests:30 completed,one failed;two additional20-source requests have no terminal
+
+
+
+
+
+
+
+
 record and unknown delivery. No interrupted/invalid request replay,no fatal reset,
+
+
+
+
+
+
+
+
 no services/MCP managed. Original outputs unchanged;explicit user-stop checkpoint
+
+
+
+
+
+
+
+
 is authoritative over older running job-state files. Initial two-worker setup was
+
+
+
+
+
+
+
+
 extended by a finite6-worker later shard(max8) using identical request identities;
+
+
+
+
+
+
+
+
 shard stopped on an execution failure. Original materiality/prompt/cards unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Remaining:4,325 candidates without strict source validation,including failed and
+
+
+
+
+
+
+
+
 unknown-delivery requests. Any future continuation must audit these and avoid
+
+
+
+
+
+
+
+
 automatic replay;no continuation authorized by this status request. Feedback and
+
+
+
+
+
+
+
+
 quality review remain preliminary,not a completed worldview evaluation.
+
+
+
+
+
+
+
+
 [Stop/count record](../worldview_judge/results/gold/gold_light_20251020_dec31_low_20261027_v1_untouched1/user_stop.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 08:56 UTC — Full-flow audit: light Gold keywords too broad in several topics
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only Marketfeed April20–October20 exclusive2025,160779 raw messages.
+
+
+
+
+
+
+
+
 Current light-worldview rules match18923 unique(11.77%,~103/day before dedup),
+
+
+
+
+
+
+
+
 14165 trade-or-conflict(74.86% of matches). Whole-message vs same-block alone
+
+
+
+
+
+
+
+
 removes only339. Actual errors:665261 removed Fed easing enters independence;
+
+
+
+
+
+
+
+
 679846 EU/Australia trade enters US trade; generic financial-stability statements
+
+
+
+
+
+
+
+
 enter US bank-credit stress; trade deficit enters budget/fiscal stress.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Unactivated tighter+block preview16303 candidates(-13.85%),13/13 old probes pass.
+
+
+
+
+
+
+
+
 Real removed-source review nevertheless finds recall regressions:648950 NEVER
+
+
+
+
+
+
+
+
 INTENDED TO FIRE POWELL misses a required political actor; diplomatic progress
+
+
+
+
+
+
+
+
 can omit peace/ceasefire words. Do not promote. Initial candidate dropped a tariff
+
+
+
+
+
+
+
+
 action condition and increased volume21237; preserved before correction. Lower
+
+
+
+
+
+
+
+
 counts/old synthetic checks are not evidence of improved semantic precision.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Conclusion updates prior13-control pass: rules still need full-flow scoping and
+
+
+
+
+
+
+
+
 event-vs-context gate review before live use. Rare Gold flow/bullion rules have
+
+
+
+
+
+
+
+
 small volumes; blanket tightening unwarranted. Preserve macro retrieval without
+
+
+
+
+
+
+
+
 Gold mention or observed response, and an unfamiliar-event lane. No LLM calls,
+
+
+
+
+
+
+
+
 accepted worldview changes,publication or service action.
+
+
+
+
+
+
+
+
 [Audit report](../research/worldview_construction/gold/gold_light_keywords_audit_20261027_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 08:57 UTC — Light judge quote failures isolated; untouched-only continuation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Initial three completed requests:56 valid/4 quote failures;strict driver stopped
+
+
+
+
+
+
+
+
 as frozen. Original stopped checkpoint unchanged. A separate continuation imports
+
+
+
+
+
+
+
+
 those exact validations and processes only never-submitted batches with identical
+
+
+
+
+
+
+
+
 prompt/model;invalid rows stay pending,no replay or additional semantic attempts.
+
+
+
+
+
+
+
+
 New source validation failures are isolated;execution/backend failure still stops
+
+
+
+
+
+
+
+
 the run. No fatal reset/fallback. Two focused continuation tests pass(60 relevant
+
+
+
+
+
+
+
+
 offline tests total). At first160 sources:140 valid,20 pending(19 citations,one
+
+
+
+
+
+
+
+
 relevance/strength conflict);not a completed research result.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Early reason prose sometimes claims duplicates/anticipation without a supplied
+
+
+
+
+
+
+
+
 own baseline despite instructions. Preserve model output and flag for manual
+
+
+
+
+
+
+
+
 quality review;do not interpret all feedback flags as worldview defects. No new
+
+
+
+
+
+
+
+
 materiality changes or publication. Next:finish untouched work,inspect diagnostics,
+
+
+
+
+
+
+
+
 report strict accepted versus pending separately.
+
+
+
+
+
+
+
+
 [Continuation protocol](../worldview_judge/results/gold/gold_light_20251020_dec31_low_20261027_v1_untouched1/continuation.json),
+
+
+
+
+
+
+
+
 [offline report builder](../worldview_judge/light_report.py).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 08:53 UTC — Light Gold worldview filtering/judging started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User corrected requested end to December31 2025: October20 inclusive–January1
+
+
+
+
+
+
+
+
 2026 exclusive UTC. Fixed first light worldview v1.1 (October20 cutoff; Max-built)
+
+
+
+
+
+
+
+
 feeds a new source-only integrated relevance/materiality judge, GLM-5.3 Low via
+
+
+
+
+
+
+
+
 ZCode CLI. No worldview edits, old classifications reused, MCP publication or
+
+
+
+
+
+
+
+
 service action. 48,064 cached messages:4,311 rule matches,437 unmatched Gold,
+
+
+
+
+
+
+
+
 420 deterministic1/100 unmatched controls;243 wording copies skipped,4,925
+
+
+
+
+
+
+
+
 retained/247 batches. Rules/lanes/provenance local; numeric ID/full text only sent.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 58 offline tests pass;255 frozen preparation files and exact batch/source
+
+
+
+
+
+
+
+
 identity checked. Two workers after a validated real seed,normal1s shared pacing,
+
+
+
+
+
+
+
+
 bounded6/12 proven-presend recovery,no fatal reset/fallback or invalid-output
+
+
+
+
+
+
+
+
 replay. New protocol uses independent source relevance,materiality,direction,
+
+
+
+
+
+
+
+
 role,scenario fit and worldview feedback; no semantic novelty/event review or
+
+
+
+
+
+
+
+
 paired old-worldview comparison. Actual availability2026 remains explicit.
+
+
+
+
+
+
+
+
 Checkpoint: inference started; next complete/audit results and inspect diagnostics.
+
+
+
+
+
+
+
+
 [Frozen protocol](../worldview_judge/results/gold/gold_light_20251020_dec31_low_20261027_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 08:03 UTC — First light evolving Gold worldview completed, October20 2025 cutoff
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 April20 inclusive–October20 exclusive2025,205include+61uncertain sources,266 total.
+
+
+
+
+
+
+
+
 Two ZCode CLI / GLM-5.3 Max calls,32768 output cap each,525.249s summed execution,
+
+
+
+
+
+
+
+
 two connections/no retries. Draft8 topics -> refined9 after separating official
+
+
+
+
+
+
+
+
 and private demand,correcting sign and source errors,and improving retrieval.
+
+
+
+
+
+
+
+
 Original model responses retained; five small documented local corrections
+
+
+
+
+
+
+
+
 addressed residual keyword identity/scoping,inferred bullion-premium opposite and
+
+
+
+
+
+
+
+
 coverage wording.13 targeted synthetic probes pass(not held-out accuracy).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Both requests share identical full evidence/system prefix and only numeric IDs
+
+
+
+
+
+
+
+
 plus complete text per source. No later sources,old worldview,selection reasons
+
+
+
+
+
+
+
+
 or per-source dates supplied. All15 consolidated file hashes unchanged;59 sealed
+
+
+
+
+
+
+
+
 artifact hashes checked;source maxpublicationOctober17 12:15:57UTC. Six offline
+
+
+
+
+
+
+
+
 boundary/payload/routing/keyword tests passed. Exact filter rules exported,not
+
+
+
+
+
+
+
+
 activated in a service. First snapshot only;February20/June20 2026 builds planned.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Local refinement size guard125000 byte-proxy stopped BEFORE execute. Verified
+
+
+
+
+
+
+
+
 installed GLM-5.3 context config1000000,then used a separate recorded continuation
+
+
+
+
+
+
+
+
 with129567 input/output byte proxy. Original frozen runner/protocol unchanged;
+
+
+
+
+
+
+
+
 not an inference failure/retry. First input24782 actual uncached tokens. Across
+
+
+
+
+
+
+
+
 both calls29692 uncached+24768 cache-read=54460 accounted input;39085 output
+
+
+
+
+
+
+
+
 including reasoning. Original metrics input_tokens field sums uncached counters;
+
+
+
+
+
+
+
+
 explicit linked accounting correction preserves it. One cache hit/two responses.
+
+
+
+
+
+
+
+
 Cost unavailable; subscription zero placeholder is not a measured cost.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Retrospective source-bounded artifact,actual availability2026 retained. This is
+
+
+
+
+
+
+
+
 not historically deployed availability or proof of eliminating pretrained-model
+
+
+
+
+
+
+
+
 knowledge. No MCP publication or service action. No further model calls required.
+
+
+
+
+
+
+
+
 [Short overview](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/QUICK_VIEW.md),
+
+
+
+
+
+
+
+
 [full cards](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/worldview.json),
+
+
+
+
+
+
+
+
 [source review](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/source_review.json),
+
+
+
+
+
+
+
+
 [local corrections](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/local_corrections.json),
+
+
+
+
+
+
+
+
 [input-token accounting](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/metrics_accounting_correction.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 07:47 UTC — First evolving light Gold snapshot prepared; Max construction starting
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User approved construction/refinement with GLM-5.3 Max and changed input to numeric
+
+
+
+
+
+
+
+
 ID/full text only, no per-source dates or links. First evidence window April20
+
+
+
+
+
+
+
+
 inclusive–October20 exclusive 2025 UTC:205 include+61 uncertain=266,from immutable
+
+
+
+
+
+
+
+
 consolidated v6.2.1. Two future cutoffs planned February20 and June20 2026,each
+
+
+
+
+
+
+
+
 six-month lookback; only first build runs now. Snapshot dispatch disallows later
+
+
+
+
+
+
+
+
 cutoffs for earlier news. No old worldview or later sources supplied.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New finite two-stage runner freezes prompts, local source/date/provenance maps,
+
+
+
+
+
+
+
+
 input hashes and schedule. Fixed full evidence/system prefix for both calls;
+
+
+
+
+
+
+
+
 refinement adds draft/findings in user message. Max output32768 incl reasoning,
+
+
+
+
+
+
+
+
 timeout1200s;input73754 UTF8 bytes,not exact tokenizer count. Conservative
+
+
+
+
+
+
+
+
 byte-sizing preflight passed; actual token usage to be recorded. Six tests pass
+
+
+
+
+
+
+
+
 for exclusive boundary,offsets,minimal payload,ID collisions,snapshot routing
+
+
+
+
+
+
+
+
 and AND/OR matching. Same-backend6/12 safe-presend policy,no automaticfatal reset.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Retrospective source-bounded reconstruction; 2026 classification/model availability
+
+
+
+
+
+
+
+
 is not backdated to2025. Pretrained model knowledge cannot be independently removed;
+
+
+
+
+
+
+
+
 source-only grounding explicitly required. Next:construction,source/keyword review,
+
+
+
+
+
+
+
+
 refinement and final report. No MCP publication/service action.
+
+
+
+
+
+
+
+
 [Protocol](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/protocol.json),
+
+
+
+
+
+
+
+
 [schedule](../research/worldview_construction/gold/gold_light_worldview_20251020_max_v1/snapshot_schedule.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 07:39 UTC — Light Gold worldview construction/refinement draft; no calls
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requests a compact tool for judging fresh events before a reported Gold
+
+
+
+
+
+
+
+
 reaction. Prepared new generic construction/refinement prompts and a two-call
+
+
+
+
+
+
+
+
 ZCode CLI / GLM-5.3 Max plan; historical v2 unchanged. Topic cards cover scope,
+
+
+
+
+
+
+
+
 mechanism, hypothetical positive/negative changes, business as usual, one offset
+
+
+
+
+
+
+
+
 and AND/OR retrieval rules. Refinement checks recognizable topics, distinct
+
+
+
+
+
+
+
+
 boundaries, sample coverage, scenario quality and keyword precision/breadth.
+
+
+
+
+
+
+
+
 No long historical influence guidance or numerical return estimates.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Consolidated include/uncertain inventory: 682+187=869. Proposed six-month window
+
+
+
+
+
+
+
+
 April21–October21 exclusive 2026:221+38=259,264,657 compact payload characters.
+
+
+
+
+
+
+
+
 Window is a proposal; no inference inputs or calls frozen/executed. Full original
+
+
+
+
+
+
+
+
 texts retained, date added because chronology matters; numeric IDs, dates and
+
+
+
+
+
+
+
+
 text only, collection membership carries selection status. Plan JSON parses and
+
+
+
+
+
+
+
+
 prompt paths/placeholders verified. Actual token/context preflight required.
+
+
+
+
+
+
+
+
 Next: user prompt/scope review, then separately execute construction and targeted
+
+
+
+
+
+
+
+
 refinement with source/lexical review in between. Research only; no service action.
+
+
+
+
+
+
+
+
 [Plan](../research/worldview_construction/gold/gold_light_worldview_design_20261027_v1/plan.json),
+
+
+
+
+
+
+
+
 [construction prompt](../config/worldview_construction/worldview_light_construct_v1_draft.txt),
+
+
+
+
+
+
+
+
 [refinement prompt](../config/worldview_construction/worldview_light_refine_v1_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 07:10 UTC — Gold March–September v6.2.1 processing completed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Scope 1 March–21 September 2025 inclusive UTC. Filter v2.5 retained1,206
+
+
+
+
+
+
+
+
 of1,330 broad candidates after124 wording copies;1 own-source result reused,
+
+
+
+
+
+
+
+
 1,205 newly classified with unchanged genericv6.2.1 / selectorv2.11 /
+
+
+
+
+
+
+
+
 ZCode CLI / GLM-5.3 Low. Final215 include,919 exclude,72 uncertain;zero pending.
+
+
+
+
+
+
+
+
 All30 ISO-week records complete within the requested interval;research only.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Setup3 real validated seeds,main batches20,two workers,normal1s starts subject
+
+
+
+
+
+
+
+
 to shared pacing/cooldowns. Six safe connection retries;no fatal reset or
+
+
+
+
+
+
+
+
 backend fallback. Missing/invalid output rows recovered with batches10 then1;
+
+
+
+
+
+
+
+
 one16-source individual correction pass completed. Semantic quality was not
+
+
+
+
+
+
+
+
 newly benchmarked;known WV-001 ambiguity remains open.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 One interrupted local worker left an unknown-delivery20-source request without
+
+
+
+
+
+
+
+
 a terminal record. User explicitly approved fresh judgment;all20 now classified.
+
+
+
+
+
+
+
+
 Original request remains unresolved/unchanged,exact-hash approval retained.
+
+
+
+
+
+
+
+
 92 terminal records/allHTTP200 plus1 interrupted logical request =93 total.
+
+
+
+
+
+
+
+
 Terminal-record metrics only:98 physical connections,83/92 cache hits(90.2%),
+
+
+
+
+
+
+
+
 64,192 cached tokens. Interrupted request's raw audit separately retains its
+
+
+
+
+
+
+
+
 connection events;do not treat98 as an all-request physical total. Summed
+
+
+
+
+
+
+
+
 completed-phase execution1,988.031s(33.1min) excludes interrupted phase;
+
+
+
+
+
+
+
+
 wall2,687.524s(44.8min) includes interruption/recovery gaps. Cost unavailable.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Verified1,206 source identities/full texts/cache records and imported cache;
+
+
+
+
+
+
+
+
 3,317 artifact hashes;all93 payloads use one shared system prefix and numeric
+
+
+
+
+
+
+
+
 source_id/full text only(1,290 submitted items including corrections/interruption).
+
+
+
+
+
+
+
+
 30 weekly counts sum to1,206;zero processing pending. No service or publication
+
+
+
+
+
+
+
+
 changes. Results ready for explicitly requested downstream reuse.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [weekly index](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/week_index.jsonl),
+
+
+
+
+
+
+
+
 [interruption accounting](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/interrupted_request_accounting.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 06:39 UTC — Gold continuation after interrupted local worker
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Existing finite worker no longer present after tool/session interruption;101 valid
+
+
+
+
+
+
+
+
 decisions retained,1,105 pending. One 20-source request has request.json and
+
+
+
+
+
+
+
+
 presend retry audit but no terminal result/response; delivery remains unknown.
+
+
+
+
+
+
+
+
 User explicitly approved fresh judgment of those20 after being informed of
+
+
+
+
+
+
+
+
 possible duplicate processing. Original request unchanged; no transport replay
+
+
+
+
+
+
+
+
 or fatal-stop reset. New frozen continuation wrapper bypasses only that exact
+
+
+
+
+
+
+
+
 request/hash in the scanner and creates a new judgment scope. All other
+
+
+
+
+
+
+
+
 unknown/partial/fatal safeguards remain. Resumed at phase003 with two workers.
+
+
+
+
+
+
+
+
 Final accounting must distinguish terminal-record metrics from this interrupted
+
+
+
+
+
+
+
+
 logical request. Previous protocol/prompt/harness files remain unchanged.
+
+
+
+
+
+
+
+
 [Authorization](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/explicit_interrupted_rejudgment.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-27 06:25 UTC — Gold March–September v6.2.1 backfill started
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested Gold processing from 1 March through 21 September 2025; interpreted
+
+
+
+
+
+
+
+
 both dates inclusive UTC, end exclusive 22 September. Fresh raw history available.
+
+
+
+
+
+
+
+
 Filter v2.5: 174,566 archive messages, 1,792 Gold references, 1,330 broad candidates,
+
+
+
+
+
+
+
+
 124 wording copies skipped, 1,206 retained. Exact own-source/scope verification
+
+
+
+
+
+
+
+
 reuses one 21 September result; 1,205 new / 61 initial batches of 20.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Unchanged generic prompt v6.2.1 / selector v2.11 / ZCode CLI / GLM-5.3 Low.
+
+
+
+
+
+
+
+
 Setup3 validated real seed then followers, two workers; six proven-pre-delivery
+
+
+
+
+
+
+
+
 connection attempts and shared12 threshold, existing cooldown/degraded pacing.
+
+
+
+
+
+
+
+
 Retain valid rows; content correction batches10 then1, cap5 judgments/source.
+
+
+
+
+
+
+
+
 No automatic fatal-stop clearing, backend fallback, unknown/partial replay or
+
+
+
+
+
+
+
+
 service changes. New finite scope runner adapts dates/import counts and weekly
+
+
+
+
+
+
+
+
 indexing while reusing prior execution/recovery mechanics; old artifacts intact.
+
+
+
+
+
+
+
+
 Research only, not published. Run active; next: monitor, reconcile and finalize
+
+
+
+
+
+
+
+
 all candidates and weekly records. Cost/time pending measurement.
+
+
+
+
+
+
+
+
 [Protocol](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/protocol.json),
+
+
+
+
+
+
+
+
 [filter report](../worldview_judge/results/gold/gold_v6_2_1_mar01_sep21_20261027_v1/prepared/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 22:56 UTC — Full Gold archive completed: 2,274 decisions, zero pending
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Scope: September 21, 2025–October 20, 2026 (last archived day partial).
+
+
+
+
+
+
+
+
 Filter v2.5 retained 2,274 of 2,382 candidates after skipping 108 wording copies.
+
+
+
+
+
+
+
+
 Unchanged generic prompt v6.2.1 / ZCode CLI / GLM-5.3 Low: 179 prior own-source
+
+
+
+
+
+
+
+
 results reused, 2,095 newly classified. Final: 467 include, 1,692 exclude,
+
+
+
+
+
+
+
+
 115 uncertain; zero processing pending. All 58 weekly records complete within
+
+
+
+
+
+
+
+
 the requested archived interval. Results remain research artifacts, unpublished.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-authorized recovery completed with one audited fatal transport restoration,
+
+
+
+
+
+
+
+
 then transport-only checkpoints retaining all valid decisions. Continuations used
+
+
+
+
+
+
+
+
 selector v2.11, two workers, six connect attempts/request and 12 shared failures;
+
+
+
+
+
+
+
+
 ordinary defaults unchanged. Actual maximum was four connections for a request.
+
+
+
+
+
+
+
+
 DNS ENOTFOUND handling corrected with saved pre-delivery evidence. Content
+
+
+
+
+
+
+
+
 corrections used smaller batches, then individual sources; no guessed IDs.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Across all checkpoints: 138 logical requests, 129 HTTP200, 178 physical
+
+
+
+
+
+
+
+
 connections; 40 extra physical connections versus 42 scheduled retry actions.
+
+
+
+
+
+
+
+
 Cache hits 126/129 (97.7%), 98,176 cached tokens. Summed execution 7,178.744s
+
+
+
+
+
+
+
+
 (119.6 min); wall time including repair/setup gaps 8,373.181s (139.6 min).
+
+
+
+
+
+
+
+
 Cost unavailable. Setup3 used a validated real seed before followers, subject
+
+
+
+
+
+
+
+
 to shared degraded pacing/cooldowns; this is not a controlled pacing comparison.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Verification: all 2,274 source identities/text/cache records validated; 5,276
+
+
+
+
+
+
+
+
 final artifact hashes checked; all 138 request records shared one system prefix
+
+
+
+
+
+
+
+
 and sent only numeric source_id plus full text (2,352 submitted items including
+
+
+
+
+
+
+
+
 corrections and undelivered attempts). 190 relevant offline tests passed after
+
+
+
+
+
+
+
+
 the transport correction. No new prompt or semantic-quality comparison here;
+
+
+
+
+
+
+
+
 known nominee-report ambiguity remains WV-001. No service changes.
+
+
+
+
+
+
+
+
 [Final report](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume2/REPORT.md),
+
+
+
+
+
+
+
+
 [weekly index](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume2/week_index.jsonl),
+
+
+
+
+
+
+
+
 [verification](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume2/final_verification.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 21:46 UTC — DNS recovery correction;1479 valid decisions restored,795 pending
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Continuation reached1479 valid(179previous+1300new),795pending,then stopped on
+
+
+
+
+
+
+
+
 ENOTFOUND. Old guard omitted this code from transient/safe-presend sets and marked
+
+
+
+
+
+
+
+
 deliveryunknown. Redacted trace proves getaddrinfoENOTFOUND api.z.ai before HTTP;
+
+
+
+
+
+
+
+
 original result unchanged,linked reassessment saved. Added ENOTFOUND to known
+
+
+
+
+
+
+
+
 DNS/presend handling;190 relevant tests pass,including syntheticDNSfailure->success
+
+
+
+
+
+
+
+
 and continued rejection of ambiguous resets/partial/auth failures.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New checkpoint restores1479 own-source decisions with explicit transport-only
+
+
+
+
+
+
+
+
 scope migration. Same promptv6.2.1/filterv2.5/GLM-5.3 Low,selectorv2.11;6connect
+
+
+
+
+
+
+
+
 attempts/shared12 failures,2workers. No additional fatal reset needed for DNS.
+
+
+
+
+
+
+
+
 Original stop audit budget carried forward. Prior checkpoint finalized:combined
+
+
+
+
+
+
+
+
 86logicalrequests,77HTTP200,100connections,75/77cachehits,57600cachedtokens,
+
+
+
+
+
+
+
+
 3107.23s summed phase time;cost unavailable. All source/cache evidence retained.
+
+
+
+
+
+
+
+
 Next:process795 pending in40 initial batches,continue bounded recovery.
+
+
+
+
+
+
+
+
 [DNS reassessment](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume2/baseline/dns_failure_review.json),
+
+
+
+
+
+
+
+
 [protocol](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume2/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 21:34 UTC — Gold continuation active;1339 valid decisions saved
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Current checkpointgold_v6_2_1_full_archive_20261026_resume1,finite execution stillactive(session70112),two workers,
+
+
+
+
+
+
+
+
 GLM-5.3 Low/promptv6.2.1/filterv2.5/transport-only selectorv2.11. Restored559 at
+
+
+
+
+
+
+
+
 start;now1339 valid,935 pending. Cached records individually revalidated.
+
+
+
+
+
+
+
+
 Presend resets have recovered withinraised6attempt/shared12 limits;no additional
+
+
+
+
+
+
+
+
 fatal reset beyondexplicit initial restoration so far. Schema/ID correction
+
+
+
+
+
+
+
+
 scopes continue automatically;successful records retained. Check existing
+
+
+
+
+
+
+
+
 process/status before starting any continuation;do not duplicate active work.
+
+
+
+
+
+
+
+
 [Live checkpoint](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume1/midrun_checkpoint.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 21:04 UTC — Explicit restore/retry increase;559 results carried into two-worker continuation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly instructed:'if you fail - restore increase the retry limits and
+
+
+
+
+
+
+
+
 continue'. New checkpoint preserves stopped archive run and all559valid decisions;
+
+
+
+
+
+
+
+
 1715 remain,86 initial batches20. Same v6.2.1 prompt/model/filterv2.5;selectorv2.11
+
+
+
+
+
+
+
+
 changes transport configuration only. Task policy6 connect attempts(previous3),
+
+
+
+
+
+
+
+
 shared12 consecutive failures(previous3),2workers(previous8). Defaults for other
+
+
+
+
+
+
+
+
 jobs remain3/3.189 relevant offline tests pass,including4th-connection success
+
+
+
+
+
+
+
+
 and refusal to restore authentication/unknown-delivery failures.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Explicit job-only restoration permission:up to3 audited transport resets including
+
+
+
+
+
+
+
+
 initial,onlytransport_exhausted with all failed requests provennot_sent/pre-TLS;
+
+
+
+
+
+
+
+
 preservecooldowns/degraded pacing,never auth/quota/partial/unknown replay. Content
+
+
+
+
+
+
+
+
 correction cap5judgments/source(single-item aftersecondattempt). No backendfallback.
+
+
+
+
+
+
+
+
 559 old-scope cache records validated before transport edits,then explicitly
+
+
+
+
+
+
+
+
 revalidated/rekeyed with unchanged judgment contract under new dependency hashes.
+
+
+
+
+
+
+
+
 Original cache/results/sourcecode evidence preserved. No service action.
+
+
+
+
+
+
+
+
 Next:execute continuation,monitor/restoreresumable failures within bounds.
+
+
+
+
+
+
+
+
 [Protocol](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_resume1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:55 UTC — Gold archive run checkpoint:559valid,1715pending; shared transport stop
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 GLM-5.3 Low/v6.2.1/filterv2.5. Saved179 imports+380new=559 valid
+
+
+
+
+
+
+
+
 (89I/443E/27U). Five missing/invalid main rows restored via smaller correction
+
+
+
+
+
+
+
+
 scopes;one needed individual third judgment. No successful row resent. Then an
+
+
+
+
+
+
+
+
 8-request burst after normal pacing returned triggered sharedtransport_exhausted:
+
+
+
+
+
+
+
+
 all8 saved failures are ECONNRESET/pre-TLS/not_sent,one connection each. This is
+
+
+
+
+
+
+
+
 the shared failure threshold,not3 per-request attempts on every failed request.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 30logicalrequests,22HTTP200,32actualconnections.4retry actions logged but only
+
+
+
+
+
+
+
+
 2extra connections;other2scheduled retries blocked by fatal stop.21/22 cache
+
+
+
+
+
+
+
+
 hits,16128cachedtokens.902.874s summed phase runtime;cost unavailable. Finite
+
+
+
+
+
+
+
+
 worker process finished; no service lifecycle action. Full raw/cache/source/hash
+
+
+
+
+
+
+
+
 checkpoint and58weekly coverage records finalized. Research only,not published.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fatal stop NOT cleared. Requested explicit one-time reset because AGENTS says
+
+
+
+
+
+
+
+
 'Do not automatically clear fatal stops.' Proposed continuation:carry559 valid
+
+
+
+
+
+
+
+
 results into a new checkpoint,two workers,retained cooldown/degraded pacing;
+
+
+
+
+
+
+
+
 only1715 pending remain. Awaiting operator answer,no backend fallback.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_v1/REPORT.md),
+
+
+
+
+
+
+
+
 [transport review](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_v1/transport_stop_review.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:35 UTC — Full Gold v6.2.1 run started; recovery authorized
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly authorized processing and restoration/continuation on failures.
+
+
+
+
+
+
+
+
 Gold Sep21,2025–Oct20,2026,filterv2.5 with48h first-copy policy:2274 sources,
+
+
+
+
+
+
+
+
 179 own-sourcev6.2.1 decisions explicitly imported/rekeyed with old-cache lineage;
+
+
+
+
+
+
+
+
 2095 new,105 initial batches20,8workers,setup3. Promptv6.2.1/selectorv2.10
+
+
+
+
+
+
+
+
 unchanged;ZCode CLI/GLM-5.3 Low. Five offline wrapper safety tests pass.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Finite recovery wrapper checkpoints raw/cache evidence,recovers validated complete
+
+
+
+
+
+
+
+
 saved rows locally,then explicitly corrects only missing/invalid rows(batch10 then1,
+
+
+
+
+
+
+
+
 max3 judgments/source). Untouched work continues;successful rows not resent.
+
+
+
+
+
+
+
+
 Existing3 pre-delivery transport attempts/cooldowns retained;no auto fatal reset,
+
+
+
+
+
+
+
+
 backend fallback,unknown/partial-delivery replay or service action. Research only.
+
+
+
+
+
+
+
+
 Checkpoint:prepared/imported179,new2095;next execute main phase and monitor caches.
+
+
+
+
+
+
+
+
 [Protocol](../worldview_judge/results/gold/gold_v6_2_1_full_archive_20261026_v1/protocol.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:29 UTC — Complete narrative-exclusion review; final Gold filterv2.5
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested another phrase-recall check. Read ALL406 distinct narrative
+
+
+
+
+
+
+
+
 texts(427rows) from792 v2.4 exclusions;365 exact numeric-only grids mechanically
+
+
+
+
+
+
+
+
 separated with no residual words. Includes all27subject exclusions. Found12
+
+
+
+
+
+
+
+
 additional broad response/state misses:825099shutdown-deal boosts Gold(clear
+
+
+
+
+
+
+
+
 concrete explanation),792325sends to record,reclaims templates,at-a-record,
+
+
+
+
+
+
+
+
 market-cap additions.6/7 focused synthetic controls failed,including advancing/
+
+
+
+
+
+
+
+
 bouncing. These findings correct any impression that the preceding selected
+
+
+
+
+
+
+
+
 review established complete recall.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Closed gaps in immutablev2.5,default updated;v2.4 preserved. All12 actual/seven
+
+
+
+
+
+
+
+
 controls and earlier16known cases pass;238 relevant tests in4.57s. Complete
+
+
+
+
+
+
+
+
 narrative replay saved,all previous candidates retained. Same asset/subject/48h
+
+
+
+
+
+
+
+
 copy rules,judgev6.2.1/selectorv2.10 unchanged. Final2382raw,108copies skipped,
+
+
+
+
+
+
+
+
 2274retained,179reusable own-source judgments,2095new/105batches. Measured
+
+
+
+
+
+
+
+
 benchmark ->94.1–107.6min;plan1.5–2h,reserve2–3h.0 LLM calls,source/cache/old
+
+
+
+
+
+
+
+
 artifact integrity verified,no publication/service action.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Complete current asset-reference exclusion review is not universal phrase/alias
+
+
+
+
+
+
+
+
 recall;pure numeric grids/flow-only no-price context remain boundaries.
+
+
+
+
+
+
+
+
 [Full review and final assessment](../worldview_judge/results/gold/gold_filter_v2_4_complete_exclusion_review_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:21 UTC — Movement filter fixed and revalidated;2070 sources remain
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized filter fix/validation/estimate only,no LLM calls. Gold Marketfeed
+
+
+
+
+
+
+
+
 Sep21,2025–Oct20,2026. Iterationsv2.2/2.3/final2.4 recover16 known misses plus
+
+
+
+
+
+
+
+
 five additional idiom/threshold controls. All75 initial additions,69 targeted
+
+
+
+
+
+
+
+
 remaining exclusions and42 stratified cases reviewed; crosses873071 found in last
+
+
+
+
+
+
+
+
 sample and recovered. Final2357 raw(+103),108 copies skipped,2249 retained(+102),
+
+
+
+
+
+
+
+
 0 previous raw/retained candidates lost.179 own-source v6.2.1 judgments reusable,
+
+
+
+
+
+
+
+
 2070 new ->104 batches20. Earlier192 reuse count included13 now-skipped copies.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 212 tests passed in4.78s. Archive text/hash,duplicate links/window,old artifacts,
+
+
+
+
+
+
+
+
 parent profiles and cache records verified. Retrieval hash changes cache scope;
+
+
+
+
+
+
+
+
 recorded explicit compatibility provenance,not silent cache hits/import. Judge
+
+
+
+
+
+
+
+
 promptv6.2.1/harnessv2.10 unchanged. Numeric-only grids and flow-only/no-price
+
+
+
+
+
+
+
+
 context remain outside word gate; no universal recall claim. Final day partial.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 591.583s/11requests or192sources benchmark ->93.2–106.3minutes;plan1.5–2h,
+
+
+
+
+
+
+
+
 reserve2–3h. Setup3/8workers/current degraded pacing preserved,no fatal reset.
+
+
+
+
+
+
+
+
 Cost unavailable.0 new LLM calls. Next: requested actual execution only after
+
+
+
+
+
+
+
+
 this pre-run result; explicit new-scope cache import needed for reused rows.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_filter_v2_2_validation_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:10 UTC — Gold movement gate has actual vocabulary/inflection misses
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User questioned movement-word recall before archive run. Offline read-only scan
+
+
+
+
+
+
+
+
 of Sep21,2025–Oct20,2026:868 no-movement exclusions+27subjects. Targeted manual
+
+
+
+
+
+
+
+
 review finds at least16 observed-movement/state misses under profilev2.1,including
+
+
+
+
+
+
+
+
 807397(decrease after Trump China remarks),922280(increases after ceasefire-talk
+
+
+
+
+
+
+
+
 deadline extension),932909(increased after US CPI). Missing dip/increase/decrease/
+
+
+
+
+
+
+
+
 rocket/pull-back/break and surge->surging/gain->gaining forms.7/8 synthetic
+
+
+
+
+
+
+
+
 controls fail;fell control passes. Lower bound,not16 confirmed LLM includes.
+
+
+
+
+
+
+
+
 27subject/sixalias controls show no clear additional qualifying explanation.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Earlier2254-candidate assessment is incomplete for movement recall; revise/re-audit
+
+
+
+
+
+
+
+
 before full inference and recompute time/reuse counts. No filter/prompt changes or
+
+
+
+
+
+
+
+
 LLM requests. Removing movement gate would yield3122 raw candidates(before dedup),
+
+
+
+
+
+
+
+
 but adds quote-only/no-response context. Prior selected audits were not exhaustive.
+
+
+
+
+
+
+
+
 [Evidence](../worldview_judge/results/gold/gold_movement_filter_audit_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:08 UTC — Rule-based48h copy filtering reduces new work to99batches
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested simple first-message-only copy skipping,no LLM/model/judge change.
+
+
+
+
+
+
+
+
 Gold Sep21,2025–Oct20,2026:2254 broad candidates,107 copies skipped,2147 retained.
+
+
+
+
+
+
+
+
 Own-source v6.2.1 cache reuse179(previous192 included13 skipped copies);1968 new,
+
+
+
+
+
+
+
+
 99batches20 instead of2062/104.878030 correctly skipped behind878029. Full-wording
+
+
+
+
+
+
+
+
 keys ignore case/decorative punctuation but preserve quantities/signs/currencies
+
+
+
+
+
+
+
+
 and words. Fixed48h window,no sliding extension,no fuzzy/model matching.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 100 tests passed; archive audit checks all original texts/hashes and every skip's
+
+
+
+
+
+
+
+
 key/window/retained first. Previous assessment unchanged; no inheritance from
+
+
+
+
+
+
+
+
 skipped sources. Same benchmark yields88.7–101.1minutes; plan1.5–2h,reserve2–3h.
+
+
+
+
+
+
+
+
 No inference started,promptv6.2.1/selectorv2.10 unchanged; preparation nowv2.
+
+
+
+
+
+
+
+
 No service action or publication. [Report](../worldview_judge/results/gold/gold_v6_2_1_dedup_48h_assessment_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 20:00 UTC — Full archive Gold filter and v6.2.1 runtime assessment
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested Sep21,2025–Oct20,2026 processing with exact-version reuse/setup3,
+
+
+
+
+
+
+
+
 but first filter and assess time. No inference started. Read-only archive274665
+
+
+
+
+
+
+
+
 posts ->3149 Gold references ->2254 candidates(filterv2.1). Reproduces1901 in
+
+
+
+
+
+
+
+
 oldOct25–Oct10 scope;314 added before/39after. Exact-scope/source-key cache
+
+
+
+
+
+
+
+
 verification finds192 reusable v6.2.1 sources,0conflicts;2062 new ->104batches20.
+
+
+
+
+
+
+
+
 GLM-5.3 Low/selectorv2.10 planned,8workers,one continuous seed+followers queue,
+
+
+
+
+
+
+
+
 weekly metadata local. Current shared controller degraded,no fatal; no reset.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Comparable initial11calls/192sources/591.583s ->93.2minutes request-scaled or
+
+
+
+
+
+
+
+
 105.9minutes headline-scaled. Plan1.5–2h,reserve2–3h for slow/correction work;
+
+
+
+
+
+
+
+
 not guarantee if fatal stop. Last10/11 initial cache hits(all9followers) observed,
+
+
+
+
+
+
+
+
 not promised. EndOct20 archive partial through~11:44UTC. Cost unavailable.
+
+
+
+
+
+
+
+
 User clarification:875822 Trump/weaker currency is accepted include; withdraw
+
+
+
+
+
+
+
+
 suspected false-inclusion concern in prior review without editing frozen evidence.
+
+
+
+
+
+
+
+
 Nominee-report issue remains WV-001. Next step: actual requested processing after
+
+
+
+
+
+
+
+
 this pre-run assessment,with explicit provenance for reused rows.
+
+
+
+
+
+
+
+
 [Assessment](../worldview_judge/results/gold/gold_v6_2_1_full_archive_assessment_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 19:42 UTC — Full v6.2.1 two-week comparison: fixes plus boundary regressions
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold Jan19–Feb1,192 fresh sources,GLM-5.3 Low,ZCode CLI,selectorv2.10,
+
+
+
+
+
+
+
+
 v6.2.1 unchanged,20/batch,8workers,setup3. Initial191/192 valid:878603 became
+
+
+
+
+
+
+
+
 unknown878605; rejected. Separate same-prompt1-item correction succeeds; final
+
+
+
+
+
+
+
+
 192 valid,0pending:21I/156E/15U. Prior complete mixed set22I/160E/10U;
+
+
+
+
+
+
+
+
 186 unchanged,6 changed. Pure v6.1 comparable171:162 unchanged,5I->U/3E->U/1E->I.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Known rumor877859/spec digests878131/2 nowU; all20 manually clear positives
+
+
+
+
+
+
+
+
 retained(Tether/Powell/group included). Two duplicate nominee-report headlines
+
+
+
+
+
+
+
+
 878029/30 I->U: own text does not say rumor; model reason overstates status,
+
+
+
+
+
+
+
+
 potential misses.875822 E->I: plausible Trump currency communication but causal
+
+
+
+
+
+
+
+
 scope ambiguous.3E->U remain unselected. Not a clean no-regression pass; no
+
+
+
+
+
+
+
+
 promotion. All192 source texts,all21 includes and transitions manually reviewed;
+
+
+
+
+
+
+
+
 not blinded/heldout or upstream filter recall measurement.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 12HTTP200(11initial+1correction),16connections/4safe retries,599.199s summed
+
+
+
+
+
+
+
+
 run elapsed;11/12 cache hits(8448tokens),all9 initial followers hit.Cost unavailable.
+
+
+
+
+
+
+
+
 Two local correction preparation errors sent0API calls; preserved. No backend
+
+
+
+
+
+
+
+
 fallback/fatal reset. Source IDs/text hashes/schema/minimal input and prior
+
+
+
+
+
+
+
+
 artifact integrity verified. No production code/prompt/default/service change.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v6_2_1_full_two_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 18:08 UTC — All49 pending resolved; generic v6.2.1 focused checks pass
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gold Jan19–Feb1:28 saved-response numeric-ID repairs,21 fresh judgments with
+
+
+
+
+
+
+
+
 ZCode CLI/GLM-5.3 Low. Combined192/192 valid,0pending:22include/160exclude/
+
+
+
+
+
+
+
+
 10uncertain.166 rows remain v6.1,25 v6.2,1 v6.2.1; explicit per-row lineage.
+
+
+
+
+
+
+
+
 Three prior rumor/speculation includes now uncertain; Tether/group/Powell stay
+
+
+
+
+
+
+
+
 include,6/6 focused controls pass. No full new-prompt precision claim.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 V6.2 adds generic rumor-priority and digest-link rules. Model copied a populated
+
+
+
+
+
+
+
+
 example ID once; guard rejected it. V6.2.1 removes populated example, same criteria;
+
+
+
+
+
+
+
+
 one-source rerun returned correct878603/exclude. Four HTTP200 requests, batches
+
+
+
+
+
+
+
+
 10/10/6 then1,211.478s summed run elapsed,2 safe pre-delivery retries,2/4 cache
+
+
+
+
+
+
+
+
 hits(1536tokens).Cost unavailable. Local Windows stdin spawn failed before API;
+
+
+
+
+
+
+
+
 saved-module followup succeeded.272 offline tests passed; originals unchanged.
+
+
+
+
+
+
+
+
 Research only; no promotion/default change/service restart.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_v6_2_pending_recovery_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 17:45 UTC — V6.1 compact-context test:143/192 valid, no measured precision gain
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested first2 weeks with new input/v6.1. GLM-5.3 Low,batches20,
+
+
+
+
+
+
+
+
 selectorv2.9,ID/text-only numeric input,reason-first id/reason/decision output,
+
+
+
+
+
+
+
+
 setup3.192 sent once/11 HTTP200,13 connections/2 safe pre-send retries.
+
+
+
+
+
+
+
+
 W04 43/63valid(13I/26E/4U),W05 100/129(6I/91E/3U).49 pending:20 W04 stray
+
+
+
+
+
+
+
+
 numeric-ID quote,20 W05 placeholder/empty fields,9 W05 stray ID quote. All
+
+
+
+
+
+
+
+
 end_turn,not token cap. W05 seed also extra unknown74716;20 valid rows retained,
+
+
+
+
+
+
+
+
 109 followers blocked then tested in6 independent untouched-only scopes.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 7/11 cache hits,640each/4480total,same prefix/marker;slot policies5x1s/8x30s.
+
+
+
+
+
+
+
+
 Summed runtime464.186s;input21800/output8428 reported,cost unavailable.
+
+
+
+
+
+
+
+
 139/142 matched v6 labels unchanged;3 soft noninclude transitions. Tether now
+
+
+
+
+
+
+
+
 valid include(no quote),but Warsh rumor877859/speculation878131/2 remain includes.
+
+
+
+
+
+
+
+
 Powell raw include is in rejected batch. Reasons aid auditability; no precision
+
+
+
+
+
+
+
+
 gain demonstrated. No new parser rules/retries or promotion; originals unchanged.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v6_1_first_two_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 17:29 UTC — V6.1 reason-first contract implemented offline
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User approved replacing v6 quote requirement with short reason before decision.
+
+
+
+
+
+
+
+
 Created separate v6.1 draft; prior criteria/v6 bytes preserved. Selectorv2.9
+
+
+
+
+
+
+
+
 supports explicit id_reason_decision_v1 wire layout,canonical local source_id/
+
+
+
+
+
+
+
+
 reason/decision,versioned cache scope and reason-aware reports. Input remains
+
+
+
+
+
+
+
+
 ID+full text only. Nonempty reasons and valid source IDs/decisions checked;
+
+
+
+
+
+
+
+
 no exact-quote validation in this mode. Field order is a prompt instruction,
+
+
+
+
+
+
+
+
 not a hard parsing requirement. Legacy quote mode/default remain available.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 257 offline tests passed. No inference or retrospective reason invention;
+
+
+
+
+
+
+
+
 classification improvement remains untested. For next authorized run, pass
+
+
+
+
+
+
+
+
 output_layout=REASON_LAYOUT or --output-layout id_reason_decision_v1 with the
+
+
+
+
+
+
+
+
 v6.1 template and matching asset settings. No production promotion.
+
+
+
+
+
+
+
+
 [Prompt](../config/worldview_construction/asset_evidence_select_v6_1_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 17:11 UTC — Source-ID parsing replay restores20; payload metadata removed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested fix for source_id:marketfeed:marketfeed:877150 syntax and minimal
+
+
+
+
+
+
+
+
 ID+headline input. Selectorv2.7 adds exact known-ID namespace repair, complete
+
+
+
+
+
+
+
+
 HTTP200/end_turn/no-timeout only, no edits inside quoted strings, full ID set
+
+
+
+
+
+
+
+
 validated before ordinary schema/evidence checks.237 offline tests passed.
+
+
+
+
+
+
+
+
 Repaired1 field in archived20-row response; all20 valid,0 new LLM requests.
+
+
+
+
+
+
+
+
 Derived coverage286/287(30I/240E/16U); only Tether apostrophe mismatch remains.
+
+
+
+
+
+
+
+
 Originals immutable,index records original inference and new validation separately.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New request projection contains only source_id/text, full digest text preserved.
+
+
+
+
+
+
+
+
 Old publication time/hash/permalink/instrument removed from model input, retained
+
+
+
+
+
+
+
+
 locally. Across old16 requests/287 candidates:138361→84914 user-JSON characters
+
+
+
+
+
+
+
+
 (-38.63%); not measured token savings or new live quality/cache evidence. Fixed
+
+
+
+
+
+
+
+
 system instructions/asset references unchanged. No prompt activation/publication.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_v6_id_prefix_revalidation_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 16:50 UTC — V6 validation policy replay: eight uncertain rows now valid
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User clarified that an uncertain decision is sufficient despite an irrelevant
+
+
+
+
+
+
+
+
 quotation. Implemented selectorv2.6: noninclude quote ignored/canonical null,
+
+
+
+
+
+
+
+
 raw original preserved; source identity/decision and include evidence stay
+
+
+
+
+
+
+
+
 strict.221 offline tests pass. No model request or label change.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Derived replay of287 v6 sources: W04 63/63valid(18I/40E/5U),W05 108/129
+
+
+
+
+
+
+
+
 (5I/101E/2U),W06 95/95(6I/80E/9U).258→266 valid;8 raw uncertain proposals
+
+
+
+
+
+
+
+
 accepted;21 pending are real malformed JSON(20) and include punctuation(1).
+
+
+
+
+
+
+
+
 The previous29-pending result is historical underv2.5, not current policy.
+
+
+
+
+
+
+
+
 879233 and oil/Gold881950/1 now all validated uncertain. Semantic false
+
+
+
+
+
+
+
+
 inclusions unchanged. Original v6 evidence/caches immutable; derived index keeps
+
+
+
+
+
+
+
+
 actual v2.5 inference provenance and separatev2.6 validator. Unpublished,
+
+
+
+
+
+
+
+
 no prompt activation or inference-cache migration.
+
+
+
+
+
+
+
+
 [Revalidation](../worldview_judge/results/gold/gold_v6_noninclude_quote_revalidation_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 16:41 UTC — V6 three weeks: cache15/16, remaining semantic/schema errors
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested3 weeks/batches20/cache-conscious calls. Jan19–25,Jan26–Feb1,
+
+
+
+
+
+
+
+
 Feb2–8;GLM-5.3 Low,selectorv2.5,8 workers,stablev6 prefix/ephemeral marker,
+
+
+
+
+
+
+
+
 completion-gated real seeds then normal1s starts.287 sent once/16 requests,
+
+
+
+
+
+
+
+
 all HTTP200/no retries. First coldmiss then15/15 warmhits,640tokens each/9600
+
+
+
+
+
+
+
+
 cached total. Initial4 slots30s retained backoff;12 later1s via own recovery.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 W04 59/63valid(18I/40E/1U),W05 107/129(5/101/1),W06 92/95(6/80/6).
+
+
+
+
+
+
+
+
 29 pending:8 uncertain/non-null quote,1 Tether apostrophe,20 malformed source_id
+
+
+
+
+
+
+
+
 JSON. No silent syntax/label repair. Failed seeds left118 unsubmitted;7 separate
+
+
+
+
+
+
+
+
 diagnostic scopes completed those original batches only, no retries/extra calls
+
+
+
+
+
+
+
+
 beyond planned16. Summed processing274.095s;cost unavailable.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Oil/Gold881950/1 now uncertain;879233 model-uncertain but schema-invalid. Six
+
+
+
+
+
+
+
+
 generic-error controls plus miners870098/tech877788 exclude. Still5 flagged
+
+
+
+
+
+
+
+
 includes(rumor877859,speculation878131/2,generic879958/880764); do not promote.
+
+
+
+
+
+
+
+
 Powell in malformed batch:raw include,not validated.238 matched v2-policy rows:
+
+
+
+
+
+
+
+
 228 unchanged/10 changed. Original artifacts unchanged,partial coverage indexed,
+
+
+
+
+
+
+
+
 activev2 unchanged. Cache success does not establish semantic correctness or
+
+
+
+
+
+
+
+
 global optimum; weeks previously reviewed,not unseen. No service/publication.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v6_three_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 16:27 UTC — Generic selection promptv6 created from v5/v2 comparison
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested new version. Added asset_evidence_select_v6_draft.txt, preserving
+
+
+
+
+
+
+
+
 v5 and all frozen prompts/results. Restores portable catalyst categories,
+
+
+
+
+
+
+
+
 announcement-vs-implementation and reported-attribution distinctions, positive
+
+
+
+
+
+
+
+
 same-source digest resolution and operational event/response/link uncertainty.
+
+
+
+
+
+
+
+
 Retains permitted groups, named live-event updates, asset identity and reverse
+
+
+
+
+
+
+
+
 causality boundary; unchanged3-field JSON/2400-char quote contract.472 words
+
+
+
+
+
+
+
+
 (v5:294,v2:651); no case-specific examples or extra output data.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Finite offline preparation/manifest verification passed with actual Gold settings
+
+
+
+
+
+
+
+
 and5 archived sources; placeholders render for Oil/NQ/BTC. V5 bytes match its
+
+
+
+
+
+
+
+
 frozen copy. No inference or live quality claim; default Gold prompt remainsv2,
+
+
+
+
+
+
+
+
 v6 stays draft pending a separately requested test. No service action/publication.
+
+
+
+
+
+
+
+
 [Newv6](../config/worldview_construction/asset_evidence_select_v6_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 16:23 UTC — Direct prompt comparison: recover generic distinctions from v2
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared exact Goldv2(651 words) and genericv5(294 words), with prior attribution
+
+
+
+
+
+
+
+
 failures as evidence. V2's specificity is mostly portable: concrete catalyst
+
+
+
+
+
+
+
+
 categories, announcement/execution distinction, source claim status, positive
+
+
+
+
+
+
+
+
 same-source digest resolution and stronger response/quote checks. V5 already
+
+
+
+
+
+
+
+
 forbids cross-asset borrowing but does not operationalize event+asset-present/
+
+
+
+
+
+
+
+
 link-ambiguous→uncertain well; verifier/single-source tests show merely repeating
+
+
+
+
+
+
+
+
 that rule is insufficient. Recommendation: genericize v2's decision structure,
+
+
+
+
+
+
+
+
 retain allowed groups and named live-event policy, remove duplication rather
+
+
+
+
+
+
+
+
 than distinctions. Text analysis only; no prompt edits, inference or promotion.
+
+
+
+
+
+
+
+
 [Goldv2](../config/worldview_construction/gold_evidence_select_v2.txt),
+
+
+
+
+
+
+
+
 [genericv5](../config/worldview_construction/asset_evidence_select_v5_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 15:04 UTC — Same verifier per headline: no cache hits, no quality gain
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested unbatched/context-cache comparison. Same5 sources and identical
+
+
+
+
+
+
+
+
 1547-char verifyv1 prefix(model not given labels), GLM-5.3 Low, selectorv2.5,
+
+
+
+
+
+
+
+
 batch_size1/concurrency4, validated seed then followers.5 HTTP200,5/5 valid,
+
+
+
+
+
+
+
+
 no retries/fatal reset. Actual starts30.002–30.017s apart(existing degraded
+
+
+
+
+
+
+
+
 pacing), despite normal1s setting. Outgoing system prefix/ephemeral cache marker
+
+
+
+
+
+
+
+
 identical to old5-source batch; provider reported0/5 cache hits,0 cached tokens.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Batch→singles: input1746→3042(+74.2%,349.2→608.4/headline),output266→351,
+
+
+
+
+
+
+
+
 wall14.146→142.465s(2.829→28.493s/headline);cost unavailable.4/5 labels same;
+
+
+
+
+
+
+
+
 881950 exclude→include reintroduces questionable attribution,881951 remains
+
+
+
+
+
+
+
+
 exclude;879233 still include. Both positive controls retained,no uncertain labels.
+
+
+
+
+
+
+
+
 No individual quality gain demonstrated. Provider cache and stochastic output
+
+
+
+
+
+
+
+
 uncontrolled, prior batch not simultaneous; five reviewed/near-duplicate cases
+
+
+
+
+
+
+
+
 are not general accuracy evidence. Successful-cache economics and normal-pacing
+
+
+
+
+
+
+
+
 throughput unmeasured. Originals unchanged,unpublished,no rollout.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_attribution_verifier_single_headline_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 14:58 UTC — Included-only attribution verifier: mixed five-case result
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested test, then explicitly approved clearing the diagnosed transport
+
+
+
+
+
+
+
+
 stop once. ZCode CLI / GLM-5.3 Low; generic verifyv1; one5-source batch(4 W06
+
+
+
+
+
+
+
+
 includes plus Powell control), prior labels/expected answers withheld. HTTP200
+
+
+
+
+
+
+
+
 on first connection;14.146s;1746 input/266 output tokens;cache0,cost unavailable.
+
+
+
+
+
+
+
+
 Existing cooldown/degraded pacing preserved; no service or backend fallback.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 879228 confirmed Warsh and876651 Powell remain include.881950/1 duplicate-style
+
+
+
+
+
+
+
+
 US-Iran/crude/Gold digests become exclude(expected uncertain).879233 ambiguous
+
+
+
+
+
+
+
+
 Warsh/USD/Gold remains include(expected uncertain).5/5 valid;2/5 exact expected
+
+
+
+
+
+
+
+
 labels; removes2 of3 questionable rows(one duplicate pair), preserves2 controls,
+
+
+
+
+
+
+
+
 but misses one and returns no uncertain labels. Mixed targeted result, not an
+
+
+
+
+
+
+
+
 independent/unbiased quality estimate; do not enable automatically or promote.
+
+
+
+
+
+
+
+
 All original judgments/caches unchanged. Original two-week remainder not run.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_attribution_verifier_5case_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 14:37 UTC — Genericv5 next-two-week test interrupted by transport; mechanical recovery verified
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User agreed narrow recovery +2 generic semantic boundaries and next weeks
+
+
+
+
+
+
+
+
 Feb2–8(95 candidates),Feb9–15(48); ZCode CLI / GLM-5.3 Low,20-source batches,
+
+
+
+
+
+
+
+
 20 configured workers,setup3,selectorv2.5.208 offline tests passed; oldv4 replay
+
+
+
+
+
+
+
+
 recovers5 NBSP quotes+9 prose-prefixed JSON rows without inference/cache promotion.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 W06:60/95 validated(4include/56exclude),35 backend failures(no HTTP/proven pre-send).
+
+
+
+
+
+
+
+
 W07:0/48,not started.5 logical jobs,8 connections,3 HTTP200; first seed recovered
+
+
+
+
+
+
+
+
 on attempt3, later3 consecutive pre-TLS resets triggered transport_exhausted.
+
+
+
+
+
+
+
+
 4 retries scheduled,3 actually opened; no fatal reset/fallback.490.019s;cost
+
+
+
+
+
+
+
+
 unavailable;0/3 cache hits,30s degraded pacing retained. Live quote/JSON
+
+
+
+
+
+
+
+
 recoveries0 because3 successful responses needed none. Not a full live pass.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Review:1 clearly supported inclusion879228;3 compressed cross-asset inclusions
+
+
+
+
+
+
+
+
 prefer uncertain(879233,881950/1). Only3/16 predefined controls reached,all pass;
+
+
+
+
+
+
+
+
 no clear miss found in reviewed completed exclusions; no general quality claim.
+
+
+
+
+
+
+
+
 40 matched v2/group-policy rows:37 unchanged,3 new ambiguous includes. Baselines
+
+
+
+
+
+
+
+
 unchanged,unpublished,activev2 unchanged. Checkpoint: diagnose/restore transport;
+
+
+
+
+
+
+
+
 explicit fresh run may reuse60 cached and process35 undelivered+48 unstarted.
+
+
+
+
+
+
+
+
 Shared transport_exhausted deliberately retained; no automatic continuation.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v5_next_two_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 13:53 UTC — Generic v4: targeted six errors fixed, residual quality and output failures
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested prompt fix + same Jan19–25 / Jan26–Feb1 Gold test. Genericv4
+
+
+
+
+
+
+
+
 adds asset-neutral event-vs-condition, own-asset link, rumor and verbatim-copy
+
+
+
+
+
+
+
+
 rules; asset settings/harness unchanged. ZCode CLI / GLM-5.3 Low,20-source
+
+
+
+
+
+
+
+
 batches. All192 submitted once: W04 58valid(18I/40E/0U),5 NBSP quote failures;
+
+
+
+
+
+
+
+
 W05 120valid(6I/111E/3U),9 JSON-only contract failures(prose prefix). W04's43
+
+
+
+
+
+
+
+
 untouched sources ran as3 separate diagnostic seeds after weekly seed failed;
+
+
+
+
+
+
+
+
 no invalid outputs retried/repaired. Scheduling caveat retained in comparison.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Six targeted v3 false positives now exclude; group/Powell controls retained;
+
+
+
+
+
+
+
+
 Warsh rumor uncertain;871093 quote now valid. Review of24 includes:2 clear
+
+
+
+
+
+
+
+
 errors(Gold miners870098, borrowed/generic tech context877788),3 borderline.
+
+
+
+
+
+
+
+
 Rejected JSON also proposes reverse-causal878718(margins AFTER fall), not
+
+
+
+
+
+
+
+
 accepted.11 HTTP200,one safe pre-delivery retry,0/11 cache hits,30s shared
+
+
+
+
+
+
+
+
 degraded pacing. Summed runtime407.44s;cost unavailable. Earlier artifacts
+
+
+
+
+
+
+
+
 unchanged; derived partial coverage indexed; activev2 unchanged; do not promote.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v4_first_two_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 13:38 UTC — Generic prompt first-two-week comparison: partial, do not promote
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User-requested fresh Jan19–25 / Jan26–Feb1 Gold test; ZCode CLI / GLM-5.3 Low,
+
+
+
+
+
+
+
+
 genericv3 draft + explicit precious-metals aliases/validator, selectorv2.4,
+
+
+
+
+
+
+
+
 setup3,20-source batches,20 configured workers. Existing degraded30s pacing
+
+
+
+
+
+
+
+
 retained (peak HTTP concurrency1); diagnosed old transport stop archived/cleared
+
+
+
+
+
+
+
+
 once for this explicit rerun.5 requests HTTP200,0 transport failures/retries,
+
+
+
+
+
+
+
+
 0/5 cache hits;146.671s summed run time, cost unavailable.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 W04:62/63 validated (20include/39exclude/3uncertain),1 invalid quote.
+
+
+
+
+
+
+
+
 W05:19/129 validated (4/13/2),1 invalid quote in seed,109 never submitted.
+
+
+
+
+
+
+
+
 Both quote failures inserted ellipses joining source passages. Group headline
+
+
+
+
+
+
+
+
 869524 now passes. Compared with clarified-policy baseline on81 common rows:
+
+
+
+
+
+
+
+
 8 new includes,6 clear generic-condition false positives and2 borderline;
+
+
+
+
+
+
+
+
 2 exclude→uncertain. No validated include→exclude/uncertain, but useful871093
+
+
+
+
+
+
+
+
 withheld for invalid quote. Rumor877859/Powell876651 not reached in this run.
+
+
+
+
+
+
+
+
 Do not promote; full-week comparison remains incomplete. Original baseline
+
+
+
+
+
+
+
+
 hashes unchanged; provenance/results saved, unpublished, no automatic retries
+
+
+
+
+
+
+
+
 for semantic/quote failures. Activev2 unchanged.
+
+
+
+
+
+
+
+
 [Report](../worldview_judge/results/gold/gold_generic_v3_first_two_weeks_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 13:16 UTC — Bounded recovery verified; generic prompt partial regression; group policy clarified
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User asked to diagnose/recover pre-TLS failure and change harness. Added max3
+
+
+
+
+
+
+
+
 connections for proven pre-delivery transient errors, fresh dispatcher and shared
+
+
+
+
+
+
+
+
 cooldown each attempt; no replay of unknown delivery, HTTP failures, partial
+
+
+
+
+
+
+
+
 stream or invalid JSON; no fallback/automatic fatal reset. Recovery1 uses same
+
+
+
+
+
+
+
+
 generic draft/Gold aliases, GLM-5.3 Low, setup3 and frozen inputs.13 connections /
+
+
+
+
+
+
+
+
 9 logical requests:8 HTTP200, two requests recovered on attempt2. W06 seed then
+
+
+
+
+
+
+
+
 failed all3 pre-TLS attempts; shared transport_exhausted retained. Cause ownership
+
+
+
+
+
+
+
+
 unresolved among client/network/intermediary/provider edge; no HTTP/model error.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 W04:19/63 valid, one group quote blocked seed and43 later sources not sent;
+
+
+
+
+
+
+
+
 20.549s. W05:126/129 valid, three quote failures;288.298s including recoveries
+
+
+
+
+
+
+
+
 and degraded pacing. W06:0/95,246.035s; older12-source casepack not reached.
+
+
+
+
+
+
+
+
 All8 HTTP200 cache reads0, short rendered prefix1462 chars; no cause assumed.
+
+
+
+
+
+
+
+
 Available changed decisions show at least9 new generic/co-movement/speculation
+
+
+
+
+
+
+
+
 false positives;877859 rumor persists,876651 user-approved Powell retained.
+
+
+
+
+
+
+
+
 Do not promote generic candidate; rest of diagnostic targets remain untested.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User clarified precious-metal group moves qualify for Gold. Added asset config
+
+
+
+
+
+
+
+
 aliases and matching evidence-reference pattern; selector v2.4 supports explicit
+
+
+
+
+
+
+
+
 generic template/settings with frozen provenance and instrument identity. Legacy
+
+
+
+
+
+
+
+
 defaultv2 untouched. Separate local policy replay validates3 original proposals
+
+
+
+
+
+
+
+
 without new inference (W04 now20, W05 now128); one curly-apostrophe quote still
+
+
+
+
+
+
+
+
 invalid. This is not a live test of expanded aliases or cache migration.
+
+
+
+
+
+
+
+
 186 offline tests passed. Original outputs/caches unchanged; derived artifacts
+
+
+
+
+
+
+
+
 marked research-only/not accepted for reuse. No services/publication changed.
+
+
+
+
+
+
+
+
 [Recovery, comparison and group-policy artifacts](../worldview_judge/results/gold/gold_generic_v3_weekly_comparison_20261026_recovery1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 12:43 UTC — Generic v3 weekly comparison blocked by first-request transport failure
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested candidate test on previous weeks with glm53-low and authorized
+
+
+
+
+
+
+
+
 ZCode CLI/GLM-5.3 Low as standing default for requested asset-news selection work;
+
+
+
+
+
+
+
+
 AGENTS.md updated to avoid repeated model questions in that scope, no fallback.
+
+
+
+
+
+
+
+
 Frozen unchanged generic v3 template rendered with Gold/aliases; current selector
+
+
+
+
+
+
+
+
 v2.2 setup3, batches20, concurrency20, unchanged backoff. Matched weekly candidates
+
+
+
+
+
+
+
+
 63/129/95 (Jan19–Feb8) plus12 earlier diagnostic cases/controls prepared;17 planned
+
+
+
+
+
+
+
+
 requests. Earlier cases are diagnostic, not held-out accuracy evidence.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Only first20-source seed sent: pre-TLS ECONNRESET, no HTTP response; week04 scope
+
+
+
+
+
+
+
+
 85.832s,0 valid/63 pending (20 backend failure,43 not processed). Setup3 correctly
+
+
+
+
+
+
+
+
 withheld followers. Other weeks/casepack not started; no retry/fallback/reset.
+
+
+
+
+
+
+
+
 Quality comparison, fixes/regressions and cache rate unknown, not zero. No basis
+
+
+
+
+
+
+
+
 to promote/reject candidate on semantics. Subscription usage/cost unreported.
+
+
+
+
+
+
+
+
 All original v2 outputs hash-verified unchanged; active promptv2 untouched.
+
+
+
+
+
+
+
+
 Recorded failed attempt in weekly index, exact model/prompt/harness/asset settings,
+
+
+
+
+
+
+
+
 raw diagnostics and remaining plan. Next: explicit continuation on frozen inputs
+
+
+
+
+
+
+
+
 after transport issue, using standing model choice without asking it again.
+
+
+
+
+
+
+
+
 [Report and saved plan](../worldview_judge/results/gold/gold_generic_v3_weekly_comparison_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 12:34 UTC — Generic asset prompt replaces over-specific v3 proposal
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested concise instrument-neutral style reusable for Gold/Oil/NQ/BTC/
+
+
+
+
+
+
+
+
 IMOEX by substituting asset settings. Saved shared asset_evidence_select_v3_draft
+
+
+
+
+
+
+
+
 with asset_name/asset_aliases placeholders, three decisions and unchanged minimal
+
+
+
+
+
+
+
+
 source_id/decision/evidence_quote schema. Audit examples remain evaluation cases,
+
+
+
+
+
+
+
+
 not prompt-specific exceptions. Supersedes earlier Gold v3 proposal; original
+
+
+
+
+
+
+
+
 files preserved. Placeholder substitution checked; active promptv2 unchanged.
+
+
+
+
+
+
+
+
 No inference, runtime activation, cache migration or publication. Multi-asset
+
+
+
+
+
+
+
+
 filter/validator implementation remains separate from the draft template.
+
+
+
+
+
+
+
+
 [Draft](../config/worldview_construction/asset_evidence_select_v3_draft.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 12:27 UTC — Live-speech policy correction and proposed promptv3
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User clarified that Gold hitting a high while Powell speaks is acceptable even
+
+
+
+
+
+
+
+
 without speech contents. Explicit ongoing-speech linkage is admissible; do not
+
+
+
+
+
+
+
+
 invent the remarks or independently proven cause. Original audit finding876651
+
+
+
+
+
+
+
+
 withdrawn: conservative false-positive includes7/77 rather than8/77; two missed
+
+
+
+
+
+
+
+
 candidates unchanged. Pending816073's manual-only reference becomes include,
+
+
+
+
+
+
+
+
 but original pending output is not rewritten. Original audit remains immutable;
+
+
+
+
+
+
+
+
 [linked correction](../worldview_judge/results/gold/gold_evidence_manual_audit_20261026_v1/corrections/20261026_live_speech/REPORT.md)
+
+
+
+
+
+
+
+
 and current knowledge preserve the clarification.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested before/after proposal. Saved [promptv3 draft](../config/worldview_construction/gold_evidence_select_v3_draft.txt)
+
+
+
+
+
+
+
+
 covering live-speech reactions, Gold-specific causal scope, actual versus hoped/
+
+
+
+
+
+
+
+
 rumored events, forecast/ICYMI headings, and sufficient continuous quote context.
+
+
+
+
+
+
+
+
 Three-field output schema unchanged. Draft not activated; current selector still
+
+
+
+
+
+
+
+
 references promptv2. No new inference, cache migration, publication or service change.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 12:20 UTC — Full manual source review finds material selection errors
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested manual validation. Read all687 candidate texts from first400 pilot
+
+
+
+
+
+
+
+
 and Jan19–Feb8 weekly scopes:644 classifications (77 include/532 exclude/35
+
+
+
+
+
+
+
+
 uncertain),43 pending. August's separate earlier review not repeated. Prompt v2 /
+
+
+
+
+
+
+
+
 selector v2.1 live outputs, ZCode CLI/GLM-5.3 Low; v2.2 scheduling code did not
+
+
+
+
+
+
+
+
 change semantic rules and was not live-rerun. No new backend inference/cost.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Conservative confirmed findings:8 false-positive includes (optimism/future policy,
+
+
+
+
+
+
+
+
 generic drivers, cross-asset attribution, WHILE-Powell timing, nomination rumor),
+
+
+
+
+
+
+
+
 plus2 missed qualifying candidates:822697 actual shutdown-linked Gold response
+
+
+
+
+
+
+
+
 excluded despite forecast heading;855763 CME-margin-linked slump uncertain.
+
+
+
+
+
+
+
+
 30 additional borderline questions separated from confirmed errors; five quotes
+
+
+
+
+
+
+
+
 need more own-source catalyst context; six minor withheld-label issues. Repeated
+
+
+
+
+
+
+
+
 texts not independent trials; no statistical accuracy claim. Selected-set errors
+
+
+
+
+
+
+
+
 are material despite many correct price-only exclusions. Decision: not ready to
+
+
+
+
+
+
+
+
 claim little/no serious selection mistakes; tighten prompt in a new revision and
+
+
+
+
+
+
+
+
 use separately authorized held-out validation, not automatic full-period scaling.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only archive/text hashes match all687; all644 accepted rows match their exact
+
+
+
+
+
+
+
+
 request source, raw model row, original availability and current quote/schema
+
+
+
+
+
+
+
+
 validator. No ID swaps or silent quote rewrites found.43 pending remain separate:
+
+
+
+
+
+
+
+
 40 from two malformed-JSON batches, three correctly blocked precious-metal-only
+
+
+
+
+
+
+
+
 quotes. Integer output source indices proposed to reduce recurring malformed IDs;
+
+
+
+
+
+
+
+
 not implemented. Original outputs/caches unchanged; manual proposals stored
+
+
+
+
+
+
+
+
 separately, no publication/service/runtime changes. Source-only review does not
+
+
+
+
+
+
+
+
 verify news truth or filter recall beyond candidate set.
+
+
+
+
+
+
+
+
 [Audit and source-by-source evidence](../worldview_judge/results/gold/gold_evidence_manual_audit_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 11:49 UTC — Setup3 replicated on remaining W05 and full W06
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly chose ZCode CLI / GLM-5.3 Low for remaining49 Jan26–Feb1 and
+
+
+
+
+
+
+
+
 all95 Feb2–8 candidates. Same prompt v2/selector v2.1 and frozen completion-gate
+
+
+
+
+
+
+
+
 harness: seed must validate, then one-second normal follower starts, unchanged
+
+
+
+
+
+
+
+
 backoff/stop limits. Eight requests total, no retries/fallback/reset/publication.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Remaining W05:3 HTTP200,32.749s,49/49 valid (3 include/43 exclude/3 uncertain).
+
+
+
+
+
+
+
+
 Seed cached0; followers1/2 hits,896 cached tokens. First follower5.073s after
+
+
+
+
+
+
+
+
 gate, follower gap1.014s. Combined with preserved80: week05 complete129/129
+
+
+
+
+
+
+
+
 (5 include/121 exclude/3 uncertain), no original results changed.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 W06:5 HTTP200,41.098s,73/95 valid (3 include/60 exclude/10 uncertain),22 pending.
+
+
+
+
+
+
+
+
 Seed cached0; followers4/4 hits,3,584 tokens. First follower8.446s after gate,
+
+
+
+
+
+
+
+
 follower gaps1.013/1.014/1.015s. One malformed JSON response despite end_turn
+
+
+
+
+
+
+
+
 leaves20 pending (source_id delimiter error); two verbatim PRECIOUS METALS quotes
+
+
+
+
+
+
+
+
 fail explicit Gold-reference validation. No repair or automatic resend.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Both scopes had cache-missing seeds:5/6 followers then hit,4,480 tokens total.
+
+
+
+
+
+
+
+
 Positive replication of reuse after completed seed, but1 follower miss means
+
+
+
+
+
+
+
+
 no guarantee; provider cache state uncontrolled, no matched strategy comparison.
+
+
+
+
+
+
+
+
 All8 HTTP200, no transport errors/429. Cost/quota unreported; exact source/schema
+
+
+
+
+
+
+
+
 validation, not full semantic audit. Combined-week hashes/provenance verified;
+
+
+
+
+
+
+
+
 new weekly index entries append cumulative coverage without overwriting history.
+
+
+
+
+
+
+
+
 No services or production code/pacing changed; no restart required.
+
+
+
+
+
+
+
+
 [Report and artifacts](../worldview_judge/results/gold/gold_completion_gate_followup_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 11:45 UTC — Setup3 follow-up prepared; backend choice pending
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested remaining49 Jan26–Feb1 candidates and all95 Feb2–8 candidates
+
+
+
+
+
+
+
+
 with completion gating. Frozen disjoint inputs verified in3+5 batches, retaining
+
+
+
+
+
+
+
+
 existing80 week05 classifications. Same prompt v2/selector v2.1 and previously
+
+
+
+
+
+
+
+
 tested completion-gate harness; evidence in a new experiment folder. No inference,
+
+
+
+
+
+
+
+
 controller reset, service or production changes. Prepared configuration uses the
+
+
+
+
+
+
+
+
 previous GLM-5.3 Low candidate settings, but user has not yet explicitly selected
+
+
+
+
+
+
+
+
 backend/model for these new scopes. Async choice requested per AGENTS.md; do not
+
+
+
+
+
+
+
+
 execute until answered. Next: run prepared setup3 scopes once, record seed versus
+
+
+
+
+
+
+
+
 follower cache reads, merge week05 coverage and append processing index.
+
+
+
+
+
+
+
+
 [Frozen plan](../worldview_judge/results/gold/gold_completion_gate_followup_20261026_v1/plan.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 11:20 UTC — Weekly first-output versus completion cache gates
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly chose zcode_cli/GLM-5.3 Low for Jan19–25 all63 Gold candidates
+
+
+
+
+
+
+
+
 and first80/129 Jan26–Feb1 candidates, four batches each. Fixed prompt v2 /
+
+
+
+
+
+
+
+
 selector v2.1; experiment-only gate harness hash frozen; one-second follower
+
+
+
+
+
+
+
+
 starts, existing backoff/stop limits, no retries/fallback/publication. Four offline
+
+
+
+
+
+
+
+
 tests verified gate boundaries and blocking followers after invalid seed.
+
+
+
+
+
+
+
+
 First output means nonempty thinking/text delta, observed by50ms SSE-file polling;
+
+
+
+
+
+
+
+
 both actual first outputs were thinking_delta.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Setup2:4 HTTP200,28.230s; output4.811s after seed start; first follower6.191s
+
+
+
+
+
+
+
+
 after gate; follower gaps1.010/1.017s, all3 before seed completion. Cache0/4.
+
+
+
+
+
+
+
+
 Valid62/63:16 include/42 exclude/4 uncertain.869524 pending: verbatim quote says
+
+
+
+
+
+
+
+
 PRECIOUS METALS without explicit Gold reference, not an invented quotation.
+
+
+
+
+
+
+
+
 Initial runner stopped on the source validation error; separate authorized setup3
+
+
+
+
+
+
+
+
 proceeded after confirming all setup2 backend requests succeeded, no retry.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Setup3:4 HTTP200,37.674s; validated seed completion9.810s after start; first
+
+
+
+
+
+
+
+
 follower6.411s after gate, gaps1.013/1.001s. Cache4/4 including3/3 followers,
+
+
+
+
+
+
+
+
 3,584 tokens. All80 valid:2 include/78 exclude.49 week05 candidates not submitted.
+
+
+
+
+
+
+
+
 No transport failures/429; cost/quota unreported. Setup3 seed already hit896
+
+
+
+
+
+
+
+
 tokens: different cache state before the gate, weeks, batch lengths and warming
+
+
+
+
+
+
+
+
 prevent causal conclusions. Source/schema validation, no full semantic audit.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 New weekly processing index records ISO week, selected/full coverage, batches,
+
+
+
+
+
+
+
+
 counts/status, model/reasoning, prompt/harness hashes and evidence paths. No
+
+
+
+
+
+
+
+
 production code/pacing change, service action or restart.
+
+
+
+
+
+
+
+
 [Comparison, index and classifications](../worldview_judge/results/gold/gold_cache_gate_week_tests_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 10:49 UTC — Gold pilot continuation and explicit one-second pacing test
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User requested remaining first-400 pilot batches on same authorized ZCode CLI /
+
+
+
+
+
+
+
+
 GLM-5.3 Low, prompt v2/selector v2.1. Preserved79 decisions and original hashes;
+
+
+
+
+
+
+
+
 explicitly cleared prior transport stop once, retaining pacing/failure limits.
+
+
+
+
+
+
+
+
 321 missing sources in17 jobs:13 HTTP200 (one invalid JSON), four pre-TLS resets;
+
+
+
+
+
+
+
+
 594.849s, peak in-flight2, 30s slots. Cache11/13 HTTP responses hit (9,856 tokens).
+
+
+
+
+
+
+
+
 Valid coverage300/400,100 pending. Browsec rule did not eliminate resets.
+
+
+
+
+
+
+
+
 [Continuation report](../worldview_judge/results/gold/gold_evidence_cache_pilot_20x20_20261026_resume1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User then explicitly requested1s spacing. Let existing wave finish; separate
+
+
+
+
+
+
+
+
 experiment-local transport on100 remaining sources,5x20 jobs, unchanged backend/
+
+
+
+
+
+
+
+
 prompt. Actual gaps0.999/1.001/1.002/1.014s, peak5,31.738s. All5 HTTP200, no
+
+
+
+
+
+
+
+
 transport error/429; one response invalid JSON despite end_turn. Cache1/5 HTTP
+
+
+
+
+
+
+
+
 responses hit (896 tokens); no demonstrated improvement from faster starts.
+
+
+
+
+
+
+
+
 Different sources/cache warming and small sample prevent causal comparison.
+
+
+
+
+
+
+
+
 Final combined380 valid:53 include/309 exclude/18 uncertain;20 remain pending
+
+
+
+
+
+
+
+
 after malformed source_id output. No repair/further retry/fallback/publication.
+
+
+
+
+
+
+
+
 Exact quotations/schema checked; no comprehensive semantic audit. Cost/quota
+
+
+
+
+
+
+
+
 unreported. Production pacing code unchanged; finite workers exited; no service
+
+
+
+
+
+
+
+
 restart. Preserve failure for prompt/harness review before another inference run.
+
+
+
+
+
+
+
+
 [One-second report and combined artifacts](../worldview_judge/results/gold/gold_evidence_cache_pilot_20x20_20261026_one_second_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 10:19 UTC — Connection recheck after Browsec Node rule
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User reports adding exact bundled Node executable to Browsec. Three serial
+
+
+
+
+
+
+
+
 unauthenticated probes using unchanged default Node TLS all reached expected
+
+
+
+
+
+
+
+
 HTTP401: 47.245.163.4 in0.646s, 47.245.170.100 in0.596s, normal DNS in0.886s.
+
+
+
+
+
+
+
+
 No resets, credentials, inference, controller reset or production changes.
+
+
+
+
+
+
+
+
 Positive connection evidence only: VPN egress not independently verified and
+
+
+
+
+
+
+
+
 three probes do not establish authenticated or concurrent reliability. Earlier
+
+
+
+
+
+
+
+
 default repeat also succeeded before rule, so causality remains unproven.
+
+
+
+
+
+
+
+
 [Protocol/results](../research/llm_benchmarks/zai_tls_probe_20261026_v1/after_vpn_rule/results.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 10:12 UTC — Serial Z.ai TLS probes and VPN process-routing hypothesis
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Nine unauthenticated connection probes, no inference/cost or controller reset.
+
+
+
+
+
+
+
+
 Initial Node probes: one HTTP401, two pre-TLS ECONNRESET (~81s); Windows
+
+
+
+
+
+
+
+
 curl/Schannel three HTTP401. TLS1.2 and classical-group variants succeeded,
+
+
+
+
+
+
+
+
 but default control also succeeded: no proven TLS-setting fix. Failures occur
+
+
+
+
+
+
+
+
 serially, so twenty-worker concurrency is not necessary. User reports Python-only
+
+
+
+
+
+
+
+
 VPN routing; verified project venv Python launches bundled Node as actual network
+
+
+
+
+
+
+
+
 client, distinct from PATH Python/Node. VPN coverage of that executable remains
+
+
+
+
+
+
+
+
 unverified. No production changes. Next: include exact Node executable in intended
+
+
+
+
+
+
+
+
 VPN route and repeat finite probes. [Evidence/report](../research/llm_benchmarks/zai_tls_probe_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 09:54 UTC — Twenty-job Gold cache pilot: positive cache reuse, transport stop
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly chose zcode_cli/GLM-5.3 Low for first400 chronological candidates
+
+
+
+
+
+
+
+
 (Oct26,2025–Jan12,2026) of frozen1,901-source inventory. Prompt v2 unchanged; selector
+
+
+
+
+
+
+
+
 v2.1 allows20 worker slots; batches20x20; one bounded wave, no extra warm-up, retries
+
+
+
+
+
+
+
+
 or fallback.20 local worker processes observed, but only11 provider requests started
+
+
+
+
+
+
+
+
 under unchanged30-second slow pacing; peak observed HTTP in-flight3. Four HTTP200,
+
+
+
+
+
+
+
+
 seven ECONNRESET/no HTTP response. Existing shared circuit breaker reached
+
+
+
+
+
+
+
+
 transport_exhausted; nine queued jobs explicitly blocked before API. Controller
+
+
+
+
+
+
+
+
 left stopped, never reset. Already-dispatched finite jobs finished in505.669s.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Cache reads:3/4 successful responses hit (75%), each896 tokens; total2,688.**
+
+
+
+
+
+
+
+
 The three later successful responses followed an earlier successful response and
+
+
+
+
+
+
+
+
 all three hit. One identical4,727-char prefix and ephemeral marker on all20 captured
+
+
+
+
+
+
+
+
 outbound bodies. Failed/missing usage is unknown, not a cache miss; cache-write/full
+
+
+
+
+
+
+
+
 token accounting unreported. This confirms reported reuse on the actual route but
+
+
+
+
+
+
+
+
 four successes do not establish a stable production rate or a20-concurrency benefit.
+
+
+
+
+
+
+
+
 No matched8-vs20 comparison; pacing prevented20 simultaneous provider calls.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 79 valid source decisions retained/cached (14 include/61 exclude/4 uncertain);
+
+
+
+
+
+
+
+
 320 backend-pending plus one invalid quote. Source selections not manually validated
+
+
+
+
+
+
+
+
 across this new sample. Source819167 quote differs from source typography; unchanged
+
+
+
+
+
+
+
+
 as pending. Cost/quota unreported. Next step is transport diagnosis/operator decision
+
+
+
+
+
+
+
+
 before any full-period continuation, not an automatic retry or controller reset.
+
+
+
+
+
+
+
+
 No publication/services changed. [Report and exact timing/cache counters](../worldview_judge/results/gold/gold_evidence_cache_pilot_20x20_20261026_v1/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 09:19 UTC — Live Gold source-selection v2 test: 45 valid, one quote pending
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User authorized the new prompt/harness test on the same Aug-24–30 UTC Gold sources
+
+
+
+
+
+
+
+
 with selected zcode_cli/GLM-5.3 Low. Pipeline v2/prompt v2, frozen 46 inputs unchanged,
+
+
+
+
+
+
+
+
 batches20/20/6, up to eight workers, no retries/fallback. Three HTTP200 requests in
+
+
+
+
+
+
+
+
 78.964s; subscription quota/cost unreported. Independent validation retains45/46:
+
+
+
+
+
+
+
+
 6 include/38 exclude/1 uncertain; one invalid-evidence pending. All19 other rows in
+
+
+
+
+
+
+
+
 the affected20-source batch survive automatically; original v1 files hash-preserved.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Against the pre-existing manual reference:44/45 valid decisions agree. Five reviewed
+
+
+
+
+
+
+
+
 includes accepted; sixth1025508 now semantically included (old uncertain), but its
+
+
+
+
+
+
+
+
 914-char quote omits the intervening114-char Meta bullet and is not a continuous
+
+
+
+
+
+
+
+
 source span. Correctly rejected, no local repair.1027235 now quotes the Gold/Fed
+
+
+
+
+
+
+
+
 response, resolving its old catalyst-only quotation.1024195 is model-included but
+
+
+
+
+
+
+
+
 manual-uncertain ('debasement trade strengthens' may not establish a benchmark move).
+
+
+
+
+
+
+
+
 1025603 remains uncertain. All38 exclusions agree; no clear reviewed include was
+
+
+
+
+
+
+
+
 semantically excluded. Raw proposals agree45/46, separate from evidence validity.
+
+
+
+
+
+
+
+
 Known discovery week/manual review used for tuning, not independent accuracy/recall.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Actual request gaps30.008/30.012s (shared controller slow mode; policy unchanged).
+
+
+
+
+
+
+
+
 All responses report cached-input0. First success completed before later starts,
+
+
+
+
+
+
+
+
 so cold simultaneous launch is not an established sole cause of cache misses;
+
+
+
+
+
+
+
+
 warm-first alone remains an unproven fix for this route. Not an isolated cache,
+
+
+
+
+
+
+
+
 latency or batch-size experiment. No publication/service changes. Remaining issues:
+
+
+
+
+
+
+
+
 one composite quote and one borderline semantic inclusion; no automatic retries.
+
+
+
+
+
+
+
+
 [Report, exact quotes, raw/validated comparisons and cache evidence](../worldview_judge/results/gold/gold_evidence_selection_aug24_30_glm53_low_20261026_v2/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 09:11 UTC — Saved selection prefix-cache audit: zero reported hits
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Inspected original three GLM-5.3 Low selection requests, outbound wire and counters;
+
+
+
+
+
+
+
+
 no new inference. All share one system prefix (3,625 chars) with ephemeral cache
+
+
+
+
+
+
+
+
 marker; source batches vary in user data. Actual starts 08:28:41.970/08:28:51.976/
+
+
+
+
+
+
+
+
 08:29:01.991 UTC, gaps10.006/10.015s from key-wide configured pacing. Both HTTP200
+
+
+
+
+
+
+
+
 responses report cache_read_input_tokens=0; failed TLS attempt has no usable usage.
+
+
+
+
+
+
+
+
 All three requests started before first successful completion (08:29:11.448 UTC).
+
+
+
+
+
+
+
+
 Selector uses worker_pool/execute, bypassing RequestDispatcher's existing cold-prefix
+
+
+
+
+
+
+
+
 coordination. Warm-first scheduling is a plausible next comparison, not a proven
+
+
+
+
+
+
+
+
 cause/fix. Z.ai general context-cache documentation describes implicit reuse but
+
+
+
+
+
+
+
+
 does not establish TTL/minimum size or cache-control semantics for this exact
+
+
+
+
+
+
+
+
 Anthropic-compatible subscription route. No evidence that1s spacing is required;
+
+
+
+
+
+
+
+
 no pacing/transport changes or calls. [Saved evidence](../research/reviews/gold/selection_prefix_cache_20261026/audit.json),
+
+
+
+
+
+
+
+
 [provider documentation](https://docs.z.ai/guides/capabilities/cache).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 09:00 UTC — Offline replay of per-source selection validation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared old whole-batch acceptance with new selector-v2 independent source handling
+
+
+
+
+
+
+
+
 using only saved Aug-24–30 GLM Low responses. Automatically retains 25 valid sources
+
+
+
+
+
+
+
+
 (1 include/22 exclude/2 uncertain) rather than 20; the extra five exclusions formerly
+
+
+
+
+
+
+
+
 required offline salvage. Invalid Warsh quotation remains pending; 20 backend failures
+
+
+
+
+
+
+
+
 remain pending. No model decisions, source text, quotations, original availability,
+
+
+
+
+
+
+
+
 manual review or historical outputs were changed; original files hash-checked.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 80 offline tests pass. New prompt v2 clarifies same-source digest results and complete
+
+
+
+
+
+
+
+
 Gold/catalyst quotations, but this replay uses old responses and does not establish
+
+
+
+
+
+
+
+
 improved prompt semantics. No new backend/model requests, cost or inference time;
+
+
+
+
+
+
+
+
 batch size 20 unchanged. A size-10 comparison remains separate future research with
+
+
+
+
+
+
+
+
 isolated caches and controlled settings. No publication/services.
+
+
+
+
+
+
+
+
 [Replay evidence and frozen v2 snapshots](../worldview_judge/results/gold/gold_evidence_selector_v2_offline_validation_20261026/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 08:45 UTC — Manual validation of all 46 Gold source-selection candidates
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Reviewed complete frozen source texts and saved GLM-5.3 Low decisions for Aug-24–30
+
+
+
+
+
+
+
+
 under source-only prompt v1; no new backend requests or pipeline changes. Manual
+
+
+
+
+
+
+
+
 assessment: **6 include / 38 exclude / 2 uncertain**, saved separately from model
+
+
+
+
+
+
+
+
 outputs. Of 25 independently valid model decisions, agree with 24 (one include,
+
+
+
+
+
+
+
+
 22 exclusions, one uncertain); would upgrade uncertain digest1025508 because its
+
+
+
+
+
+
+
+
 own PCE/GDP/durable-goods results supply concrete context for its explicit Gold/data
+
+
+
+
+
+
+
+
 attribution. Post-output review on a known week, not independent precision/recall.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Raw model include1027235 is semantically appropriate but has an incomplete quote;
+
+
+
+
+
+
+
+
 separate manual spanning quotation includes both Warsh remarks and Gold response.
+
+
+
+
+
+
+
+
 Three manual inclusions (1023436/1024816/1024856) have no model response due to the
+
+
+
+
+
+
+
+
 backend failure. Includes retain actual-talks versus hoped-for shipping normalization,
+
+
+
+
+
+
+
+
 announcement versus execution, retrospective periods and source claim status.
+
+
+
+
+
+
+
+
 1024195/1025603 remain uncertain; no cross-source PCE identity inserted. Source6066
+
+
+
+
+
+
+
+
 core-PCE wording is not verified upside surprise. Six sources are not six distinct
+
+
+
+
+
+
+
+
 events. Every selected passage is unique/verbatim and contains Gold/catalyst context;
+
+
+
+
+
+
+
+
 all 46 source text/time/hash identities verified against SQLite. Original inputs,
+
+
+
+
+
+
+
+
 decisions, request records and partial-run summaries unchanged. No publication.
+
+
+
+
+
+
+
+
 [Manual report, all decisions and six exact source passages](../worldview_judge/results/gold/gold_evidence_selection_aug24_30_glm53_low_20261026_v1/manual_validation/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 08:35 UTC — Strict Gold source selection, partial GLM Low pilot
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 User explicitly selected zcode_cli/GLM-5.3 Low for Aug-24–30 UTC, 46 candidates
+
+
+
+
+
+
+
+
 (identical source set/text to original week; current filter v2.1). Source-only
+
+
+
+
+
+
+
+
 selection prompt v1, pipeline v1, no supplied worldview/other source evidence:
+
+
+
+
+
+
+
+
 include concrete reported catalyst plus observed Gold response and exact linking
+
+
+
+
+
+
+
+
 passage; exclude general sentiment, speculation/co-moves; uncertain separate.
+
+
+
+
+
+
+
+
 Batches 20/20/6; up to eight workers, three actual request attempts, 108.189s;
+
+
+
+
+
+
+
+
 subscription quota/cost unreported. No fallback, automatic retry or semantic review.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 One 20-source batch valid; another failed ECONNRESET before TLS/no HTTP response.
+
+
+
+
+
+
+
+
 Six-source batch had one invalid include quotation (1027235 quotes only Warsh/yields,
+
+
+
+
+
+
+
+
 omitting Gold), otherwise complete unique identities. Offline independent decoding
+
+
+
+
+
+
+
+
 recovers five exclusions: **25 valid = 1 include / 22 exclude / 2 uncertain**, plus
+
+
+
+
+
+
+
+
 **20 backend-pending + 1 evidence-pending**. Original stopped-run outputs preserved.
+
+
+
+
+
+
+
+
 Only validated inclusion: digest 1026066 reports PCE/Fed pressure on Gold; source's
+
+
+
+
+
+
+
+
 'hotter core' wording does not prove upside core surprise (1025222 core met estimate).
+
+
+
+
+
+
+
+
 1025508/1025603 uncertain. Buyback examples remain backend-pending; no full-week
+
+
+
+
+
+
+
+
 quality/recall conclusion. Known source-rubric checks saved before inspecting outputs,
+
+
+
+
+
+
+
+
 not a new holdout. Quotes/identities/hashes checked offline; zero audit requests.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Backend exception serialization also surfaced BrokenProcessPool; future selector
+
+
+
+
+
+
+
+
 v1.1 returns safe status, 68 offline tests pass. It was not rerun. Next requires an
+
+
+
+
+
+
+
+
 explicit continuation for pending sources, preserving all saved decisions and failed
+
+
+
+
+
+
+
+
 delivery evidence. No publication/service action or existing worldview changes.
+
+
+
+
+
+
+
+
 [Report, selected passage and pending sources](../worldview_judge/results/gold/gold_evidence_selection_aug24_30_glm53_low_20261026_v1/offline_audit/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 08:03 UTC — Gold year-window candidate review finds missed movement wording
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Checked [2025-10-25, 2026-10-11) UTC (user end Oct-10 inclusive). Recorded archive
+
+
+
+
+
+
+
+
 coverage spans request: 242,147 messages. Original profile: 2,614 Gold mentions,
+
+
+
+
+
+
+
+
 1,760 candidates. Targeted review of 97 suspect exclusions, 72 independent alias
+
+
+
+
+
+
+
+
 matches and all 12 non-price/company exclusions found real misses: reverse push
+
+
+
+
+
+
+
+
 syntax, dumping, consolidation, stabilization, flatness, softer prices and swings.
+
+
+
+
+
+
+
+
 21 reviewed explanatory/response sources recover after repair; some contain broad
+
+
+
+
+
+
+
+
 expectations/local scope and are not strict concrete-catalyst ground truth.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Final profile gold-evidence-candidates-v2.1: 2,681 asset/group/ETF mentions, 1,901
+
+
+
+
+
+
+
+
 candidates; +141 (99 original Gold mentions, 42 group/ETF references), zero prior
+
+
+
+
+
+
+
+
 candidates removed. 96 batches. Also spot-checked two retained/two excluded per
+
+
+
+
+
+
+
+
 calendar-month portion (52 seeded-hash selections). Prior Aug–Oct manual positives
+
+
+
+
+
+
+
+
 within this window: 105/106 retained originally, 106/106 after repair; all 29 prior
+
+
+
+
+
+
+
+
 borderlines and 69/86 prior negatives also survive, demonstrating intentionally
+
+
+
+
+
+
+
+
 broad retrieval rather than clean selection. One excluded liquidation-for-IPO
+
+
+
+
+
+
+
+
 opinion is borderline without an explicit observed Gold-price move. Macro/context
+
+
+
+
+
+
+
+
 coverage remains separate. This is discovery/tuning on reused cases, not an
+
+
+
+
+
+
+
+
 independent full-window recall estimate. Aug-24–30 pilot remains exactly 46.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Original and intermediate artifacts preserved; final preparation in final_v2_1/.
+
+
+
+
+
+
+
+
 30 tests passed, source/inventory/output hashes verified. No new backend/model
+
+
+
+
+
+
+
+
 requests, inference cost, publication or service actions. Next: separately selected
+
+
+
+
+
+
+
+
 backend/model for strict source-only LLM selection when requested.
+
+
+
+
+
+
+
+
 [Full report/monthly counts/source checks](../worldview_judge/results/gold/gold_evidence_candidates_20251025_20261010_review_20261026_v1/REVIEW_REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 07:52 UTC — Gold candidate omissions and macro-context boundary
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Audited Aug-24–30 prepared filter without inference: searched all 4,459 sources
+
+
+
+
+
+
+
+
 using independent expanded asset/metal/ETF/futures/price terms, Unicode handling
+
+
+
+
+
+
+
+
 and a digest check. Full-source review covered 17 excluded Gold mentions and 19
+
+
+
+
+
+
+
+
 additional controls, including five full market digests without Gold mentions.
+
+
+
+
+
+
+
+
 Found no missed direct Gold-price explanation; retain 46 candidates unchanged.
+
+
+
+
+
+
+
+
 Known-week heuristic audit, not semantic review of every source or independent
+
+
+
+
+
+
+
+
 recall/complete Telegram-coverage proof. Prepared hashes and source inventory match.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Important boundary: eight referenced macro controls (four Bessent no-bonds-bought
+
+
+
+
+
+
+
+
 reports, two PCE releases, Warsh remarks and rate repricing) are outside this
+
+
+
+
+
+
+
+
 Gold-response selector. They can matter for worldview/claim-versus-execution
+
+
+
+
+
+
+
+
 checking. Original PCE report has headline above estimate and core at estimate;
+
+
+
+
+
+
+
+
 digest shorthand about hotter core is not verified surprise. Thus this filter is
+
+
+
+
+
+
+
+
 suitable preparation for direct explanations, not complete worldview macro context.
+
+
+
+
+
+
+
+
 No code/filter, original evidence, judgments or publication changed. No LLM cost,
+
+
+
+
+
+
+
+
 services or restart. [Review and reproducible audit](../worldview_judge/results/gold/gold_evidence_candidates_aug24_30_20261026_v1/omission_review_20261026/REPORT.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-26 07:42 UTC — Gold Aug-24–30 candidate filter, before inference
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Prepared shared background/worldview evidence candidates from Market Feed for
+
+
+
+
+
+
+
+
 [2026-08-24, 2026-08-31) UTC. Script version asset-evidence-preparation-v1, profile
+
+
+
+
+
+
+
+
 gold-evidence-candidates-v1. Of 4,459 archived messages, 63 mention Gold; 46 retained,
+
+
+
+
+
+
+
+
 17 excluded (12 no movement/state cue, five named-company/non-price headlines).
+
+
+
+
+
+
+
+
 Batches 20/20/6. All ten user-example source records and all 12 previously annotated
+
+
+
+
+
+
+
+
 broad explanations survive. Among 46 candidates the prior rubric labels 12 explained,
+
+
+
+
+
+
+
+
 20 price-only, nine no-observed-move and five uncertain: these are deliberately
+
+
+
+
+
+
+
+
 broad candidates, not strict concrete-catalyst selections. Exclusions contain no
+
+
+
+
+
+
+
+
 prior clear explanation. Same known week/old broad rubric, not independent recall
+
+
+
+
+
+
+
+
 or concrete-catalyst quality evidence. Original full text/time/hash verified for all
+
+
+
+
+
+
+
+
 46; all 63 prior source identities accounted for; 17 offline tests passed.
+
+
+
+
+
+
+
+
 No backend/model selected or called, inference cost/time not measured. Existing
+
+
+
+
+
+
+
+
 worldviews, judge outputs and publications unchanged. Next: review candidates, then
+
+
+
+
+
+
+
+
 separately selected backend/model for minimal include/exclude/uncertain extraction.
+
+
+
+
+
+
+
+
 [Full candidates and exclusions](../worldview_judge/results/gold/gold_evidence_candidates_aug24_30_20261026_v1/prepared/REPORT.md),
+
+
+
+
+
+
+
+
 [validation](../worldview_judge/results/gold/gold_evidence_candidates_aug24_30_20261026_v1/validation.json).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-25 23:25 UTC — Aug-24–30 cached semantic-dedup coverage limitation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Read-only audit for a requested all-Market-Feed semantic-repeat count found the
+
+
+
+
+
+
+
+
 original Gold backfill covers 767 routed sources/302 selected dedup targets,
+
+
+
+
+
+
+
+
 not all 4,459 archived messages in Aug 24–30, 2026 UTC. All 302 dedup records
+
+
+
+
+
+
+
+
 have empty earlier_ids; cached final main/review payloads likewise supply zero
+
+
+
+
+
+
+
+
 earlier comparison records (341 target occurrences). Results: 298 new, four
+
+
+
+
+
+
+
+
 failed on Invalid earlier reference. Zero recorded repeats is not evidence of
+
+
+
+
+
+
+
+
 zero semantic duplicates; this cache cannot estimate the requested count.
+
+
+
+
+
+
+
+
 No fresh inference, publication or service action. Next step: explicitly selected
+
+
+
+
+
+
+
+
 backend for a separately scoped all-source comparison, retaining new facts.
+
+
+
+
+
+
+
+
 Evidence: [dedup records](../research/headline_judging/gold/gold_story_v2_aug03_latest_fp8_20261022/new_weeks/run/weeks/20260824T000000/dedup.jsonl)
+
+
+
+
+
+
+
+
 and referenced cached tasks under that run's batches/ directory. Original evidence unchanged.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 19:37 UTC — Pattern repairs against existing Gold annotations
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Compared original saved pattern baseline with corrected v1 (patterns-r3/rule-v1.2),
+
+
+
+
+
+
+
+
 using existing annotations only; no new LLM/backend calls. On 242 reviewed Aug-3–Oct-19
+
+
+
+
+
+
+
+
 sources, selected positives improve 76→107 of 113, clear negatives 12→0, borderline
+
+
+
+
+
+
+
+
 10→9. On the 63-source Aug-24–30 Gold inventory, clear explanations improve 7→12
+
+
+
+
+
+
+
+
 of 12, with no annotated negative/borderline selected after correction. These are
+
+
+
+
+
+
+
+
 known cases used to repair rules, not independent precision/recall estimates;
+
+
+
+
+
+
+
+
 original annotations and evidence remain unchanged.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Full-window v1 returns 126 sources; the above reviewed subsets do not label every
+
+
+
+
+
+
+
+
 one. Background v2 pins the unchanged partial updated-judge extraction (10 explained
+
+
+
+
+
+
+
+
 sources, 14 unresolved original sources) and reports gaps outside Aug-24–30. No
+
+
+
+
+
+
+
+
 model work was resumed, no judge classifications/publications replaced. 109 relevant
+
+
+
+
+
+
+
+
 offline tests passed. Public background version labels are independent of internal
+
+
+
+
+
+
+
+
 judge protocol version. [Counts, source comparisons and responses](../research/reviews/gold/background_versions_pattern_fixes_20261024_r3/REPORT.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 19:13 UTC — Gold joint judge/background metadata week pilot (partial)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tested the new `worldview-story-judge-v2.5-background-v1` schema for Aug 24–30 UTC:
+
+
+
+
+
+
+
+
 274 cached judge units plus 34 archive controls, covering all 63 Gold-pattern source
+
+
+
+
+
+
+
+
 messages (308 units/404 packet-expanded sources). Compared with frozen v2_glm53_low
+
+
+
+
+
+
+
+
 selection/dedup and the pattern retriever. User explicitly chose zcode_cli/GLM-5.3
+
+
+
+
+
+
+
+
 Low; 8 workers, batches of 20, fixed-system layout, 32,768 output cap, one main and
+
+
+
+
+
+
+
+
 one failed-only semantic review. October-12 worldview is explicitly retrospective.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Made 16 main + 10 review requests in 335.356s; one HTTP-200 review response had
+
+
+
+
+
+
+
+
 incomplete/invalid JSON. Stopped without fallback/retry. Run remains stopped_on_failure.
+
+
+
+
+
+
+
+
 Offline audit only: 299/308 valid ordinary judgments, 9 pending; 390/404 source
+
+
+
+
+
+
+
+
 metadata records valid, 3 units unresolved. Metadata available for 61/63 Gold sources.
+
+
+
+
+
+
+
+
 Pre-recorded manual review: 12 clear explanations. Metadata returned 10/10 clear
+
+
+
+
+
+
+
+
 positives (83.3% recall including unresolved), versus patterns' 7 clear/9 returned
+
+
+
+
+
+
+
+
 (58.3%). One technical buying-momentum miss; one clear omission blocked by failed
+
+
+
+
+
+
+
+
 JSON. Aug-28 digest included, price-only 1/2/3% updates and Gold Fields excluded.
+
+
+
+
+
+
+
+
 Quotes/offsets were manually checked; one cause quote is unnecessarily broad.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Important negative finding: 166/265 comparable completed judgments changed strength,
+
+
+
+
+
+
+
+
 direction or impact kind. Old run used legacy layout; this pilot uses current fixed
+
+
+
+
+
+
+
+
 layout/new weekly batching, so drift is not attributable solely to metadata. Do not
+
+
+
+
+
+
+
+
 promote classifications. Keep metadata validation independent of materiality failures;
+
+
+
+
+
+
+
+
 prefer metadata-only sidecars for enriching an accepted cache. No new requests in
+
+
+
+
+
+
+
+
 offline recovery, no publication/services. Cost unreported (subscription quota).
+
+
+
+
+
+
+
+
 109 offline tests passed. Frozen bundle `gold-story-v25-background-v1` preserved;
+
+
+
+
+
+
+
+
 next requests need a separately authorized run, not an implicit retry. [Report and
+
+
+
+
+
+
+
+
 evidence](../worldview_judge/results/gold/background_metadata_aug24_30_glm53_low_v1/REPORT.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 18:55 UTC — Reuse of cached GLM judgments for Gold background
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Inspected source_messages/reason/evidence/impact_kind/evidence_role in the verified
+
+
+
+
+
+
+
+
 `v2_glm53_low` snapshot for the same Aug 3–Oct 19 period; no new inference or tool
+
+
+
+
+
+
+
+
 changes. Cached reasons recover useful explanations missed by raw patterns and flag
+
+
+
+
+
+
+
+
 some cause-free quotes. Labels alone are insufficient: the desired Aug-28 digest is
+
+
+
+
+
+
+
+
 context/low with empty evidence, price-only updates are market_reaction, and one
+
+
+
+
+
+
+
+
 clear CPI attribution is fundamental/high. No dedicated explained-price-move field.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 On the prior 227-source manually reviewed GLM subset, reaction minus explicit
+
+
+
+
+
+
+
+
 cause-free reason prose returned 128 (85 clear positives, 22 negatives, 21 borderline),
+
+
+
+
+
+
+
+
 versus current patterns' 83 (66/8/9). Recall improves 64.1%→82.5% within that reviewed
+
+
+
+
+
+
+
+
 subset, but clear-positive share falls 79.5%→66.4%; not independent evaluation or
+
+
+
+
+
+
+
+
 an implementation improvement. Recommend cache as a candidate/source index, verify
+
+
+
+
+
+
+
+
 attribution in original text and retain all materiality/impact kinds and pending.
+
+
+
+
+
+
+
+
 Cached Oct-22/23 judgments with Oct-12 worldview remain retrospective, not historically
+
+
+
+
+
+
+
+
 available at earlier as_of. The existing 113 reviewed positives are directly reusable
+
+
+
+
+
+
+
+
 research evidence. [Analysis and examples](../research/reviews/gold/judge_cache_background_reuse_20261024_v1/FINDINGS.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 17:31 UTC — Gold background pattern-v1 manual validation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Question: does `get_asset_background` retrieve explained Gold price moves while
+
+
+
+
+
+
+
+
 excluding price-only reports? Queried the existing MCP for GC1!/marketfeed,
+
+
+
+
+
+
+
+
 2026-08-03 through 2026-10-19 inclusive, as_of 2026-10-20 exclusive. Pattern-v1
+
+
+
+
+
+
+
+
 returned 98 sources in 1.331s with complete archive coverage. Manual review covered
+
+
+
+
+
+
+
+
 all 98 selections plus 144 excluded Gold-mention sources in the hash-verified cached
+
+
+
+
+
+
+
+
 `v2_glm53_low` snapshot (GLM-5.3 Low, retrospective fixed Gold full-v2 worldview;
+
+
+
+
+
+
+
+
 all materiality levels/pending, original source messages expanded from groups).
+
+
+
+
+
+
+
+
 No candidate revision, new backend/model requests, Telegram fetches or service work.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Selections: 76 clear background, 12 false positives, 10 borderline. Excluded GLM
+
+
+
+
+
+
+
+
 comparison: 37 clear omissions, 84 correct exclusions, 23 borderline. Clear-positive
+
+
+
+
+
+
+
+
 source recall within the reviewed GLM subset was 66/103=64.1%; not archive-wide
+
+
+
+
+
+
+
+
 recall (275 other excluded Gold-pattern sources were not reviewed). GLM materiality
+
+
+
+
+
+
+
+
 was a sampling aid, not relevance ground truth. Reserve/ETF/company changes,
+
+
+
+
+
+
+
+
 forecasts and cross-asset word leakage cause false positives; missing wording and
+
+
+
+
+
+
+
+
 incorrect U.S. sentence breaks cause omissions. Preserve this baseline and revise
+
+
+
+
+
+
+
+
 patterns separately; retrieval quality is not yet sufficient as a clean selector.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Live UTC/as_of/inclusive-boundary and verbatim-span checks passed; current local
+
+
+
+
+
+
+
+
 output equals the captured live response. All 30 focused background tests passed.
+
+
+
+
+
+
+
+
 113 clear positives are saved as a manually curated research set, not published.
+
+
+
+
+
+
+
+
 No new paid inference cost; later judgment/worldview availability was not treated
+
+
+
+
+
+
+
+
 as historical availability. Full report, labels, counts, provenance and repeatable
+
+
+
+
+
+
+
+
 checks: [validation evidence](../research/reviews/gold/asset_background_20261024_aug03_oct19_v1/VALIDATION_REPORT.txt).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 15:01 UTC — GLM native SSE repair and cached Gold continuation
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Captured truncated stream fails realCLI offline replay; synthetic completedsuffix succeeds. First synthetic credential fixture invalid/inconclusive, correctedfixture0providerrequests. Remote disconnect cause unknown. Native receiver passed user-authorized Aug3 08UTC wind continuation; fullGold study inprogress, not a completed reliability/alpha test.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 [Evidence/currentrun](../../../202607_algo_llm/agent-loop/wind_gate/CURRENT_RESEARCH_RUN.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Material research milestones, findings and decisions for this project, newest first.
+
+
+
+
+
+
+
+
 Operational changes belong in [CHANGELOG.md](CHANGELOG.md).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 2026-10-24 07:11 UTC — Research archive organization (initial record)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Established a shared archive for worldview construction, headline judging,
+
+
+
+
+
+
+
+
 LLM benchmarks, reviews, migration audits and MCP checks, plus the major workflow.
+
+
+
+
+
+
+
+
 The [folder guide](../research/README.md) describes the layout and the
+
+
+
+
+
+
+
+
 [path index](../research/index.json) maps old locations to current ones.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Decision: preserve original evidence, prompts, model responses and checkpoints;
+
+
+
+
+
+
+
+
 keep accepted artifacts and published datasets in their dedicated folders.
+
+
+
+
+
+
+
+
 Archived execution paths remain historical provenance. This was an organization
+
+
+
+
+
+
+
+
 milestone, with no new inference, model comparison or classification-quality finding.
+
+
+
+
+
+
+
+
 Future research entries will link detailed run evidence rather than duplicate it.
+
+
+
+
+
+
+
+
 ## 2026-11-16T07:06:45Z — Gold v2.9.16 semantic story discovery and assignment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Sonnet 5.5 Low via Relay, batch cap 20. All 246 Highs entered discovery. Recovered the first batch's story from retained Sonnet output after a seed-list size rejection and merged four overlapping proposals. Fourteen reviewed stories carry archive keyword groups. Assignment classified 5,338 topic-shortlisted rows and recorded 2,577 without a topic shortlist. 3,201 rows received a story, including 224 Highs, and 2,137 were judged no-match by the story classifier. No technical unresolved. Discovery used 19 calls and assignment 281. Verified shared China trade-war, BofA Gold positioning and Warsh succession tags. The new MCP function returned the earlier BofA and Warsh judged reports and cutoff-eligible archive candidates. Published only the derived story collection. [Reviewed registry](../research/reviews/gold/story_collection_2916_sonnet55_20261116_v1/discovery_reviewed.json) · [Assignment counts](../research/reviews/gold/story_collection_2916_sonnet55_20261116_v1/assignment_summary.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T10:41:17Z — Gold v2.9.16 full-text archive retrieval benchmark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 The FTS5 index included 368,166 eligible MarketFeed originals. Indexed and scan results were identical for all 246 Highs at 21 days and 11 selected Highs at 90 days. The full run took 1.415 s indexed versus 10.961 s by scan. The 90-day sample took 0.304 s indexed, 0.107 s cached and 8.257 s by scan. Six judged-anchor and two unjudged-anchor top-five checks passed, as did the explicit exclusion and cutoff assertions. A separate October 14 phrase-group check found both earlier China restatements before the third report's timestamp. No model or fetch calls. Embeddings were outside this first-stage benchmark. [Benchmark](../research/reviews/gold/story_archive_fts_benchmark_20261116_v1/results.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T11:12:12Z — Gold one-week Qwen3 embedding and GPU concurrency pilot
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Oct 20–26, 2025 UTC, exact published Gold Judge v2.9.16 and frozen shared-loader inventory. 5,051 originals checked, 914 excluded, 4,137 eligible archive texts and 15 High queries embedded through the existing LM Studio Qwen3-Embedding-0.6B Q8_0 endpoint. All 173 archive batches finished in 353 seconds with eight concurrent requests, followed by the 15-query batch. Same 192-headline sample took 16.57 seconds serial, 17.60 with four, 16.95 with eight. Windows counters showed the LM Studio process executing CUDA work on three adapters. The service reported one loaded embedding instance and a queue, with no measurable throughput gain from request concurrency. In 84 pooled blind-reviewed pairs, keyword/embedding/hybrid found direct matches for 8/9/9 anchors and returned 0/18/17 unrelated hits. Both dense arms recovered the earlier Trump–Putin meeting cancellation for the Russia-strike anchor, but hybrid tied keyword on the 25 reference-pair set (22 each). Keep the keyword path as default. No generative model calls, live MCP or Wind changes. [Timing](../research/reviews/gold/story_embedding_qwen3_lmstudio_week_20261116_v1/timings.json) · [Review scores](../research/reviews/gold/story_embedding_qwen3_lmstudio_week_20261116_v1/evaluation.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T11:26:18Z — Screened Qwen story tool v1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 The in-process MCP audit searched the 4,137 frozen October 20–26 vectors for all 15 High anchors and applied development rules to the nearest 32 candidates. In the previously blind-reviewed pool its top-five outputs contained 26 direct links, six background items, and zero unrelated hits. Recovered 22/25 reference pairs and matched all seven reference anchors, while keeping the Trump–Putin cancellation link for High 810574. BofA allocation 809178 remained background. Verified per-anchor publication cutoffs, partial coverage, strict availability, and zero query calls for the 15 imported High vectors. [Audit](../research/reviews/gold/story_embedding_qwen3_lmstudio_week_20261116_v1/embedding_tool_v1_audit.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T12:30:28Z — Gold three-week Qwen story retrieval holdout
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Gold Judge v2.9.16, 52 Highs across Dec 29–Jan 4, Jan 26–Feb 1, and Feb 16–20 UTC. Frozen 21-day history union contained 39,082 eligible MarketFeed headlines of 48,089 originals. The two existing LM Studio Qwen3-Embedding-0.6B Q8_0 instances agreed on the seed vectors and encoded 815 archive batches in 544 seconds with four concurrent jobs. Blind-reviewed 154 pooled source pairs. Embeddings found 56/65 references in their top 32 versus 36/65 for lexical overlap under the same scope. With the frozen v1 screen, embedding and lexical top fives retained 12 and 5 references, respectively, with zero unrelated returns in both arms. Current keyword tool returned 28 references, direct links for 25 Highs, and 29 unrelated results. Screened embeddings returned direct links for eight Highs and found two direct pairs absent from the keyword baseline, with many more losses. The frozen screen rejects 52 of 65 references in isolation, including entire Korea tariff and IEEPA case families. Keep keywords as the default and improve the relevance screen before testing Wind integration. No generative calls or live index changes. [Holdout results](../research/reviews/gold/story_embedding_qwen3_holdout_20261116_v1/evaluation.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T13:05:10Z — Gold story screen v2 fresh-week experiment completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Frozen v2 was evaluated offline on November 17–23 and February 9–15 UTC, with 22 High anchors and a separate Medium Warsh diagnostic. LM Studio Qwen3-Embedding-0.6B Q8_0 embedded 17,336 added archive texts in 1,361 seconds and 23 queries. February reused the prior archive vectors. Verified all 38 pooled review pairs against the 21-day publication cutoff. Current keyword / lexical v2 / embedding v2 found 8/9/12 of 31 reference pairs in the top five, direct links for 5/6/9 Highs, and 5/0/0 unrelated items. Raw lexical and Qwen top-32 recall were 18/31 and 26/31. November drove the gains (5 versus 1 known pair and six versus one High with direct evidence). February tied on seven known pairs and the keyword arm supported four Highs versus three for each v2 arm. Warsh diagnostic recovered 877870, 877896, and the official announcement via 878135. Keep the active keyword default given the small and uneven fresh sample. No production, Wind, or generative model changes. [Fresh results](../research/reviews/gold/story_embedding_screen_v2_20261116_v1/fresh_summary.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T12:48:07Z — Story relevance screen v2 development and February checkpoint
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Frozen experimental v2 event screen passed 16 synthetic checks. On previously reviewed development weeks, Qwen v2 returned 54/65 reference pairs and direct links for 27/52 anchors, versus 12/65 and 8/52 with the Qwen v1 screen. Against frozen February 9–15 dates, all three arms recovered 7/19 references. Current keywords had direct evidence for four Highs and each v2 arm had evidence for three, with no unrelated results in the small February review. Separately, the Medium Warsh recap's dense shortlist recovered the original Jan 30 preparations and an official announcement report. November embedding remains active through the one loaded LM Studio Qwen instance; 4,800/17,336 archive rows and all 23 fresh queries saved. No Wind or live MCP changes. [Development results](../research/reviews/gold/story_embedding_screen_v2_20261116_v1/dev/results.json) · [February results](../research/reviews/gold/story_embedding_screen_v2_20261116_v1/feb/results.json).
+
+
+
+
+
+
+
+
 ## 2026-11-16T15:29:06Z — Full vector coverage for the October 21 Wind request
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Extended the live Qwen v1 index to Sep 22–Oct 26 inclusive UTC: 18,616 new eligible vectors via LM Studio in 1,515 seconds and 4,137 reused. Repeated the exact 16-High request at Oct 21 07:55 UTC, verifying complete 21-day coverage and no post-cutoff reports. The only change in embedding report IDs was retrieval of BofA's Oct 14 original, 803730, for Oct 20 anchor 809219. The China 155% search still returned three later in-cutoff repeats and omitted the earlier 100% event phase. The Supreme Court anchor still returned no supported matches. The rules view preserved seven linked anchors and the original material clocks. [Live comparison](../research/reviews/gold/story_embedding_observer_oct21_extended_20261116_v1/live_comparison.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T20:49:08Z — Gold embedding coverage extension completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Published 159,133 eligible MarketFeed vectors covering Sep 22, 2025 through Jun 19, 2026 inclusive UTC, including all 72,395 eligible rows for the Feb 21–Jun 19 continuation. Qwen encoded 78,797 fresh unique texts across 1,642 batches in 6,822 seconds. The live index and matching prior checkpoints supplied the rest. Verified live MCP on Highs 954995 and 969949, both with complete lookbacks and earlier reports. [Completion manifest](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/complete.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-16T18:56:28Z — Gold embedding coverage extension started
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Requested Feb 21–Jun 19, 2026 UTC contains 72,395 eligible MarketFeed originals. The live index uses one contiguous range, so the run freezes Sep 22, 2025 through Jun 19, 2026 inclusive, with 159,133 eligible rows. Reuses 22,753 live vectors and matching prior Qwen checkpoints. Computes 78,797 unique texts with 12 parallel 48-text requests against the loaded LM Studio instance, prioritizing the requested dates. Checkpoints validated batches and publishes the full index after encoding. [Run plan](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/plan.json) · [Progress](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/archive_batches_progress.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-17 — Live Gold embedding audit of 20 random continuation Highs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Sampled 20 of 801 Highs with seed 20261117 from source-ID order, using each headline's publication as cutoff. All had complete 21-day vector coverage and returned evidence respected the cutoff. Embeddings returned one report each for three anchors. Manual review found two same-event reports and one recurring alert likely from a different launch. The rules timeline returned no linked story in this sample. Raw embedding shortlists contained clear filtered-out evidence for the tariff refund, PPI, Ras Laffan, and 15-point proposal anchors. Eighteen sample rows carried the geopolitical haven topic. No exhaustive recall estimate was made. [MCP responses](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/sample20/lookup.json) · [Raw shortlists](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/sample20/shortlists.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-17 — Embedding screen v1.2 replay
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Compared v1.1 and v1.2 on identical top-32 shortlists for the 20 audited continuation Highs and a fresh stratified sample of 24, eight each from macro, tariff policy and geopolitics (seed 20261118). The revised screen recovered all four targeted misses, with Ras Laffan as background, and removed the cross-day alert link. In the fresh sample both versions returned the same six reviewed reports for two Highs. All fresh lookbacks were complete and returned evidence respected the cutoff. Thirteen focused tests passed. No index rebuild or generative inference. The fresh sample confirms equal output on these 24, and does not establish wider recall gains. [Audit comparison](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/sample20/audit20_comparison_v12.json) · [Fresh replay](../research/reviews/gold/story_embedding_feb_jun_20261116_v1/sample20/fresh24_v12.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-19 — Cross-dataset deterministic story history validated offline
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Created two immutable history collections. GLM uses Oct 10, 2025–Feb 20, 2026, Feb 21–Jun 19 and Jun 20–Oct 19. Terra uses the same first two periods plus its June-period judgments, explicitly marking mixed-model history. Exact Judge manifests and topic aliases are pinned. Production replay of all June Highs returned 15 linked GLM and one linked Terra, equal to prior counts. June 20 Hormuz anchors remain unlinked because existing rules do not identify those events. Synthetic boundary regression confirms an earlier dataset supplies reports and event clocks for a current anchor, while predecessor IDs remain unknown as current anchors. Fifteen focused tests passed. No model calls; live use awaits operator MCP restart. [Collections registry](../config/judge_story_history.json) · [Verification](../research/reviews/gold/story_history_collections_20261119_v1/verification.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-19 — June 20 embedding and Sonnet relationship pilot prepared
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 User selected Sonnet 5.5 Low via Relay to assess specific-event and broader story relationships for three GLM and eight Terra June 20 High selections. Frozen shared-loader evidence and active settings in a separate pilot. Preparation is blocked because the configured LM Studio Qwen embedding instance is unloaded. No Sonnet requests sent. The lms status command unexpectedly reported starting the local model service; no model was loaded. Asked operator to load Qwen or authorize loading it. Resume the saved pilot once available. [Pilot runner](../research/reviews/gold/story_relationship_pilot_jun20_20261119_v1/pilot.py).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-19 — June 20 Qwen and Sonnet relationship pilot completed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Sonnet 5.5 Low via Relay assessed 320 Qwen top-32 pairs for 10 unique Highs representing 11 GLM/Terra selections. All validated, with no unresolved. Model returned 16 same-event, 244 story-development, 49 background and 11 unrelated relationships. All supported quotes matched original text and candidate publication preceded the anchor. Earlier reopening and shipping developments now appear in the June 20 Hormuz context. Manual review found inconsistent event roles, authority-based confirmation, broad rate-story links and one omitted reference-year qualifier. Useful for context discovery; clock use requires further refinement. Pilot packets remain separate from production. Initial envelope failed before execution; audited continuation corrected pair IDs and completed 16 initial batches plus five corrective requests. [Report](../research/reviews/gold/story_relationship_pilot_jun20_20261119_v1/REPORT.md).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2026-11-19 — Sonnet relationship pilot registered for the unified story tool
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Published the saved pilot for the exact June GLM and Terra datasets through `get_judge_story_context`. All 11 selections return saved context in process. All earlier source times passed publication cutoff checks, pre-anchor requests omitted the pilot, and a nonpilot High retained its deterministic timeline. Results, evidence and manual review are hash-bound, with provisional roles and per-report review notes exposed. Existing deterministic status and clocks remain authoritative. Code reload awaits an operator MCP restart. [Verification](../research/reviews/gold/story_relationship_pilot_jun20_20261119_v1/mcp_publication_verification.json).
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 2026-12-04T12:08:53.103139+00:00 — MX full-history v3 authorized and started
+
+User accepted the small reviewed exclusion gap and requested MX Background from2023-01-01. Explicit latest-tested v3 override (active MXv2 unchanged), fullGLM-5.3Low/ZCode/PythonAPI/sharedRelay8/cap10,batch20. Mandatory parent and both child snapshots:1,240 candidates (1,237MarketTwits/3MarketFeed),789 exact compatible v3 judgments reused,451newMT sources. Existing universalchild1.4/reuse1.1/recovery unchanged; finite orchestration script seals childprotocols and own hash, sequentialsourcephases. Shared loaders freeze accepted source-specific policy, originals and exclusions. End-exclusive2026-12-04T12:06:23Z; MTcacheends2026-12-02T11:53:26Z, MFcurrentDec4; no acquisition or full-history-completeness claim.7existing v3tests pass. No prompt edits, semantic overrides, default/published changes, service management or other-asset changes. [Plan](../research/background_selection/mx/full_v3_20230101_20261204/plan.json).
+
+## 2026-12-04T12:14:35.991801Z — MX full-history v3 completed:97selected/1240judged
+
+2023-01-01–2026-12-04T12:06:23Z local cached scope. MarketTwits1237(96include/29uncertain/1112exclude), MarketFeed3(1include/2exclude); total97include/29uncertain/1114exclude,0pending.789priorv3rows exactly unchanged;451new→44include/10uncertain/397exclude. Selected byyear2023:16,2024:28,2025:23,2026:30; no claim of independent events or exhaustive raw-source coverage. MTrawcacheends2026-12-02T11:53:26Z, MFcurrentDec4. No acquisition performed. FullGLM-5.3Low/ZCode/PythonAPI/sharedRelay:28HTTP200 requests (23initial incl validatedseed+5correction);82technicalpending from initial phase resolved automatically. Modelspan250.55s(~4.2min); reported60198prompt/41472cachedinput/27950completiontokens,currencycostunreported(subscription). Wire28requests allowlist numericID/fulloriginaltext only verified, all1240originals/IDs and frozen snapshots/outputhashes validated.7existingv3tests pass. First controller omitted requiredCLIinstrument and failed before child/APIstart; audited controller1.1 preserves originalplan/script and all frozenchildren. No uncertain-delivery replay, prompt/default/publication/service changes. ActiveMXdefault remainsv2; user-authorizedv3override for this run. Counts are model decisions, not a clean quality-acceptance claim; known v3 boundaries retained. [Completion](../research/background_selection/mx/full_v3_20230101_20261204/completion.json) · [Verification](../research/background_selection/mx/full_v3_20230101_20261204/final_verification.json) · [Selected97originals](../research/background_selection/mx/full_v3_20230101_20261204/SELECTED_HEADLINES.txt).
+## 2026-12-04T15:41:11Z — Shared RU/EN normalized-message storage review
+
+Inspected live archive schema read-only, storage/upsert and download-completion hooks, shared loaders, English noun/inflection rules and Gold FTS. No bilingual normalized-text store exists. Recommend versioned `message_search_text` in the master SQLite database, independent pending/readiness state, eligible-history backfill and incremental post-filter processing; reconcile newly eligible historical IDs after policy changes. Same-text eligibility changes need coverage reconciliation rather than morphology recomputation. Full English verb lemmatization remains an unimplemented design choice. [Architecture note](knowledge/worldview_observed_strength_evidence.md). No inference, migrations, production edits, packages or service actions; only journal notes updated.
+
+
+
+## 2026-12-04T15:47:41.796552+00:00 — BTC Background → worldview macro coverage audit
+
+Targeted four v2 cutoffs Mar/Jul/Nov2024 and Mar2025; all783 overlapping-window originals exactly match frozen payload/Background records, no input losses. Feb28report490960 reached both early windows; Fed expectations preserved insideETFmechanism, not a separately retrievable macroprocess. Earlier chat example overstated actualFedcausality: original mixes current+7.2% with forward support. Mar shared-attribution audit contradicts forecast-stagegap; Jul draft implicitly asks macro-alone attribution despite prompt allowingshared. Jun17report505872 hawkishFOMC/outflows retained but flow-onlysupport fails standalone target-response gate; laterSepcut/+6% andFebCPI/-2.3% produceactualFed/macrotopics. Distinguish contract gap from inconsistent modelapplication and narrow historical evidence. Recommend versioned qualified upstreamdependencies plus retrieval fromsupportedsubtopics, not forced macrostandalones or broadmacroclaims. NoLLM/prompts/defaults/publication/servicechanges. [Report](../research/background_reviews/btc_worldview_macro_coverage_20261204_v1/REPORT.md) · [Evidence](../research/background_reviews/btc_worldview_macro_coverage_20261204_v1/evidence.json).
+
+
+## 2026-12-04T16:40:44.526942+00:00 — BTC MarketTwits versus MarketFeed, November source audit
+
+Read all147MT/175MF eligible direct-BTCposts Nov1–Dec1exclusive through sharedloader; raw172/227, excluded25MTcontent and42MFdigest+10MFduplicate. MT adds differentiated spot/futures commentary391655, aggregate miner-AIdisposal393998, reportedAbraxas>$1bn394343, CoinbasePremium394736 andhashrate394674; some explanatoryIPOrotation earlier393444thanMF1079922. These are editorialcandidates, notLLMresults/verifiedpricecauses. MF alreadyhascleartech/inflation/yield/ETF-priceexplanations; sharedpurchase/access/flowepisodes overlap andupdatedamountsmustnotbesummed. Recommend boundedsecond-sourceBTCtest, noautomatic fullhistory/publication. NoLLM/downloads/settings/serviceschanges. [Report](../research/background_reviews/btc_markettwits_vs_marketfeed_202611_20261204_v1/REPORT.md).
+
+
+## 2026-12-04T16:50:38.731376+00:00 — BTC explained-move source comparison,24sampledweeks2023–2026
+
+Sharedloaderfrozenexports1217MT/960MFdirectBTCposts;24purposiveweeks,16calendarspread+8eventchecks. Read118MTcausal-navigationoriginals plus targetedmovement-onlyscreen andMFcounterparts;10exactcomparisons saved,noexhaustiveprecision/recallclaim. MTJan14,2024GBTC/FTXselloff271983 precedesfullerMFJan22,480428; MTJul14,2026CPIrally377714 addsdirectlinkmissingeligibleMF (relatedJul15digestexcluded). MTJan15,2026Hayes354866 addsretrospectivedollarliquidityattribution,weakeventspecificity. MFalreadyclearerDeepSeek/techandApr2026Iran explanations; severalotherMTcasesaretime-only/forecasts/amplifiers. SavedMF364033/998031/1083290availablebutexcludedasgenericmacro: sourcecoverageandsemanticselectiondistinct. NoLLM/downloads/settings/publications/serviceschanges. [Report](../research/background_reviews/btc_explained_moves_weekly_sources_20261204_v1/REPORT.md) · [Originalcomparisons](../research/background_reviews/btc_explained_moves_weekly_sources_20261204_v1/comparisons.json).
+
+
+## 2026-12-06T17:21:09.434883+00:00 — BTC v2 eleven-cutoff Judge series prepared offline
+
+User requested preparation only. Exact accepted `universal-worldview-v2` snapshot preferences bind eleven contiguous UTC headline segments from 2023-07-01 through 2026-12-06T17:00:56.758306Z exclusive (frozen continuous MarketFeed archive coverage; final day partial). Shared-reader digest/duplicate eligibility:667,641 inspected,553,444 eligible,114,197 excluded;66,855 keyword/direct-BTC matches and486,589 unmatched. Conservative v3 literals/original typed regex, full originals and normalized inputs/compiled rules/policy provenance frozen.189 compact weekly Background prefixes;3,433 planned batch20 initial requests. BTC Judge v1.0/seven fields/GLM-5.3 Low/Relay/recovery unchanged; all66,855 checkpoints untouched,0accepted,0modelcalls. Each pair frozen through standard job.prepare; exact standing BTC v7.1 workflow restored afterward, other instruments/publication unaffected. Actual worldview/Background availability remains2026; no pre-first-cutoff look-ahead.
+
+20focused offline tests pass. All11settings/runtime/input hash seals, unique original IDs/texts, dated bindings, exact historical Background prefix contents, metadata-free semantic references and payload limits verified (largest initial sources envelope15,135/50,000bytes). Preparation-only restoration resource-pruning issue fixed and recovered from append-only settings journal; first valid run preserved. One concurrent source-refresh interruption preserved under failed_preparations with a receipt, then retried saved selected originals without a checkpoint/APIcall. Frozen launcher runtimes unchanged. These are preparation checks, not model quality evidence. No inference, MCP publication, Wind or service actions. [Report](../worldview_judge/results/btc/btc_judge_v1_worldv2_dated_series_20261206_v1/REPORT.md) · [Plan](../worldview_judge/results/btc/btc_judge_v1_worldv2_dated_series_20261206_v1/plan.json) · [Verification](../worldview_judge/results/btc/btc_judge_v1_worldv2_dated_series_20261206_v1/verification.json) · [Readiness](../worldview_judge/results/btc/btc_judge_v1_worldv2_dated_series_20261206_v1/readiness.json) · [Ordered future commands](../worldview_judge/results/btc/btc_judge_v1_worldv2_dated_series_20261206_v1/execution_plan.json).
+
+
+## 2026-12-06T18:11:16.197569+00:00 — BTC v2 keyword-volume relevance audit: overbroad admissions
+
+User questioned66,855prepared candidates; inspection confirms MarketFeed-only channel-1001263412188 and correct frozen matcher/eligibility, but scope is not enforced by topic prose.6,642direct Bitcoin/crypto fallback matches;60,213topic-only(90.1%). Broad macro/mixed-risk topics39,640 and geopolitics/trade13,157; deduplicated union52,394(78.4%). Illustrative scope errors:Dutch retail sales482966 via macro tag; Bessent/Japan deregulation814435 via standalone surname in Bitcoin reserves; Quantinuum IPO969495 viaNasdaq; WSJ/Khamenei website897824 viaWallStreet in equity beta; TokyoCPI1086037 viaCPI inFed. Valid indirect monetary/market drivers must remain eligible.
+
+Frozen in-memory trigger diagnostics:baremacro accounts for1,074topic matches/1,072whole admissions; bareBessent/RUagency terms956reserve-topic matches/764whole admissions; bareWallStreet145equity-topic matches/130whole admissions. These are dependency counts, not automatic irrelevance grades. Recommend a separately versioned scoped retrieval companion and recall tests before inference; preserve accepted v2worldviews/Judgeprompt, directBTCroute and material macro/reversal paths withoutBTCwords. No rules/settings/cohort/published data changed,0LLMcalls. Original preparation technical checks remain valid; new RELEVANCE_REVIEW.json records that technical readiness is not relevance acceptance. [Report](../research/reviews/btc/v2_judge_keyword_volume_20261206_v1/REPORT.md) · [Counts/rules/samples](../research/reviews/btc/v2_judge_keyword_volume_20261206_v1/audit.json).
+
+
+## 2026-12-06T18:37:31.117685+00:00 — Gold Judge count comparison corrects BTC volume inference
+
+Read-only published MarketFeed v2.9.16 manifests/rows verified:33,281unique saved Goldjudgments across2025-10-10–2026-10-19,1,815High;69digest exclusions separately recorded. Identical2025-10-20–2026-10-20exclusive scope:Gold32,452/BTCprepared31,643. Oct20–Feb20exclusive6904/10979; Feb20–Jun20exclusive13130/8008; Jun20–Oct20exclusive12418/12656. BTC66,855spansJuly2023–December2026, so total size alone is insufficient evidence of overkill. Narrow prior concern to demonstrated keyword scope errors;90.1%topic-only is not an irrelevance estimate. No Gold topic-quality audit or new processing. [Comparison](../research/reviews/btc/v2_judge_keyword_volume_20261206_v1/gold_comparison.json).
+
+
+## 2026-12-06T19:01:12.132339+00:00 — BTC direct-fallback-only v2 Judge processing started
+
+User explicitly requested only the6,642direct Bitcoin/crypto fallback matches. New experiment preserves all66,855parent inputs untouched and restricts eleven dated v2 child runs to exact saved direct_asset_match=true IDs; no topic-only admission. MarketFeed only, UTC2023-07-01–2026-12-06T17:00:56.758306Z exclusive. New mandatory child snapshots inherit currently selected BTC v1.0/seven-field prompt, GLM-5.3Low/ZCode/Relay, batch20/adaptive8-cap10/PythonAPI/recovery; current frozen no-progress setting3600s. Full originals/normalizer identity and all189weeklyBackground/reference prefix bytes equal the parent.424plannedinitialbatches; all6,642IDs/texts/routing validated.25focused subset/context/aggregate/eligibility tests pass. Standing BTC v7.1 selection restored after each preparation.
+
+Finite sealed series controller PID85256 started2026-12-06T19:00:03.779980Z; each binding uses standard job.resume and its real validated seed before followers. Existing frozen runner performs local recovery and bounded unresolved corrections, preserving held/uncertain deliveries and consumed budgets. Each completed pool is exported using its frozen BTC exporter; final local aggregate preserves seven-field judgments and separate dated/model provenance. No MCP publication, Wind, services or backend fallback authorized. ETA1.5–3h from prior2,227source24m25s run, with extra weekly/seed/sharedcapacity uncertainty. [Authorization](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/AUTHORIZATION.json) · [Plan](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/plan.json) · [Launch](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/launch.json) · [Controller state](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/execution_state.json) · [Controller](../worldview_judge/btc_direct_subset_series_v1.py).
+
+
+## 2026-12-06T21:25:54.989910+00:00 — BTC direct6,642 Judge series completed with20request-rejection holds
+
+Read-only status/final export audit:finite controller finished2026-12-06T21:12:23.914456Z(2026-12-07 00:12Istanbul),132.3min after19:00UTC launch. All11datedv2segments finished;6,642accounted as6,568saved judgments+54policyexclusions+20held. Grades190High/1,392Medium/2,452Low/2,435ungraded/99validsemanticpending. All20technicalheld are request-specific provider rejections in February2026binding, preserved without replay;0untouched/technicaleligible/exhausted. Earlier sevensegments and allsubsequent untouched work completed; no backend switch or extra recovery beyond budget. Aggregate manifest and all4datafilehashes verified. Source/prompt/worldview/prefix unchanged, only authorizeddirect-fallback scope. No MCPpublication or Wind. [Completion](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/completion.json) · [Manifest](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/aggregate_dataset/manifest.json) · [Held](../worldview_judge/results/btc/btc_judge_v1_worldv2_direct6642_glm53low_20261206_v1/aggregate_dataset/pending.jsonl).
+
+
+## 2026-12-07T08:10:29.944480Z — Oil Background candidate preparation
+
+MarketFeed only, Brent BRN1! primary with WTI labelled separately. Scope Jan 1, 2023 to Dec 7, 2026 08:09 UTC exclusive. Shared flags retain 606,204 of 727,410 raw posts. Oil v1 original-text keyword screen retains 5,814 candidates in 291 batches. Requires an Oil alias, move wording and driver cue. The prose cues can still match forecasts or unrelated passages. Selection profile v1 requires an actual explained crude price change. Frozen configuration and payload verified. Preparation only per user instruction. Zero model calls. [Summary](../research/background_selection/oil/marketfeed_response_v1_20230101_20261207/processing/summary.json) · [Verification](../research/background_selection/oil/marketfeed_response_v1_20230101_20261207/offline_verification.json).
+
+
+## 2026-12-07T08:14:38.841877Z — Oil keyword audit
+
+Seeded stratified sample of 32 passing headlines gave 6 clear and 3 borderline. Random 18 near misses gave none clear. Targeted sample of 30 identified 9 likely explained moves skipped by movement wording. Trial adds 162 candidates to 5,814 and recovers all nine. Sampled duplicate 592478 loses reversal detail relative to eligible episode report 592439. Diagnostic sampling, zero model calls. [Review](../research/background_selection/oil/marketfeed_response_v1_20230101_20261207/keyword_review_v1/REPORT.md).
+
+
+## 2026-12-07T08:18:14.044503Z — Oil Background candidate filter v2
+
+User approved the reviewed move vocabulary. Scoped MarketFeed configuration v2 adds slump, leap, dip, spike, crash, swing and hit-level wording. Same scope, source flags and selection prompt. Verified 5,814 retained and 162 added, matching the trial exactly. The 5,976 originals contain 1,302,362 characters and 1,313,463 UTF-8 bytes. Preparation only with zero model calls. [Verification](../research/background_selection/oil/marketfeed_response_v2_20230101_20261207/offline_verification.json).
+
+
+## 2026-12-07T08:23:53.559795Z — Oil Background v2 first execution
+
+User authorized the prepared MarketFeed-only run for 5,976 candidates from Jan 1, 2023 to Dec 7, 2026 08:09 UTC exclusive. Frozen universal runner v1.4, shared explained-response v2 and Oil profile v1, expanded candidate profile v2. Full GLM-5.3 Low via ZCode Python API and shared Relay, batch20, validated seed, worker ceiling10 and normal JSON/correction workflow. Run-scoped settings are sealed. The active usage counter could not record an Oil instrument because Oil is absent from the active registry. The runner recorded the warning and continued using frozen settings. [Execution start](../research/background_selection/oil/marketfeed_response_v2_20230101_20261207/execution/started.json).
+
+
+## 2026-12-07T09:23:09.872863Z — Oil Background v2 completed with unresolved sources
+
+All 299 initial batches returned outcomes and 154 corrective batches were recorded. Frozen MarketFeed run resolved 5,735 of 5,976, with 1,697 include, 3,860 exclude and 178 uncertain. Remaining 241 include 80 unknown deliveries, 20 request rejections and 141 without a validated decision after recovery. Verified final output hashes. No publication. [Summary](../research/background_selection/oil/marketfeed_response_v2_20230101_20261207/summary.json) · [Pending](../research/background_selection/oil/marketfeed_response_v2_20230101_20261207/pending.jsonl).
+
+
+## 2026-12-07T20:01:33.207131Z — IXIC Background initial keyword inspection
+
+Planning only. Inspected eligible cached MarketFeed for November 2023–2026 and April 2025 using shared original-only reader compatibility. Exact Composite/IXIC mentions: 0, 0, 1, 11 and 4 respectively. Indicative shorthand move screen: 7, 35, 47, 48 and 64 additional posts, before benchmark and attribution review. Examples 555290 and 829981 pair cash-index context with a reported driver. 1072150 quotes Composite and Nasdaq-100 separately. Generic Nasdaq futures, proxy returns and adjacent equity headlines require branch-local benchmark guards. Recommend explicit identity plus bounded cash-index shorthand, shared explained-response prompt and IXIC profile. No settings or run changes.
+
+
+## 2026-12-07T20:03:54.089222Z — IXIC MarketFeed candidate count
+
+Read-only original-text audit on 606,588 eligible MarketFeed posts, 2023-01-01 through cached 2026-12-07 20:00:42 UTC. Benchmark and price-move screen matched 1,708, of which 38 also match explanation and driver wording (5 explicit Composite and 33 guarded Nasdaq shorthand). Annual 2/6/16/14. A separate six shorthand cases with weaker benchmark evidence include useful apparent explanations such as 753737 and 756466. Recommend 38 primary plus 6 benchmark-review candidates for a first review, with a recall check of the 1,670 benchmark/move matches without these driver terms before treating the narrow screen as sufficient. Lexical counts only. No settings changes or model calls.
+
+
+## 2026-12-07T20:13:28Z - Oil judge keyword workload review
+
+Offline audit of 69,721 frozen MarketFeed candidates across eleven Oil v2 cutoffs identified unqualified Fed/dollar, actor/country, options/positioning and surplus branches. Reconstructed topic sets matched saved selections. Four positioning/surplus qualifications reduce initial batch20 requests from 3,579 to 3,549; a broader trial gives 63,970 headlines and 3,288 requests, but loses relevant CPC, Venezuela barrels, regional de-escalation and policy-expectation reports. Trial not ready for activation. Original-text examples and protected counterexamples documented. No LLM calls or active changes. [Review](../research/reviews/oil/judge_selection_counts_v2_20261207_v1/keyword_review_v1/REPORT.md).
+
+
+## 2026-12-07T20:17:08.418085Z — Nasdaq-100 MarketFeed price comments
+
+User switched target from IXIC to Nasdaq-100. Cached scope from 2023-01-01 through 2026-12-07 20:14:26 UTC. Shared eligible reader found 606,591 MarketFeed posts, 1,618 original-text benchmark/movement matches and 272 with driver cues (165 cash route, 103 futures route, 1 mixed, 3 proxy context for review). Spot review selected 15 source-grounded examples (9 cash, 6 futures); shorthand futures remain labelled. Keyword cues catch timing and unrelated clauses, and 44 near matches were saved for recall audit. No LLM processing or settings change. [Selected originals](../research/background_reviews/ndx_marketfeed_price_comments_20261208_v1/selected_examples.jsonl) · [Shortlist](../research/background_reviews/ndx_marketfeed_price_comments_20261208_v1/review_shortlist.jsonl).
+
+
+## 2026-12-07T20:19:37.834807+00:00 - Oil supply-demand focused judge admission proposal
+
+User requested reducing generic financial triggers. June 2026 USD card excludes Fed as its own factor, despite standalone Fed retrieval. Offline scope probe across frozen 69,721 originals: require existing energy context for broad financial/mixed-macro/sentiment topics, retaining direct fallback and other topics, gives 56,406 messages / 2,908 initial batch20 calls versus 69,721 / 3,579. Savings 13,315 messages and 671 calls; mixed growth-data cards and incomplete context guard require recall checks before activation. Manufacturing-PMI topic retained; tariff/geopolitical scope unchanged. Proposed independent supply/demand/inventory/disruption routes, conditional financial routes, preserved full worldview. No LLM or active changes. [Report](../research/reviews/oil/judge_selection_counts_v2_20261207_v1/demand_supply_focus_v1/REPORT.md).
+
+
+## 2026-12-07T20:23:06.794976Z — Nasdaq-100 MarketFeed Background selection started
+
+User authorized all 1,618 original price-move candidates (272 with driver cues, 1,346 without) from 2023-01-01 through cached 2026-12-07 20:14:26 UTC. Verified exact IDs, timestamps, text/hashes, frozen eligibility and 81 initial batches. Shared explained-response v2 plus Nasdaq-100 profile v1, cash and futures explicitly labelled in reasons. Universal runner v1.4 with GLM-5.3 Low/ZCode Python API/shared Relay, seed and batch20, worker ceiling10 and existing bounded recovery. Scoped frozen settings. [Protocol](../research/background_selection/ndx/marketfeed_response_v1_20230101_20261207/protocol.json).
+
+
+## 2026-12-07T20:33:33.282780Z — Nasdaq-100 MarketFeed Background selection completed
+
+All 1,618 original headlines resolved, with 145 model includes, 1,459 excludes and 14 semantic uncertain. Zero technical pending. Output hashes verified. Of 145 model includes, 136 had driver cues and 9 did not. Spot check included all nine without cues and boundary/exclusion samples. 483955 and 589874 demonstrate valid driver links missed by the lexical cue. 699221 describes positive contributors and the market being held up without a distinct directional NDX move. 675076 places a tariff ruling beside a futures rally and has weaker attribution. Some logged cash/futures reasons express uncertainty or mention the other benchmark, so raw reason-string counts do not establish audited benchmark totals. Saved model decisions preserved. [Summary](../research/background_selection/ndx/marketfeed_response_v1_20230101_20261207/summary.json) · [Decisions](../research/background_selection/ndx/marketfeed_response_v1_20230101_20261207/decisions.jsonl).
+
+
+## 2026-12-07T20:35:39.190794Z — Nasdaq-100 Background editorial validation
+
+Verified all 1,618 IDs, decisions, original text/time hashes and output seals. Read 145 included and 14 uncertain originals, plus seeded 40 exclusions split equally by driver-cue status. Flagged 2 clear includes outside policy and 24 for benchmark, same-move linkage, specificity or compilation review. 119 inclusions had no obvious admission issue on this pass. Likely exclusion misses 464154 and 799420 use reported tech leadership; accepted and rejected generic release/oil-juxtaposition wires show inconsistent treatment. Valid positives without cues include 483955 and 589874. Near wording duplicates preserve source history but should not count as independent episodes. No grade edits, settings or LLM calls. [Review](../research/background_selection/ndx/marketfeed_response_v1_20230101_20261207/manual_validation_v1/review.json) · [Decisions](../research/background_selection/ndx/marketfeed_response_v1_20230101_20261207/decisions.jsonl).
+
+
+## 2026-12-07T20:38:24.122785+00:00 - Oil supply-demand retrieval overlay offline review
+
+Four preserved research iterations, latest oil-supply-demand-overlay-v0.4-offline, narrow original dated-worldview candidates through positive physical/demand/risk/trade routes. 69,721 originals / 3,579 initial calls becomes 28,650 / 1,522 at batch20 (57.5% fewer calls); earlier 56,406 / 2,908 probe superseded as workload recommendation only. Repaired drilling, Houthis shipping, product inventory, PMI, strategic assets and reversal coverage. Thirty-two selected actual-source checks pass; all 9,225 direct matches and original IDs/text/times preserved. Three possible geopolitical transition misses and three retained-noise examples remain documented; no global recall claim or production acceptance. No LLM, eligibility, worldview, active settings, MCP or Wind changes. [Report](../research/reviews/oil/judge_selection_counts_v2_20261207_v1/supply_demand_overlay_v0_4/REPORT.md).
+
+
+## 2026-12-07T21:41:45.357513Z — Nasdaq-100 explained-response v3 matched pilot completed
+
+All 60 same originals matched and output hashes verified. GLM-5.3 Low/ZCode/shared Relay, batch20. Results 32 include, 25 exclude, 3 uncertain, zero pending. On 26 flagged prior includes: 14 kept, nine excluded, three uncertain. Six bare-release cases no longer included. Recovered both likely sector-led misses, kept all 16 positive and 16 negative controls. Corrected the wrong-direction 1048424, but still inferred directional NDX from contributions in 699221. Weak source linkage and benchmark overstatement still occur. Three seed corrections completed the first batch after malformed JSON. Outcome counts {'correction': 1, 'initial': 2, 'seed': 1, 'seed_correction': 3}. Retrospective matched-source comparison against saved v2 with different batch peers and purposeful controls, so no rollout quality claim. No full rerun, setting promotion or publication. [Comparison](../research/background_selection/ndx/marketfeed_response_v3_matched60_20261208_v1/comparison.json).
+
+
+## 2026-12-07T21:54:05.799569Z — Nasdaq-100 early MarketFeed coverage audit
+
+2023–2024 shared eligible pool 192,698, including all 558 original frozen candidates. Read 37 driver-cue originals and all 16 model includes. Recover one 2023 selection miss (464154, sector-led high). Three original timing-only examples should leave the include set, consistent with v3 pilot. New retrieval found 24 explicit whole-text matches, 147 alternate futures matches (146 premarket movers lists), and seven ambiguous plain Nasdaq posts. Recovered two clear 2024 filter misses (546784 and 575816). 479973 has useful NQ commentary within a multi-topic wrap and needs compilation review. Two baseline includes have weaker direction or same-target attribution. Earliest cached MarketFeed 2023-01-01, so wider lookback has no earlier cached text at the beginning of 2023. Targeted review, no overall recall estimate. No LLM/settings/publication changes. [Reviewed originals](../research/background_reviews/ndx_early_coverage_20261208_v1/manual_review.json) · [Expansion screen](../research/background_reviews/ndx_early_coverage_20261208_v1/expanded_screen.json).
+
+
+## 2026-12-07T21:54:06.487426+00:00 — Oil Judge v1.0 template verified offline
+
+MX v1.4 parent. Brent-specific materiality and source grounding prompt with seven-field v2.9.1 contract. Oil overlay v0.4 selected 28,650 MarketFeed originals, July 2023 through 7 December 2026 19:42:28 UTC exclusive. Verified 11 original worldview hashes, 188 cumulative Background prefixes, 1,522 batch20 requests, and a 20-item mocked contract check including missing and duplicate IDs. Prior reports omitted for this candidate. GLM-5.3 Low via shared Relay proposed. No inference or registration. Live launch still needs Oil runner integration, a selected binding and a mandatory run snapshot. [Readiness](../worldview_judge/results/oil/oil_judge_v1_template_20261208_v1/readiness.json).
+
+
+## 2026-12-07T21:56:30.685962Z — Nasdaq-100 Background early additions
+
+User approved three report additions. New local immutable 148-row selection preserves all 145 parent includes, adds v3-pilot-confirmed 464154 and manual filter-miss selections 546784 and 575816. Baseline decisions preserved. All three original texts, dates and hashes rechecked with shared eligibility. Year counts {'2023': 5, '2024': 14, '2025': 32, '2026': 97}. No new model calls, no other relabels, no MCP publication. [Revision](../research/background_selection/ndx/marketfeed_response_v1_early_additions_20261208_v1/summary.json).
+
+
+## 2026-12-07T21:59:30.512452+00:00 — Oil Judge v1.0 GLM run started
+
+User authorized the full frozen v0.4 supply/demand cohort. Oil-only settings revision 360 selects runner v1.1 and the new prompt. All 28,650 MarketFeed originals, 11 dated Oil v2 bindings, 188 cumulative Background prefixes and 1,522 initial batch20 requests reproduced. Single-source ID/text input, seven-field v2.9.1 contract, GLM-5.3 Low via shared Relay Python API. The first snapshot lacked its shared Relay runtime path and recorded zero request rows; it was preserved. The replacement snapshot passed frozen dependency and input checks and dispatched the initial 20-source validation request. Publication and Wind were outside this run. [Frozen protocol](../worldview_judge/results/oil/oil_judge_v1_glm53low_20261208_v2/run/protocol.json).
+
+## 2026-12-07T22:00:47.130Z — Nasdaq-100 2023 MarketFeed price-move filter recheck
+
+UTC calendar year, cached MarketFeed only. Shared original-text reader yielded 99,741 eligible from 112,056 raw across all 365 days. Nasdaq-100 name variants counted 174 raw, 167 eligible and 134 delivered to the original model. Broader benchmark/alias union counted 455 raw, 437 eligible and 353 delivered. Reviewed 18 duplicate pairs (no clear lost explained response), 84 eligible omissions and 53 plain-Nasdaq candidates with move and causal cues. No digest exclusions within the broader benchmark/alias union. Two missed originals merit judging: 474194 credits AI enthusiasm for an actual NDX run, 378691 reports Nasdaq futures spiking immediately alongside above-estimate Nvidia guidance, with attribution implied. Offline test of benchmark-led "spiking", "turn(s) positive/negative" and "best run" captures six additional candidates, including both examples; four are timing-only or unexplained. Wider shorthand cash reports have unresolved benchmark identity. Original 353 decisions remain 4 include, 348 exclude, 1 uncertain; the separate local revision has five 2023 includes. No inference, production setting, or publication changes. [Counts and rule](../research/background_reviews/ndx_2023_filter_recheck_20261208_v1/recheck.json) · [84 originals](../research/background_reviews/ndx_2023_filter_recheck_20261208_v1/all_84_eligible_omissions.json).
+
+
+## 2026-12-07T22:01:32+00:00 — Nasdaq-100 2023 additional move wording spot check
+
+Tested additional benchmark-bounded move phrases against the 84 saved eligible omissions. Beyond the six previous candidates, ten more would reach judging (369 total versus 353 originally). No clear additional explained moves in that test. The potential record close with Fed cuts (470993) and resistance stall with buyers stepping back (403938) remain borderline. Existing Excel/selection, inference settings and publication untouched. [Matched originals](../research/background_reviews/ndx_2023_filter_recheck_20261208_v1/additional_move_wording.json).
+
+
+## 2026-12-08T06:09:02.854706+00:00 — Oil Judge interrupted run recovered
+
+Resumed the authorized frozen checkpoint with an audited renewed progress window. From 28,139 accepted, the completed parent reached 28,479 through saved-response reconciliation and bounded corrections. Recovered 24 additional records from incomplete saved streams after checking outbound request, original text, model and weekly topics. The supplement has 28,503 accepted and 147 pending: 60 provider-rejected, 84 uncertain delivery without a recoverable record, three correction-exhausted. All 28,650 IDs, result provenance and output hashes verified. [Merged recovery](../worldview_judge/results/oil/oil_judge_v1_glm53low_20261208_v2/recovered_v1/summary.json).
+
+## 2026-12-08T06:10:00.700923Z — Nasdaq-100 v3 retrieval additions judged and added locally
+
+GLM-5.3 Low via Relay with the existing explained-response v2 prompt judged the eight added 2023 originals in one seed request. 1 include (378691 Nvidia guidance and futures spike), 7 exclude, 0 pending. AI-led rally 474194 excluded for lack of a concrete development. Both borderline examples excluded. All 1,618 baseline judgments reused and all 148 previously selected local originals preserved. New immutable local selection has 149 total and 6 in 2023. No MCP publication. The run logged its start and an active-settings usage metadata warning because NDX uses an opt-in configuration. [New judgments](../research/background_selection/ndx/marketfeed_response_local_added8_20261208_v1/new_judgments.jsonl) · [Local selection](../research/background_selection/ndx/marketfeed_response_local_added8_20261208_v1/summary.json).
+
+
+## 2026-12-08T09:19:53.011491+00:00 — Nasdaq-100 Judge filter workload
+
+MarketFeed shared eligible reader and conservative-v3 typed matching over the two user-supplied nq-worldview-v1-marketfeed snapshots. March2024 window selects3,984 of464,941 eligible until October20,2026; October2026 window selects2,261 of26,840 through cached 2026-12-08T09:10:14.497915Z exclusive. Union6,245,382initial weekly batch20 requests;2,161direct-only,4,019topic-only,65both. Unique IDs and batch accounting verified. The March framework spans2.6years with only four narrow drivers; no full-recall claim. Zero inference/settings changes. [Report](../research/reviews/ndx/judge_selection_counts_20261208_v1/REPORT.md).
+
+
+## 2026-12-08T09:33:52.211199+00:00 — Nasdaq-100 two-cutoff GLM Judge started
+
+User authorized 6,245 frozen MarketFeed candidates under the two supplied exact nq-worldview-v1-marketfeed snapshots, March2024 to cached December8,2026 09:10:14 UTC exclusive. New NQ Judge v1.1 uses MX v1.4 calibration with Nasdaq-100 instrument, earnings and semiconductor scope, seven-field output, batch20 and shared Relay GLM-5.3 Low. Prepared147 cumulative NQ Background v4 weekly prefixes,382 initial requests. v1.0 seed-only attempt completed20/20 then stopped after an inherited Russian-equity phrase was found. Preserved that attempt and started a separately versioned corrected v1.1 run with the full original cohort. All corrected prefixes and frozen dependencies verified. Historical March snapshot remains in use until October2026 per the requested two-cutoff plan despite newer snapshots being present. [Current protocol](../worldview_judge/results/ndx/nq_judge_v11_glm53low_two_cutoffs_20261208_v1/run/protocol.json).
+
+
+## 2026-12-08T11:46:03.285181+00:00 — NQ all-cutoff Judge workload and plan
+
+User clarified all eleven available worldview cutoffs. Shared eligible normalized-v3 MarketFeed reader returned554,500 originals;21,833 unique topic/direct matches from July2023 to cached 2026-12-08T11:40:45.491966Z exclusive. Full batch20 plan1,192initial requests. Verified2,438compatible NQv1.1 judgments across27identical prefixes;17,055new+2,340changed-worldview rejudgments require19,395sources/1,056initial calls. Later archive adds6October-window matches. No inference/settings change. [Plan](../research/reviews/ndx/judge_all_cutoffs_counts_20261208_v1/REPORT.md).
+
+
+## 2026-12-08T12:08:04.527205+00:00 — NQ v1.1 all-cutoff Judge launched with test reuse
+
+User authorized reusing compatible test judgments and GLM Low for the rest. New run freezes21,833selected MarketFeed originals and11dated nq-worldview-v1-marketfeed snapshots. Imported2,438accepted NQv1.1 judgments after exact original/prompt/model/worldview/27weeklyprefix checks, preserving original availability, provenance and consumed correction counts. Remaining19,395sources form1,056initial batch20 requests;17,055new and2,340changed-worldview rejudgments. GLM-5.3Low/sharedRelay/PythonAPI, selected8-cap10admission, boundedtechnicalrecovery. Import accounting/frozen runtime checks passed; first20seeddispatched. Parent remains preserved. [Protocol](../worldview_judge/results/ndx/nq_judge_v11_all_cutoffs_glm53low_20261208_v1/run/protocol.json) · [Import evidence](../worldview_judge/results/ndx/nq_judge_v11_all_cutoffs_glm53low_20261208_v1/run/inputs/imported_test.json).
+
+## 2026-12-08T12:10:22.330Z — USD/RUB two-source Background candidate design spot check
+
+Read-only cached original-text spot check using shared eligibility in October 2023, October 2025 and November 2026. A loose ruble/FX context screen found 46/22/5 MarketTwits posts and 1/2/0 MarketFeed posts, respectively. Counts include forecasts, off-target amounts and bare moves. A narrower alias check missed rub./$ and reverse quote wording. MarketTwits 259599 directly links an exchange USD/RUB move toward 100 with lower export proceeds supply at tax-period end. MarketTwits 343880 explains ruble strength through tighter policy and lower imports without a dollar benchmark in the text. MarketFeed 446770 is a bare USD/RUB move. Proposed source-specific wording and two retrieval routes (explicit pair plus move or level; contextual ruble move plus USD/FX evidence), local driver cues for review priority, and shared explained-response judgment with benchmark/direction checks. No LLM calls or settings changes.
+
+## 2026-12-08T13:56:19.840Z — USD/RUB two-source historical candidate count
+
+Read-only MarketFeed and MarketTwits cache from 2023-01-01. Screened 761,637 shared-eligible originals using pair/quote and nearby observed-move vocabulary plus contextual USD/ruble matching. Candidate count 180 (MarketTwits 163 and MarketFeed 17), with calendar-year counts 70/34/55/21 in order. 97 explicit pair/quote and 83 contextual. 44 contain diagnostic driver language. Separate ruble-only review pool 481, outside the queue. Spot controls include MarketTwits 259599 and MarketFeed 446770/811060, while MarketTwits 343880 routes to ruble-only review. Count is lexical and retrospective, with no claim of complete source archive or candidate judgment. No settings changes or LLM calls. [Monthly counts and rules](../research/background_reviews/usdrub_two_source_candidate_counts_20261208_v1/counts.json).
+
+## 2026-12-08T14:04:18.494Z — USD/RUB exchange-rate wording recall audit
+
+Replayed the 180 baseline matches across all 48 cached monthly windows per source. Experimental expansion surfaced 42 additional pair-context mentions (11 with driver wording) and 159 ruble-only driver-cue matches, all MarketTwits. Counts are lexical, with forecasts, unrelated instrument moves and timing/response inversions among the false positives. Reviewed examples include 227329 exchange dollar above 70 with weakened ruble demand and increased FX buying, 241100 ruble strengthening with dollar supply from exporters, 237363 weaker ruble linked to exports and oil, and 343880 stronger ruble linked to tighter policy and lower imports. Separate explicitly identified USD/RUB from unspecified ruble FX. Recommend scoped exchange-rate wording and decline/rally/reversal verbs, with full-text judgment for observed moves and same-move attribution. No inference or setting changes. [Audit](../research/background_reviews/usdrub_two_source_candidate_counts_20261208_v1/missed_exchange_rate_wording.json).
+
+## 2026-12-08T14:16:04.384425Z — USD/RUB GLM-5.3 Low two-source Background pilot
+
+Shared explained-response v2 with USD/RUB profile v2 changes the output wording to uncertain. GLM-5.3 Low through Relay Python API, configured batch20, one seed per source. Purposive 20 MarketTwits controls plus all 17 MarketFeed matches. 37 complete, 4 include, 32 exclude, 1 uncertain and 0 technical pending. Both clear examples pass (227329, 259599), but 247951 and 350460 were included despite dollar references only in a hypothetical threshold or forecast. All 17 MarketFeed excluded for missing source-attributed driver. No larger run or publication. [Judgments](../research/background_selection/si/usdrub_two_source_v2_pilot37_20261208_v1/decisions.jsonl) · [Review](../research/background_selection/si/usdrub_two_source_v2_pilot37_20261208_v1/pilot_review.json).
+
+## 2026-12-08T14:43:41.011884Z — USD/RUB v3 full two-source Background run and source review
+
+GLM-5.3 Low through Relay Python API, batch20, all 229 frozen candidates, 232s from launch through last validated response. 32 include, 187 exclude, 10 semantic uncertain, zero technical pending. Automatic correction recovered all 41 initially invalid MarketTwits responses. All 17 MarketFeed rows excluded. Both v2 pilot benchmark errors remained under v3. Source review retained 17 and withheld 15 for unresolved dollar benchmark, causal reversal, conditional mechanism or settlement spread; two retained reasons were clarified without changing original text. Year counts {'2023': 8, '2024': 5, '2025': 2, '2026': 2}. No MCP publication. [Local Background](../research/background_selection/si/usdrub_local_reviewed_v3_20261208_v1/summary.json) · [All judgments](../research/background_selection/si/usdrub_two_source_v3_full229_20261208_v1/decisions.jsonl).
+
+## 2026-12-08T15:34:44.595706Z — MarketTwits USD/RUB full-window retrieval recall audit
+
+All 48 cached monthly eligibility inventories match frozen hashes. 154,503 eligible plus 13,100 content exclusions, no deduplication, 212 judged sources rechecked. Recorded sync 2023-01-01 through 2026-12-02. 560 upstream exclusions with broad pair context, 547 price-only. A targeted review of cause/price text, longest quote rows and non-price examples found no clear upstream losses. Targeted outside-queue and judgment review surfaced four clear retrieval misses: 252475, 278548, 285738 and 294815. The same-clause screen lacks local dollar rate subjects, plural quotes and some decline/multi-asset explanation forms. Reviewed 21 cue-bearing excludes and 10 uncertain judgments without a clear keep. No inference or settings changes. [Findings](../research/background_reviews/usdrub_markettwits_recall_20261208_v1/findings.json).
+
+## 2026-12-08T15:43:38.084Z — USD/RUB MarketTwits normalized and typed regex recall study
+
+Pinned conservative-v3 stored normalized text, original text and shared typed matcher v2 over all 154,503 eligible cached MarketTwits originals. Normalized local-dollar phrase matching and bounded original-text FX predicates yielded 59 additional unique matches and matched 99 of 212 baseline candidates, so this is additive. Manual review recovered the four previously documented sources plus 366654 (FX proceeds sales drove USD/RUB to 76). A diagnostic cause-and-event phrase tier surfaced nine, including all five reviewed recoveries, but is a priority tier only. Mixed forecasts and movements in other assets account for false positives. No settings changes or model calls. [Probe and compiled rules](../research/background_reviews/usdrub_markettwits_typed_retrieval_study_20261208_v1/probe.json) · [Review](../research/background_reviews/usdrub_markettwits_typed_retrieval_study_20261208_v1/review.json).
+
+## 2026-12-08T16:14:11.543401Z — USD/RUB two-source keyword review completion
+
+Additive conservative-v3 MarketTwits literal and bounded original regex review gives 62 new matches relative to 212. The quote-synonym pass over 154,503 eligible cached posts adds three beyond the earlier 59, including 245061: weak exporter supply and persistent FX demand accelerated the rise in local dollar quotes. MarketFeed inspected 493 broad raw currency mentions, 425 eligible and 68 upstream exclusions, with 10 additional typed matches beyond the existing 17. MarketFeed 556718 is a meaningful miss: official USD/RUB crossed 100 on global dollar strength and geopolitical tension. A bounded official-fixing threshold route matches that case. All seven clear editorial recoveries are outside the frozen 229 and in the deterministic 13-post review-priority pool. Full additive screen would produce 301 candidates, including forecasts and unrelated moves. Offline keyword study only; no LLM, eligibility, settings, publication or dataset changes. [Findings](../research/background_reviews/usdrub_keyword_review_two_source_20261208_v1/findings.json).
+
+## 2026-12-08T16:49:27.701Z — USD/RUB fivefold Background candidate review queue
+
+Prepared and verified 1,145 unique eligible originals, exactly five times the completed 229-case judging cohort, preserving every old source and the seven previously reviewed retrieval misses. Source split 1,123 MarketTwits / 22 MarketFeed; 916 net additions. The typed conservative-v3 full scans covered the same 48 UTC windows for each source and 154,503 / 607,134 eligible originals. Source-aware quote, ruble-move and FX-context routes produced a 1,344-item scoped inventory after two global-dollar exclusions. Ranked preparation retains 199 in reserve. The first 32 stratified source reviews outside the verified seven found no clear explained USD/RUB moves, with forecasts, bare quotes, and unspecified ruble responses prevalent. This is a review workload expansion, not a forecast of selection yield. Existing source eligibility, 17-record reviewed Background and exact rendered prompt remain unchanged. Prepared two-source v4 opt-in runner, GLM-5.3 Low, batch20; no inference or publication. [Offline verification](../research/background_reviews/usdrub_5x_review_20261208_v1/offline_verification.json) · [Sample](../research/background_reviews/usdrub_5x_review_20261208_v1/sample_review_v2.json).
+
+## 2026-12-08T17:28:06.845618Z — USD/RUB doubled candidate review and relevance check
+
+Same frozen two-source scope through December 2026. Prepared an optional ranked offline queue of 2,290, preserving all 1,145 prior originals. 1,130 net MarketTwits additions and 15 MarketFeed additions. Two-tier increase: 25 closer rate/move candidates and 1,120 local FX context. All 25 close matches and a deterministic sample of 16 contextual additions were manually reviewed. Zero clear new explained USD/RUB moves in these 41. The new narrow quote route returned nine MarketTwits posts beyond both the old queue and reserve, including five bare threshold crossings and one fixing-method change without a reaction. The context lane is optional and its count does not establish a larger usable Background. No LLM, MCP publication or active workflow changes. [Verification](../research/background_reviews/usdrub_10x_review_20261208_v1/offline_verification.json) · [New candidates only](../research/background_reviews/usdrub_10x_review_20261208_v1/additional_review_only.json).
+
+## 2026-12-08T17:35:39.788Z — USD/RUB full 2,290-candidate review run started
+
+Authorized 37 MarketFeed and 2,253 MarketTwits originals. Exact v3 rendered-prompt and source seals verify reuse of 17 and 212 prior model decisions, leaving 20 and 2,041 to judge. Configured GLM-5.3 Low via shared Relay/Python API, batch20 and sequential source partitions with automatic correction. Pin the 17 previously source-reviewed local Background entries for final review. No active settings or publication changes. [Preflight](../research/background_selection/si/usdrub_v5_full2290_20261208_v1/start_verification.json).
+
+## 2026-12-08T17:53:36.244Z — USD/RUB full 2,290-candidate review completed
+
+All 2,290 exact archived IDs accounted for, 229 judgments reused and 2,061 freshly judged with GLM-5.3 Low via shared Relay/Python API, batch20. About 17m19s and 136 attempts including 32 correction requests; 483 unique originals needed technical recovery and zero remain pending. Fresh judgments: 20 include, 1,906 exclude, 135 semantic uncertain. Manual review retained six new includes (five MarketTwits, one MarketFeed), withheld 14 mainly for missing benchmark or causal linkage, and noted one model false negative (294815, explained local dollar-rate move inside a gold report) separately. Preserved all 17 prior reviewed observations, for 23 local entries (2023–2026: 10/8/2/3). No publication. [Summary](../research/background_selection/si/usdrub_local_reviewed_v5_full2290_20261208_v1/summary.json) · [Source review](../research/background_selection/si/usdrub_local_reviewed_v5_full2290_20261208_v1/source_review.json).
+
+## 2026-12-08T19:18Z — USD/RUB two-route Background recalculation
+
+Same 2,290 frozen originals and source eligibility as the prior v5 review, through the 8 December scope cutoff. The reusable move-and-driver prompt and USD/RUB v4 profile admit explained qualitative moves and concrete flow/policy evidence. GLM-5.3 Low via shared Relay/Python API, batch20. The revised 20-source pilot accepted all four user examples. One broad ruble move received a USD/RUB tag in the correction response and is flagged for source review. Exact new-prompt reuse carries the pilot into the full MarketTwits run. No cross-version model results are reused. [Prompt](../config/worldview_construction/background_explained_move_and_driver_v1.txt) · [Asset profile](../config/worldview_construction/usdrub_background_asset_v4_move_and_driver.json) · [Pilot review](../research/background_reviews/usdrub_move_driver_bindings_20261208_v1/pilot_review.json).
+
+## 2026-12-08T19:50Z — USD/RUB two-route Background recalculation completed
+
+Processed all 2,290 frozen sources into local v6 with GLM-5.3 Low, batch20, Relay/Python API and USD/RUB profile v4. There were 2,268 model decisions, including 75 exact-ID records recovered offline and 46 judgments completed after explicit provider rate rejections, with prior correction budgets preserved. Source review resolved the other 22 originals after technical recovery. Final counts were 651 included, 1,600 excluded, 39 semantic uncertain, and zero pending. Retained all 23 previously reviewed entries. The 651 include 164 explained moves (26 directly USD/RUB) and 487 concrete driver reports. All four user examples were retained with broad ruble FX scope, two per route. All final hashes, source IDs, classifications of the four examples and recovery budgets verified. Source review targeted edge cases and scope labels. This is a local recalculation. [Summary](../research/background_selection/si/usdrub_v6_move_driver_20261208_v1/summary.json) · [Selected messages](../research/background_selection/si/usdrub_v6_move_driver_20261208_v1/selected_background.jsonl).
+
+
+## 2026-12-09T05:10:15.294134+00:00 — USD/RUB June 20 Judge pilot
+
+SI Judge v1.0 selected for a bounded pilot at settings revision 367. Exact June 20 worldview, MarketFeed and MarketTwits, conservative v3 and typed retrieval, two dated Background observations, GLM-5.3 Low via Relay and batch20. Selected 5 MarketFeed and 15 MarketTwits of 56 matches for Istanbul 29 June–5 July after the first full week yielded 15. All20 validated in one request:2High/12Medium/4Low/2unrelated,0technical pending. Reviewed quote signs and noted a tax-price versus realized-export-price error and a need for clearer gross/net and contrary-direction wording. No MCP Judge publication. [Review](../research/reviews/si/judge_june20_pilot_20261209_v1/RESULTS.md) · [Run](../worldview_judge/results/si/si_judge_v10_june20_pilot_20261209_v1/run/summary.json).
+
+
+## 2026-12-09T07:59:49.867121+00:00 — NQ v1.2 relief calibration batch test started
+
+Candidate parent v1.1 adds generic reported-stage materiality and missing-detail explanation, equally for escalation, relief, proposals and reversals. Replays ten exact parent initial batches (184 originals,13highlighted IDs) under unchanged July2025 worldview and three weekly Background prefixes, GLM-5.3Low/Relay/initial batch20. Nine requests20and one original final-week tail4. Saved v1.1 judged outputs are the comparator; no fresh baseline arm. Preparation retry corrected shell ISO date coercion before inference. Frozen candidate run is run_verified; standing NQv1.1settings restored at revision374. [Protocol](../worldview_judge/results/ndx/nq_judge_v12_relief_calibration_20261209_v1/run_verified/protocol.json) · [Prompt](../config/worldview_judging/nq_judge_v1_2.txt).
+
+
+## 2026-12-09T08:07:38.534694+00:00 — NQ v1.2 highlighted-batch test completed
+
+GLM-5.3Low/Relay,184/184validated,0pending,14requests including recovery,12cachehits. Exact10original batches/worldview/threeweeklyBackgroundcontexts versus savedv1.1. Of13highlightedMediums onlycourt770328becameHigh;12remainMedium. FullcohortHigh9to8. Presidentialwalkbacks stillciteunimplementedstatusandmissingdetails; Fed dissent stillcitesnopolicydecision/noreaction. Neighborgradingsvaryandtworationalescontainscope/sourcegroundingissues. Candidateexecuted,notpromoted. Standingv1.1andMCPdatasetpreserved. [Report](../worldview_judge/results/ndx/nq_judge_v12_relief_calibration_20261209_v1/REPORT.md) · [Comparison](../worldview_judge/results/ndx/nq_judge_v12_relief_calibration_20261209_v1/comparison.json).
+
+
+## 2026-12-09T08:12:20.496458+00:00 — Plan to review all NQ Mediums with candidate v1.2
+
+7,640originalMediums across11cutoffs/177weeklyprefixes. Reuse56completedv1.2results (3High/49Medium/4Low) after exactsource/worldview/systemtext checks; remaining7,584form477initialbatch20requests. Fullfreshreviewwould480requests. Medium-onlypeerregrouping disclosed, previousgrades/reasons/Winddecisionsexcludedfrommodelpayload. Seven-fieldcontract andGLM-5.3Low/sharedRelay maintained. Candidatequalitylimits and publicationreview explicit. Zero newcalls/settingschanges. [Plan](../research/reviews/ndx/all_medium_v12_plan_20261209_v1/REPORT.md).
+
+
+## 2026-12-09T08:15:45.861381+00:00 — All NQ Mediums v1.2 review started
+
+User authorized the planned 7,640 original Medium cohort. Imported56completedv1.2reviews (3High/49Medium/4Low) with identical source/worldview/systemcontext and original provenance/correction budgets. Remaining7,584 form477initial batch20 requests across177weeklyprefixes and11datedworldviews. Exact planned source groupings, sealed runtime, import accounting and GLM-5.3Low configuration verified. Review input contains IDs/original text, without oldgrades,oldreasonsorWindoutcomes. SharedRelay seed then selected adaptive concurrency and bounded correction workflow. Candidate run uses a frozen snapshot; standingNQv1.1restored at revision376 after preparation. [Protocol](../worldview_judge/results/ndx/nq_judge_v12_all_medium_20261209_v1/run/protocol.json) · [Import](../worldview_judge/results/ndx/nq_judge_v12_all_medium_20261209_v1/run/inputs/imported_test.json).
+
+
+## 2026-12-09T08:28:13.159648+00:00 — NQ v1.2 Medium review resumed
+
+The worker exited during the initial pass without a final report or recorded cause. The checkpoint had 829 accepted, 91 in-flight, 48 technical and 6,672 untouched. Verified that the worker lock was free and resumed the sealed job through the standard launcher. Reconciled saved responses and retained uncertain deliveries. [Run status](../worldview_judge/results/ndx/nq_judge_v12_all_medium_20261209_v1/run/task_status.json).
+
+
+## 2026-12-09T08:36:50.866041+00:00 — USD/RUB refreshed keyword workload with v4
+
+Offline all-eleven-cutoff two-source count. V4 phrase-aware reader/matcher, refreshed exact worldview IDs and accepted per-source eligibility. 7,789 of 688,196 eligible selected (v3 refreshed comparison 7,787), 480 initial batch20 requests, no additional matches in the MarketFeed-only tail. Reference matcher matched 5,679 sampled inputs. No inference or setting changes. [Workload](../research/reviews/si/judge_keyword_refresh_counts_20261209_v1/REPORT.md).
+
+
+## 2026-12-09T08:46:54.992869+00:00 — USD/RUB Judge v1.1 full-series offline preparation
+
+Rechecked all 7,789 selected originals against shared source eligibility and the shared v4 matcher, including the direct USD/RUB route. Counts reproduce 1,802 MarketFeed and 5,987 MarketTwits. A collector refresh transiently blocked one source read; bounded retry completed without changing scope. Validation reproduced the initial batches, compared all prefix date boundaries and world hashes, and exercised seed, mixed-channel and final wire envelopes plus the seven-field parser offline. The first complete 20-headline batch leads the queue; the opening partial week remains included. Zero model calls; actual output quality and cache hits remain unmeasured. [Offline readiness](../worldview_judge/results/si/si_judge_v11_all_cutoffs_20261209_v1/READINESS.json).
+
+## 2026-12-09T08:52:38.245764+00:00 — Started the frozen USD/RUB Judge v1.1 run
+
+User authorized inference. Started through the standard resume launcher with the frozen batch20, GLM-5.3 Low and shared Relay binding. Verified engine status and a saved execution envelope for the seed. [Live checkpoint status](../worldview_judge/results/si/si_judge_v11_all_cutoffs_20261209_v1/run/task_status.json).
+
+
+## 2026-12-09T10:37:11.590002+00:00 — NQ v1.2 all-Medium review completed
+
+Validated 7,547 of 7,640 original NQ v1.1 Mediums, including 56 reused pilot outcomes. The review returned 397 High, 5,292 Medium, 1,767 Low, 15 semantic pending and 76 without a strength grade. Held 93 (73 uncertain delivery and 20 provider rejection). Completed the initial pass across 477 batches and 69 technical correction tasks. All final integrity checks passed. Candidate results are local. [Run summary](../worldview_judge/results/ndx/nq_judge_v12_all_medium_20261209_v1/run/summary.json).
+
+## 2026-12-09T11:28:57Z — USD/RUB Judge v1.1 full-series run finalized
+
+Accepted 7,682 of 7,789 originals, with 294 High, 2,863 Medium, 3,259 Low, 1,236 ungraded and 30 semantic pending. The 107 unresolved comprise 33 exhausted corrections, 54 uncertain deliveries and 20 provider-rejected headlines. Final accounting passed with zero untouched or active headlines. No MCP publication. [Summary](../worldview_judge/results/si/si_judge_v11_all_cutoffs_20261209_v1/run/summary.json).
+
+
+## 2026-12-09T11:43:50.496526+00:00 — USD/RUB Judge v1.1 published through MCP
+
+Registered `si_judge_v11_all_cutoffs_glm53low_20261209_mcp_v1` under `si-judge-v11-worldv1-glm53-low` with that configuration's preferred snapshot, registry revision 31. Exact dataset or configuration selection is available. The exporter verified the sealed run and checkpoint, original source IDs and channels, the per-week judgment contract and eleven dated worldview bindings. Live HTTP readback verified 7,636 judged rows, including 294 High, and 107 opt-in held rows. The 46 policy exclusions remain in the audit. Original text, source IDs, both channels and historical availability boundaries were checked. 28 regression tests passed. No inference or server restart. [Manifest](../worldview_output/si_judge_v11_all_cutoffs_glm53low_20261209_mcp_v1/manifest.json) · [Live checks](../research/mcp_checks/si_judge_all_cutoffs_20261209_v1/verification.json).
+
+
+## 2026-12-09T11:46:22.519942Z — USD/RUB Judge v1.1 saved-response reconciliation
+
+Reconciled the 107 unresolved rows offline using exact request, weekly prefix, two-source wire payload and raw stream validation. Recovered 50, including one High, from 27 exhausted and 23 delivery-held cases. The new local result has 7,732 accepted and 295 High, with 57 unresolved (six exhausted, 31 uncertain deliveries and 20 provider rejections). Replayed the deterministic recovery twice and verified full source accounting, original judgments and provenance. No model calls or MCP publication. [Reconciliation summary](../worldview_judge/results/si/si_judge_v11_recovery_20261209_v2/SUMMARY.json).
+
+
+## 2026-12-09T12:03:37.746237+00:00 — USD/RUB Judge v1.2 draft materiality clarification
+
+Drafted narrow stage-aware importance calibration from a manual sample of 11 Medium and two High originals. Four Mediums are strong High-review candidates, two borderline, five defensibly Medium. Keep operational exposure separate from eventual net FX direction, gross from net flows and confirmations from independent developments. Existing High controls exposed a gross/sales-adjustment grounding issue as well. This targeted sample does not estimate promotion rates. No inference, active settings promotion or data regrades. [Draft prompt](../config/worldview_judging/si_judge_v1_2.txt) · [Manual review](../research/reviews/si/judge_v12_materiality_20261209_v1/REPORT.md).
+
+
+## 2026-12-09T12:10:50.549991+00:00 — USD/RUB Judge v1.2 three-week Medium review completed
+
+Rejudged all 94 saved v1.1 Mediums from Istanbul weeks starting 2025-01-13 (40), 2025-09-22 (24), and 2025-11-17 (30) with GLM-5.3 Low via Relay, batch20 and the original weekly worldview/Background. Six initial tasks and one technical correction yielded 94 validated outputs. Three High (all in November), 70 Medium, 21 Low, zero unresolved. MarketFeed 832270 and 832975 are distinct clauses in one reported peace-plan episode. MarketTwits 348677 reports sanctions taking effect alongside an attributed fall in Russian oil deliveries to India. This targeted before/after review compares to saved v1.1 labels; no contemporaneous v1.1 control arm. Standing v1.1 restored after freezing the review. No publication or edits to saved grades. [Comparison](../worldview_judge/results/si/si_judge_v12_medium_3weeks_20261209_v1/COMPARISON.json).
+
+
+## 2026-12-09T12:18:15.335410+00:00 — USD/RUB Judge v1.2 four-week 2026 Medium review completed
+
+Rejudged 69 saved v1.1 Mediums from Istanbul weeks starting 2026-02-02 (30), 2026-03-23 (7), 2026-06-29 (26), and 2026-11-09 (6) with GLM-5.3 Low via Relay, batch20 and the original weekly worldview/Background. Six initial tasks and three technical correction requests yielded 69 validated outputs. Zero High, 48 Medium, 21 Low and zero unresolved. The March 26 prepared Minfin proposal (MarketTwits 364416) stayed Medium. Targeted sample versus saved v1.1 labels, with no contemporaneous v1.1 control arm. Standing v1.1 was restored after the freeze. No publication or changes to saved grades. [Comparison](../worldview_judge/results/si/si_judge_v12_medium_4weeks_2026_20261209_v1/COMPARISON.json).
+
+
+## 2026-12-09T12:21:43.002722+00:00 — USD/RUB manual Medium and Low grade audit
+
+Screened 69 saved Mediums and 85 saved Lows in the four 2026 pilot weeks and checked selected originals, reasons and High controls. Baseline 10/164 High. Strongest missed High is observed crude import contraction at a major buyer (357604); 364416 leans High on an authoritative proposal. Two further High-review candidates are borderline. A large settlement-platform measurement warrants Medium review, with narrow Low control cases remaining appropriate. Found gross/net and existing High materiality inconsistencies. No inference or edits to grades. [Manual audit](../research/reviews/si/judge_v12_2026_manual_grade_audit_20261209_v1/REPORT.md).

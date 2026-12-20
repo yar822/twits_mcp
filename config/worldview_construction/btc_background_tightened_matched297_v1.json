@@ -1,0 +1,22 @@
+{
+  "version": "btc-direct-v1.3-matched297-v2test",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "direct_btc",
+      "pattern": "\\b(?:bitcoin|BTC|XBT|BTCUSD|XBTUSD|BTCUSDT|XBTUSDT|BTCUSDC)\\b|\\b(?:BTC|XBT)\\s*[/_-]\\s*(?:USD|USDT|USDC)\\b|битко[ий]н\\w*"
+    }
+  ],
+  "diagnostic_sample": {
+    "seed": "btc-universal-marketfeed-v1-20261203",
+    "total": 297,
+    "targets": {
+      "direct_btc": 297
+    },
+    "purpose": "Same297originals from the previous300pilot that pass the user-selected singular-only gate. Three plural-only rows excluded from both sides. No top-up, old judgments not sent to model, no inference reuse under changed prompt."
+  },
+  "selected_records_resource": "btc_pilot_originals"
+}

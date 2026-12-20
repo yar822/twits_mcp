@@ -1,0 +1,27 @@
+{
+  "version": "mx-background-asset-v1.1",
+  "instrument": "MX1!",
+  "asset_name": "Russian equities represented by the RUB-denominated MOEX Russia Index (IMOEX); MX futures are related instruments, not identical observations",
+  "asset_aliases": [
+    "IMOEX",
+    "MOEX Russia Index",
+    "MOEX index",
+    "Moscow Exchange index",
+    "индекс Мосбиржи",
+    "индекс Московской биржи",
+    "MX1!",
+    "Russian stock market",
+    "Russian equities",
+    "Russian stocks"
+  ],
+  "evidence_reference_pattern": "\\bIMOEX\\b|MOEX.{0,20}index|Moscow Exchange.{0,20}index|индекс.{0,25}Мосбирж|индекс.{0,25}Московск.{0,12}бирж|\\bMX1!?",
+  "profile": [
+    "The target is the Russian RUB-denominated broad equity price index IMOEX, with related MX futures identified as futures. USD-denominated RTS, an individual stock, the exchange operator MOEX company and an unrelated use of MX are not interchangeable with IMOEX. A broad Russian-stock/index response with an unnamed benchmark must preserve that benchmark ambiguity; do not relabel it as a measured IMOEX return.",
+    "CBR policy-rate decisions, credit conditions and concrete fiscal or tax changes can affect Russian equity discount rates, financing costs and expected cash flows. A concrete market-wide decision may qualify without an index price response; a generic forecast is insufficient.",
+    "Implemented or committed sanctions, capital controls, exchange/custody/settlement restrictions and investor-access changes can alter trade access, risk and equity demand. Distinguish an actual rule or agreement from a proposal, threat, negotiating hope or routine political remark. Conflict/diplomacy news requires a concrete economically material change or an attributed target response, not the country name alone.",
+    "Material changes in Russian export revenues, energy production/export access, taxation, and measured investment flows may affect aggregate earnings or equity demand. Global oil and currency moves alone are not automatically Russian equity evidence; establish a concrete catalyst and target-level mechanism. A weaker RUB or higher oil price has no unconditional fixed index effect.",
+    "Issuer earnings, distributions, buybacks, ownership or financing developments can qualify if the source/profile supports a material index-level or broad sector connection. Do not guess membership, weights or index-wide effects from a familiar company name. Routine small single-issuer news is insufficient; use uncertain when the index materiality of a potentially major issuer event cannot be established.",
+    "Separate mechanical ex-dividend price-index declines from changed dividend policy or economic deterioration. IMOEX is a price index, not a total-return series. Index rebalancing and concrete trading-rule/flow changes may be material; bare technical levels and price ticks are insufficient.",
+    "Interpret source language literally and preserve uncertainty. Russian 'выкупать' may describe investor dip buying, not a corporate share repurchase. Sarcasm or informal wording is not evidence of an announced action. Do not assume a direction for an unreported response."
+  ]
+}

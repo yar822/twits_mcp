@@ -1,0 +1,154 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 51,
+  "word_budgets": [
+    {
+      "id": "us-iran-war-hormuz-flows",
+      "name": "US–Iran conflict and Strait of Hormuz supply flows",
+      "narrative_words": 435,
+      "observed_strength_words": 362,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "venezuela-supply-policy-swings",
+      "name": "US–Venezuela actions and expected Venezuelan barrels",
+      "narrative_words": 196,
+      "observed_strength_words": 99,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "opec-quota-membership-policy",
+      "name": "OPEC+ quota decisions and membership changes",
+      "narrative_words": 188,
+      "observed_strength_words": 76,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "eia-weekly-inventory-surprises",
+      "name": "US weekly crude inventory surprises (EIA)",
+      "narrative_words": 167,
+      "observed_strength_words": 81,
+      "over180": false,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "emergency-reserve-releases",
+      "name": "Emergency reserve releases and anti-spike policy measures",
+      "narrative_words": 183,
+      "observed_strength_words": 114,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "secondary-export-outages-restarts",
+      "name": "Regional export outages and restarts (Kazakhstan/Black Sea, Iraq–Kurdistan)",
+      "narrative_words": 171,
+      "observed_strength_words": 68,
+      "over180": false,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "demand-outlook-trade-signals",
+      "name": "Global demand outlook and trade/China signals",
+      "narrative_words": 190,
+      "observed_strength_words": 85,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "global-oversupply-glut",
+      "name": "Persistent global oversupply and surplus expectations",
+      "narrative_words": 196,
+      "observed_strength_words": 107,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "usd-fx-transmission",
+      "name": "US dollar direction and oil co-movement",
+      "narrative_words": 284,
+      "observed_strength_words": 72,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "russia-ukraine-oil-risk",
+      "name": "Russia–Ukraine signals and Russian-oil sanctions",
+      "narrative_words": 177,
+      "observed_strength_words": 72,
+      "over180": false,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "greenland-risk-sentiment",
+      "name": "Trump Greenland/trade threats and broad risk sentiment",
+      "narrative_words": 157,
+      "observed_strength_words": 68,
+      "over180": false,
+      "evidence_limits_words": 12
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "vegetable_oil",
+          "text": "PALM OIL FUTURES RISE ON LOWER HARVEST ESTIMATES",
+          "event_class": "vegetable_oil",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "generic_bank",
+          "text": "BANK CUTS MORTGAGE RATES",
+          "event_class": "generic_bank",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "stock_only",
+          "text": "OIL PRODUCER SHARES RISE AFTER CEO APPOINTMENT",
+          "event_class": "stock_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gas_only",
+          "text": "LNG EXPORT TERMINAL REOPENS",
+          "event_class": "gas_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "04e3153d1ff89a81c35f2de26d3a75626c49d1c6cc4bb36773b30ef749868807",
+  "suite_sha256": "0ca8efa0a6934f2da3fee5eb00041509049b5109db7c21280c2297fbf0f19a28"
+}

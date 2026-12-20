@@ -1,0 +1,55 @@
+{
+  "schema": "asset-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-btc-v12-20230101-20261203-r1",
+  "instrument": "BTCUSD",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "published_at_utc": "2026-12-03T15:16:00.836706Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-04T00:00:00Z",
+    "cutoff_exclusive_utc": "2026-12-04T00:00:00Z"
+  },
+  "observed_through_exclusive_utc": "2026-12-03T14:28:46.000001Z",
+  "coverage_note": "Frozen locally cached MarketFeed candidates; coverage stops at observed_through_exclusive_utc and the final calendar day may be partial. No claim of complete upstream collection.",
+  "run_id": "btc_v12_20230101_20261204_glm53low_20261203",
+  "pipeline_version": "universal-background-runner-v1.4-selected-terminal-client",
+  "summary": {
+    "path": "worldview_create/background_versions/v4-btc-v12-20230101-20261203-r1/summary.json",
+    "sha256": "2c4403c7b681243daf781d9a9e66378d5ea466e1127f9037973c5c6223c21c02"
+  },
+  "decisions": {
+    "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/consolidated/decisions.jsonl",
+    "sha256": "7b6ed7fc3740baebd014782106958b9a92f55a13547f58f4f2f6a6e0b7dcf248"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v1",
+    "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+    "build_id": "marketfeed_from20230101_reconciliation_20261202_v1",
+    "digest_version": "marketfeed-digest-v2-structure",
+    "threshold_percent": 80.0,
+    "window_minutes": 120,
+    "counts": {
+      "input": 725588,
+      "eligible": 604634,
+      "excluded": 120954
+    }
+  },
+  "lineage": {
+    "parent_protocol": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/run/protocol.json",
+      "sha256": "aa0599b8029fc3ff7db77e6a9ee9aa0b113684eedef65b8eeee9eba380c7a7bc"
+    },
+    "continuation_protocol": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/rate_rejection_continuation_v1/protocol.json",
+      "sha256": "8dc833859b5922a122fd268455fe1eee1b2f278e3bcf8479e3da12342b68fecd"
+    },
+    "completion": {
+      "path": "research/background_selection/btc/btc_v12_20230101_20261204_glm53low_20261203/completion.json",
+      "sha256": "cd5e7ab6124434a876a12fc80e6ebfb7c1e98ae2f726082a30d0f011907ce28a"
+    },
+    "reused_judgments": 870,
+    "newly_judged": 5716
+  }
+}

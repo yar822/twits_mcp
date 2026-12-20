@@ -1,0 +1,70 @@
+{
+  "version": "mx-bilingual-normalized-diagnostics-v1",
+  "limits": "Exposed development probes; unsupported economic topics may remain gaps.",
+  "panels": {
+    "refinement": [
+      {
+        "text": "Russian sanctions relief expectations increased after peace talks.",
+        "expected_match": true,
+        "event_class": "sanctions_diplomacy"
+      },
+      {
+        "text": "Trump and Putin plan a summit on Ukraine.",
+        "expected_match": true,
+        "event_class": "scoped_diplomacy"
+      },
+      {
+        "text": "Putin met the king of Malaysia at a cultural reception.",
+        "expected_match": false,
+        "event_class": "unrelated_actor"
+      },
+      {
+        "text": "CBR cuts its key rate but signals a slower easing path.",
+        "expected_match": true,
+        "event_class": "domestic_rates"
+      },
+      {
+        "text": "Sberbank ex-dividend adjustment weighed on IMOEX.",
+        "expected_match": true,
+        "event_class": "dividend_index"
+      },
+      {
+        "text": "A US furniture company announced a dividend.",
+        "expected_match": false,
+        "event_class": "unrelated_dividend"
+      }
+    ],
+    "confirmation": [
+      {
+        "text": "Российские акции выросли на ожиданиях переговоров и снятия санкций.",
+        "expected_match": true,
+        "event_class": "sanctions_diplomacy"
+      },
+      {
+        "text": "Трамп и Путин обсудили встречу по Украине.",
+        "expected_match": true,
+        "event_class": "scoped_diplomacy"
+      },
+      {
+        "text": "Король Малайзии встретился с Путиным на культурном приеме.",
+        "expected_match": false,
+        "event_class": "unrelated_actor"
+      },
+      {
+        "text": "ЦБ РФ снизил ключевую ставку, но ужесточил сигнал.",
+        "expected_match": true,
+        "event_class": "domestic_rates"
+      },
+      {
+        "text": "Дивидендная отсечка Сбера снизила индекс Мосбиржи.",
+        "expected_match": true,
+        "event_class": "dividend_index"
+      },
+      {
+        "text": "Обычный прогноз погоды в Москве.",
+        "expected_match": false,
+        "event_class": "noise"
+      }
+    ]
+  }
+}

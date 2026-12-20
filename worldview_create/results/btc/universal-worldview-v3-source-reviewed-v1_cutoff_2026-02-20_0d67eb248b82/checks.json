@@ -1,0 +1,205 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 51,
+  "word_budgets": [
+    {
+      "id": "us-monetary-policy-and-macro-data",
+      "name": "US monetary policy and macro data",
+      "narrative_words": 356,
+      "observed_strength_words": 173,
+      "over180": true,
+      "evidence_limits_words": 29
+    },
+    {
+      "id": "risk-off-geopolitical-shocks",
+      "name": "Risk-off episodes and geopolitical shocks",
+      "narrative_words": 376,
+      "observed_strength_words": 222,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "spot-etf-flow-transmission",
+      "name": "US spot Bitcoin ETF flows",
+      "narrative_words": 354,
+      "observed_strength_words": 147,
+      "over180": true,
+      "evidence_limits_words": 23
+    },
+    {
+      "id": "regulated-access-and-product-expansion",
+      "name": "Regulated access and product expansion",
+      "narrative_words": 412,
+      "observed_strength_words": 88,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "structured-treasury-accumulation",
+      "name": "Corporate and sovereign treasury accumulation",
+      "narrative_words": 419,
+      "observed_strength_words": 204,
+      "over180": true,
+      "evidence_limits_words": 26
+    },
+    {
+      "id": "leverage-liquidation-amplification",
+      "name": "Leverage and liquidation amplification",
+      "narrative_words": 370,
+      "observed_strength_words": 174,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "holder-supply-cycle",
+      "name": "Whale, long-term holder and miner supply cycle",
+      "narrative_words": 376,
+      "observed_strength_words": 154,
+      "over180": true,
+      "evidence_limits_words": 21
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "us-monetary-policy-and-macro-data",
+              "name": "US monetary policy and macro data"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "us-monetary-policy-and-macro-data",
+              "name": "US monetary policy and macro data"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "spot-etf-flow-transmission",
+              "name": "US spot Bitcoin ETF flows"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "structured-treasury-accumulation",
+              "name": "Corporate and sovereign treasury accumulation"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "leverage-liquidation-amplification",
+              "name": "Leverage and liquidation amplification"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "us-monetary-policy-and-macro-data",
+              "name": "US monetary policy and macro data"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 3,
+      "failed": 1,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "37a4a4233d26c1e218379bd7066e03afa69780815f732d14af7d637b64b53c07",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

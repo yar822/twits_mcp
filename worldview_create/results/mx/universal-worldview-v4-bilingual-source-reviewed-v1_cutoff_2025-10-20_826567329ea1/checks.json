@@ -1,0 +1,214 @@
+{
+  "version": "worldview-normalized-retrieval-v1",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 51,
+  "word_budgets": [
+    {
+      "id": "rus-west-political-risk",
+      "name": "Russia–West political and sanctions risk repricing",
+      "narrative_words": 721,
+      "observed_strength_words": 447,
+      "over180": true,
+      "evidence_limits_words": 26
+    },
+    {
+      "id": "cbr-rate-path",
+      "name": "CBR key-rate path expectations",
+      "narrative_words": 453,
+      "observed_strength_words": 140,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "oil-ruble-exporter-terms",
+      "name": "Oil and ruble exporter terms",
+      "narrative_words": 348,
+      "observed_strength_words": 62,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "conversion-supply-overhang",
+      "name": "Conversion-driven share supply overhang",
+      "narrative_words": 350,
+      "observed_strength_words": 85,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "ex-dividend-index-adjustment",
+      "name": "Ex-dividend index adjustment",
+      "narrative_words": 297,
+      "observed_strength_words": 53,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "vat-fiscal-drag",
+      "name": "VAT-increase fiscal drag",
+      "narrative_words": 229,
+      "observed_strength_words": 23,
+      "over180": true,
+      "evidence_limits_words": 14
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "text": "Russian sanctions relief expectations increased after peace talks.",
+          "expected_match": true,
+          "event_class": "sanctions_diplomacy",
+          "matched_topics": [
+            {
+              "id": "rus-west-political-risk",
+              "name": "Russia–West political and sanctions risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Trump and Putin plan a summit on Ukraine.",
+          "expected_match": true,
+          "event_class": "scoped_diplomacy",
+          "matched_topics": [
+            {
+              "id": "rus-west-political-risk",
+              "name": "Russia–West political and sanctions risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Putin met the king of Malaysia at a cultural reception.",
+          "expected_match": false,
+          "event_class": "unrelated_actor",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "CBR cuts its key rate but signals a slower easing path.",
+          "expected_match": true,
+          "event_class": "domestic_rates",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-path",
+              "name": "CBR key-rate path expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Sberbank ex-dividend adjustment weighed on IMOEX.",
+          "expected_match": true,
+          "event_class": "dividend_index",
+          "matched_topics": [
+            {
+              "id": "ex-dividend-index-adjustment",
+              "name": "Ex-dividend index adjustment"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "A US furniture company announced a dividend.",
+          "expected_match": false,
+          "event_class": "unrelated_dividend",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "text": "Российские акции выросли на ожиданиях переговоров и снятия санкций.",
+          "expected_match": true,
+          "event_class": "sanctions_diplomacy",
+          "matched_topics": [
+            {
+              "id": "rus-west-political-risk",
+              "name": "Russia–West political and sanctions risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Трамп и Путин обсудили встречу по Украине.",
+          "expected_match": true,
+          "event_class": "scoped_diplomacy",
+          "matched_topics": [
+            {
+              "id": "rus-west-political-risk",
+              "name": "Russia–West political and sanctions risk repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Король Малайзии встретился с Путиным на культурном приеме.",
+          "expected_match": false,
+          "event_class": "unrelated_actor",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "ЦБ РФ снизил ключевую ставку, но ужесточил сигнал.",
+          "expected_match": true,
+          "event_class": "domestic_rates",
+          "matched_topics": [
+            {
+              "id": "cbr-rate-path",
+              "name": "CBR key-rate path expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Дивидендная отсечка Сбера снизила индекс Мосбиржи.",
+          "expected_match": true,
+          "event_class": "dividend_index",
+          "matched_topics": [
+            {
+              "id": "ex-dividend-index-adjustment",
+              "name": "Ex-dividend index adjustment"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "text": "Обычный прогноз погоды в Москве.",
+          "expected_match": false,
+          "event_class": "noise",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "total": 6
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v1:f130b8255e36958b1d01691907a05255459e7afe39e314e5440868b21ed8067c",
+  "worldview_sha256": "19d685b28450bef79794294d1cbc35130740d57be007b360937cb7bdd76850a2",
+  "suite_sha256": "7bd2b60bef85e29f586f43a95885aad65f9ec874581371f883c69e94652b5960"
+}

@@ -1,0 +1,40 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:56:34.762941+00:00",
+  "accepted_sha256": "d80da5e9ae9c6fa499354ae1f827ea49a2157a941c109adb39966a5977c2e692",
+  "diagnostics_sha256": "7d83661de5ad0d2042d77488b0edf54d7952a62d550767f694e9a9ad60d3a0d4",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "01473087d3feb8a9c44e269993c91bacd0c4923d367a29ee8b3107ac041a515d",
+  "source_corrections_sha256": "3f2624f5732c53a15738b9604443460956304d7c7c1207a6d060c0f469c94573",
+  "native_reconciliation_sha256": "69dc9c77413f7170363b94593a5753cc63752662dc5bf07d290fcbad86bf4485",
+  "role_bindings": {
+    "tp_geopolitics_diplomacy": [
+      "war-peace-headlines"
+    ],
+    "tp_sanctions_expectations": [
+      "war-peace-headlines"
+    ],
+    "tp_cbr_monetary_policy": [
+      "monetary-macro-drag"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_conversion_supply_overhang",
+    "tp_ex_dividend_adjustment",
+    "tp_oil_exporter_headwind"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true,
+  "parent_review_sha256": "af13d00600f090e83b0019064ed228b6599ebc286e5290cf6cf10be8ed38453d",
+  "final_qualifications_sha256": "a0e3db07f58aa8d1f3e279bca5ef484423a23adc19901224d5b7a062f77ab30b"
+}

@@ -1,0 +1,1351 @@
+{
+  "version": "nq-event-vocabulary-v1-with-shared-v2",
+  "schema_version": "shared-event-vocabulary-catalogue-v1",
+  "status": "nq_construction_offline",
+  "matcher_version": "shared-typed-keyword-matcher-v2",
+  "normalizer_policy": "conservative-v3",
+  "purpose": "Retrieval recommendations only; no economic evidence, asset relevance, reaction strength or topic quota.",
+  "entries": [
+    {
+      "id": "inflation_releases",
+      "label": "Inflation releases and revisions",
+      "keyword_rules": [
+        [
+          [
+            "CPI",
+            "PCE",
+            "PPI",
+            "consumer price index",
+            "producer price index",
+            "core inflation",
+            "индекс потребительских цен",
+            "инфляция"
+          ],
+          [
+            "actual",
+            "expected",
+            "forecast",
+            "data",
+            "report",
+            "release",
+            "print",
+            "inflation",
+            "факт",
+            "прогноз",
+            "данные",
+            "выросла",
+            "снизилась",
+            "est",
+            "prev"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US CPI ACTUAL 3.3% EXPECTED 3.4%",
+        "US CORE PCE DATA RELEASED",
+        "Инфляция: факт 5%, прогноз 4%",
+        "US CPI (M/M): 0.0% (EST 0.1%; PREV 0.3%)"
+      ],
+      "negative_examples": [
+        "A company raises its product prices",
+        "A utility increases its electricity tariff"
+      ],
+      "design_origin": "v1 event aliases plus outcome-aware development probes; no new price evidence"
+    },
+    {
+      "id": "employment_releases",
+      "label": "Employment releases and labour-market revisions",
+      "keyword_rules": [
+        [
+          [
+            "NFP",
+            "nonfarm payrolls",
+            "non-farm payrolls",
+            "non farm payrolls",
+            "US payrolls",
+            "U.S. payrolls",
+            "US jobs report",
+            "jobless claims",
+            "initial claims",
+            "заявки на пособие по безработице"
+          ]
+        ],
+        [
+          [
+            "payrolls",
+            "employment report",
+            "unemployment rate",
+            "уровень безработицы"
+          ],
+          [
+            "US",
+            "U.S.",
+            "United States",
+            "Fed",
+            "США"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NON FARM PAYROLLS ACTUAL 272K EXPECTED 185K",
+        "US UNEMPLOYMENT RATE ACTUAL 4.0%",
+        "US INITIAL CLAIMS RISE"
+      ],
+      "negative_examples": [
+        "A company changes its payroll provider",
+        "A company adds 20 jobs"
+      ],
+      "design_origin": "Preserved v1 development vocabulary"
+    },
+    {
+      "id": "central_bank_policy",
+      "label": "Central-bank decisions, guidance and projections",
+      "keyword_rules": [
+        [
+          [
+            "Fed",
+            "Federal Reserve",
+            "FOMC",
+            "Powell",
+            "BoJ",
+            "Bank of Japan",
+            "ECB",
+            "European Central Bank",
+            "CBR",
+            "Bank of Russia",
+            "ФРС",
+            "Банк России",
+            "ЦБ РФ",
+            "Банк Японии",
+            "ЕЦБ"
+          ],
+          [
+            {
+              "kind": "regex",
+              "pattern": "\\brates?\\b",
+              "field": "original"
+            },
+            "interest rate",
+            "policy target range",
+            "policy target",
+            "policy rate",
+            "projections",
+            "dot plot",
+            "guidance",
+            "hawkish",
+            "dovish",
+            "easing",
+            "tightening",
+            "inflation",
+            "median view",
+            "ставка",
+            "ставки",
+            "ставку",
+            "ставок",
+            "прогноз",
+            "денежно-кредитная политика",
+            "инфляция"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "BOJ RATE DECISION ACTUAL 0.5%",
+        "FED OFFICIALS MEDIAN VIEW OF THE FED FUNDS RATE AT END-2024 5.1%",
+        "FED: REDUCE POLICY TARGET RANGE WHEN INFLATION CONFIDENCE IMPROVES",
+        "Банк России повысил ставку"
+      ],
+      "negative_examples": [
+        "A local bank changes its interest rate",
+        "A company hires a Fed veteran",
+        "Powell joins a charity dinner"
+      ],
+      "design_origin": "Preserved v1 development vocabulary"
+    },
+    {
+      "id": "sovereign_yield_repricing",
+      "label": "Sovereign yields and policy-rate repricing",
+      "keyword_rules": [
+        [
+          [
+            "Treasury",
+            "Treasuries",
+            "U.S. Treasury",
+            "US Treasury",
+            "Bund",
+            "JGB",
+            "ОФЗ",
+            "гособлигации"
+          ],
+          [
+            "yield",
+            "yields",
+            "доходность",
+            "доходности"
+          ]
+        ],
+        [
+          [
+            "Fed",
+            "FOMC",
+            "US",
+            "U.S."
+          ],
+          [
+            "rate futures",
+            "rate cut",
+            "rate-cut",
+            "rate hike",
+            "rate-hike",
+            "rate expectations",
+            "rate projections",
+            "ставки"
+          ],
+          [
+            "bets",
+            "expectations",
+            "pricing",
+            "reprice",
+            "repricing",
+            "futures",
+            "odds",
+            "timing",
+            "ожидания"
+          ]
+        ],
+        [
+          [
+            "rate cut expectations",
+            "rate-cut expectations"
+          ],
+          [
+            "jobs report",
+            "inflation",
+            "futures",
+            "traders",
+            "markets"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "YIELD ON 10-YR U.S. TREASURY NOTE TURNS HIGHER",
+        "US SHORT-TERM RATE FUTURES RISE AS TRADERS FIRM FED RATE CUT BETS",
+        "Доходности ОФЗ выросли",
+        "RATE CUT EXPECTATIONS HOLD EVEN AS JOBS REPORT COMES IN HOTTER"
+      ],
+      "negative_examples": [
+        "A company improves its manufacturing yield",
+        "A company adds bitcoin to its treasury"
+      ],
+      "design_origin": "Preserved v1 development vocabulary"
+    },
+    {
+      "id": "trade_policy",
+      "label": "Trade tariffs, restrictions, negotiations and resolution",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Trump",
+              "White House",
+              "US",
+              "U.S.",
+              "United States",
+              "China",
+              "Beijing",
+              "EU",
+              "Mexico",
+              "Canada",
+              "Colombia",
+              "США",
+              "Китай",
+              "Трамп"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "trade war",
+              "trade deal",
+              "trade agreement",
+              "trade negotiations",
+              "trade truce",
+              "import duties",
+              "export restrictions",
+              "пошлины",
+              "торговая война",
+              "торговое соглашение"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "electricity tariff",
+                "utility tariff",
+                "mobile tariff",
+                "тариф на электричество",
+                "тарифный план"
+              ]
+            ],
+            [
+              [
+                "tariff plan",
+                "тарифный план"
+              ],
+              [
+                "mobile",
+                "telecom",
+                "operator",
+                "мобильный",
+                "оператор"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "import duties",
+                "import tariffs",
+                "export tariffs",
+                "trade war",
+                "trade agreement",
+                "пошлины"
+              ]
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "TRUMP: TARIFFS ON MEXICO AND CANADA GO INTO EFFECT MARCH 4",
+        "US AND CHINA DELAY TARIFFS AFTER TRADE TALKS",
+        "США отменили пошлины на импорт",
+        "TRUMP'S TARIFF PLANS INCLUDE TARIFFS ON THE EU"
+      ],
+      "negative_examples": [
+        "A US utility increases its electricity tariff",
+        "US mobile operator changes its tariff plan"
+      ],
+      "design_origin": "Preserved v1 development vocabulary"
+    },
+    {
+      "id": "equity_technology_risk",
+      "label": "Equity and technology risk developments",
+      "keyword_rules": [
+        [
+          [
+            "DeepSeek",
+            "Nvidia",
+            "NVDA",
+            "Nasdaq",
+            "S&P 500",
+            "equity futures",
+            "stock futures",
+            "AI stocks",
+            "акции технологических компаний"
+          ],
+          [
+            "panic",
+            "selloff",
+            "sell-off",
+            "sell off",
+            "rout",
+            "plunge",
+            "plunges",
+            "falls",
+            "fall",
+            "crash",
+            "drops",
+            "jump",
+            "jumps",
+            "rally",
+            "rallies",
+            "surge",
+            "surges",
+            "risk",
+            "cost",
+            "concerns",
+            "падение",
+            "обвал",
+            "растут"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NVIDIA FALLS AS DEEPSEEK SPARKS AI STOCK SELL-OFF",
+        "US STOCK FUTURES JUMP",
+        "DeepSeek AI cost concerns spark panic"
+      ],
+      "negative_examples": [
+        "Nvidia announces an employee picnic",
+        "A school introduces an AI course"
+      ],
+      "design_origin": "Preserved v1 development vocabulary"
+    },
+    {
+      "id": "us_growth_activity",
+      "label": "US growth, consumption and activity",
+      "keyword_rules": [
+        [
+          [
+            "US",
+            "U.S.",
+            "United States",
+            "ISM",
+            "США"
+          ],
+          [
+            "GDP",
+            "retail sales",
+            "PMI",
+            "ISM manufacturing",
+            "ISM services",
+            "consumer confidence",
+            "consumer sentiment",
+            "industrial production",
+            "ВВП",
+            "розничные продажи"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US GDP ACTUAL 2.0% EXPECTED 1.5%",
+        "ISM MANUFACTURING PMI MISSES FORECAST"
+      ],
+      "negative_examples": [
+        "A US retailer reports its own sales",
+        "A company reports internal performance"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "central_bank_leadership_independence",
+      "label": "Central-bank appointments, independence and credibility",
+      "keyword_rules": [
+        [
+          [
+            "Fed",
+            "Federal Reserve",
+            "Powell",
+            "Fed chair",
+            "ECB",
+            "Bank of Japan",
+            "Bank of Russia",
+            "ФРС",
+            "Банк России"
+          ],
+          [
+            "nominee",
+            "nomination",
+            "nominated",
+            "nominates",
+            "appoint",
+            "appoints",
+            "appointment",
+            "replacement",
+            "replace",
+            "replaces",
+            "fire",
+            "fires",
+            "firing",
+            "dismissal",
+            "independence",
+            "political pressure",
+            "political interference",
+            "DOJ investigation",
+            "criminal investigation",
+            "независимость",
+            "назначение",
+            "отставка"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "TRUMP NOMINATES NEXT FED CHAIR",
+        "DOJ INVESTIGATION OF POWELL RAISES FED INDEPENDENCE CONCERNS",
+        "Президент обсуждает независимость ФРС"
+      ],
+      "negative_examples": [
+        "A company nominates its finance chair",
+        "Powell attends a charity dinner"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "us_government_funding",
+      "label": "US government funding and shutdown states",
+      "keyword_rules": [
+        [
+          [
+            "US",
+            "U.S.",
+            "United States",
+            "Congress",
+            "White House",
+            "federal government",
+            "США"
+          ],
+          [
+            "government shutdown",
+            "federal shutdown",
+            "funding lapse",
+            "government funding",
+            "spending bill",
+            "funding bill",
+            "continuing resolution",
+            "funding deal",
+            "budget impasse",
+            "government reopens",
+            "шатдаун"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US GOVERNMENT SHUTDOWN LOOMS AS FUNDING BILL FAILS",
+        "CONGRESS AGREES FUNDING DEAL TO REOPEN GOVERNMENT"
+      ],
+      "negative_examples": [
+        "A US factory shutdown follows equipment failure",
+        "A company raises funding"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "us_sovereign_fiscal_risk",
+      "label": "US debt, fiscal credibility and sovereign funding",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "US",
+              "U.S.",
+              "United States",
+              "Treasury",
+              "Congress",
+              "США"
+            ],
+            [
+              "debt ceiling",
+              "debt limit",
+              "sovereign downgrade",
+              "credit downgrade",
+              "fiscal deficit",
+              "budget deficit",
+              "debt sustainability",
+              "default risk",
+              "debt default",
+              "Treasury auction",
+              "Treasury issuance",
+              "debasement",
+              "потолок госдолга",
+              "бюджетный дефицит"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "company",
+                "corporate",
+                "issuer"
+              ],
+              [
+                "credit downgrade"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "US sovereign",
+                "U.S. sovereign",
+                "US government",
+                "U.S. government",
+                "Treasury debt",
+                "debt ceiling"
+              ]
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "US DEBT CEILING DEAL REDUCES DEFAULT RISK",
+        "US CREDIT DOWNGRADE RAISES FISCAL DEFICIT CONCERNS",
+        "TREASURY AUCTION SHOWS WEAK DEMAND"
+      ],
+      "negative_examples": [
+        "A US company faces a credit downgrade",
+        "A company changes its payroll system"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "dollar_fx_policy",
+      "label": "Dollar repricing, FX intervention and currency policy",
+      "keyword_rules": [
+        [
+          [
+            "US dollar",
+            "U.S. dollar",
+            "dollar index",
+            "DXY",
+            "greenback",
+            "USD",
+            "FX intervention",
+            "currency intervention",
+            "доллар",
+            "валютная интервенция"
+          ],
+          [
+            "rises",
+            "falls",
+            "rallies",
+            "slides",
+            "slumps",
+            "weakens",
+            "strengthens",
+            "firmer",
+            "stronger",
+            "weaker",
+            "intervention",
+            "intervenes",
+            "devaluation",
+            "revaluation",
+            "policy",
+            "рост",
+            "падение",
+            "укрепление",
+            "ослабление",
+            "интервенция"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "DXY SLIDES AS US DOLLAR WEAKENS",
+        "JAPAN SIGNALS FX INTERVENTION POLICY",
+        "Ослабление доллара ускорилось"
+      ],
+      "negative_examples": [
+        "A company reports USD 2 million in revenue",
+        "A court awards 10 million dollars"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "armed_conflict",
+      "label": "Armed-conflict escalation and de-escalation",
+      "keyword_rules": [
+        [
+          [
+            "Iran",
+            "Israel",
+            "Ukraine",
+            "Russia",
+            "Middle East",
+            "Red Sea",
+            "Taiwan",
+            "NATO",
+            "Gaza",
+            "Иран",
+            "Израиль",
+            "Украина"
+          ],
+          [
+            "missile",
+            "missiles",
+            "airstrike",
+            "airstrikes",
+            "military strike",
+            "invasion",
+            "armed conflict",
+            "offensive",
+            "bombardment",
+            "ceasefire",
+            "cease-fire",
+            "truce",
+            "de-escalation",
+            "hostilities",
+            "war",
+            "атака",
+            "ракетный удар",
+            "перемирие",
+            "военные действия"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "ISRAEL AND IRAN AGREE CEASEFIRE",
+        "UKRAINE REPORTS MISSILE STRIKES",
+        "Иран и Израиль обсуждают перемирие"
+      ],
+      "negative_examples": [
+        "A US company attacks its rival pricing strategy",
+        "An employee strike at an Israeli supermarket"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "diplomacy_negotiations",
+      "label": "Diplomatic negotiations, summits and resolution",
+      "keyword_rules": [
+        [
+          [
+            "US",
+            "U.S.",
+            "United States",
+            "Russia",
+            "Ukraine",
+            "China",
+            "Iran",
+            "Trump",
+            "Putin",
+            "Zelensky",
+            "США",
+            "Россия",
+            "Украина"
+          ],
+          [
+            "peace talks",
+            "peace deal",
+            "peace agreement",
+            "ceasefire talks",
+            "diplomatic talks",
+            "summit",
+            "negotiations",
+            "negotiation",
+            "presidential call",
+            "phone talks",
+            "talks collapse",
+            "talks resume",
+            "переговоры",
+            "саммит",
+            "мирное соглашение"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US AND RUSSIA ANNOUNCE SUMMIT ON UKRAINE PEACE TALKS",
+        "TRUMP SAYS PEACE NEGOTIATIONS HAVE COLLAPSED",
+        "США и Россия продолжат переговоры"
+      ],
+      "negative_examples": [
+        "A company negotiates employee pay",
+        "An investor summit reviews accounting software"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "sanctions_export_controls",
+      "label": "Sanctions, embargoes and export-control policy",
+      "keyword_rules": [
+        [
+          [
+            "US",
+            "U.S.",
+            "EU",
+            "Treasury",
+            "OFAC",
+            "Russia",
+            "Iran",
+            "China",
+            "White House",
+            "США",
+            "ЕС"
+          ],
+          [
+            "sanctions",
+            "sanction",
+            "secondary sanctions",
+            "embargo",
+            "export ban",
+            "export controls",
+            "blacklist",
+            "sanctions relief",
+            "waiver",
+            "санкции",
+            "санкций",
+            "эмбарго",
+            "экспортные ограничения"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US IMPOSES SECONDARY SANCTIONS ON RUSSIA",
+        "EU LIFTS SANCTIONS AFTER AGREEMENT",
+        "США обсуждают смягчение санкций"
+      ],
+      "negative_examples": [
+        "A company sanctions an employee for misconduct",
+        "A software product offers export controls for spreadsheet files"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "energy_supply_shocks",
+      "label": "Energy supply, production and shipping disruptions or restoration",
+      "keyword_rules": [
+        [
+          [
+            "oil",
+            "crude",
+            "Brent",
+            "WTI",
+            "OPEC",
+            "OPEC+",
+            "natural gas",
+            "LNG",
+            "Hormuz",
+            "energy supply",
+            "нефть",
+            "нефти",
+            "газ"
+          ],
+          [
+            "supply",
+            "output",
+            "production",
+            "disruption",
+            "disrupted",
+            "outage",
+            "pipeline",
+            "refinery",
+            "shipping",
+            "closure",
+            "reopens",
+            "restored",
+            "restores",
+            "cuts",
+            "cut",
+            "hikes",
+            "increase",
+            "embargo",
+            "blocked",
+            "blockade",
+            "добыча",
+            "поставки",
+            "перебои",
+            "восстановление"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "OPEC CUTS OIL PRODUCTION",
+        "HORMUZ SHIPPING REOPENS AS ENERGY SUPPLY IS RESTORED",
+        "Перебои поставок нефти усилились"
+      ],
+      "negative_examples": [
+        "A company cuts office energy costs",
+        "An oil painting exhibition opens"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "financial_system_stress",
+      "label": "Banking, credit and funding stress or relief",
+      "keyword_rules": [
+        [
+          [
+            "bank",
+            "banks",
+            "banking",
+            "lender",
+            "credit market",
+            "funding market",
+            "financial system",
+            "банк",
+            "банки"
+          ],
+          [
+            "bank run",
+            "deposit flight",
+            "deposit outflows",
+            "deposit withdrawals",
+            "liquidity crisis",
+            "funding stress",
+            "emergency lending",
+            "emergency liquidity",
+            "failure",
+            "failures",
+            "collapse",
+            "rescue",
+            "bailout",
+            "contagion",
+            "deposit guarantee",
+            "отток вкладов",
+            "кризис ликвидности",
+            "спасение"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "BANK DEPOSIT OUTFLOWS PROMPT EMERGENCY LIQUIDITY",
+        "BANK RESCUE EASES FUNDING STRESS",
+        "Банки столкнулись с кризисом ликвидности"
+      ],
+      "negative_examples": [
+        "A software bank stores images",
+        "A bank launches a holiday advertisement"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "investment_fund_flows",
+      "label": "Investment-fund flows, holdings and redemption states",
+      "keyword_rules": [
+        [
+          [
+            "ETF",
+            "ETFs",
+            "ETP",
+            "ETPs",
+            "exchange-traded fund",
+            "investment fund",
+            "fund flows",
+            "фонд",
+            "фонды"
+          ],
+          [
+            "inflow",
+            "inflows",
+            "outflow",
+            "outflows",
+            "net flow",
+            "net flows",
+            "redemption",
+            "redemptions",
+            "creation",
+            "creations",
+            "holdings",
+            "AUM",
+            "приток",
+            "отток",
+            "погашение"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "ETF NET OUTFLOWS RISE",
+        "INVESTMENT FUND HOLDINGS DECLINE",
+        "Фонды показали отток средств"
+      ],
+      "negative_examples": [
+        "A company reports operating cash inflows",
+        "A company establishes a charitable fund"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Target asset/product/issuer required. AUM/holdings are not net flows."
+    },
+    {
+      "id": "positioning_liquidation",
+      "label": "Crowding, positioning and liquidation or recovery",
+      "keyword_rules": [
+        [
+          [
+            "gold",
+            "bullion",
+            "bitcoin",
+            "BTC",
+            "crypto",
+            "precious metals",
+            "equities",
+            "stocks",
+            "Nasdaq",
+            "S&P 500",
+            "metals",
+            "золото",
+            "биткоин",
+            "акции"
+          ],
+          [
+            "crowded trade",
+            "most crowded",
+            "positioning",
+            "profit-taking",
+            "profit taking",
+            "liquidation",
+            "liquidations",
+            "forced selling",
+            "deleveraging",
+            "margin call",
+            "margin calls",
+            "short covering",
+            "short squeeze",
+            "long squeeze",
+            "cover losses",
+            "covering losses",
+            "rebound",
+            "liquidation cascade",
+            "фиксация прибыли",
+            "ликвидации",
+            "маржин колл"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "GOLD IS THE MOST CROWDED TRADE IN INVESTOR SURVEY",
+        "BITCOIN FALLS AS FORCED SELLING AND LIQUIDATIONS ACCELERATE",
+        "SHORT COVERING LIFTS EQUITIES"
+      ],
+      "negative_examples": [
+        "A company enters legal liquidation",
+        "Gold mining company settles a routine legal case"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Retain named asset; no cross-asset direction or evidence-strength transfer."
+    },
+    {
+      "id": "exchange_trading_rules",
+      "label": "Exchange margin, collateral and trading-rule changes",
+      "keyword_rules": [
+        [
+          [
+            "CME",
+            "COMEX",
+            "CME Group",
+            "clearing house",
+            "derivatives exchange",
+            "Shanghai Futures Exchange",
+            "Shanghai Gold Exchange",
+            "HKEX",
+            "MOEX",
+            "биржа",
+            "Мосбиржа"
+          ],
+          [
+            "margin requirement",
+            "margin requirements",
+            "initial margin",
+            "maintenance margin",
+            "raises margin",
+            "raise margins",
+            "cuts margin",
+            "margin hike",
+            "collateral requirement",
+            "position limit",
+            "position limits",
+            "trading halt",
+            "price limit",
+            "price limits",
+            "гарантийное обеспечение",
+            "лимит позиций",
+            "приостановка торгов"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "CME RAISES MARGIN REQUIREMENTS",
+        "MOEX CHANGES COLLATERAL REQUIREMENTS",
+        "Мосбиржа повысила гарантийное обеспечение"
+      ],
+      "negative_examples": [
+        "A company improves its profit margin",
+        "A conference at CME discusses office furniture"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Venue AND target product/contract required for final asset retrieval rules."
+    },
+    {
+      "id": "china_macro_policy",
+      "label": "China macro stimulus and monetary/fiscal policy",
+      "keyword_rules": [
+        [
+          [
+            "China",
+            "Chinese",
+            "Beijing",
+            "PBOC",
+            "People's Bank of China",
+            "Китай",
+            "Китая",
+            "НБК"
+          ],
+          [
+            "stimulus",
+            "reserve requirement",
+            "reserve ratio",
+            "RRR cut",
+            "rate cut",
+            "fiscal package",
+            "policy easing",
+            "property support",
+            "liquidity injection",
+            "стимулы",
+            "стимулирование",
+            "снижение ставки"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "CHINA ANNOUNCES FISCAL STIMULUS PACKAGE",
+        "PBOC ANNOUNCES RRR CUT",
+        "Китай объявил стимулирование экономики"
+      ],
+      "negative_examples": [
+        "A Chinese company launches a marketing campaign",
+        "A US school discusses Chinese art"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "us_political_policy_transition",
+      "label": "US elections and policy-transition developments",
+      "keyword_rules": [
+        [
+          [
+            "US election",
+            "U.S. election",
+            "presidential election",
+            "White House",
+            "Trump",
+            "Biden",
+            "Harris",
+            "US administration",
+            "США"
+          ],
+          [
+            "election odds",
+            "election results",
+            "wins",
+            "victory",
+            "debate",
+            "poll",
+            "polls",
+            "executive order",
+            "policy agenda",
+            "cabinet nomination",
+            "transition",
+            "выборы",
+            "указ"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "US ELECTION RESULTS SHOW TRUMP VICTORY",
+        "WHITE HOUSE ISSUES EXECUTIVE ORDER ON POLICY AGENDA"
+      ],
+      "negative_examples": [
+        "A company elects a new board",
+        "A school holds a debate contest"
+      ],
+      "design_origin": "Gold-series synthesis plus proposed generic aliases",
+      "binding_requirement": "Asset relevance decided separately; recognition cannot retain a topic."
+    },
+    {
+      "id": "risk_appetite_haven_rotation",
+      "label": "Risk appetite and defensive-asset rotation",
+      "keyword_rules": [
+        [
+          [
+            "risk-off",
+            "risk off",
+            "risk-on",
+            "risk on",
+            "risk aversion",
+            "flight to safety",
+            "safe-haven demand",
+            "safe haven demand",
+            "haven flows",
+            "defensive rotation",
+            "appetite for risk",
+            "уход от риска",
+            "спрос на защитные активы"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "GLOBAL MARKETS TURN RISK-OFF",
+        "RISK APPETITE IMPROVES AS HAVEN FLOWS REVERSE",
+        "Уход от риска усилился"
+      ],
+      "negative_examples": [
+        "A company updates its workplace safety policy",
+        "A software project evaluates execution risk"
+      ],
+      "design_origin": "Gold haven/risk-sentiment topics; no Gold/BTC directional assumption",
+      "binding_requirement": "Reported market state, not independent evidence of target-asset flows; shared catalysts must not double-count."
+    },
+    {
+      "id": "nq_explicit_index",
+      "label": "Explicit Nasdaq-100 benchmark",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NASDAQ-100 FUTURES RISE",
+        "NDX FALLS",
+        "NQ1! EXTENDS GAINS",
+        "NASDAQ 100 СНИЖАЕТСЯ"
+      ],
+      "negative_examples": [
+        "NASDAQ COMPOSITE FALLS",
+        "NASDAQ-LISTED COMPANY SUSPENDED",
+        "QQQ OPTIONS TURNOVER RISES"
+      ]
+    },
+    {
+      "id": "nq_constituent_transmission",
+      "label": "Index response to constituent news",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ],
+          [
+            "earnings",
+            "guidance",
+            "results",
+            "revenue outlook",
+            "отчет",
+            "прогноз выручки"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NQ FUTURES FALL AFTER NVIDIA CUTS REVENUE GUIDANCE",
+        "NASDAQ-100 RALLIES ON MEGACAP EARNINGS"
+      ],
+      "negative_examples": [
+        "NVIDIA SHARES RISE AFTER EARNINGS",
+        "NASDAQ COMPOSITE FALLS ON TECH RESULTS"
+      ]
+    },
+    {
+      "id": "nq_index_rebalance",
+      "label": "Nasdaq-100 composition and weighting",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ],
+          [
+            "rebalance",
+            "rebalancing",
+            "reweighting",
+            "index inclusion",
+            "index deletion",
+            "ребалансировка"
+          ]
+        ]
+      ],
+      "positive_examples": [
+        "NASDAQ-100 ANNOUNCES SPECIAL REBALANCING"
+      ],
+      "negative_examples": [
+        "NASDAQ EXCHANGE LISTS NEW STOCK",
+        "PORTFOLIO REBALANCING BOOSTS TREASURY DEMAND"
+      ]
+    }
+  ],
+  "parent": "shared-event-vocabulary-v2-draft",
+  "scope": "Shared event recognition vocabulary; not an asset topic roster, macro admission feed or price-response evidence.",
+  "asset_scoped_templates": [
+    {
+      "id": "official_reserve_transactions",
+      "vocabulary": [
+        "reserve diversification",
+        "official reserves",
+        "reserve purchases",
+        "reserve sales",
+        "central-bank accumulation",
+        "buying pause",
+        "gold reserves",
+        "Bitcoin reserve"
+      ],
+      "guard": "Official actor AND named reserve asset AND actual/proposed transaction state. Purchases, valuations, transfers and proposals stay distinct."
+    },
+    {
+      "id": "physical_market_supply_demand",
+      "vocabulary": [
+        "physical premium",
+        "discount",
+        "imports",
+        "exports",
+        "import quota",
+        "mine output",
+        "vault inventories",
+        "delivery squeeze",
+        "lease rate",
+        "supply normalization"
+      ],
+      "guard": "Asset/product and venue/region required. Gold bullion vocabulary must not be copied to BTC as physical demand."
+    },
+    {
+      "id": "asset_market_access",
+      "vocabulary": [
+        "ETF approval",
+        "listing",
+        "delisting",
+        "fee cut",
+        "fee waiver",
+        "redemption suspension",
+        "custody access",
+        "import licence",
+        "investment access"
+      ],
+      "guard": "Regulator/provider AND explicit target product. Separate access announcements from realised purchases/flows."
+    }
+  ],
+  "selection_policy": "No asset selection enabled in this draft. Overlapping classes are tags for one original event, not independent evidence. Temporal reuse requires frozen versions and source-bound economic reasoning.",
+  "event_states": {
+    "data": [
+      "scheduled release",
+      "actual versus consensus",
+      "prior/revised value",
+      "revision/correction"
+    ],
+    "policy": [
+      "speculation/proposal",
+      "appointment/announcement",
+      "implementation/effective date",
+      "delay/pause",
+      "withdrawal/reversal"
+    ],
+    "risk": [
+      "threat/escalation",
+      "realised disruption",
+      "containment",
+      "resolution/reopening",
+      "renewed disruption"
+    ],
+    "flows": [
+      "accumulation/inflow",
+      "pause",
+      "outflow/distribution",
+      "forced unwind",
+      "normalization"
+    ]
+  },
+  "language_policy": "English canonical aliases with initial explicit Russian examples; not exhaustive bilingual coverage. No translation or cross-language equivalence inferred by the matcher."
+}

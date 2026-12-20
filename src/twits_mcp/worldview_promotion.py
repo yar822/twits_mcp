@@ -11,7 +11,7 @@ from . import worldview_store as store
 from . import workflow_settings as settings
 from .worldview_timing import instant
 
-VERSION = 'worldview-quick-promotion-v2'
+VERSION = 'worldview-quick-promotion-v4-typed-private-contract'
 PUBLICATION = Path('config/worldview_publication.json')
 JOURNAL = Path('_journal/WORLDVIEW_PUBLICATION_CHANGELOG.jsonl')
 
@@ -90,6 +90,7 @@ def promote_default(asset, worldview_id, *, reason, expected_publication_sha256,
         new_hash = settings.digest(new_bytes)
         candidate = None
         affected = []
+        pin_owner = asset
         active_path = project / settings.ACTIVE
         if active_path.exists():
             active = settings.load_active(project=project)
@@ -97,13 +98,21 @@ def promote_default(asset, worldview_id, *, reason, expected_publication_sha256,
             candidate = copy.deepcopy(active)
             affected = [name for name, resource in active['resources'].items()
                         if resource.get('path') == PUBLICATION.as_posix()]
+            owners = set()
             for other, entry in active['instruments'].items():
                 used = {name for workflow in entry['workflows'].values() for name in workflow['resources']}
                 used.update(c['resource'] for workflow in entry['workflows'].values() for c in workflow.get('contracts', []))
-                if other != asset and used.intersection(affected):
-                    raise ValueError('Shared publication pin would affect another instrument; use a scoped resource first')
-            if affected and asset not in active['instruments']:
+                if used.intersection(affected):
+                    owners.add(other)
+            if len(owners) > 1:
+                raise ValueError('Shared publication pin would affect another instrument; use a scoped resource first')
+            if affected and not owners:
                 raise ValueError('Publication pin requires an explicitly configured instrument')
+            if owners:
+                # The registry is global, but this resource's hash is owned by
+                # one instrument. Refresh only that owner's integrity metadata;
+                # the publication selection above remains scoped to `asset`.
+                pin_owner = next(iter(owners))
             for name in affected:
                 candidate['resources'][name]['sha256'] = new_hash
                 if 'version' in candidate['resources'][name]:
@@ -114,12 +123,13 @@ def promote_default(asset, worldview_id, *, reason, expected_publication_sha256,
                      'previous_construction_version': previous_version, 'selected_construction_version': version,
                      'previous_snapshot_preferences': config.get('snapshot_preferences', {}).get(asset, {}),
                      'selected_cutoff_preferences': preferences,
-                     'new_publication_sha256': new_hash, 'new_model_calls': 0}
+                     'new_publication_sha256': new_hash, 'publication_pin_owner': pin_owner,
+                     'new_model_calls': 0}
         event(project, {**operation, 'event': 'promotion_intent'})
         try:
             settings.atomic_write(path, new_bytes)
             if affected:
-                settings.promote(candidate, instrument=asset, reason=reason,
+                settings.promote(candidate, instrument=pin_owner, reason=reason + ' (global registry integrity pin)',
                     expected_configuration_sha256=expected_config, project=project)
             result = store.cutoff_preference(store.publication_config(project=project), asset, version,
                 manifest['evidence_end_exclusive_utc'], project=project)
@@ -186,7 +196,9 @@ def register_accepted(asset, source, *, review_file=None, evidence_file=None, ke
             raise ValueError('Evidence text seal mismatch')
         ids.add(source_id)
     # Schema identity is explicit; filenames/versions cannot upgrade legacy data.
-    if doc.get('schema_version') == 'light-worldview-v2.5.8':
+    if doc.get('schema_version') == 'light-worldview-v2.5.4-typed-retrieval-v1':
+        from worldview_create.light_contract_v3 import validate
+    elif doc.get('schema_version') == 'light-worldview-v2.5.8':
         from worldview_create.light_contract_v2 import validate
     else:
         from worldview_create.light_contract_v1 import validate

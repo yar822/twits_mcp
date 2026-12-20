@@ -1,0 +1,38 @@
+{
+  "version": "usdrub-worldview-v2-keyword-reviewed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "status": "offline_validated_not_model_executed",
+  "template_version": "worldview-shared-settings-template-v3-single-source-catalogue",
+  "prompts": {
+    "construction": {
+      "path": "construction.txt",
+      "sha256": "10ee57de95bb74f7fde62b57ae01c8c853f8cd0e9904cdc9d9844fa3286c5410"
+    },
+    "refinement": {
+      "path": "refinement.txt",
+      "sha256": "fc1af8bf59f44196f5c0c56a932b391bb04b3eec62b3aef45b624139bd5a5266"
+    }
+  },
+  "diagnostic_suite": {
+    "sha256": "8d3735054ce4e94859daa2090e7fab71f0cb2e4f6aff3f64ba83605493f9fdbf"
+  },
+  "private_audit": "worldview-grouping-audit-v3-original-identity",
+  "input_layout": "numeric_evidence_id_fulltext_v5_two_source_catalogue",
+  "parent": "usdrub-worldview-v1-two-source",
+  "compression_contract": "counterfactual-grouping-review-v1",
+  "upstream_dependency_contract": "worldview-upstream-dependencies-v2-typed",
+  "event_vocabulary": {
+    "path": "catalogue_r4.json",
+    "sha256": "207e289bbc04379a2d293a837e62ecbcdba256f65141f3ef6cb8a418f67591ec",
+    "version": "usdrub-event-vocabulary-v2.3-russian-case-families",
+    "recommendation_version": "worldview-event-vocabulary-recommendations-v1"
+  },
+  "grouping_design_reference": "oil-brent-worldview-v2-marketfeed",
+  "keyword_design": {
+    "version": "worldview-keyword-design-review-v1",
+    "policy_resource": "usdrub_v2_keyword_policy",
+    "catalogue_review_resource": "usdrub_v2_catalogue_review",
+    "acceptance": "universal-worldview-review-acceptance-v11-keyword-design",
+    "economic_output_schema_changed": false
+  }
+}

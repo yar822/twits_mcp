@@ -5,7 +5,7 @@ import argparse
 
 from .config import load_settings
 from .storage import MessageStorage
-from .sync import HistorySynchronizer
+from .sync_v2 import HistorySynchronizer
 from .telegram_provider import TelegramHistoryProvider
 
 

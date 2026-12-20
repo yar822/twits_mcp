@@ -1,0 +1,113 @@
+{
+  "note": "Synthetic wire identities only; raw_input_count is distinct from routed eligibility.",
+  "plan": {
+    "schema_version": "external-job-v1",
+    "operation": "empty_headline_plan",
+    "result": {
+      "recovery_version": "external-empty-headline-v1",
+      "request_id": "fixture-empty-hour",
+      "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "run": "fixture/run",
+      "original_state": "preparation_failed",
+      "requested_configuration_sha256": "20274a3dbfc290be284c9da86536b1fd581879ce1099a7b8fa46615d72c218fb",
+      "preparation_version": "verified-empty-preparation-v1",
+      "runner_version": "light-unattended-runner-v2.18-reference-background",
+      "scope": {
+        "start_utc": "2026-12-02T03:00:00Z",
+        "end_exclusive_utc": "2026-12-02T04:00:00Z",
+        "evidence_cutoff_exclusive_utc": "2026-06-20T00:00:00Z"
+      },
+      "raw_input_count": 13,
+      "filter_eligible": 13,
+      "eligible": 0,
+      "accepted": 0,
+      "unresolved": 0,
+      "new_model_calls": 0,
+      "explanation": "no eligible headlines",
+      "source_inventory_sha256": "df5b41bf24fb4451b022cb6351376071a64af26bfd45517a58cc1f3e8ae98299",
+      "filter_inventory_sha256": "c631383f7e8ae40e62bee3ff3aa45fbcbfbdffccfc7eaacc98f238f2a154d09a",
+      "configuration_sha256": "58b9ffe943c91d82af386bd2d29250dfe06d33d4abc521e08058a9dfc5a45714",
+      "workflow_version": "light-worldview-judge-v2.9.16-draft",
+      "effective_settings": {
+        "backend": "zcode_cli",
+        "model": "GLM-5.3",
+        "reasoning": "low",
+        "batch_size": 20,
+        "concurrency": 8,
+        "request_schedule": "validated_seed_then_parallel",
+        "normal_interval_ms": 1000,
+        "max_connect_attempts": 3,
+        "input_layout": "numeric_message_id_text_only_v1",
+        "output_layout": "light-seven-field-contract-v2.9.1-digest-v3",
+        "max_correction_rounds": 3,
+        "worldview_selection": "explicit_prepared_pair_binding",
+        "provider_slug": "zcode-cli",
+        "provider_response_name": "Z.ai via ZCode CLI",
+        "timeout_seconds": 1200,
+        "max_output_tokens": 32768,
+        "batch_max_bytes": 50000,
+        "concurrency_cap": 10,
+        "max_rate_limit_attempts": 4,
+        "transport_cycle_wait_seconds": 600,
+        "transport_no_progress_seconds": 3600
+      },
+      "worldview_sha256": "4afc61f3edbee4966e3f2aa011e7fe4acee5201f145763c3407bfc42949d7530",
+      "reference_sha256": "a0e401cd35439ead8ebeb17169c7cb993785507bfe2c5a2478872d07e278bf34",
+      "worldview_available_at_utc": "2026-11-18T11:36:15.640837Z",
+      "worldview_source": {
+        "kind": "published_worldview",
+        "binding_version": "published-worldview-job-binding-v1",
+        "worldview_id": "gold/gold-light-worldview-v2.5.13-source-reviewed-v2_cutoff_2026-06-20_4afc61f3edbe",
+        "worldview_sha256": "4afc61f3edbee4966e3f2aa011e7fe4acee5201f145763c3407bfc42949d7530",
+        "construction_version": "light-worldview-v2.5.13",
+        "source_model": {
+          "backend": "zcode_cli",
+          "model": "GLM-5.3",
+          "reasoning": "max"
+        },
+        "evidence_start_utc": "2025-12-20T00:00:00Z",
+        "cutoff_exclusive_utc": "2026-06-20T00:00:00Z",
+        "available_at_utc": "2026-11-18T11:36:15.640837Z",
+        "reference_sha256": "a0e401cd35439ead8ebeb17169c7cb993785507bfe2c5a2478872d07e278bf34",
+        "reference_manifest_sha256": "a827138f33c2dd20994feadb255706ddb9efd4e706b1937016600dec6e3c80c3",
+        "evidence_sources": 202,
+        "original_reference_judge_version": "light-worldview-judge-v2.9.4-draft"
+      },
+      "routing": {
+        "matcher": "worldview-retrieval-v2-scoped-exclusions",
+        "direct_asset_policy": "gold-direct-mention-v2",
+        "decisions_sha256": "e37d0a766f2c21da64e928586f5d99e8dcb5d9a0be5159c73c5bedd98a426afe"
+      },
+      "message_filter": {
+        "loader_version": "filtered-message-loader-v1",
+        "loader_sha256": "a4aee9a1f071505c40238bed5ae6ec065cce1d1dcef84abb663a9c0b9d0bf34c",
+        "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+        "build_id": "marketfeed_structure_v2_20261104_v2"
+      },
+      "coverage": {
+        "complete": true,
+        "completeness": "local_inputs_only_not_telegram_collection"
+      },
+      "evidence_sha256": {
+        "fixture/run/input.jsonl": "df5b41bf24fb4451b022cb6351376071a64af26bfd45517a58cc1f3e8ae98299"
+      },
+      "verifier_sha256": "0a3ee35865e2f7d8fae9a525724fb107473e47f613242b59e75da2d3fd4d6b97",
+      "adapter_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "durable_helpers_sha256": "141bc552c7de9d36110b21645d63b03d1af6f0f2b690c49e00d32e75d94180ca",
+      "next_allowed_action": "empty-headline-apply",
+      "plan_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+    }
+  },
+  "action": {
+    "schema_version": "external-job-v1",
+    "recovery_version": "external-empty-headline-v1",
+    "action_id": "fixture-empty-1",
+    "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "plan_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "authorization": {
+      "inference": false,
+      "authorized_by": "fixture only; not production authority",
+      "authorized_at_utc": "2026-12-02T08:00:00Z"
+    }
+  }
+}

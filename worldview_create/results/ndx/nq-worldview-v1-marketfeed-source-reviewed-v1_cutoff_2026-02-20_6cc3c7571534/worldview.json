@@ -1,0 +1,780 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2025-08-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-02-20T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:18:19.997986+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "65f8fef1fa3ce9736241ef15c8b408800e24be90e8e13ff00da026b1c533f7f1",
+  "grouping_review": {
+    "audit_sha256": "4882c52b64a24da71bd196247eb73466e1a72afa316944c7af2c6b69880b188d",
+    "review_sha256": "8d52f718331283da0274a983ed2a85783f8d77bc83bbe5f2a29528efdb994c07"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2026-02-20\\run",
+    "protocol_sha256": "a7d155beff052dc848b1fc65107b772af2228736c8300a87f153329c9635ed79",
+    "raw_refinement_sha256": "e90d25a2d29454e38b96e95d115037dfaccebc3988e9fabd0f630bc961e8d78f",
+    "raw_audit_sha256": "4882c52b64a24da71bd196247eb73466e1a72afa316944c7af2c6b69880b188d",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "088c82c7e4c525ddaff6de0af4b7364a337096de65ca5e95821d86bb28d02ffa",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "c12c4a322e3d3e6320e48dffe5f89db5a4bbd8da78977904ceea902e14d07f33",
+    "source_identity_map_sha256": "26a729bbbd25808c52c7a7c3a9fe5687ca50a56a29f27159abf0684187ef287b",
+    "compression_review_sha256": "0102cd2dae1413126385b3ea7dd9c23028f0219e4e7122bc1ca7f9041142e9c9",
+    "upstream_dependencies_sha256": "d1ec43a7f65dbcdecfcec694378db0af3dae30f4b97769007fd17a8ba47f395c",
+    "dependency_accounting_sha256": "06bdb4623ebfc433cb87dcf5b56f9712bfc12052abeb04afa25379ee5dad516d"
+  },
+  "result": {
+    "summary": "Six topics cover Fed repricing, US–China comments, government funding, AI momentum, mega-cap rotation and constituent results. Several reports share sector and macro drivers. Options expiry is associated context with no separate price reaction.",
+    "topics": [
+      {
+        "id": "fed-rate-path-repricing",
+        "name": "Fed rate-cut expectations repricing",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; US macro data releases and Fed communication repricing the expected easing path.",
+        "subtopics": [
+          "CPI / inflation releases",
+          "labor data: jobs report, unemployment, ADP, jobless claims, private payrolls",
+          "Powell / Jackson Hole guidance and no-signal outcomes",
+          "Fed officials' rate-cut comments",
+          "pre-event positioning ahead of Fed speeches (inferred)"
+        ],
+        "mechanism": "Economic data and Fed communication can change the expected easing path and Treasury yields. Strong demand can offset higher discount rates; weak data can weigh on earnings even if it increases cut expectations. A later report or Fed statement can reverse either path. Reaction strength: two-sided. The Nasdaq-100 fell 0.5% as stronger data reduced cut expectations and gained over 2% during a tech-led rebound with higher cut bets. A jobs report saw a 2% mark in futures context, while the Powell session's 0.7% fall coincided with lower yields and big-tech weakness.",
+        "positive_change": {
+          "scenario": "Soft inflation or labor data, or dovish Fed comments, pull expected rate cuts forward",
+          "effect": "Lower expected discount rates and easing Treasury yields lift NQ futures/NDX",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Stronger data, cautious Fed officials or a no-signal Powell speech delay or deplete expected cuts",
+          "effect": "Higher expected-rate path weighs on the tech-heavy index even when spot yields decline; attribution shared with big-tech weakness",
+          "basis": "supported"
+        },
+        "business_as_usual": "Mixed data and cautious Fed messaging keep the easing path contested; the index set records and extended multi-session streaks while awaiting Powell or the next release — a contested ongoing state, not an inactive channel and not unchanged prices.",
+        "ambiguity": "The Powell move came with declining spot yields and Mag 7 weakness, so the operative leg is the expected path (inferred), and no isolated discount-rate channel is claimed; the CPI print direction behind the futures rise is unreported; the -2.4% risk-off shares attribution with tech/crypto unwind and options-expiry conditions; ADP was negative while claims and payrolls episodes were positive, print strengths unstated; Fed personnel news (Cook) co-reported without attribution.",
+        "evidence_limits": "Multiple attributed cash and futures moves; some futures contracts unspecified; no continuous yield-NDX series; co-drivers not decomposed; episode-level only.",
+        "observed_strength": [
+          {
+            "event": "Stronger data scaled back rate-cut expectations ahead of Jackson Hole",
+            "reported_response": "NDX -0.5%, S&P 500 -0.4%; Treasury yields rose",
+            "limits": "cash NDX; single session; pre-Jackson Hole positioning co-cited",
+            "evidence_ids": [
+              1426
+            ]
+          },
+          {
+            "event": "Powell gave no clear signals on further rate cuts",
+            "reported_response": "NDX -0.7% from record highs; Mag 7 -1.5%; Treasury yields declined",
+            "limits": "cash; big-tech weakness co-cited; yields fell, opposite to a spot-yield story",
+            "evidence_ids": [
+              22129
+            ]
+          },
+          {
+            "event": "CPI data release",
+            "reported_response": "Nasdaq 100 futures climbed more than 1%",
+            "limits": "futures; print direction and co-drivers unreported",
+            "evidence_ids": [
+              42374
+            ]
+          },
+          {
+            "event": "September jobs report: unemployment highest since October 2021",
+            "reported_response": "Nasdaq 100 up +2% as US stock futures extended gains",
+            "limits": "futures context; cut-expectation channel inferred from timing",
+            "evidence_ids": [
+              58903
+            ]
+          },
+          {
+            "event": "Fed officials' comments boosted December rate-cut confidence",
+            "reported_response": "NDX climbed over 2%, S&P 500 +1.5%; Treasury yields eased",
+            "limits": "cash; attribution shared with tech-led rebound",
+            "evidence_ids": [
+              61295
+            ]
+          },
+          {
+            "event": "Private payroll data fueled expectations of additional cuts",
+            "reported_response": "US equities rose a fourth straight session; NDX supported by tech and healthcare; Treasuries rallied",
+            "limits": "no size; co-occurred with the government shutdown",
+            "evidence_ids": [
+              27612
+            ]
+          },
+          {
+            "event": "Weekly jobless claims data",
+            "reported_response": "S&P 500 and Nasdaq futures slightly rise",
+            "limits": "unmeasured; 'Nasdaq futures' contract unspecified",
+            "evidence_ids": [
+              9598
+            ]
+          },
+          {
+            "event": "Weekly ADP employment data",
+            "reported_response": "S&P 500 and Nasdaq futures slightly extend losses",
+            "limits": "unmeasured; print strength unstated; uncertain-class source",
+            "evidence_ids": [
+              53022
+            ]
+          },
+          {
+            "event": "Fading Fed rate-cut hopes inside a broad risk-off reversal",
+            "reported_response": "NDX -2.4%, S&P 500 -1.6%",
+            "limits": "cash; shared attribution with tech/crypto unwind and options-expiry volatility",
+            "evidence_ids": [
+              59210
+            ]
+          },
+          {
+            "event": "Pre-Jackson Hole positioning: Wall Street favored bonds over stocks",
+            "reported_response": "NDX fell for a second day; technology shares under pressure",
+            "limits": "cash; no size; Asian open muted",
+            "evidence_ids": [
+              638
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Federal Reserve",
+                "Fed",
+                "Powell",
+                "FOMC",
+                "ФРС",
+                "Пауэлл"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "cut expectations",
+                "Jackson Hole",
+                "cut odds",
+                "policy",
+                "easing",
+                "rates",
+                "ставки",
+                "снижение ставки"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CPI",
+                "PPI",
+                "PCE",
+                "inflation data",
+                "consumer price index",
+                "ИПЦ",
+                "инфляция"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Treasury yields",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "Fed",
+                "США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "jobless claims",
+                "payrolls",
+                "jobs report",
+                "employment data",
+                "ADP",
+                "Treasury yields"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          22129,
+          42374,
+          58903
+        ]
+      },
+      {
+        "id": "us-china-trade-rhetoric",
+        "name": "Trump China trade rhetoric",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; Trump trade/China remarks and their follow-up clarifications.",
+        "subtopics": [
+          "China-specific tariff/trade comments",
+          "general Trump remarks moving the index (content unspecified in one episode)",
+          "follow-up comments paring declines (reversal state)"
+        ],
+        "mechanism": "Trade remarks can change expectations for tariff costs and market access. Comments that ease perceived trade risk can reverse the drag, while renewed threats or actual restrictions can deepen it. Rates and company news may dominate either response. Reaction strength: adverse and partly reversible across reported marks. The Nasdaq-100 fell 0.8% after Trump China comments. Another report said unspecified Nasdaq futures pared declines after China comments without giving the size or establishing a link to the earlier mark.",
+        "positive_change": {
+          "scenario": "Conciliatory or clarifying Trump China comments, or trade de-escalation",
+          "effect": "Risk premia compress; futures declines pare or reverse",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hawkish Trump China/trade remarks",
+          "effect": "Tariff and market-access risk repriced; NDX falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "No fresh trade headlines leaves the channel dormant but armed; prior declines persisted until clarifying comments arrived — silence is not resolution, and the standoff state does not imply unchanged prices.",
+        "ambiguity": "Reports give no policy content behind the remarks; one decline episode's remarks are content-unspecified; attribution rests on remark timing. The paring episode's futures contract is unspecified and its size unmeasured; no decomposition against co-drivers is available.",
+        "evidence_limits": "Three headline episodes, one with size; no policy detail; futures contract unspecified on the paring move; single-direction family with one observed mitigation.",
+        "observed_strength": [
+          {
+            "event": "Trump China comments",
+            "reported_response": "NDX -0.8%",
+            "limits": "cash; single headline, no policy detail",
+            "evidence_ids": [
+              33235
+            ]
+          },
+          {
+            "event": "Later Trump remarks",
+            "reported_response": "NDX declines",
+            "limits": "Unmeasured named index decline. The remarks' subject is unspecified, so the report is context rather than evidence for the China mechanism.",
+            "evidence_ids": [
+              40360
+            ]
+          },
+          {
+            "event": "Follow-up Trump China comments",
+            "reported_response": "S&P 500 and Nasdaq futures pare declines; Dow futures turn positive",
+            "limits": "futures, contract unspecified; unmeasured; mitigation of a prior decline",
+            "evidence_ids": [
+              38287
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Trump",
+                "White House",
+                "Трамп"
+              ],
+              [
+                "China",
+                "Chinese",
+                "Beijing",
+                "Китай",
+                "КНР"
+              ],
+              [
+                "comments",
+                "remarks",
+                "tariffs",
+                "trade",
+                "deal",
+                "пошлины",
+                "заявление"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US-China",
+                "U.S.-China",
+                "US China",
+                "США и Китай"
+              ],
+              [
+                "tariffs",
+                "trade dispute",
+                "retaliation",
+                "trade talks",
+                "пошлины"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          33235,
+          38287,
+          40360
+        ]
+      },
+      {
+        "id": "government-shutdown-funding",
+        "name": "Government shutdown and funding legislation",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; US federal funding standoff, shutdown and congressional funding action.",
+        "subtopics": [
+          "shutdown onset/standoff as a risk headwind",
+          "Senate funding legislation advancing to end the shutdown (progress, not enactment)",
+          "delayed official data during the shutdown (co-cited risk)"
+        ],
+        "mechanism": "A federal funding standoff can raise uncertainty and delay economic data. Funding progress can reduce the risk premium, while a failed vote or prolonged impasse can reverse relief. Tech leadership or rising Fed-cut expectations can offset uncertainty during a shutdown. Reaction strength: generic Nasdaq futures rose 1.2% when the Senate advanced funding legislation. Reports during the shutdown also showed index gains with other drivers, leaving any direct downside unmeasured.",
+        "positive_change": {
+          "scenario": "Congress advances or passes funding legislation ending the shutdown",
+          "effect": "Policy-uncertainty premia compress; Nasdaq futures lift",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Shutdown escalates or persists, delaying data and raising uncertainty",
+          "effect": "Sentiment headwind on NDX, dominating only if rate/AI drivers fade",
+          "basis": "inferred"
+        },
+        "business_as_usual": "A live shutdown coexisted with record highs and multi-session streaks while rate expectations supported; the fiscal channel stayed active as a listed risk rather than a priced collapse.",
+        "ambiguity": "Net shutdown effect unresolved: cited as a sentiment weight while indexes rose; attribution shared with rate expectations (fourth-session rise) and AI optimism (record highs). The resolution move is progress toward reopening, not an enacted end; one uncertain-class source in support.",
+        "evidence_limits": "One measured resolution move in futures (contract unspecified); escalation drag only qualitative; one uncertain-class source; no net shutdown-effect estimate.",
+        "observed_strength": [
+          {
+            "event": "Senate advances funding legislation to end the shutdown",
+            "reported_response": "Nasdaq futures +1.2% on market optimism",
+            "limits": "futures, contract unspecified; progress toward reopening, not enacted end",
+            "evidence_ids": [
+              52198
+            ]
+          },
+          {
+            "event": "Stocks climb amid the first shutdown in nearly seven years",
+            "reported_response": "US equities rose a fourth straight session; NDX supported by tech and healthcare; Treasuries rallied",
+            "limits": "The report cites tech and healthcare for index support and private payrolls for bonds. It gives no direct Nasdaq reaction to the shutdown.",
+            "evidence_ids": [
+              27612
+            ]
+          },
+          {
+            "event": "Shutdown concerns and delayed labor-market data weighed on sentiment",
+            "reported_response": "NDX +0.4%, S&P 500 +0.3%; Treasury yields dipped",
+            "limits": "uncertain-class source; modest gains despite the cited weight",
+            "evidence_ids": [
+              25851
+            ]
+          },
+          {
+            "event": "Shutdown listed among macro risks",
+            "reported_response": "NDX +0.4% record highs on AI-driven gains",
+            "limits": "headwind listed, not dominant",
+            "evidence_ids": [
+              28344
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "government shutdown",
+                "federal shutdown",
+                "funding legislation",
+                "government funding",
+                "шатдаун",
+                "финансирование правительства"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Congress",
+                "Senate",
+                "White House",
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "Nasdaq futures",
+                "США",
+                "Сенат"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          52198,
+          27612,
+          25851
+        ]
+      },
+      {
+        "id": "ai-sector-momentum",
+        "name": "AI sector momentum",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; AI-sector catalysts (chipmaker deals, AI-driven gains) lifting the tech-heavy index.",
+        "subtopics": [
+          "chipmaker catalysts (AMD-OpenAI deal)",
+          "AI-driven record-high sessions",
+          "AI optimism balanced against co-cited macro risks"
+        ],
+        "mechanism": "Deals and stronger AI-demand expectations can lift chipmakers and tech constituents. Higher yields and doubts about spending returns can offset the effect. Weak guidance or a disappointing deal can reverse it. Reaction strength: positive in two reported sessions. NDX gained 0.8% on an AMD–OpenAI chip rally even as ten-year yields rose, and 0.4% on an AI-led record session with other macro risks cited.",
+        "positive_change": {
+          "scenario": "AI deals, chipmaker momentum or AI-capex optimism",
+          "effect": "Growth expectations lift NDX through heavy tech weight",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "AI catalysts disappoint or fade",
+          "effect": "Sector leadership stalls; NDX loses its observed growth driver",
+          "basis": "inferred"
+        },
+        "business_as_usual": "AI optimism persisted alongside acknowledged macro risks (shutdown, delayed data, oil); the index ground to records with AI named as the driver — sector channel active, macro risks co-cited rather than resolved.",
+        "ambiguity": "AI gains coexisted with rising yields and shutdown risk; dominance is inferred from outcomes (record highs) rather than decomposed. Chinese tech gains were co-reported without a stated NDX transmission; AI-fatigue damage appeared via the rotation channel, not sector news.",
+        "evidence_limits": "Two attributed cash NDX moves; no futures observation; growth-versus-rates decomposition not provided; AI driver asserted by outcome.",
+        "observed_strength": [
+          {
+            "event": "AMD deal with OpenAI fuels chipmaker rally",
+            "reported_response": "NDX +0.8%; S&P 500 seventh straight session near 6,750; 10-year yield +4bp to 4.16%",
+            "limits": "cash; yield co-move not decomposed",
+            "evidence_ids": [
+              30185
+            ]
+          },
+          {
+            "event": "AI-driven gains lift US stocks to record highs",
+            "reported_response": "NDX +0.4%, S&P 500 +0.1%; Alibaba and other Chinese tech shares notable gains",
+            "limits": "cash; shutdown, delayed data and falling oil co-cited as risks",
+            "evidence_ids": [
+              28344
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "AI",
+              "artificial intelligence",
+              "artificial-intelligence",
+              "искусственный интеллект",
+              "искусственного интеллекта",
+              {
+                "kind": "regex",
+                "pattern": "\\bAI\\b",
+                "field": "original"
+              }
+            ],
+            [
+              "rally",
+              "gains",
+              "momentum",
+              "optimism",
+              "deal",
+              "deals",
+              "chipmakers",
+              "chips",
+              "semiconductors",
+              "OpenAI",
+              "Nvidia",
+              "ралли",
+              "рост",
+              "оптимизм",
+              "сделка",
+              "сделки",
+              "чипы",
+              "микрочипы",
+              "полупроводники",
+              "чипмейкеры"
+            ]
+          ],
+          [
+            [
+              "AMD",
+              "Advanced Micro Devices",
+              "OpenAI",
+              "Open AI"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          30185,
+          28344
+        ]
+      },
+      {
+        "id": "megacap-tech-rotation",
+        "name": "Megacap tech rotation and unwind",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; rotation out of richly valued megacap tech and AI-leadership fatigue transmitted via NDX concentration.",
+        "subtopics": [
+          "rotation into small caps/cyclicals (Russell 2000 outperformance)",
+          "richly valued tech sell-off with positive breadth",
+          "AI-rally fatigue",
+          "tech/crypto risk-off unwind with volatility spike"
+        ],
+        "mechanism": "Outflows from richly valued mega-cap technology can weaken the Nasdaq-100 while smaller stocks and cyclicals outperform. A separate broad risk-off move can deepen tech losses without showing rotation into other equities. Better earnings, easing expectations or renewed mega-cap inflows can reverse the pressure. Qualified upstream context — Options-expiry volatility amplification: Options hedging could amplify price changes around expiry. Any amplification could fade after expiry or when the initiating pressure subsides. Reported basis (association): Volatility spiked ahead of a $3.1 trillion options expiry as the tech/crypto risk-off reversal produced NDX -2.4% in the same episode. Limits: The original reports co-occurrence only. It gives no measured hedging flow, impact or directional contribution. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: negative in the reported episodes. NDX fell 1.1% amid relative rotation and 2.4% during broader tech and crypto weakness with fading cut hopes.",
+        "positive_change": {
+          "scenario": "Flows rotate back into megacaps (AI catalysts, scarce growth)",
+          "effect": "NDX outperforms broad and small-cap benchmarks",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Rotation out of richly valued megacaps into cyclicals, AI fatigue, or tech/crypto risk-off",
+          "effect": "NDX drops even with positive breadth",
+          "basis": "supported"
+        },
+        "business_as_usual": "Steady growth with a delayed cut path kept rotation pressure recurring; the Russell 2000 outperformance streak persisted while NDX declined — an ongoing flow state, not a one-off.",
+        "ambiguity": "Driver mix unresolved — valuation, delayed cuts and AI fatigue all cited; the -2.4% episode shares attribution with fading Fed-cut hopes, and the options expiry is association only. The Chinese ADR divergence suggests within-tech rotation rather than index-wide selling; the two rotation sessions are likely related, not independent confirmations.",
+        "evidence_limits": "Three attributed cash moves plus one shared; no futures observation; no flow quantities; 'worst drop in a month' is qualitative size.",
+        "observed_strength": [
+          {
+            "event": "Rotation out of megacap technology into smaller cyclicals",
+            "reported_response": "NDX worst drop in a month; Russell 2000 outperformed a ninth straight session",
+            "limits": "cash; no number; delayed rate-cut path and high earnings expectations co-cited",
+            "evidence_ids": [
+              86788
+            ]
+          },
+          {
+            "event": "Investors rotated out of richly valued technology stocks",
+            "reported_response": "NDX -1.1%; S&P 500 lower despite gains in most shares",
+            "limits": "cash; positive-breadth divergence; likely related to the prior rotation session",
+            "evidence_ids": [
+              86843
+            ]
+          },
+          {
+            "event": "AI-driven rally shows signs of fatigue",
+            "reported_response": "NDX -0.3% (S&P 500 and global stocks -0.3%); US-listed Chinese companies +2.8%; yields rose across the curve",
+            "limits": "cash; shallow; rising yields co-cited",
+            "evidence_ids": [
+              22812
+            ]
+          },
+          {
+            "event": "Tech and crypto names unraveled with fading Fed-cut hopes and a volatility spike ahead of a $3.1 trillion options expiry",
+            "reported_response": "NDX -2.4%, S&P 500 -1.6%; Nvidia -3%; Bitcoin below $87,000",
+            "limits": "cash; shared attribution; options expiry association only; $3.1T is the expiry amount",
+            "evidence_ids": [
+              59210
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "rotation",
+                "rotate",
+                "rotated",
+                "rotating",
+                "ротация"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "technology",
+                "tech stocks",
+                "small caps",
+                "Russell 2000",
+                "Nasdaq-100",
+                "NDX"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "AI",
+                "artificial intelligence",
+                "ИИ"
+              ],
+              [
+                "fatigue",
+                "unwind",
+                "overstretch",
+                "усталость"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "tech",
+                "technology",
+                "chips"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "risk-off",
+                "risk off",
+                "selloff",
+                "снижение аппетита к риску"
+              ],
+              [
+                "tech",
+                "technology",
+                "megacap",
+                "mega-cap"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "Nasdaq futures"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "options expiry",
+                "option expiration",
+                "истечение опционов",
+                "экспирация опционов"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NDX",
+                "NQ futures",
+                "Nasdaq futures",
+                "US equities",
+                "S&P 500"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          86788,
+          86843,
+          59210
+        ]
+      },
+      {
+        "id": "ndx-constituent-earnings",
+        "name": "NDX constituent earnings transmission",
+        "scope": "Nasdaq-100 futures (NQ1!) and NDX cash; earnings and guidance from heavily weighted NDX constituents (Adobe, Micron).",
+        "subtopics": [
+          "Adobe results dragging futures",
+          "Micron upbeat guidance surge (non-transmitting contrary case)",
+          "index-weight and peer-expectation channels"
+        ],
+        "mechanism": "Company results can affect the index through individual weights or read-across to peers. Strong results from other constituents or an opposing macro move can offset that effect. Reassuring guidance can reverse pressure. Reaction strength: one result-linked report put generic Nasdaq futures down 1.5% after Adobe results. The exact contract, earnings surprise and index contribution are unspecified.",
+        "positive_change": {
+          "scenario": "Upbeat guidance or results from NDX heavyweights",
+          "effect": "Index lift through weight and peer expectations, conditional on timing and co-drivers",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Disappointing results from a heavyweight such as Adobe",
+          "effect": "Nasdaq futures fall materially",
+          "basis": "supported"
+        },
+        "business_as_usual": "Between earnings events the channel is dormant and index moves follow macro drivers; an ongoing index trend is not constituent-driven.",
+        "ambiguity": "Adobe's result content, weight and contribution are unreported; the -1.5% attribution comes from a single uncertain-class headline with an unspecified futures contract. The Micron case conditions but does not quantify the transmission.",
+        "evidence_limits": "One attributed futures move from an uncertain-class source, contract unspecified; one contrary cash observation; no weight or flow data.",
+        "observed_strength": [
+          {
+            "event": "Adobe results",
+            "reported_response": "Nasdaq futures -1.5%; S&P 500 futures -1%",
+            "limits": "uncertain-class source; contract unspecified; no earnings detail or contribution given",
+            "evidence_ids": [
+              70604
+            ]
+          },
+          {
+            "event": "Micron surged late on upbeat guidance",
+            "reported_response": "No index lift reported; NDX -0.7% attributed to Powell's no-signal speech",
+            "limits": "contrary case; late-session timing; index move attributed elsewhere",
+            "evidence_ids": [
+              22129
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Adobe",
+              "ADBE",
+              "Micron",
+              "Микрон",
+              {
+                "kind": "regex",
+                "pattern": "\\b(?:ADBE|MU)\\b",
+                "field": "original"
+              }
+            ],
+            [
+              "results",
+              "earnings",
+              "guidance",
+              "report",
+              "quarterly",
+              "результаты",
+              "отчетность",
+              "отчет",
+              "прогнозы",
+              "прибыль"
+            ]
+          ],
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "tech giants"
+              ],
+              [
+                "guidance",
+                "earnings",
+                "outlook",
+                "forecast"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          70604,
+          22129
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "No contract-level NQ1! observations (roll, basis, session marks) in the supplied originals; reactions are NDX cash or unspecified 'Nasdaq'/'Nasdaq 100' futures — ambiguity preserved, not resolved.",
+      "Oil moves (WTI +2.3% on a potential India-tariff report; crude -3.8%) and crypto co-moves (Bitcoin below $87,000, Bitcoin regaining ground) are reported without any NQ/NDX bridge; conditional color only, not established drivers.",
+      "Fed personnel turbulence (calls for Governor Cook's resignation) was co-reported without index attribution; the central-bank-leadership event class remains uncovered in this window.",
+      "The weak-labor-data negative path via earnings fears was not observed in this window — absence of episodes, not evidence of irrelevance.",
+      "The shutdown escalation's net drag is unmeasured; only the resolution lift is quantified."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

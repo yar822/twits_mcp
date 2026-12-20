@@ -1,0 +1,41 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:18.699017+00:00",
+  "accepted_sha256": "e58bb06279c5a4b4674c81ca4ba2190c1704cf2e1b4176098e0380b974229422",
+  "diagnostics_sha256": "48f230b0e582bdee79e0659f4acbaef284c644ecc30e5205dca22e5da6d15671",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "882c4dbf60cb63529b17366eae765b9919ea4926543a72ea1b249d7e1c5ac631",
+  "source_corrections_sha256": "87f92062f5211e138f68b3fe758bb43e31e277e06895d88681adb09369d462f9",
+  "native_reconciliation_sha256": "b73bda787fc574f3ffbd766a846f99a64e0d46dd6864793105f0ed7e968262f0",
+  "role_bindings": {
+    "tp_cbr_monetary_policy": [
+      "cbrrate"
+    ],
+    "tp_sanctions_expectations": [
+      "sanctions"
+    ],
+    "tp_oil_exporter_headwind": [
+      "oil"
+    ],
+    "local_dividend_demand": [
+      "divcycle"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_geopolitics_diplomacy",
+    "tp_conversion_supply_overhang",
+    "tp_ex_dividend_adjustment"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

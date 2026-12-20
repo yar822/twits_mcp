@@ -1,0 +1,101 @@
+{
+  "version": "light-worldview-judge-btc-v1.0",
+  "status": "offline_verified_not_model_executed",
+  "parent": "light-worldview-judge-v2.9.16-draft",
+  "prompt": {
+    "path": "config/worldview_judging/btc_judge_v1_0.txt",
+    "sha256": "a8be0b09563291a57632469fad6c6025ac5c99bde663f2bd680eb40c71e01315"
+  },
+  "parent_prompt": {
+    "path": "config/worldview_judging/light_worldview_judge_v2_9_16_draft.txt",
+    "sha256": "97b25b7fc7791708d3d8832920a6176d9a98a09d734f83c3762843cb8563d6ff"
+  },
+  "change": "BTCUSD source-grounded importance, v7.1 dependency limits, normalized admission and Istanbul decision-week historical context",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Use exact supplied names only. A gradeable driver outside supplied coverage may use an empty array.",
+  "input_contract": "Numeric source_id and full text only per source;worldview/asset instructions in stable system prefix;provenance local.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain",
+    "excluded"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated/excluded:strength=null,direction=unclear;unrelated/excluded:topics=[];uncertain:strength=pending.",
+  "compatibility": "Existing seven-field output contract and validator; weekly Background is system context.",
+  "worldview_compatibility": "Accept source-grounded observed_strength semantic entries without evidence IDs;mechanism-only older references remain usable without fabricated sensitivity.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "limitations": [
+    "Retrospective Background publication-time cutoff; actual availability recorded locally",
+    "Model quality and provider cache behavior require a later inference test"
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [],
+      "added": []
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v291.py",
+    "version": "light-seven-field-contract-v2.9.1-digest-v3",
+    "sha256": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb"
+  },
+  "pending_worldview": {
+    "status": "accepted_source_reviewed_v1",
+    "selected_version": "universal-worldview-v7.1-event-vocabulary-source-reviewed-v1",
+    "selected_reference_path": "config/worldview_judging/btc_judge_v1_0_worldview_20240701_reference.json",
+    "selected_reference_sha256": "a3f3eee7b2456db5479947013703e79b4b4c55081686964dd50c6da94b61202c",
+    "cooked_prefix_prepared": true,
+    "actual_availability_unchanged": true
+  },
+  "workflow": {
+    "runner": "btc-unattended-runner-v1.0-normalized",
+    "input_layout": "numeric_message_id_text_only_v1",
+    "context": "btc-weekly-context-v1"
+  },
+  "prepared_pair": {
+    "system_prompt_path": "config/worldview_judging/btc_judge_v1_0_worldview_20240701_system_prompt.txt",
+    "system_prompt_sha256": "406279b157cd813e3cf6fdd08f7037c8d16af02bd70b4918d9f7242b3cc3228c",
+    "worldview_version": "universal-worldview-v7.1-event-vocabulary-source-reviewed-v1",
+    "worldview_sha256": "b144eb5484c165d122934d96eb369a9e0271487c6a756e6a2996c073d63e7b35",
+    "reference_sha256": "a3f3eee7b2456db5479947013703e79b4b4c55081686964dd50c6da94b61202c",
+    "cutoff_exclusive_utc": "2024-07-01T00:00:00Z",
+    "worldview_actual_available_at_utc": "2026-12-04T23:44:02.590229+00:00",
+    "reference_suffix_unchanged": false,
+    "executed": false
+  },
+  "reference_layout": "btc-mechanisms-and-qualified-dependencies-v1",
+  "reference_layout_parent_sha256": "b144eb5484c165d122934d96eb369a9e0271487c6a756e6a2996c073d63e7b35",
+  "reference_layout_parent_path": "worldview_create/results/btc/universal-worldview-v7.1-event-vocabulary-source-reviewed-v1_cutoff_2024-07-01_b144eb5484c1/worldview.json",
+  "parent_bundle": {
+    "path": "config/worldview_judging/light_worldview_judge_v2_9_16_world2510reviewed_impact_layout_v1.json",
+    "sha256": "a631cbcecc9ddaf49a7434f0a42f052618cdfb1e2f27ec3b5d1acfa810cc1315"
+  }
+}

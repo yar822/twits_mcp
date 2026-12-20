@@ -1,0 +1,88 @@
+{
+  "schema": "asset-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-mx-v3-c4-tagsv6-20230101-20261204-r2",
+  "instrument": "MX1!",
+  "channel": "markettwits",
+  "channel_id": -1001203560567,
+  "published_at_utc": "2026-12-04T14:53:57.791540Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-04T12:06:23Z",
+    "cutoff_exclusive_utc": "2026-12-04T12:06:23Z"
+  },
+  "observed_through_exclusive_utc": "2026-12-02T11:50:10.000001Z",
+  "coverage_note": "Frozen locally cached source inventory; no claim of complete upstream history. MarketTwits cache ends December2,2026.",
+  "run_id": "allowed_tags_delta_20261204_v1",
+  "pipeline_version": "mx-parent-plus-keyword-and-tag-deltas-v2-universal-runner-v1.4",
+  "summary": {
+    "path": "worldview_create/background_versions/v4-mx-v3-c4-tagsv6-20230101-20261204-r2/markettwits/summary.json",
+    "sha256": "5dbd3f9de63cce3f19e7bdba0bfecdd79b2f19ba0ec40c8523d46238884b7ff1"
+  },
+  "decisions": {
+    "path": "worldview_create/background_versions/v4-mx-v3-c4-tagsv6-20230101-20261204-r2/markettwits/decisions.jsonl",
+    "sha256": "b090bfeb198aadfb372370f387d4830c7e6ab417c20bd70273029f7282013bf1"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v2-source-dispatch",
+    "policy_hash": "c17d5671b4fe98a1680cc25d1cc735262e2077fdf5ac84c6187cfb48e4454f85",
+    "build_id": "markettwits_keep_today_20261204_v1-active",
+    "digest_version": "markettwits-content-v4",
+    "deduplication_enabled": false,
+    "counts": {
+      "input": 79,
+      "eligible": 79,
+      "excluded": 0
+    },
+    "counts_scope": "newly_processed_tag_delta_only",
+    "prior_filter_stages": [
+      {
+        "loader_version": "filtered-message-loader-v2-source-dispatch",
+        "policy_hash": "a7ccf0e0dfb8a779014b9234ccfaa718fdede5348c01af16b5b737b1b205e47d",
+        "build_id": "markettwits_install_20261204_v1-active",
+        "digest_version": "markettwits-content-v4",
+        "deduplication_enabled": false,
+        "counts": {
+          "input": 167603,
+          "eligible": 150207,
+          "excluded": 17396
+        }
+      }
+    ],
+    "note": "Prior1698judgments preserved under their original frozen policy;79newly eligible sources judged under accepted review/today policy."
+  },
+  "lineage": {
+    "completion": {
+      "path": "research/background_selection/mx/allowed_tags_delta_20261204_v1/completion.json",
+      "sha256": "04b972d7ae36adc9c28b72c849c5118ee00d1e9173f8aba2d76dec55adfcfc8a"
+    },
+    "parent_completion": {
+      "path": "research/background_selection/mx/full_v3_20230101_20261204/completion.json",
+      "sha256": "c798a27497fd49fc6b32860fd1b29779412c442ec461519b45d367e8f22cc436"
+    },
+    "parent_protocol": {
+      "path": "research/background_selection/mx/full_v3_20230101_20261204/run/sources/markettwits/protocol.json",
+      "sha256": "b1284f34515351c7263d9183c4f1bb5d0a6aafc5c9d78d99aecc61d009885b1d"
+    },
+    "delta_protocol": {
+      "path": "research/background_selection/mx/candidate_v4_delta_20261204_v1/run/protocol.json",
+      "sha256": "b9e057537835a5df23a64355aca9373a0186f13d2bdf2d040d7d86be817d503f"
+    },
+    "review": {
+      "path": "research/background_selection/mx/candidate_v4_delta_20261204_v1/source_review.json",
+      "sha256": "84c7db46b65e38b737d3456c43df219115650ea00fba2049df55ed41fd4a3921"
+    },
+    "prior_publication_completion": {
+      "path": "research/background_selection/mx/candidate_v4_delta_20261204_v1/completion.json",
+      "sha256": "c85b21eba7c4ac493bcee336f014600cf7a568859d9382fa08aca6c9b62d51d1"
+    },
+    "tag_delta_protocol": {
+      "path": "research/background_selection/mx/allowed_tags_delta_20261204_v1/run/protocol.json",
+      "sha256": "0b30a86696d3268d53a5f100bd168b725a3e6a3d6aa6fd060ee8e32dc9fa9395"
+    },
+    "tag_delta_review": {
+      "path": "research/background_selection/mx/allowed_tags_delta_20261204_v1/source_review.json",
+      "sha256": "016f1f1f420db35fce7c26467d7d2fdb94baac7aaadc027bdbad3ebfd0031043"
+    }
+  }
+}

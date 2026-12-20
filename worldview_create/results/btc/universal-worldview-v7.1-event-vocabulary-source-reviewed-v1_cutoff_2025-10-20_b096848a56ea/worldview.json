@@ -1,0 +1,2177 @@
+{
+  "version": "universal-worldview-v7.1-event-vocabulary-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v7.1-event-vocabulary",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2025-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-06T12:43:44.092689+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "9f8f0781377775d91046ed8a6a86ac0b6c14d51b2dc1908021bbd91ad61ed0a3",
+  "grouping_review": {
+    "audit_sha256": "d16620355f13ea4fab60bcc0afa27bd59f1adbbdae3cdcb467db90bb958c002b",
+    "review_sha256": "88b438118e5fbc22c085785e108aedaa1b8824c3ed5091f2b963b80031177d56"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_v71_gold_aligned_series_20261206_v1\\2025-10-20\\run",
+    "protocol_sha256": "3e77055cb307e8279d5c25a1996dbbab01b4a01591812cda83c0da87830fb135",
+    "raw_refinement_sha256": "364639459443337bdd483ecb23475bf0a719c764d88f13e076cd74c8d9c44714",
+    "raw_audit_sha256": "236e9f446e050ae444df3c1ce3caebe797f6977c8cfdef2b398e45ce72b37db4",
+    "refinement_subdirectory": "local_review_v2",
+    "review_spec_sha256": "a121a331eac725e0807ec75b0016598946212fe79daff57acd3799194328c90c",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "0fe2dbfddee0ebe82bcdac8f00e9a2a5a703376c44a8b5766f9737556785a67c",
+    "source_identity_map_sha256": "56fbecba3a722067a0925daddb3c27d7dad452131c47cd1e269938967972f755",
+    "compression_review_sha256": "331560afd246b2d0436203da2a8807b4ee1a884fb1c37faa5cf9942d425b8db1",
+    "upstream_dependencies_sha256": "6048e4daa561c27ad60afc85dbdaa02e6a77224f89b183279a6ff4358d592dab",
+    "dependency_accounting_sha256": "b4cef95a07209b6f0c912ccc4df4ee71c1e2a1c2c05353428ef68054ec6cca1f"
+  },
+  "result": {
+    "summary": "Nine retained mechanisms: Fed rate-path repricing; US policy-credibility, term-premium and haven flows; US trade-policy shocks; geopolitical risk sentiment; US spot-ETF flows; corporate treasury accumulation; US strategic-reserve signals; regulatory access shifts; long-term-holder distribution versus absorption. Responses are episodic, often shared-attributed and sometimes muted; several demand and infrastructure themes lack attributed BTC-USD responses.",
+    "topics": [
+      {
+        "id": "fed-rate-path-macro-data",
+        "name": "Fed rate path and US data repricing",
+        "scope": "BTC-USD spot response to Federal Reserve decisions/commentary and US employment/inflation data via rate-expectation and risk-appetite channels.",
+        "subtopics": [
+          "FOMC holds and Powell commentary",
+          "ADP/payrolls misses and revisions",
+          "CPI surprises",
+          "trade-deal-driven cut hopes",
+          "cut-timing repricing (prediction-market odds)"
+        ],
+        "mechanism": "Federal Reserve decisions and US employment/inflation data reprice the expected policy-rate path and risk appetite. Easier expected policy can lift BTC-USD via financing conditions; hawkish or growth-negative readings pressure it. A July hold saw BTC dip below $116,000 and briefly plunge to $115,784 before rebounding above $118,900; another account of the same hold described it as steady. Weak employment data cut both ways: a September ADP miss fueled cut bets and a two-week high of $116,910, while a July jobs miss tanked BTC 3.05% with equities on slowdown fears — the dominant interpretation, not the data sign, sets direction. Cut expectations supported a record $123,500 (shared with ETF inflows); hotter-than-expected US inflation data plus a Treasury reserve signal coincided with a tumble over 4%. Competing path: several episodes share attribution with ETF flows, trade news and reserve signals. Reversal/weakening: dovish repricing after hawkish shocks, cut bets already priced, or strong data read as growth-positive. Reaction strength: material and bidirectional; representative moves −3.05% on weak jobs and a $116,910 two-week high on cut bets; the sign depends on whether a print shifts the rate path without triggering growth panic.",
+        "positive_change": {
+          "scenario": "Weak ADP/jobs or dovish Fed shift raises expected rate cuts",
+          "effect": "BTC-USD lifts on easier financing and risk appetite; two-week high $116,910; record $123,500 with shared ETF support",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Fed hold/less dovish, hot CPI, or a growth-fear reading of weak data",
+          "effect": "BTC-USD pressured: below $116,000 on hold, flash crash to $115,784, −3.05% on jobs miss, >4% tumble with hotter US inflation data plus reserve signal",
+          "basis": "supported"
+        },
+        "business_as_usual": "Data releases and Fed communication keep the channel active; accounts of the same July hold describe both a dip/rebound and steady trading, rather than two independent decisions.",
+        "ambiguity": "Weak-data sign unresolved (cut bets versus growth panic); attribution shared with ETF flows, trade headlines and reserve signals; fast rebounds show two-way trading.",
+        "evidence_limits": "Episodic reports, no continuous series; several attributions shared; some sizes are levels rather than percentage moves.",
+        "observed_strength": [
+          {
+            "event": "Fed holds rates (July 30)",
+            "reported_response": "dip below $116,000; flash crash to $115,784, rebound above $118,900; $431M liquidations in 24h",
+            "limits": "one evolving episode; fast rebound",
+            "evidence_ids": [
+              67617,
+              68303
+            ]
+          },
+          {
+            "event": "Another account of the July hold; Powell flags tariff-driven inflation",
+            "reported_response": "BTC holds steady",
+            "limits": "Differently framed report of the same evolving hold episode; not an independent quiet decision",
+            "evidence_ids": [
+              68158
+            ]
+          },
+          {
+            "event": "Rebound after July hold; two dissents",
+            "reported_response": "BTC back to $118,000",
+            "limits": "recovery within episode",
+            "evidence_ids": [
+              68755
+            ]
+          },
+          {
+            "event": "September ADP miss (−32K vs +45K expected)",
+            "reported_response": "two-week high $116,910 on Oct. 29 cut expectations",
+            "limits": "October seasonality also cited",
+            "evidence_ids": [
+              110479
+            ]
+          },
+          {
+            "event": "July jobs miss; May–June revised down 258K",
+            "reported_response": "BTC −3.05% below $115,000 with stocks and crypto",
+            "limits": "growth-fear reading dominated",
+            "evidence_ids": [
+              70076
+            ]
+          },
+          {
+            "event": "Cut expectations with moderating inflation and ETF inflows",
+            "reported_response": "record $123,500",
+            "limits": "shared attribution",
+            "evidence_ids": [
+              79422
+            ]
+          },
+          {
+            "event": "Hotter US inflation data plus Bessent no-more-buying signal",
+            "reported_response": "tumbled over 4% from a fresh record high",
+            "limits": "shared attribution; reserve card records same move",
+            "evidence_ids": [
+              80138
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Powell",
+                "Пауэлл",
+                "Пауэлла",
+                "Пауэллом",
+                "Federal Reserve",
+                "ФРС",
+                "Федрезерв",
+                "Федеральная резервная система",
+                "FOMC",
+                "Fed chair",
+                "председатель ФРС",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bFED\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "cut bets",
+                "cut rates",
+                "rate expectations",
+                "rates unchanged",
+                "interest rate",
+                "interest rates",
+                "policy rate",
+                "rate hold",
+                "holds rates",
+                "held rates",
+                "rate decision",
+                "ставка",
+                "ставки",
+                "ставку",
+                "ставок",
+                "снижение ставки",
+                "повышение ставки",
+                "процентная ставка",
+                "ключевая ставка",
+                "сохранить ставку",
+                {
+                  "kind": "regex",
+                  "pattern": "\\brates?\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ADP",
+                "jobs report",
+                "jobs data",
+                "jobs miss",
+                "job loss",
+                "payrolls",
+                "nonfarm",
+                "non-farm",
+                "employment numbers",
+                "employment report",
+                "labor market",
+                "jobless",
+                "отчет по занятости",
+                "данные по занятости",
+                "занятость в США",
+                "данные ADP",
+                "нонфарм",
+                "рынок труда"
+              ],
+              [
+                "US",
+                "U.S.",
+                "United States",
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "USD",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "ФРС",
+                "биткоин",
+                "ADP",
+                "nonfarm",
+                "non-farm",
+                "нонфарм"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CPI",
+                "PCE",
+                "PPI",
+                "consumer price index",
+                "core inflation",
+                "inflation data",
+                "inflation report",
+                "ИПЦ",
+                "индекс потребительских цен",
+                "инфляция в США",
+                "потребительские цены"
+              ],
+              [
+                "data",
+                "report",
+                "release",
+                "print",
+                "actual",
+                "expected",
+                "forecast",
+                "hot",
+                "hotter",
+                "cooler",
+                "missed",
+                "данные",
+                "прогноз",
+                "факт",
+                "выросла",
+                "снизилась"
+              ],
+              [
+                "US",
+                "U.S.",
+                "United States",
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "USD",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "ФРС",
+                "биткоин"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Eurozone",
+                  "euro area",
+                  "euro zone",
+                  "European inflation",
+                  "Еврозона"
+                ]
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          67617,
+          68303,
+          110479
+        ]
+      },
+      {
+        "id": "us-policy-credibility-haven-flows",
+        "name": "US policy credibility, Treasury term premium and haven flows",
+        "scope": "BTC-USD response to Fed-independence concerns, long-end Treasury premium and dollar-confidence shifts, government shutdown and US credit stress; haven behavior is two-sided.",
+        "subtopics": [
+          "Trump-Powell removal speculation",
+          "Fed independence and Treasury yield premium",
+          "government shutdown haven demand",
+          "US credit and bank-loan stress risk-off",
+          "dollar crash episodes"
+        ],
+        "mechanism": "Concerns that US policy credibility is eroding — speculation the President could remove the Fed chair, government shutdowns, credit and bank-loan stress — can raise the premium demanded on long-dated Treasuries and weaken the dollar. Window reports attribute BTC spikes and highs to that dynamic, framing Bitcoin's decentralized ledger as a hedge against financial-system risk. BTC hit a six-week high of $90,459 as the long Treasury premium rose sharply, and rose 2.3% to $110,768 with a high term premium cited. Shutdown episodes split: one pushed investors into BTC as a safe haven, lifting it to $120,000; a later stress episode sent haven flows to Treasurys and gold while BTC slid over 3% to $103,659. Competing path: the same shocks moved gold and Treasurys, so BTC may co-move with bullion rather than hedge independently; the later slide also cited miner selling and ETF liquidations. Reversal: normalization of independence concerns, shutdown resolution, or risk-off that treats BTC as a risk asset. Reaction strength: material, mostly positive on credibility shocks but negative in the stress episode; haven role episodic and unresolved; some sizes unmeasured.",
+        "positive_change": {
+          "scenario": "Fed-independence or fiscal-credibility concerns intensify (removal speculation, shutdown, term-premium rise)",
+          "effect": "dollar weakens and term premium rises; BTC bid as systemic hedge — spike on Powell speculation, six-week high $90,459, +2.3% to $110,768",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "broad risk-off under credit, bank-loan and trade stress",
+          "effect": "haven flows go to Treasurys and gold; BTC slides over 3% to $103,659 with $1.2B liquidations",
+          "basis": "supported"
+        },
+        "business_as_usual": "Persistent shutdown or premium conditions can continue affecting demand; their presence alone does not measure a changing premium, unchanged prices or channel inactivity.",
+        "ambiguity": "Haven role unresolved across episodes; attribution shared with ETF flows, miner selling and seasonality; gold co-movement versus independent hedge unclear.",
+        "evidence_limits": "Few episodes with two-sided signs; analyst framing partly forecast; no continuous series.",
+        "observed_strength": [
+          {
+            "event": "Powell removal speculation; dollar crashes, Treasuries tumble",
+            "reported_response": "BTC suddenly spikes; soars with gold",
+            "limits": "unmeasured; episode-level attribution",
+            "evidence_ids": [
+              179,
+              289
+            ]
+          },
+          {
+            "event": "Fed-independence concerns; long Treasury premium rises sharply",
+            "reported_response": "six-week high $90,459 (LSEG)",
+            "limits": "analyst framing; $200K forecast hypothetical",
+            "evidence_ids": [
+              888
+            ]
+          },
+          {
+            "event": "High Treasury term premium after record run",
+            "reported_response": "up 2.3% at $110,768 after reaching $111,862",
+            "limits": "shared with ETF inflows and stablecoin bill",
+            "evidence_ids": [
+              19010
+            ]
+          },
+          {
+            "event": "US government shutdown",
+            "reported_response": "BTC to $120,000 on safe-haven demand (Bloomberg)",
+            "limits": "shared with October seasonality",
+            "evidence_ids": [
+              111342,
+              113006
+            ]
+          },
+          {
+            "event": "US credit, bank-loan, trade and shutdown stress",
+            "reported_response": "drops over 3% to $103,659 / $103,856; haven flows to Treasurys and gold; $1.2B liquidations mostly longs",
+            "limits": "miner selling and ETF liquidations also cited",
+            "evidence_ids": [
+              121350,
+              121549
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Trump",
+                "Трамп",
+                "Powell",
+                "Пауэлл",
+                "Пауэлла",
+                "Fed chair",
+                "председатель ФРС",
+                "Federal Reserve",
+                "ФРС",
+                "Федрезерв",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bFED\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Fed independence",
+                "independence concerns",
+                "remove",
+                "removal",
+                "fire",
+                "fires",
+                "dismiss",
+                "dismissal",
+                "replacement",
+                "replace",
+                "Powell speculation",
+                "Powell punt",
+                "political pressure",
+                "независимость ФРС",
+                "уволить",
+                "увольнение",
+                "отставка",
+                "назначение"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "term premium",
+                "Treasury term premium",
+                "yield premium",
+                "premium investors",
+                "премия за срок",
+                "премия за риск"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Treasury",
+                "Treasuries",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "казначейский",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "dollar",
+                "доллар",
+                "DXY",
+                "greenback"
+              ],
+              [
+                "crash",
+                "crashes",
+                "tumble",
+                "tumbles",
+                "slump",
+                "slumps",
+                "weaken",
+                "weakens",
+                "рухнул",
+                "рухнула",
+                "обвал",
+                "падение",
+                "ослабление"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Dollar Tree",
+                  "Dollar General"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US",
+                "U.S.",
+                "United States",
+                "Congress",
+                "White House",
+                "federal government",
+                "США",
+                "Конгресс",
+                "Белый дом",
+                "правительство США"
+              ],
+              [
+                "government shutdown",
+                "federal shutdown",
+                "government closure",
+                "funding lapse",
+                "government funding",
+                "spending bill",
+                "budget impasse",
+                "шатдаун",
+                "приостановка работы правительства",
+                "остановка правительства"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US credit",
+                "U.S. credit",
+                "bank loan losses",
+                "credit concerns",
+                "кредитные риски США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "safe haven",
+                "safe-haven",
+                "safe havens",
+                "haven flows",
+                "flight to safety",
+                "risk-off",
+                "risk off",
+                "защитный актив",
+                "спрос на защитные активы",
+                "уход от риска"
+              ],
+              [
+                "US",
+                "U.S.",
+                "United States",
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "USD",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "ФРС",
+                "биткоин",
+                "Treasury",
+                "Treasuries"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          888,
+          19010,
+          121350
+        ]
+      },
+      {
+        "id": "us-trade-policy-tariff-shocks",
+        "name": "US trade policy and tariff shocks",
+        "scope": "BTC-USD response to US tariff announcements/threats and trade-deal news via growth expectations, risk sentiment and leveraged liquidation amplification.",
+        "subtopics": [
+          "China tariff escalation",
+          "sector tariffs (chips, pharma)",
+          "trade deals (EU, Japan, US-UK, US-Vietnam)",
+          "tariff delays",
+          "liquidation cascades on trade shocks"
+        ],
+        "mechanism": "Tariff announcements and threats transmit through growth expectations and risk sentiment, with leveraged liquidation amplifying declines. A threatened 100% tariff on Chinese imports produced the window's largest attributed declines: 8–10% toward roughly $105,000 in one report and −12% to $112,000 in another (reported as crypto's largest 2025 decline), with reported crypto-wide tallies of $19B in bets wiped and $7B of positions sold within an hour. Chips/pharma tariff plans took BTC below $113,000, down nearly 2% in 24 hours. De-escalation lifted risk appetite: BTC regained $118,000 after the EU deal and joined buying panics on tariff delays. The Japan deal saw only a 0.55% dip, and deals paired with weak data sent BTC lower — deal reactions are mixed. Competing path: equity co-movement and jobs-data fears share attribution; liquidation tallies amplify without identifying the initiating cause. Weakening/reversal: tariff withdrawal, confirmed deals, or dovish macro offset. Reaction strength: material, predominantly negative on escalation (−8–10%, −12%, below $113,000) and positive on de-escalation ($118,000 rebound); strength conditions on shock size and leverage positioning; reported shock sizes differ across accounts of one episode.",
+        "positive_change": {
+          "scenario": "trade deal, tariff delay or de-escalation lifts risk appetite",
+          "effect": "BTC regains $118,000 after EU deal; joins buying panics on tariff delays; rallies with ether on US-UK deal",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "tariff announcement or threat on China or key sectors",
+          "effect": "growth fear plus liquidations: 8–10% toward $105,000; −12% to $112,000; below $113,000 on sector tariffs",
+          "basis": "supported"
+        },
+        "business_as_usual": "Tariff threats and deal talks persist as ongoing conditions; an unresolved threat state does not itself imply further declines.",
+        "ambiguity": "Deal reactions mixed (0.55% dip on Japan deal; deals with weak data sent BTC lower); BTC co-moves with equities; the US-UK rally was quoted on ether.",
+        "evidence_limits": "Headline-level attribution; shock sizes vary across reports of one episode; liquidation tallies do not identify the initiating cause.",
+        "observed_strength": [
+          {
+            "event": "100% China tariff threat",
+            "reported_response": "BTC fell 8–10% to ≈$105K; worst equity day since April",
+            "limits": "single-episode attribution; leveraged amplification included",
+            "evidence_ids": [
+              116653
+            ]
+          },
+          {
+            "event": "China tariff threat (freefall framing)",
+            "reported_response": "BTC−12%to$112,000; report also gives crypto-wide$19Bbets wiped and$7Bpositions sold within an hour",
+            "limits": "same shock, separate report — not independent",
+            "evidence_ids": [
+              116707,
+              117231
+            ]
+          },
+          {
+            "event": "Chips and pharma tariff plan",
+            "reported_response": "below $113,000, down nearly 2% in 24 hours",
+            "limits": "weak-jobs fears also cited",
+            "evidence_ids": [
+              72765
+            ]
+          },
+          {
+            "event": "EU trade deal",
+            "reported_response": "rebound to $118,000 after a volatile week",
+            "limits": "no size; stocks modest gains",
+            "evidence_ids": [
+              65071
+            ]
+          },
+          {
+            "event": "Japan $550B trade agreement",
+            "reported_response": "BTC −0.55%; broader crypto −1.2%",
+            "limits": "mild contrary deal reaction",
+            "evidence_ids": [
+              61126
+            ]
+          },
+          {
+            "event": "US-UK trade deal",
+            "reported_response": "BTC rallies with ether; ether +14% at $2,050.66",
+            "limits": "BTC size unmeasured; ether is the quoted instrument",
+            "evidence_ids": [
+              10688
+            ]
+          },
+          {
+            "event": "Tariff delays with strong data; deals with weak data",
+            "reported_response": "buying panic in stocks, bonds, BTC; later bonds, bullion and BTC lower",
+            "limits": "mixed drivers, shared attribution",
+            "evidence_ids": [
+              21249,
+              61327,
+              9859
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "tariff",
+                "tariffs",
+                "trade war",
+                "import duties",
+                "import tariffs",
+                "export tariffs",
+                "пошлин",
+                "пошлина",
+                "тарифы",
+                "торговая война"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "electricity tariff",
+                  "utility tariff",
+                  "mobile tariff",
+                  "тариф на электричество",
+                  "тарифный план"
+                ]
+              ]
+            ],
+            "unless": [
+              [
+                [
+                  "import duties",
+                  "import tariffs",
+                  "export tariffs",
+                  "trade war",
+                  "trade agreement",
+                  "пошлины"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "trade deal",
+                "trade agreement",
+                "trade deals",
+                "US-UK trade",
+                "US-Vietnam",
+                "EU trade",
+                "Japan trade",
+                "trade policy",
+                "trade tensions",
+                "US-China trade",
+                "tariff delay",
+                "tariff delays",
+                "trade truce",
+                "торговая сделка",
+                "торговое соглашение",
+                "сделка по торговле",
+                "торговые переговоры",
+                "торговое перемирие"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "China tariff",
+                "China tariffs",
+                "Chinese imports",
+                "rare-earth",
+                "rare earth",
+                "100% tariff",
+                "Beijing",
+                "Пекин",
+                "китайские товары",
+                "редкоземельные металлы",
+                "Китай"
+              ],
+              [
+                "tariff",
+                "tariffs",
+                "trade",
+                "exports",
+                "export",
+                "imports",
+                "rare earth",
+                "rare-earth",
+                "пошлина",
+                "пошлины",
+                "торговля",
+                "экспорт"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "liquidation",
+                "liquidations",
+                "liquidated",
+                "ликвидации",
+                "ликвидаций"
+              ],
+              [
+                "bitcoin",
+                "BTC",
+                "crypto",
+                "биткоин",
+                "крипто"
+              ],
+              [
+                "tariff",
+                "tariffs",
+                "trade war",
+                "trade tensions",
+                "пошлины",
+                "торговая война"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          116653,
+          116707,
+          72765
+        ]
+      },
+      {
+        "id": "geopolitical-risk-sentiment",
+        "name": "Geopolitical de-escalation and foreign policy risk sentiment",
+        "scope": "BTC-USD co-movement with broad risk sentiment on geopolitical events (Middle East ceasefire, Japan leadership/stimulus, bond-market jolts); direction discovered per episode.",
+        "subtopics": [
+          "Israel-Iran ceasefire",
+          "Japan pro-stimulus leadership and yen moves",
+          "bond-yield shocks",
+          "Trump commentary moving oil and risk assets"
+        ],
+        "mechanism": "Geopolitical de-escalation and foreign-policy shifts moved broad risk appetite, with attributed BTC co-movement. After the Israel-Iran ceasefire, BTC gained as much as 2.2% amid broader market gains and jumped as gold and oil fell, alongside record equity highs; one report noted Iran had yet to confirm. Expectations that Japan's pro-stimulus leader would become prime minister sent Nikkei futures up 4% and the yen down 1.2%, with BTC at a new high alongside commodities — a risk-on, weak-yen configuration. A bond-market jolt saw BTC jump with bullion, showing it can trade with either the risk or haven camp. These are co-movements with equities, gold and commodities rather than isolated causality; attribution is shared. Re-escalation, yen strengthening or souring risk sentiment would reverse the co-movement — inferred, not observed. Reaction strength: modest material, positive within the window (+2.2% ceasefire; new high with Japan stimulus; other jumps unmeasured); the sign follows broad risk sentiment, and BTC's haven-versus-risk character stays unresolved.",
+        "positive_change": {
+          "scenario": "ceasefire or pro-stimulus foreign-policy shift lifts risk appetite",
+          "effect": "BTC co-moves up: +2.2% on ceasefire; new high with Japan stimulus and yen weakness",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "re-escalation or risk-sentiment reversal",
+          "effect": "the co-movement would reverse; not directly observed for this class in the window",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Geopolitical talks and leadership transitions continue without implying direction; unconfirmed ceasefires leave reversal risk open.",
+        "ambiguity": "Attribution shared with equities and commodities; BTC jumped with bullion in one episode; small episode sample.",
+        "evidence_limits": "Few episodes; sizes mostly unmeasured or levels; co-movement, not isolated causality.",
+        "observed_strength": [
+          {
+            "event": "Israel-Iran ceasefire announced",
+            "reported_response": "BTC gained as much as 2.2% amid broader gains; Nasdaq 100 record; gold and oil dump",
+            "limits": "Iran confirmation pending; co-movement",
+            "evidence_ids": [
+              40487,
+              40952
+            ]
+          },
+          {
+            "event": "Takaichi set to become Japan PM (pro-stimulus)",
+            "reported_response": "Nikkei futures +4%, yen −1.2%; BTC at a new high with gold above $3,900",
+            "limits": "shared attribution with commodities",
+            "evidence_ids": [
+              112663
+            ]
+          },
+          {
+            "event": "'Japanic' bond jolt",
+            "reported_response": "BTC and bullion jump; tech dumps",
+            "limits": "unmeasured; haven versus risk ambiguous",
+            "evidence_ids": [
+              17819
+            ]
+          },
+          {
+            "event": "Trump commentary tanking oil",
+            "reported_response": "BTC, big-tech and bond yields jump",
+            "limits": "driver unspecified; unmeasured",
+            "evidence_ids": [
+              73852
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "ceasefire",
+                "cease-fire",
+                "truce",
+                "de-escalation",
+                "перемирие",
+                "перемирия"
+              ],
+              [
+                "Iran",
+                "Israel",
+                "Middle East",
+                "Иран",
+                "Израиль",
+                "Ближний Восток",
+                "Bitcoin",
+                "BTC",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Israel",
+                "Iran",
+                "Middle East",
+                "Gaza",
+                "Израиль",
+                "Иран",
+                "Ближний Восток"
+              ],
+              [
+                "missile",
+                "missiles",
+                "airstrike",
+                "airstrikes",
+                "military strike",
+                "hostilities",
+                "war",
+                "атака",
+                "ракетный удар",
+                "военные действия"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Takaichi",
+                "Такаити",
+                "Nikkei",
+                "никкей",
+                "yen",
+                "иена",
+                "иены",
+                "иену",
+                "йена",
+                "Japanic",
+                "pro-stimulus",
+                "стимулирующей"
+              ],
+              [
+                "Japan",
+                "Japanese",
+                "Tokyo",
+                "Япония",
+                "японск",
+                "Токио"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          40487,
+          40952,
+          112663
+        ]
+      },
+      {
+        "id": "us-spot-btc-etf-flows",
+        "name": "US spot Bitcoin ETF net flows",
+        "scope": "BTC-USD response to US spot Bitcoin ETF net flows; fund share transactions, primary creations/redemptions and spot execution differ; the transmission bridge is inferred and unverified.",
+        "subtopics": [
+          "inflow surges and records",
+          "outflow streaks and reversals",
+          "sovereign/endowment allocations via ETFs",
+          "ETH-versus-BTC flow composition shift"
+        ],
+        "mechanism": "Net inflows into US spot Bitcoin ETFs coincided with attributed BTC gains: a two-month high of $95,500 on the strongest inflow surge since January, a new all-time high above $118,000 on record $1.18B daily inflows, and a soar on the second-biggest inflow day ever; a three-week high of $110,279 shared attribution with rate-cut hopes. Net primary creations or redemptions can change fund BTC holdings; whether share demand leads to matching open-market BTC buying or selling depends on primary activity, inventory and execution. This bridge is inferred and unverified in these originals; share turnover, holdings changes and spot trades are distinct. Reversal conditions activated without attributed price responses: a historic $811M outflow, a broken seven-week inflow streak and multi-day outflows; the US suite had yet to see sustained significant outflows. ETH funds outpaced BTC inflows on many days, a potential diversion. Weakening: sustained outflows or ETH-favored rotation. Reaction strength: material positive on inflow surges (levels cited, percentages unmeasured); reversal-side price responses unmeasured; strength tied to flow persistence and the unverified spot-hedging bridge.",
+        "positive_change": {
+          "scenario": "large net inflows or inflow records",
+          "effect": "BTC rises to new high-watermarks: two-month high $95,500; ATH above $118,000; soars on second-biggest inflow day",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "outflow streaks or record outflows",
+          "effect": "flow support withdraws; no synchronized BTC price decline attributed in those reports",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Daily flows continue in both directions; streaks, rotations and cumulative inflow bases persist without implying unchanged prices; turnover is not net flow.",
+        "ambiguity": "Primary fund-to-spot execution is unverified; attribution shared with rate expectations and treasury demand; ETH-favored allocation is a possible offset, not measured diversion.",
+        "evidence_limits": "Flow magnitudes are not returns; price sizes often levels rather than percentages; several attributions use 'amid'.",
+        "observed_strength": [
+          {
+            "event": "Inflow surge, strongest since start of year",
+            "reported_response": "two-month high $95,500",
+            "limits": "'amid' attribution; level, not percentage",
+            "evidence_ids": [
+              3332
+            ]
+          },
+          {
+            "event": "Record $1.18B daily BTC ETF inflows",
+            "reported_response": "new ATH, briefly crossing $118,000",
+            "limits": "level; institutional inflows cited",
+            "evidence_ids": [
+              52327
+            ]
+          },
+          {
+            "event": "Second-biggest inflow day ever; sudden massive inflows",
+            "reported_response": "BTC and ether soar; BTC pushed above Google in market-cap ranking",
+            "limits": "no percentage; milestone approximate",
+            "evidence_ids": [
+              52011,
+              1705
+            ]
+          },
+          {
+            "event": "ETF inflows with rate-cut hopes (Vietnam deal, softer ADP)",
+            "reported_response": "three-week high $110,279",
+            "limits": "shared attribution with macro easing",
+            "evidence_ids": [
+              46653,
+              51286
+            ]
+          },
+          {
+            "event": "Retrospective flow attribution since launch",
+            "reported_response": "$46K-to-ATH surge described as backed by ETF flows capturing 685K BTC",
+            "limits": "retrospective; cumulative flow, not a windowed return",
+            "evidence_ids": [
+              66053
+            ]
+          },
+          {
+            "event": "Historic $811.25M outflow; seven-week streak ends",
+            "reported_response": "flow reversal reported; no BTC price attributed in those reports",
+            "limits": "reversal-side price response unreported; flows are not returns",
+            "evidence_ids": [
+              70530,
+              71716,
+              70275
+            ]
+          },
+          {
+            "event": "ETH ETFs outpaced BTC ETF inflows on multiple days",
+            "reported_response": "BTC ETF red days within ETH streaks",
+            "limits": "flow composition only; no price attribution",
+            "evidence_ids": [
+              57550,
+              61301,
+              60098
+            ]
+          },
+          {
+            "event": "Structural inflow base; strongest accumulation week",
+            "reported_response": "$55Bnet inflows to date in one report; separate report says combined ETF and derivatives exposure rose63,000BTC($7.75B)in a week",
+            "limits": "Different cumulative and weekly scopes; derivatives exposure is not fund BTC holdings or a price response",
+            "evidence_ids": [
+              111475,
+              115271
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "ETF",
+                "ETFs",
+                "ETP",
+                "ETPs",
+                "exchange-traded fund",
+                "bitcoin ETF",
+                "bitcoin ETFs",
+                "BTC ETF",
+                "spot bitcoin ETF",
+                "IBIT",
+                "GBTC",
+                "ETHA"
+              ],
+              [
+                "inflow",
+                "inflows",
+                "outflow",
+                "outflows",
+                "net inflow",
+                "net outflow",
+                "net flow",
+                "net flows",
+                "flows",
+                "redemption",
+                "redemptions",
+                "creation",
+                "creations",
+                "exposure",
+                "приток",
+                "притоки",
+                "отток",
+                "оттоки",
+                "потоки",
+                "погашение"
+              ],
+              [
+                "bitcoin",
+                "BTC",
+                "IBIT",
+                "GBTC",
+                "spot bitcoin",
+                "биткоин",
+                "биткойн"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sovereign wealth fund",
+                "Luxembourg",
+                "Harvard",
+                "endowment",
+                "Abu Dhabi",
+                "Swiss National Bank",
+                "SNB",
+                "государственный фонд",
+                "суверенный фонд",
+                "Гарвард",
+                "Люксембург"
+              ],
+              [
+                "bitcoin ETF",
+                "bitcoin ETFs",
+                "BTC ETF",
+                "spot bitcoin ETF",
+                "IBIT",
+                "биткоин-ETF",
+                "ETF на биткоин"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          52327,
+          3332,
+          46653
+        ]
+      },
+      {
+        "id": "corporate-btc-treasury-accumulation",
+        "name": "Corporate and issuer Bitcoin treasury accumulation",
+        "scope": "BTC-USD demand from corporate treasury buying and financing constraints; observed price transmission is mixed, qualitative or shared, with one explicitly muted episode.",
+        "subtopics": [
+          "Strategy purchases and pauses",
+          "Metaplanet, Tether and Twenty One buying",
+          "new treasury vehicles (SPACs, converts, placements)",
+          "treasury aggregates and slowing pace",
+          "volatility-suppression claim",
+          "sustainability concerns"
+        ],
+        "mechanism": "Companies funded by equity, convertible and preferred issuance kept accumulating BTC: July corporate purchases topped $12B (107,082 BTC), tracked holdings crossed 1M BTC, and analysts tied price resilience and third-lowest volatility since 2012 to treasury-vehicle and ETP accumulation. Price transmission was muted or shared: treasury companies accelerated buying while prices failed to react; BTC demand dropped when Strategy paused its spree; BTC approached an all-time high as treasury investors increased activity (unmeasured); a +2.7% session was shared with ETF inflows and sovereign holders. Purchases and aggregates are quantities, not returns. The channel can reverse: S&P-exclusion commentary cited investor fatigue, weaker issuance and model risks; Nasdaq's shareholder-approval rule for crypto-buying issuance (carded under regulation) slowed the trend; September's pace was the slowest since May. Forced selling by leveraged treasury holders in stress is an inferred reversal path. Qualified upstream context — Corporate BTC-treasury financing programs: Financing capacity sets the issuance-funded buying pace; if issuance weakens, fatigues or hits rule barriers, buying slows (a documented demand drop on pause) and leveraged treasury holders could become forced sellers in stress. Reported basis (reported link): Filings and announcements state proceeds fund BTC acquisition: Strategy's upsized $2B raise and $2.52B STRC preferred IPO, Metaplanet's plans toward 210K BTC by 2027, MARA's $950M zero-coupon converts, a $21B ATM and an $84B two-year plan; Strategy targets leverage up to 50%. Limits: No independent BTC-USD response is attributed to financing announcements; whether announced raises execute at planned size and cost is unresolved. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: mixed and not separately calibrated — one buying-acceleration report explicitly says prices failed to react; other support is qualitative or shared, including a+2.7%session. A pause reduced reported demand without a measured price effect; these observations do not establish consistently weak positive sensitivity.",
+        "positive_change": {
+          "scenario": "announced or executed corporate purchases funded by issuance",
+          "effect": "persistent demand added; BTC approaches ATH per one attribution; +2.7% session shared with ETF inflows",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "buying pause, financing fatigue, index or listing barriers",
+          "effect": "reported BTC demand drop; price effect unattributed",
+          "basis": "supported"
+        },
+        "business_as_usual": "Continuous drip purchases and new vehicle formation continue; muted price reaction to routine announcements is an observation, not inactivity of the channel.",
+        "ambiguity": "Attribution shared with ETF flows; muted reactions may reflect absorption or expectation pricing; purchases are quantities, not returns; sustainability views are analyst claims.",
+        "evidence_limits": "Purchase sizes are not returns; sparse price attribution; contrary quiet outcomes and analyst warnings recorded.",
+        "observed_strength": [
+          {
+            "event": "Treasury companies accelerate buying",
+            "reported_response": "prices fail to react",
+            "limits": "explicit muted outcome",
+            "evidence_ids": [
+              41902
+            ]
+          },
+          {
+            "event": "Strategy pauses buying spree; plans $4.2B offering",
+            "reported_response": "BTC demand drops",
+            "limits": "demand-side response; price effect unattributed",
+            "evidence_ids": [
+              49122
+            ]
+          },
+          {
+            "event": "Treasury investors increase crypto market activity",
+            "reported_response": "BTC approaches all-time high",
+            "limits": "attributed; unmeasured",
+            "evidence_ids": [
+              77147
+            ]
+          },
+          {
+            "event": "Investment surge: ETF inflows, treasury purchases, sovereign holders",
+            "reported_response": "up 2.7% at $99,379 after three-month high $99,874",
+            "limits": "shared attribution; $120K forecast hypothetical",
+            "evidence_ids": [
+              10416
+            ]
+          },
+          {
+            "event": "July corporate buying; global holdings milestone",
+            "reported_response": "$12B+ and 107,082 BTC added; holdings cross 1M BTC; companies outpace ETFs for third quarter",
+            "limits": "quantities, not returns; K33 ties resilience to treasury plus ETP accumulation",
+            "evidence_ids": [
+              73514,
+              94075,
+              51300,
+              68548
+            ]
+          },
+          {
+            "event": "Treasury-company rise and volatility",
+            "reported_response": "third-lowest volatility since 2012; institutions stacking during a $114–119K swing with volume +40%",
+            "limits": "association and co-movement, not attribution",
+            "evidence_ids": [
+              49952,
+              63406
+            ]
+          },
+          {
+            "event": "September buying pace; S&P exclusion analysis",
+            "reported_response": "1,428 BTC/day average, lowest since May; JPMorgan cites fatigue, weaker issuance and model risks",
+            "limits": "slowing evidence; analyst claims",
+            "evidence_ids": [
+              104035,
+              97130
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "MicroStrategy",
+                "MSTR",
+                "Strategy",
+                "Metaplanet",
+                "Tether",
+                "Twenty One",
+                "21 Capital",
+                "Trump Media",
+                "GameStop",
+                "GME",
+                "Volcon",
+                "Sequans",
+                "Semler",
+                "MARA",
+                "Nakamoto",
+                "KindlyMD",
+                "Satsuma",
+                "Smarter Web",
+                "Ming Shing",
+                "BitMine",
+                "SharpLink",
+                "H100",
+                "Bakkt",
+                "Parataxis",
+                "DDC",
+                "Sora Ventures",
+                "Микростратегия",
+                "МикроСтратегия",
+                "Метапланет",
+                "Трамп Медиа",
+                "Тетер",
+                "Тезер",
+                "Геймстоп",
+                "Накамото",
+                "Семлер"
+              ],
+              [
+                "bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bitcoin treasury",
+                "bitcoin treasuries",
+                "BTC treasury",
+                "BTC treasuries",
+                "treasury strategy",
+                "treasury company",
+                "treasury companies",
+                "treasury firms",
+                "treasury investors",
+                "treasury buying",
+                "treasury demand",
+                "digital asset treasury",
+                "казначейская стратегия",
+                "биткоин-казначейство",
+                "казначейские компании"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "public companies",
+                "corporate bitcoin",
+                "corporate holdings",
+                "companies buying",
+                "corporate purchases",
+                "companies outpace",
+                "публичные компании",
+                "корпоративные закупки биткоина"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "MicroStrategy",
+                "Strategy",
+                "MSTR",
+                "STRC",
+                "Metaplanet",
+                "MARA",
+                "Trump Media",
+                "Twenty One",
+                "Satsuma",
+                "Volcon",
+                "Bakkt",
+                "H100",
+                "Sequans",
+                "Nakamoto"
+              ],
+              [
+                "offering",
+                "convertible note",
+                "convertible notes",
+                "preferred stock",
+                "IPO",
+                "at-the-market",
+                "ATM",
+                "shelf registration",
+                "private placement",
+                "capital increase",
+                "raise",
+                "raises",
+                "raising",
+                "размещение",
+                "конвертируемых облигаций",
+                "привилегированные акции",
+                "приватное размещение"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов",
+                "MSTR",
+                "STRC",
+                "MicroStrategy",
+                "Metaplanet"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          41902,
+          77147,
+          10416
+        ]
+      },
+      {
+        "id": "us-strategic-btc-reserve-signals",
+        "name": "US strategic Bitcoin reserve signals",
+        "scope": "BTC-USD response to US administration and Treasury signals and legal constraints on government BTC acquisition, sales and seized holdings.",
+        "subtopics": [
+          "Bessent buy and stop-selling signals",
+          "reserve legislative proposals and working-group reports",
+          "Powell legal-right constraint",
+          "DOJ seizures expanding government holdings"
+        ],
+        "mechanism": "US government signals about accumulating or disposing Bitcoin reprice expected sovereign demand. A Treasury Secretary signal that the government would not buy more tokens for the crypto reserve — coinciding with hotter-than-expected inflation — saw BTC tumble over 4% from a fresh record high (shared attribution). Statements then conflicted: 'not going to be buying'; exploring ways to acquire more; a pledge to stop selling with reserve valuations around $15–20B. Earlier moves stayed at proposal stage — a 1M-BTC Senate bill, working-group recommendations, pledges to act 'in short order' — without attributed responses; the Fed chair stated the Fed has no legal right to buy BTC, a constraint rather than a response. DOJ seizures expanded government holdings toward roughly 325,283 BTC (figures differ across reports) — potential future supply or reserve inventory with unknown disposition. Weakening/reversal: confirmed purchases or a standing no-sale pledge would support; renewed selling hints or forced disposals reverse. Reaction strength: one shared material decline (over 4%); other signal events unmeasured; direction follows expected accumulation versus disposal.",
+        "positive_change": {
+          "scenario": "acquisition-expansion signals, reserve bills or stop-selling pledges",
+          "effect": "expected sovereign demand would lift BTC; no isolated positive response measured in the window for these signals",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "no-more-purchases signal for the reserve",
+          "effect": "BTC tumbled over 4% from a fresh record high (shared with hotter US inflation data)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Government holdings and proposals are ongoing states; credible new information about expected acquisition, retention or disposal can reprice BTC before realized flows change; seizure holdings disposition remains unknown.",
+        "ambiguity": "Single attributed response shared with inflation; contradictory official statements; holdings figures differ across reports; proposal, pledge and signal stages are distinct.",
+        "evidence_limits": "One shared price response; most events are statements or proposals without measured reactions.",
+        "observed_strength": [
+          {
+            "event": "Hotter US inflation data plus Bessent signal government will not buy more",
+            "reported_response": "BTC tumbled over 4% from a fresh record high",
+            "limits": "shared attribution with inflation data",
+            "evidence_ids": [
+              80138
+            ]
+          },
+          {
+            "event": "Bessent reserve statements",
+            "reported_response": "stop-selling pledge with $15–20B reserve valuation; not going to be buying; then exploring acquiring more",
+            "limits": "statements without attributed price moves",
+            "evidence_ids": [
+              79842,
+              79931,
+              80184
+            ]
+          },
+          {
+            "event": "Reserve proposals and pledges",
+            "reported_response": "1M-BTC Senate bill, working-group recommendations, in-short-order pledge",
+            "limits": "proposal stage; no attributed response",
+            "evidence_ids": [
+              21204,
+              67568,
+              69863
+            ]
+          },
+          {
+            "event": "DOJ seizure of pig-butchering BTC",
+            "reported_response": "government holdings rise to 325,283 BTC (over $37B) per one report; about $15B seizure per another",
+            "limits": "holdings change; disposition unverified; figures differ",
+            "evidence_ids": [
+              119333,
+              118601
+            ]
+          },
+          {
+            "event": "Fed chair on BTC purchases",
+            "reported_response": "Powell: Fed doesn't have or seek legal right to buy Bitcoin",
+            "limits": "constraint statement; no price response",
+            "evidence_ids": [
+              40798
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Bessent",
+                "Бессент",
+                "Treasury Secretary",
+                "министра финансов США",
+                "министр финансов",
+                "Sacks",
+                "Сакс",
+                "Lummis",
+                "Ламмис",
+                "Bo Hines",
+                "White House",
+                "Белый дом",
+                "Trump",
+                "Трамп",
+                "US government",
+                "U.S. government",
+                "правительство США",
+                "working group",
+                "US lawmakers",
+                "Senate",
+                "Senate floor",
+                "Congress",
+                "Powell",
+                "Пауэлл",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bFED\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "bitcoin reserve",
+                "BTC reserve",
+                "crypto reserve",
+                "strategic bitcoin reserve",
+                "bitcoin strategic reserve",
+                "strategic reserve",
+                "acquire more bitcoin",
+                "acquire bitcoin",
+                "buying bitcoin",
+                "buy bitcoin",
+                "stop selling",
+                "not going to be buying",
+                "Bitcoin Act",
+                "1M BTC",
+                "$1M BITCOIN",
+                "миллион биткоинов",
+                "резерв биткоина",
+                "стратегический резерв биткоина",
+                "купить биткоин",
+                "прекратить продажи"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов",
+                "Bitcoin Act",
+                "BTC reserve"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "seized",
+                "seizure",
+                "forfeiture",
+                "DOJ",
+                "Department of Justice",
+                "Justice Department",
+                "US Marshals",
+                "изъят",
+                "изъятие",
+                "конфискац",
+                "Министерство юстиции",
+                "Минюст"
+              ],
+              [
+                "bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          80138,
+          79842,
+          80184
+        ]
+      },
+      {
+        "id": "crypto-regulatory-access-shifts",
+        "name": "Crypto regulatory access shifts",
+        "scope": "BTC-USD response to regulatory liberalization (Fed bank guidance withdrawal, stablecoin legislation, retirement/401(k) access, CFTC and SEC approvals, tax changes) and tightening (Nasdaq crypto listing rules); international analogues lack attributed responses.",
+        "subtopics": [
+          "Fed bank crypto guidance withdrawal",
+          "Genius Act signing and crypto-week legislative votes",
+          "retirement and 401(k) access",
+          "CFTC spot approval and SEC product approvals (in-kind redemptions, conversions, options limits)",
+          "Nasdaq tightening",
+          "international analogues (Thailand tax, UK borrowing ban)"
+        ],
+        "mechanism": "Regulatory changes that expand or restrict market access moved BTC within the window. The Fed's withdrawal of Biden-era guidance on banks' crypto dealings saw BTC extend gains. Stablecoin legislation drew both directions: BTC advanced after the signing in one report, fell 1.44% to $117,786.38 in another (described as recovering slightly), and bounced with a House procedural vote on crypto-week bills. Retirement access lifted BTC — rallies as the President moved to allow crypto in retirement plans, roughly +1% on the 401(k) executive-order news; the SEC later said providers can include BTC. Tightening cut the other way: Nasdaq's shareholder-approval rule for crypto-buying share issuance saw BTC slip 2.5% (accompanying stock moves are not BTC returns). CFTC spot approval, SEC product approvals (in-kind redemptions, conversions, options limits) and international analogues (Thailand tax, UK borrowing ban) lacked attributed responses. Reversal: rules reimposed, delisting enforcement, or failed votes. Reaction strength: material, mixed sign — liberalization mostly positive (+1% retirement; gains on guidance withdrawal), tightening negative (−2.5%); stablecoin-law responses small and two-sided.",
+        "positive_change": {
+          "scenario": "access-expanding regulatory events (guidance withdrawal, retirement access, legislative progress)",
+          "effect": "BTC extends gains, rallies, or jumps about 1%; bounces on crypto-week vote progress",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "access-restricting events (Nasdaq rules) or post-signing dip",
+          "effect": "BTC slips 2.5% on tightening; fell 1.44% to $117,786.38 after stablecoin signing",
+          "basis": "supported"
+        },
+        "business_as_usual": "Regulatory processes (votes, filings, guidance) continue without implying direction; proposals are not executed access and signing is not adoption.",
+        "ambiguity": "Post-signing direction ambiguous across same-event reports; stablecoin law's BTC link is indirect; some bounces shared with earnings and macro strength.",
+        "evidence_limits": "Small magnitudes; product approvals and international analogues lack attributed responses; several events are announcement-stage.",
+        "observed_strength": [
+          {
+            "event": "Fed withdraws Biden-era bank crypto guidance",
+            "reported_response": "BTC extends gains",
+            "limits": "no size; Saylor commentary is framing, not response",
+            "evidence_ids": [
+              3201,
+              3160
+            ]
+          },
+          {
+            "event": "Stablecoin legislation signed into law",
+            "reported_response": "BTC advances after signing; another report: fell 1.44% to $117,786.38, recovering slightly",
+            "limits": "opposite signs across same-event reports and windows",
+            "evidence_ids": [
+              59033,
+              57750
+            ]
+          },
+          {
+            "event": "House procedural vote on crypto-week bills",
+            "reported_response": "BTC and ether bounce back",
+            "limits": "unmeasured; legislative stage",
+            "evidence_ids": [
+              55446
+            ]
+          },
+          {
+            "event": "Retirement and 401(k) access moves",
+            "reported_response": "rallies as access signaled; jumps 1% on executive-order news; SEC later allows 401(k) inclusion",
+            "limits": "attribution to the pro-crypto move; +1% size",
+            "evidence_ids": [
+              74536,
+              75118,
+              112406
+            ]
+          },
+          {
+            "event": "Nasdaq tightens crypto listing rules",
+            "reported_response": "BTC slipped 2.5%; MSTR −3.5%, BitMine −8.7%, SharpLink −9%",
+            "limits": "equity moves are not BTC returns; BTC slip clearly attributed",
+            "evidence_ids": [
+              92868
+            ]
+          },
+          {
+            "event": "SEC staking guidance amid earnings strength",
+            "reported_response": "BTC bounces more than 2% to $115,000",
+            "limits": "shared with corporate earnings and Apple's $100B investment",
+            "evidence_ids": [
+              73685
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Federal Reserve",
+                "ФРС",
+                "Федрезерв",
+                "Biden-era",
+                "Biden era",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bFED\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "guidance",
+                "crypto dealings",
+                "crypto guidance",
+                "bank crypto",
+                "банковского руководства",
+                "банковские правила",
+                "руководство"
+              ],
+              [
+                "crypto",
+                "Bitcoin",
+                "BTC",
+                "крипто",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Genius Act",
+                "GENIUS Act",
+                "S.1582",
+                "stablecoin law",
+                "stablecoin legislation",
+                "stablecoin bill",
+                "stablecoin rules",
+                "stablecoin regulation",
+                "закон о стейблкоинах",
+                "законодательство о стейблкоинах"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "crypto week",
+                "crypto bills",
+                "market structure bill",
+                "CLARITY Act",
+                "Anti-CBDC",
+                "procedural vote",
+                "House passes",
+                "House vote",
+                "House Resolution",
+                "crypto market structure",
+                "палата представителей",
+                "голосование по крипто",
+                "крипто-неделя"
+              ],
+              [
+                "crypto",
+                "cryptocurrency",
+                "Bitcoin",
+                "BTC",
+                "CLARITY",
+                "GENIUS",
+                "CBDC",
+                "крипто",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "401",
+                "401K",
+                "retirement",
+                "retirement plans",
+                "retirement accounts",
+                "пенсионн",
+                "пенсионные накопления"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "крипто"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq",
+                "NASDAQ",
+                "Насдак"
+              ],
+              [
+                "crypto rules",
+                "shareholder approval",
+                "delist",
+                "suspend",
+                "tighten",
+                "tightens",
+                "tightened",
+                "listing rules",
+                "правила для крипто",
+                "правила крипто"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SEC",
+                "Securities and Exchange Commission",
+                "Комиссия по ценным бумагам и биржам"
+              ],
+              [
+                "bitcoin ETF",
+                "BTC ETF",
+                "spot bitcoin ETF",
+                "ETF",
+                "ETP",
+                "crypto ETF",
+                "crypto index fund",
+                "digital large cap",
+                "in-kind",
+                "conversion",
+                "options",
+                "фонд"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "crypto",
+                "cryptocurrency",
+                "digital large cap",
+                "IBIT",
+                "GBTC",
+                "биткоин",
+                "крипто"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SEC",
+                "Securities and Exchange Commission"
+              ],
+              [
+                "staking",
+                "staking guidance"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "capital gains tax",
+                "tax exemption",
+                "tax break",
+                "crypto tax",
+                "bitcoin tax",
+                "налог на прирост",
+                "налоговая льгота",
+                "налоговые каникулы",
+                "0% capital gains"
+              ],
+              [
+                "crypto",
+                "bitcoin",
+                "BTC",
+                "крипто",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CFTC",
+                "Project Crypto",
+                "Комиссия по торговле товарными фьючерсами",
+                "спот-торговля",
+                "spot trading"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "crypto",
+                "cryptocurrency",
+                "Project Crypto",
+                "биткоин",
+                "крипто"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "FCA",
+                "Financial Conduct Authority",
+                "Britain",
+                "British",
+                "Thailand",
+                "Таиланд",
+                "Великобритания",
+                "Британия",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bUK\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "crypto",
+                "cryptocurrenc",
+                "крипто",
+                "ban",
+                "запрет",
+                "borrowing"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "крипто"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          3201,
+          75118,
+          92868
+        ]
+      },
+      {
+        "id": "long-term-holder-distribution-absorption",
+        "name": "Long-term holder distribution versus market absorption",
+        "scope": "BTC-USD response to old-coin and whale spending, large executions (Galaxy Satoshi-era sale), state-seized sale plans and profit-taking waves; absorption capacity and illiquid float determine impact.",
+        "subtopics": [
+          "Galaxy 80,000-BTC execution for a Satoshi-era whale",
+          "old-coin spending records and profit-taking waves",
+          "UK seized-BTC sale plans",
+          "exchange inventory drain and illiquid float",
+          "wallet transfers pending sale"
+        ],
+        "mechanism": "Old-holder Bitcoin reaching markets can add supply pressure, with conflicting reports of pressure and calm absorption. During active onchain unloading of a Satoshi-era whale's coins to exchanges, BTC dipped 3%; the same roughly 80,000-BTC ($9B) execution was otherwise reported absorbed calmly with little market impact — competing reports of one episode. BTC closed at a record high while ancient wallets awakened; July set a record $9.69B of old BTC spent, and a $6–8B profit-taking wave after $120,000 was read as consolidation before potential new highs. Long-term holders still command about 85% of supply with exchange inventories draining — an illiquid float that can magnify moves either way. A UK sale of61,245seized BTC was considered earlier, while a later report says the UK seeks to keep the haul; no disposal is observed. Hack-linked holdings likewise do not establish executed sales; wallet transfers are not verified sales. Treasury and ETF demand could help absorb distribution, but matched flows are not established; muted-impact and3%dip reports coexist. Weakening: absorption failing under faster execution, or planned sales not executing. Qualified upstream context — BTC market depth and liquidity growth: Deeper books can absorb large holder sales with smaller price impact; if depth shrinks, equivalent distributions would amplify moves in either direction. Reported basis (association): Bitcoin's 1% market depth increased over the summer months; a roughly $9B whale execution was absorbed with little market impact. Limits: No causal link from depth to any specific price move is reported; co-occurrence with calm absorption only; causality direction unresolved. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: mixed-to-quiet — one 3% dip during active unloading versus calm absorption of a $9B sale and record highs despite record old-coin spending; sign depends on execution pace versus absorption depth.",
+        "positive_change": {
+          "scenario": "old-coin spending fully absorbed and planned sales unexecuted",
+          "effect": "One sale report describes calm absorption, while another reports a3%dip; record-high pricing alongside old-wallet activity is co-movement, not proof of no impact.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "active unloading to exchanges outpaces absorption",
+          "effect": "BTC dips 3% during the spree; an illiquid float can amplify declines",
+          "basis": "supported"
+        },
+        "business_as_usual": "Continuous old-coin spending and long-term-holder dominance persist; transfers and sale plans are not disposals; the ongoing state fixes neither direction nor inactivity.",
+        "ambiguity": "The same execution is reported both as a 3% dip and calm absorption (different windows); dip attribution is timing-based; illiquid float amplifies both signs.",
+        "evidence_limits": "Onchain attribution; contrary absorption reports; UK and hack supply unexecuted; no continuous series.",
+        "observed_strength": [
+          {
+            "event": "Galaxy unloading Satoshi-era coins to exchanges",
+            "reported_response": "BTC dips 3% during the spree; $1.43B sent to unknown wallets; Binance leads known recipients",
+            "limits": "timing-based attribution",
+            "evidence_ids": [
+              63567
+            ]
+          },
+          {
+            "event": "Galaxy completes 80,000-BTC (about $9B) sale",
+            "reported_response": "little market impact; market absorbed the sale calmly",
+            "limits": "contrary absorption report of the same episode",
+            "evidence_ids": [
+              63589,
+              63560
+            ]
+          },
+          {
+            "event": "Ancient wallets awaken; July old-BTC spending record",
+            "reported_response": "BTC closes at a record high; $9.69B and 83,865 BTC spent in July",
+            "limits": "Co-movement with a record high, not evidence of a zero response; spending quantities are not returns",
+            "evidence_ids": [
+              48747,
+              70131
+            ]
+          },
+          {
+            "event": "Profit-taking wave after $120K",
+            "reported_response": "$6–8B realized; consolidation phase expected before potential new highs",
+            "limits": "forecast framing; research attribution",
+            "evidence_ids": [
+              70000
+            ]
+          },
+          {
+            "event": "Holder structure and float",
+            "reported_response": "long-term holders about 85% of supply; net outflows drain exchange inventories",
+            "limits": "structural state; illiquid float magnifies both directions",
+            "evidence_ids": [
+              80211
+            ]
+          },
+          {
+            "event": "UK seized-BTC sale consideration and later retention report",
+            "reported_response": "Earlier61,245BTCsale consideration; later UK reportedly seeks to keep the£5Bhaul; no attributed BTC return",
+            "limits": "Proposed sale versus sought retention; neither establishes disposal or a price reaction",
+            "evidence_ids": [
+              58170,
+              58581,
+              110189
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "whale",
+                "whales",
+                "ancient wallet",
+                "ancient wallets",
+                "Satoshi-era",
+                "Satoshi era",
+                "old bitcoin",
+                "old coins",
+                "2011 wallet",
+                "2011 wallets",
+                "dormant",
+                "dormancy",
+                "long-term holder",
+                "long-term holders",
+                "OG bitcoin whale",
+                "кит",
+                "киты",
+                "древние кошельки",
+                "давние кошельки",
+                "долгосрочные держатели"
+              ],
+              [
+                "sold",
+                "sells",
+                "selling",
+                "sale",
+                "sales",
+                "spent",
+                "moved",
+                "moves",
+                "moving",
+                "unloaded",
+                "awaken",
+                "emptying",
+                "cleared",
+                "продал",
+                "продали",
+                "продажа",
+                "продажи",
+                "переведены",
+                "потрачены",
+                "проснулись",
+                "опустошает"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Galaxy Digital",
+                "Galaxy",
+                "Галакси Диджитал",
+                "Галакси"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "profit-taking",
+                "profit taking",
+                "фиксация прибыли",
+                "фиксации прибыли",
+                "фиксируют прибыль"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Reeves",
+                "Ривз",
+                "Chancellor",
+                "канцлер",
+                "U.K.",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bUK\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "bitcoin sale",
+                "seized bitcoin",
+                "seized",
+                "61,245",
+                "bitcoin haul",
+                "£5B",
+                "продажа биткоина",
+                "изъятого биткоина",
+                "продать биткоин"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "exchange inventories",
+                "illiquid float",
+                "net outflows",
+                "drain exchange",
+                "инвентарь бирж",
+                "неликвидный остаток",
+                "отток с бирж"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ],
+              [
+                "exchange inventories",
+                "illiquid float",
+                "drain exchange",
+                "exchange",
+                "exchanges",
+                "биржа",
+                "бирж",
+                "биржи"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "market depth",
+                "order book",
+                "order books",
+                "1% market depth",
+                "глубина рынка",
+                "книга заявок",
+                "рыночная ликвидность"
+              ],
+              [
+                "Bitcoin",
+                "BTC",
+                "биткоин",
+                "биткойн",
+                "IBIT",
+                "GBTC",
+                "биткоинов"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          63567,
+          63589,
+          80211
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "State and foreign sovereign reserve legislation (US states, Ukraine, Kazakhstan, Philippines, Brazil, Indonesia) and El Salvador's IMF-constrained accumulation: adoption events without attributed BTC-USD responses.",
+      "Platform, brokerage and payments enablement (Schwab, Morgan Stanley, JPMorgan purchase access, PayPal, merchant acceptance) and BTC-collateralized lending (Cantor, JPMorgan exploration, Ledn, Coinbase/Morpho): infrastructure growth without attributed responses.",
+      "Exchange-level product launches, filings and expiries (futures, perpetuals, options; SEC/CFTC approvals are qualified regulatory subtopics) and non-US ETP debuts: no attributed BTC-USD responses; expiry notional is not a return.",
+      "Network activity and fee-revenue lows, mining energy allocation (Pakistan) and miner BTC lending: no attributed responses; protocol events differ from miner finances.",
+      "Lubian hack holdings, earlier UK sale consideration with later retention reports and DOJ forfeiture holdings: potential future supply without executed market impact; transfers and seizures are not verified disposals.",
+      "Supplied originals are English-only. Russian aliases receive local synthetic development checks; Russian original-news coverage is not established.",
+      "Scattered episodic reports and no continuous price series: mechanism dominance, typical sensitivities or calibrated ranks cannot be established."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

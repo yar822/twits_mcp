@@ -1,0 +1,95 @@
+{
+  "version": "light-worldview-judge-mx-v1.4",
+  "status": "offline_candidate",
+  "parent": "light-worldview-judge-mx-v1.3",
+  "prompt": {
+    "path": "config/worldview_judging/mx_judge_v1_4.txt",
+    "sha256": "d1d3ec7043b7fd7178a04151a8a954377bd6e9d909944bb95d040bd0799be83f"
+  },
+  "parent_prompt": {
+    "path": "light_worldview_judge_v2_9_15_draft.txt",
+    "sha256": "bdcb1c5f7a17513bcbd7baa30dfe8d81406a253a3a5895df66708c8b785a0822"
+  },
+  "change": "Cumulative post-cutoff Background with explicitly linked prior reports and symmetric material-update calibration",
+  "output_schema_change": false,
+  "output_wrapper": "results",
+  "ordered_fields": [
+    "source_id",
+    "text",
+    "topics",
+    "reason",
+    "direction",
+    "kind",
+    "strength"
+  ],
+  "text_policy": "Full original source text;no rewriting,truncation or separate invented headline.",
+  "topics_policy": "Use exact supplied names only. A gradeable driver outside supplied coverage may use an empty array.",
+  "input_contract": "Unique local numeric source_id, small integer channel_id, complete original text; local original ID/source mapping.",
+  "kind_values": [
+    "driver_information",
+    "price_only",
+    "unrelated",
+    "uncertain",
+    "excluded"
+  ],
+  "strength_values": [
+    "high",
+    "medium",
+    "low",
+    "pending",
+    null
+  ],
+  "direction_values": [
+    "positive",
+    "negative",
+    "mixed",
+    "unclear"
+  ],
+  "non_driver_policy": "price_only/unrelated/excluded:strength=null,direction=unclear;unrelated/excluded:topics=[];uncertain:strength=pending.",
+  "compatibility": "Existing seven-field output contract and validator; weekly Background is system context.",
+  "worldview_compatibility": "Accept source-grounded observed_strength semantic entries without evidence IDs;mechanism-only older references remain usable without fabricated sensitivity.",
+  "new_llm_calls": 0,
+  "published": false,
+  "service_changes": false,
+  "limitations": [
+    "Retrospective Background publication-time cutoff; actual availability recorded locally",
+    "Model quality and provider cache behavior require a later inference test"
+  ],
+  "output_field_change": false,
+  "output_enum_change": {
+    "kind": {
+      "removed": [],
+      "added": []
+    }
+  },
+  "validator": {
+    "path": "worldview_judge/light_contract_v291.py",
+    "version": "light-seven-field-contract-v2.9.1-digest-v3",
+    "sha256": "eed6a811b3991b035f96803fe35cf3ccd1f7cc8883b233d1078658d8758d6fbb"
+  },
+  "pending_worldview": {
+    "selected_reference_path": "worldview_judge/results/mx/mx_judge_v14_20260824_20260901_glm53low_20261208_v1/june_reference.json",
+    "selected_reference_sha256": "300bc4add93f6653fa7d47ba4ba8423d71180647d422b81f904445ba79758c3f",
+    "status": "accepted_source_reviewed_max_v1"
+  },
+  "workflow": {
+    "runner": "mx-unattended-runner-v1.4-batch20",
+    "input_layout": "numeric_judge_id_channel_text_prior_reports_v2",
+    "context": "mx-cumulative-weekly-context-v1"
+  },
+  "prepared_pair": {
+    "system_prompt_path": "config/worldview_judging/mx_judge_v1_4_june2026_prefix.txt",
+    "system_prompt_sha256": "71b50cbb4298fd82fb5083078bcca0c5294256fd17db03faaf44772814d3be0c",
+    "worldview_sha256": "6ae26564f68c125ceb584cd50822205bd5efc223022eddc53be6396e1e8c1b70",
+    "reference_sha256": "300bc4add93f6653fa7d47ba4ba8423d71180647d422b81f904445ba79758c3f",
+    "cutoff_exclusive_utc": "2026-06-20T00:00:00Z",
+    "executed": false
+  },
+  "experiment_parent_bundle_sha256": "c65de712a6187bee500f6cba4d337262232b8769479e38903dcdae000dbfe59c",
+  "restored_calibration_prompt": {
+    "version": "light-worldview-judge-v2.9.9-draft",
+    "path": "worldview_judge/results/gold/gold_judge299_world2510_fallback848_20261115_v1/main/settings/files/config/worldview_judging/light_worldview_judge_v2_9_9_draft.txt",
+    "sha256": "25f4343ac25d8a6dd4faed8f2e560133f1168d98bda628732d073bac768b7108"
+  },
+  "reference_layout": "mx-compact-source-reviewed-v1"
+}

@@ -1,0 +1,270 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "ac652061ff394a1c6bf9b1150eaf07a287c036dd00565fd74fd89eec4db9a2cb",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "div-cash-inflow"
+      ],
+      "actual_topics": [
+        "div-cash-inflow"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "div-cash-inflow"
+      ],
+      "actual_topics": [
+        "div-cash-inflow"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "div-cash-inflow"
+      ],
+      "actual_topics": [
+        "div-cash-inflow"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_0",
+      "text": "В акциях РФ маржин-коллы.",
+      "required_topics": [
+        "retail-thin-amplification"
+      ],
+      "actual_topics": [
+        "retail-thin-amplification",
+        "sanctions-digestion"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_1",
+      "text": "Russian equities fall on margin calls.",
+      "required_topics": [
+        "retail-thin-amplification"
+      ],
+      "actual_topics": [
+        "retail-thin-amplification",
+        "sanctions-digestion"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_2",
+      "text": "Russian equities recover as margin calls end.",
+      "required_topics": [
+        "retail-thin-amplification"
+      ],
+      "actual_topics": [
+        "retail-thin-amplification",
+        "sanctions-digestion"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 10,
+  "all_selected_originals": [
+    {
+      "source_id": 57445,
+      "origin_source_id": "markettwits:229107",
+      "source_text_sha256": "5d51cb45087dbbfdff79e510605031c393bfba184f93a806673d6b3fd1b49ba9",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 59235,
+      "origin_source_id": "markettwits:231115",
+      "source_text_sha256": "cd48b69bee7a9d1d90805daf2a310680618aecfa8f98dd46f24c752055bf6210",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-digestion"
+      ]
+    },
+    {
+      "source_id": 60137,
+      "origin_source_id": "markettwits:232108",
+      "source_text_sha256": "5a928cf7bb0cea3b887cc57e9ac00e8670c826dfb02ccb5da3d73c5625107ae0",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 61607,
+      "origin_source_id": "markettwits:233789",
+      "source_text_sha256": "10ea6ade6aee41626b3ac4918b111d4b439e36c03a3b3265dcfb55e062d0afc6",
+      "candidate": true,
+      "topic_ids": [
+        "div-cash-inflow"
+      ]
+    },
+    {
+      "source_id": 62919,
+      "origin_source_id": "markettwits:235253",
+      "source_text_sha256": "baae1fb3127b8494e0d7f69cf73644b7b59948752d131e25df5003ca920405cf",
+      "candidate": true,
+      "topic_ids": [
+        "div-cash-inflow"
+      ]
+    },
+    {
+      "source_id": 63770,
+      "origin_source_id": "markettwits:236221",
+      "source_text_sha256": "856e8d47c53984a499eea5df4b646b1d212a0688f61733433eea7311001d9e25",
+      "candidate": true,
+      "topic_ids": [
+        "exporter-earnings-fx-oil"
+      ]
+    },
+    {
+      "source_id": 63990,
+      "origin_source_id": "markettwits:236480",
+      "source_text_sha256": "c2efebc0f912cfd007207a763836a47c1341e04fe111b3e0c5d41fe15ccfccbc",
+      "candidate": true,
+      "topic_ids": [
+        "exporter-earnings-fx-oil"
+      ]
+    },
+    {
+      "source_id": 64401,
+      "origin_source_id": "markettwits:236948",
+      "source_text_sha256": "25cabb17c65be58fab8bcb438d557d22ce4d2bbc8d39e237366fcac9ac064fc7",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 65502,
+      "origin_source_id": "markettwits:238185",
+      "source_text_sha256": "442fb2583791b200be0b186532e317694839928adfe9cef118df7077e0176d2d",
+      "candidate": true,
+      "topic_ids": [
+        "div-cash-inflow",
+        "exporter-earnings-fx-oil"
+      ]
+    },
+    {
+      "source_id": 69773,
+      "origin_source_id": "markettwits:243029",
+      "source_text_sha256": "b5dca0055567eec8df589db2c4a68e1311480be12918149e235b5a91636af56a",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 70317,
+      "origin_source_id": "markettwits:243653",
+      "source_text_sha256": "188527725c7dc13d7a95e2883b93bdb4f61f7c82877a8c92468a2d858654267b",
+      "candidate": true,
+      "topic_ids": [
+        "div-cash-inflow"
+      ]
+    },
+    {
+      "source_id": 70657,
+      "origin_source_id": "markettwits:244042",
+      "source_text_sha256": "15c836f6707c57eee742fce3c1d89e1640dbcf7527ddf5b354ee9ba9617a1796",
+      "candidate": true,
+      "topic_ids": [
+        "div-cash-inflow",
+        "exporter-earnings-fx-oil"
+      ]
+    },
+    {
+      "source_id": 72835,
+      "origin_source_id": "markettwits:246550",
+      "source_text_sha256": "e8946318681e0d0a9bf2d85f6a38e9aa4c194dc16bfb8cc89eb38cba9d61a2de",
+      "candidate": true,
+      "topic_ids": [
+        "retail-thin-amplification"
+      ]
+    },
+    {
+      "source_id": 72953,
+      "origin_source_id": "markettwits:246681",
+      "source_text_sha256": "1a35fc8a179907db6ec63dc815904e3a3efa9c8824c61552b2da6a2a4d43f72c",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 73353,
+      "origin_source_id": "markettwits:247175",
+      "source_text_sha256": "f7a754b6f5cd750f3e57fd3091262ed8093ec5cb9575e647b319f390c989b62b",
+      "candidate": true,
+      "topic_ids": []
+    }
+  ],
+  "candidate_packet_count": 15,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

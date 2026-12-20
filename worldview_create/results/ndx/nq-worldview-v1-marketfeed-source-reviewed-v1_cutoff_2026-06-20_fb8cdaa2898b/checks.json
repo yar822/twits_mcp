@@ -1,0 +1,108 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 45,
+  "word_budgets": [
+    {
+      "id": "iran-oil-geopolitical-risk",
+      "name": "Iran-conflict oil and peace transmission",
+      "narrative_words": 246,
+      "observed_strength_words": 261,
+      "over180": true,
+      "evidence_limits_words": 27
+    },
+    {
+      "id": "megacap-rotation-rate-path",
+      "name": "Megacap-tech rotation on rate-cut repricing",
+      "narrative_words": 315,
+      "observed_strength_words": 60,
+      "over180": true,
+      "evidence_limits_words": 27
+    },
+    {
+      "id": "nvidia-semis-index-concentration",
+      "name": "NVIDIA and semiconductor concentration channel",
+      "narrative_words": 311,
+      "observed_strength_words": 109,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "us-macro-data-growth-inflation",
+      "name": "Resilient-growth, easing-inflation data rally",
+      "narrative_words": 171,
+      "observed_strength_words": 19,
+      "over180": false,
+      "evidence_limits_words": 15
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "megacap-rotation-rate-path",
+              "name": "Megacap-tech rotation on rate-cut repricing"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "nvidia-semis-index-concentration",
+              "name": "NVIDIA and semiconductor concentration channel"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "63825c99223ff7e28f4d0e724711492dab84e8ff024cf0c5b3fcd310aa148e15",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

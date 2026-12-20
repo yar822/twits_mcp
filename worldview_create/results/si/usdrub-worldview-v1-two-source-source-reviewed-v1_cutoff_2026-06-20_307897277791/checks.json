@@ -1,0 +1,84 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 34,
+  "word_budgets": [
+    {
+      "id": "ruble-fx-supply-demand-balance",
+      "name": "Export FX supply vs domestic FX demand balance",
+      "narrative_words": 1163,
+      "observed_strength_words": 266,
+      "over180": true,
+      "evidence_limits_words": 22
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "ruble-fx-supply-demand-balance",
+              "name": "Export FX supply vs domestic FX demand balance"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "ruble-fx-supply-demand-balance",
+              "name": "Export FX supply vs domestic FX demand balance"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "2077dd7d3cab9fccc208cc1457ec3c4bda8c3be05e9c95fbfc4b1dc9c03bb575",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

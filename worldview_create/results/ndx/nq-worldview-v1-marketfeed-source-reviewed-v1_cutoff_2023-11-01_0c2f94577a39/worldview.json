@@ -1,0 +1,341 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2023-05-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-11-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:04:33.670624+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "499449d28d5e53cd4e182c2f1cea225b2c58f09031485972e5223b3b510e01af",
+  "grouping_review": {
+    "audit_sha256": "d79a34edc37f467efcfc7b687b6a0c16fc8f5fee6e30f19c0359a469894c5fc6",
+    "review_sha256": "70a89f94425213faa098577d4d03c2394938c185689a9dc6badb3b4addb2027c"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2023-11-01\\run",
+    "protocol_sha256": "2160ae215a98c5b9e651c3209440bb5964d8f717a9ab64b19743478764c3af25",
+    "raw_refinement_sha256": "dd137daeba7a10634485ed2966b02dff23ee5f22e5d00570765e2af299081657",
+    "raw_audit_sha256": "d79a34edc37f467efcfc7b687b6a0c16fc8f5fee6e30f19c0359a469894c5fc6",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "1597f8b6e10a7f83dc125055d758c5cdbc01f9aa1c5bd1eccce1f265bef731ac",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "90acfe70564326b5df2122e5100153e0e44e6925ee175954da407a1cea863c38",
+    "source_identity_map_sha256": "3aef50e7bbff2bee7f089cd7be63a69b44f74b4733e9a3c7b1e72aa5e92c571a",
+    "compression_review_sha256": "00527ea1953b1166a313afd5c51b8830cca6bb618a6d1e4c5c3dac22cbbe2307",
+    "upstream_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "dependency_accounting_sha256": "62bbbdbb20b6ecbf536a289c82938655f271c92c6f9be8d9a392f0a3cf5ccac3"
+  },
+  "result": {
+    "summary": "The two headlines link Nasdaq-100 gains to falling US Treasury yields, with big tech also cited. Neither gives a percentage move or explicitly quotes Nasdaq-100 futures.",
+    "topics": [
+      {
+        "id": "us-treasury-yield-decline-ndx",
+        "name": "US Treasury yield declines lifting Nasdaq-100",
+        "scope": "Nasdaq-100 (NQ1! target; named cash moves) response to Treasury yield declines.",
+        "subtopics": [
+          "Gradual Treasury-yield softening",
+          "Sharp yield decline ('tank')",
+          "Big Tech co-support (shared attribution)"
+        ],
+        "mechanism": "Falling US Treasury yields can support technology valuations through lower discount rates. Weak earnings or a growth scare could offset that support. A rebound in yields could reverse it. Reaction strength: positive and unquantified. One headline reported the Nasdaq-100 reaching a one-year high alongside softer yields and tech strength. Another described the index surging as yields fell sharply. The overlap between the two reports is unclear.",
+        "positive_change": {
+          "scenario": "Treasury yields soften or fall sharply",
+          "effect": "Upward pressure via lower discount rates; NQ futures track cash (inferred)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Treasury yields rebound",
+          "effect": "Downward pressure via the same channel; Big-Tech weakness deepens it",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Yields steady, no catalyst: channel quiescent — inactivity, not unchanged prices or closed channel.",
+        "ambiguity": "Yield/Big-Tech contributions not decomposable; reports may overlap; risk events unresolved.",
+        "evidence_limits": "Two attributed cash-index observations; qualitative sizes; sessions may overlap; no NQ quotes or yield magnitudes.",
+        "observed_strength": [
+          {
+            "event": "S&P 500 and Nasdaq 100 rose to one-year highs, Big Tech supported, as yields eventually softened ahead of upcoming risk events; Asian bourses took impetus.",
+            "reported_response": "Nasdaq 100 rose to a one-year high (named cash index) — positive, qualitative milestone, no numeric size.",
+            "limits": "Cash benchmark; attribution shared with Big Tech; a level, not a measured return; possibly same episode as the other report.",
+            "evidence_ids": [
+              13175
+            ]
+          },
+          {
+            "event": "Nasdaq 100 soars as US Treasury yields tank; USD/JPY stalls at channel resistance ($NDX/$QQQ-tagged trading summary).",
+            "reported_response": "Nasdaq 100 'soars' — positive, qualitative strength wording, no numeric size.",
+            "limits": "Trading-summary format; yield-decline size unreported; not an NQ futures quote; possibly same episode as the other report.",
+            "evidence_ids": [
+              30505
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "US Treasury",
+                "U.S. Treasury",
+                "Treasury",
+                "Treasuries",
+                "Treasurys",
+                "US Treasury yields",
+                "Treasury yields",
+                "казначейские",
+                "казначейских",
+                "казначейства США",
+                "казначейство США",
+                "трежерис",
+                "трежерисы"
+              ],
+              [
+                "yield",
+                "yields",
+                "доходность",
+                "доходности",
+                "доходностей"
+              ],
+              [
+                "soften",
+                "softens",
+                "softened",
+                "softening",
+                "fall",
+                "falls",
+                "fell",
+                "falling",
+                "lower",
+                "move lower",
+                "moves lower",
+                "drop",
+                "drops",
+                "dropped",
+                "dropping",
+                "decline",
+                "declines",
+                "declined",
+                "declining",
+                "slide",
+                "slides",
+                "slid",
+                "sliding",
+                "plunge",
+                "plunges",
+                "plunged",
+                "sink",
+                "sinks",
+                "sank",
+                "tumble",
+                "tumbles",
+                "tumbled",
+                "tank",
+                "tanks",
+                "tanked",
+                "tanking",
+                "упали",
+                "упала",
+                "упал",
+                "падают",
+                "падение",
+                "падал",
+                "снизились",
+                "снизилась",
+                "снижаются",
+                "снижение",
+                "смягчились",
+                "смягчение",
+                "обвалились",
+                "обвалился"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US Treasury",
+                "U.S. Treasury",
+                "Treasury",
+                "Treasuries",
+                "Treasurys",
+                "US Treasury yields",
+                "Treasury yields",
+                "казначейские",
+                "казначейских",
+                "казначейства США",
+                "казначейство США",
+                "трежерис",
+                "трежерисы"
+              ],
+              [
+                "yield",
+                "yields",
+                "доходность",
+                "доходности",
+                "доходностей"
+              ],
+              [
+                "rebound",
+                "rebounds",
+                "rebounded",
+                "rebounding",
+                "rise",
+                "rises",
+                "rose",
+                "rising",
+                "climb",
+                "climbs",
+                "climbed",
+                "jump",
+                "jumps",
+                "jumped",
+                "spike",
+                "spikes",
+                "spiked",
+                "surge",
+                "surges",
+                "surged",
+                "rally",
+                "rallies",
+                "rallied",
+                "higher",
+                "turn higher",
+                "turns higher",
+                "recover",
+                "recovers",
+                "recovered",
+                "отскок",
+                "отскочили",
+                "отскакивают",
+                "растут",
+                "выросли",
+                "подскочили",
+                "повысились",
+                "повышаются",
+                "взлетели",
+                "рост"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "yields",
+                "yield",
+                "доходности",
+                "доходность",
+                "доходностей"
+              ],
+              [
+                "soften",
+                "softens",
+                "softened",
+                "softening",
+                "fall",
+                "falls",
+                "fell",
+                "falling",
+                "lower",
+                "move lower",
+                "moves lower",
+                "drop",
+                "drops",
+                "dropped",
+                "dropping",
+                "decline",
+                "declines",
+                "declined",
+                "declining",
+                "slide",
+                "slides",
+                "slid",
+                "sliding",
+                "plunge",
+                "plunges",
+                "plunged",
+                "sink",
+                "sinks",
+                "sank",
+                "tumble",
+                "tumbles",
+                "tumbled",
+                "tank",
+                "tanks",
+                "tanked",
+                "tanking",
+                "упали",
+                "упала",
+                "упал",
+                "падают",
+                "падение",
+                "падал",
+                "снизились",
+                "снизилась",
+                "снижаются",
+                "снижение",
+                "смягчились",
+                "смягчение",
+                "обвалились",
+                "обвалился"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bNasdaq[- ]?100\\b",
+                  "field": "original"
+                },
+                "Nasdaq 100",
+                "Nasdaq-100",
+                "NDX",
+                "NQ1!",
+                "NQ1",
+                "NQ futures",
+                "Nasdaq-100 futures",
+                "E-mini Nasdaq-100",
+                "индекс Nasdaq 100",
+                "фьючерсы на индекс Nasdaq 100"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          13175,
+          30505
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "The reports give no percentage move for stocks or yields. The session relationship and each driver's contribution are unclear.",
+      "No yield rebound or negative Nasdaq-100 response was observed."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 33,
+  "word_budgets": [
+    {
+      "id": "fed_rate_path_repricing",
+      "name": "Fed rate path repricing",
+      "narrative_words": 256,
+      "observed_strength_words": 66,
+      "over180": true,
+      "evidence_limits_words": 22
+    },
+    {
+      "id": "us_macro_data_releases",
+      "name": "US macro data releases (CPI, ADP, confidence)",
+      "narrative_words": 223,
+      "observed_strength_words": 59,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "mega_cap_constituent_transmission",
+      "name": "Mega-cap constituent moves through index weight",
+      "narrative_words": 478,
+      "observed_strength_words": 122,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "deepseek_concern_shock",
+      "name": "DeepSeek concern shock to index heavyweights",
+      "narrative_words": 178,
+      "observed_strength_words": 21,
+      "over180": false,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "us_election_outcome_rally",
+      "name": "US election outcome futures rally",
+      "narrative_words": 170,
+      "observed_strength_words": 29,
+      "over180": false,
+      "evidence_limits_words": 13
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "us_macro_data_releases",
+              "name": "US macro data releases (CPI, ADP, confidence)"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "mega_cap_constituent_transmission",
+              "name": "Mega-cap constituent moves through index weight"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "49cf8253ef273f911c5035a1d607618b87cde36bb9e627dba845862e78390920",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

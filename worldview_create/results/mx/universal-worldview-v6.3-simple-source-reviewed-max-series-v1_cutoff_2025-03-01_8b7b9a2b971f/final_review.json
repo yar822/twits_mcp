@@ -1,0 +1,49 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:54:22.589908+00:00",
+  "accepted_sha256": "c141384b011fc3a73761c00481b64bad2aa03e0c222ffe4a1d2f2ea48aa31d50",
+  "diagnostics_sha256": "7bbbcfd05f5d5c6d83bd6689602af434861d510e46d9eb2c5a1fe70c0f4aa770",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "26f169a8eb22a71bab94179e89818baf8489f63cea9072875c6773345387103f",
+  "source_corrections_sha256": "9f46beaf31a97ea1d99f1caa7b75d65e77e98e89c69808d89e987c2a617cd6f6",
+  "native_reconciliation_sha256": "5b5460c4c2367aa72554b238aa7c98e0b1b4a2eaf435757822b2b7ae931a9e13",
+  "role_bindings": {
+    "tp_cbr_monetary_policy": [
+      "rate_deposit_rotation"
+    ],
+    "tp_geopolitics_diplomacy": [
+      "geopolitical_escalation"
+    ],
+    "tp_sanctions_expectations": [
+      "geopolitical_escalation"
+    ],
+    "tp_conversion_supply_overhang": [
+      "nonresident_selling"
+    ],
+    "tp_ex_dividend_adjustment": [
+      "dividend_channel"
+    ],
+    "tp_oil_exporter_headwind": [
+      "oil_commodity_input"
+    ],
+    "local_dividend_demand": [
+      "dividend_channel"
+    ],
+    "local_shorts": [
+      "short_covering_rally"
+    ]
+  },
+  "uncalibrated_roles": [],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true
+}

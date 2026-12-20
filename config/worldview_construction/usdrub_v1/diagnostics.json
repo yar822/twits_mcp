@@ -1,0 +1,33 @@
+{
+  "version": "usdrub-lexical-v1",
+  "panels": {
+    "refinement": [
+      {
+        "case_id": "cbr_fx_sales",
+        "event_class": "official_fx",
+        "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+        "expected_match": true
+      },
+      {
+        "case_id": "foreign_rate",
+        "event_class": "negative",
+        "text": "Банк Японии сохранил ставку без изменений",
+        "expected_match": false
+      }
+    ],
+    "confirmation": [
+      {
+        "case_id": "explicit_rub",
+        "event_class": "direct_asset",
+        "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+        "expected_match": true
+      },
+      {
+        "case_id": "utility_tariff",
+        "event_class": "negative",
+        "text": "Тарифы на электричество в Бразилии выросли",
+        "expected_match": false
+      }
+    ]
+  }
+}

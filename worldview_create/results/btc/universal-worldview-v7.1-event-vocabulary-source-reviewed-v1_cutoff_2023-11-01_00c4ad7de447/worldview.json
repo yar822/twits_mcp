@@ -1,0 +1,1223 @@
+{
+  "version": "universal-worldview-v7.1-event-vocabulary-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v7.1-event-vocabulary",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2023-05-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-11-01T00:00:00Z",
+  "available_at_utc": "2026-12-06T12:37:21.199494+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "a8cd1356c0e5fdb6d2cc756e9fe6058f05cc2a4652a73bf3af4c9f4a23af46ee",
+  "grouping_review": {
+    "audit_sha256": "597022039994ce261b629e2d8165a4d3f6fd06977bc7fe812511289a5c782286",
+    "review_sha256": "a0e2f0e9b8c274fb6010caec827fc07f8f34d60cf3ca1fba0a9ae8c1b7395222"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_v71_gold_aligned_series_20261206_v1\\2023-11-01\\run",
+    "protocol_sha256": "9a62541fa4da9738fff3e112d23101fddcaae7f7f1a18e650ce7e95a1cb72359",
+    "raw_refinement_sha256": "b24fe38be9159d9f5161d82ad8e738f4244c49e9f8ee049e14b1b5439b3b5458",
+    "raw_audit_sha256": "9757238a07c9ce6304c9dfcf2e0dbf6f2c29c12195b00050027be8793cb443bc",
+    "refinement_subdirectory": ".",
+    "review_spec_sha256": "de59f14e006dc5993b92547fbb9616be160132ddbe72f4fcebdd3153cd1207a1",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "13bfbe895226666ae5c13c68f3dfb0a1e105b311b788fe40566a4189721426a7",
+    "source_identity_map_sha256": "3aef50e7bbff2bee7f089cd7be63a69b44f74b4733e9a3c7b1e72aa5e92c571a",
+    "compression_review_sha256": "77c12cdfb098fbc827633c2b4431a729710248a156217086b4abefc6351c060b",
+    "upstream_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "dependency_accounting_sha256": "010823ccdbbd9cadec1955e15c067cf205ba305cba56804fe3fdc7a7e22d1ccc"
+  },
+  "result": {
+    "summary": "The supplied observations support four attributed BTC-USD channels: US spot-ETF approval expectations (attributed gains and a false-report whipsaw), SEC suits against major venues (over 5% and 1.5% drops), leverage and liquidation amplification, and shared macro attribution. Demand programs, estate and miner supply, sovereign proposals, product launches and exchange operations lack attributed responses and remain conditional gaps.",
+    "topics": [
+      {
+        "id": "us-spot-btc-etf-approval-expectations",
+        "name": "US spot Bitcoin ETF approval expectations",
+        "scope": "BTC-USD responses to the US spot Bitcoin ETF approval pipeline - filings, review, rulings, signals and corrections; futures products and equity proxies are not BTC returns.",
+        "subtopics": [
+          "Issuer filings and refilings",
+          "SEC review delays and inadequacy findings",
+          "Grayscale rulings and non-appeal",
+          "Approval, false-report and correction signals",
+          "DTCC listing signals",
+          "Open-interest, inflow and equity-proxy intermediates"
+        ],
+        "mechanism": "Filings, review decisions and Grayscale rulings reprice US spot-ETF approval probability, moving BTC-USD via anticipated access demand; late gains share attribution with bond yields and dealer positioning. A false approval report jumped price to $30,000, then reversed - signals are priced, not verified approvals. Delays, rejection or refuted signals unwind optimism (declines inferred); actual approval shifts to realized-flow pricing. Reaction strength: material positive sensitivity to approval-probability signals - last +1.7% on Fidelity ETF news; up nearly 6% on the Grayscale ruling day - attribution clear for single events, shared for the late rally.",
+        "positive_change": {
+          "scenario": "Approval probability rises (filing, ruling, approval signal)",
+          "effect": "BTC-USD rises on anticipated access demand; positioning may build",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Inadequate findings, delays, rejection or false report",
+          "effect": "optimism unwinds; only the false-report reversal observed (declines inferred)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Extended review is an unresolved expectation state; quiet periods don't imply approval probability is unchanged or priced in.",
+        "ambiguity": "Late gains share drivers (yields, dealer positioning); inflows and open interest aren't verified purchases; equity proxies aren't BTC returns.",
+        "evidence_limits": "Headline-level attribution; several moves share drivers; no isolated causal estimate; equity proxies are not BTC returns.",
+        "observed_strength": [
+          {
+            "event": "Fidelity ETF news during the refiling wave",
+            "reported_response": "BTC rises after the news; last up 1.7% at $30,801",
+            "limits": "single attributed move; no measured window",
+            "evidence_ids": [
+              17289
+            ]
+          },
+          {
+            "event": "Grayscale appellate ruling against SEC rejection",
+            "reported_response": "BTC up nearly 6% on the day, extending gains; described as jumping and soaring",
+            "limits": "clear attribution; intraday path unreported",
+            "evidence_ids": [
+              30422,
+              30405,
+              30486
+            ]
+          },
+          {
+            "event": "False approval report and correction",
+            "reported_response": "jump to $30,000 with a $100M liquidation wave; roughly $65M described as pumped and dumped on fake news",
+            "limits": "whipsaw episode; $65M metric basis unspecified; commentator called the reaction genuine; not an approval",
+            "evidence_ids": [
+              44828,
+              44844
+            ]
+          },
+          {
+            "event": "Ongoing ETF approval reports and optimism",
+            "reported_response": "gains extended; 17-month high; rally to $35,000; climb to $28,000 amid speculation",
+            "limits": "shared attribution (optimism, yields, dealer positioning); levels, not measured returns",
+            "evidence_ids": [
+              44799,
+              47456,
+              47574,
+              40301
+            ]
+          },
+          {
+            "event": "BlackRock iShares spot ETF filing",
+            "reported_response": "BTC open interest surged to pre-Terra levels",
+            "limits": "derivatives positioning attributed to the filing; not a price return",
+            "evidence_ids": [
+              18292
+            ]
+          },
+          {
+            "event": "ETF-optimism period",
+            "reported_response": "crypto product inflows hit a 15-month high",
+            "limits": "fund-flow intermediate amid optimism; inflows are not price returns",
+            "evidence_ids": [
+              49282
+            ]
+          },
+          {
+            "event": "Speculation about imminent ETF approval",
+            "reported_response": "BTC-related equities surged: COIN +7.2%, MSTR +9%, RIOT +13.7%, MARA +13.6%",
+            "limits": "equity proxies, not BTC-USD returns; no BTC bridge reported",
+            "evidence_ids": [
+              47410
+            ]
+          },
+          {
+            "event": "Interpretation after the Monday jump",
+            "reported_response": "industry watchers said the jump shows ETF approval not fully priced in",
+            "limits": "commentary, not a measured response",
+            "evidence_ids": [
+              45408
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "spot bitcoin etf",
+                "spot btc etf",
+                "bitcoin etf",
+                "bitcoin etfs",
+                "btc etf",
+                "btc etfs",
+                "bitcoin spot etf",
+                "spot bitcoin",
+                "spot btc",
+                "bitcoin trust",
+                "ishares bitcoin trust",
+                "grayscale bitcoin trust",
+                "blackrock etf",
+                "fidelity etf",
+                "grayscale etf",
+                "bitwise etf",
+                "vaneck etf",
+                "ark etf",
+                "franklin templeton etf",
+                "hashdex etf",
+                "invesco etf",
+                "wisdomtree etf",
+                "valkyrie etf",
+                "cboe etf",
+                "спотовый биткоин etf",
+                "спотовый etf на биткоин",
+                "etf на биткоин",
+                "биткоин etf",
+                "фонд на биткоин"
+              ],
+              [
+                "file",
+                "files",
+                "filed",
+                "filing",
+                "filings",
+                "refile",
+                "refiles",
+                "re-filing",
+                "re-filings",
+                "application",
+                "applications",
+                "proposal",
+                "proposals",
+                "proposed",
+                "proposes",
+                "bid",
+                "bids",
+                "prep",
+                "step",
+                "hurdle",
+                "race",
+                "close to filing",
+                "preparing",
+                "submit",
+                "submitted",
+                "aiming",
+                "aims",
+                "support",
+                "trading support",
+                "reflects",
+                "signal",
+                "signals",
+                "custody",
+                "doubles down",
+                "news",
+                "analysis",
+                "подает",
+                "подала",
+                "подал",
+                "подают",
+                "заявку",
+                "заявка",
+                "заявки",
+                "заявление",
+                "ходатайство",
+                "готовит",
+                "регистрацию",
+                "новость",
+                "новости",
+                "подготовка"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sec",
+                "s.e.c.",
+                "securities and exchange commission",
+                "комиссия по ценным бумагам",
+                "комиссия по ценным бумагам и биржам"
+              ],
+              [
+                "delays",
+                "delay",
+                "delayed",
+                "inadequate",
+                "accepts",
+                "accepted",
+                "review",
+                "reviews",
+                "weigh",
+                "weigh in",
+                "giving itself",
+                "another 45 days",
+                "45 days",
+                "240 days",
+                "wait longer",
+                "decision",
+                "decisions",
+                "reject",
+                "rejects",
+                "rejected",
+                "approve",
+                "approved",
+                "approves",
+                "approval",
+                "queue",
+                "scrutiny",
+                "откладывает",
+                "отложила",
+                "отложило",
+                "задерживает",
+                "задержка",
+                "задержку",
+                "несоответствующие",
+                "недостаточные",
+                "неполные",
+                "рассматривает",
+                "рассмотрение",
+                "примет решение",
+                "решение по",
+                "отклоняет",
+                "отклонила",
+                "одобряет",
+                "одобрила",
+                "одобрение",
+                "очередь",
+                "пристальное внимание"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "crypto",
+                "cryptocurrency",
+                "gbtc",
+                "биткоин",
+                "биткойн",
+                "крипто",
+                "криптовалюта"
+              ],
+              [
+                "ETF",
+                "ETFs",
+                "ETP",
+                "ETPs",
+                "Trust",
+                "GBTC",
+                "IBTC",
+                "DTCC",
+                "биржевой фонд",
+                "фонд на биткоин"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн"
+              ],
+              [
+                "approval",
+                "approve",
+                "approved",
+                "approves",
+                "optimism",
+                "fomo",
+                "speculation",
+                "imminent",
+                "green light",
+                "fake",
+                "fake news",
+                "unconfirmed",
+                "pumped",
+                "dumped",
+                "priced in",
+                "not fully priced",
+                "triggered",
+                "jump",
+                "jumps",
+                "jumped",
+                "soars",
+                "rally",
+                "rallies",
+                "extends gain",
+                "extends gains",
+                "extending gains",
+                "fuel",
+                "fueled",
+                "climbs",
+                "rises",
+                "spur",
+                "spurs",
+                "appears",
+                "dtcc",
+                "ticker",
+                "ibtc",
+                "removed",
+                "no longer listed",
+                "disappeared",
+                "одобрение",
+                "одобрении",
+                "одобрила",
+                "одобряет",
+                "одобрен",
+                "оптимизм",
+                "фейк",
+                "фейковая",
+                "ложная новость",
+                "ажиотаж",
+                "взлетел",
+                "подскочил",
+                "листинг",
+                "тикер",
+                "исчез",
+                "появился"
+              ],
+              [
+                "ETF",
+                "ETFs",
+                "ETP",
+                "ETPs",
+                "Trust",
+                "GBTC",
+                "IBTC",
+                "DTCC",
+                "биржевой фонд",
+                "фонд на биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "etf",
+                "etfs",
+                "spot etf",
+                "фонд",
+                "фонды"
+              ],
+              [
+                "fake",
+                "fake news",
+                "unconfirmed",
+                "pumped",
+                "dumped",
+                "not fully priced",
+                "priced in",
+                "фейк",
+                "фейковая",
+                "ложная новость",
+                "памп",
+                "дамп"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bitcoin",
+                "btc",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "биткойн",
+                "крипто",
+                "криптовалюта"
+              ],
+              [
+                "inflow",
+                "inflows",
+                "net inflows",
+                "net flow",
+                "net flows",
+                "outflow",
+                "outflows",
+                "redemption",
+                "redemptions",
+                "re-allocate",
+                "reallocate",
+                "reallocation",
+                "приток",
+                "притоки",
+                "отток",
+                "оттоки",
+                "перераспределение"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "grayscale",
+                "grayscale's",
+                "greyscale",
+                "грейскейл",
+                "грейскал"
+              ],
+              [
+                "ruling",
+                "ruled",
+                "rules",
+                "court",
+                "courts",
+                "appeal",
+                "appeals",
+                "won't appeal",
+                "will not appeal",
+                "not to appeal",
+                "order",
+                "wrong to reject",
+                "reject",
+                "rejected",
+                "re-review",
+                "re-apply",
+                "conversion",
+                "victory",
+                "win",
+                "wins",
+                "fight",
+                "paves way",
+                "remand",
+                "next steps",
+                "reversal",
+                "решение",
+                "суд",
+                "судья",
+                "апелляция",
+                "апелляцию",
+                "апелляции",
+                "обжалование",
+                "обжаловать",
+                "не будет обжаловать",
+                "победа",
+                "победила",
+                "отклонить",
+                "отклонил",
+                "отказ",
+                "приказ",
+                "борьба",
+                "следующие шаги",
+                "преобразование",
+                "пересмотр"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "gbtc",
+                "grayscale bitcoin trust",
+                "перелив из gbtc",
+                "вывод средств из gbtc"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          17289,
+          30422,
+          44828
+        ]
+      },
+      {
+        "id": "us-sec-enforcement-venue-risk",
+        "name": "US SEC enforcement and BTC legal standing",
+        "scope": "BTC-USD responses to US SEC enforcement against crypto venues, including BTC's reported non-security carve-out; venue events, not protocol events.",
+        "subtopics": [
+          "SEC suits against Binance and Coinbase",
+          "Pre-suit delist demand; only-BTC non-security stance",
+          "Muted Ripple-ruling and SEC-action digestion"
+        ],
+        "mechanism": "SEC suits against the largest BTC venues raise platform, access and delisting risk: BTC fell over 5% to a 10-week low after the Binance suit; as much as 1.5% (last down 0.5% at $25,610) after the Coinbase suit, extending the prior decline. The reported only-BTC-non-security stance may relatively buffer BTC (no isolated response; inferred). Separate reports described muted Ripple-ruling digestion and historic-low volatility during SEC-action digestion - unresolved, not absent. Reversal (inferred): settlement, dismissal or permissive rulings unwind venue risk; escalation deepens. Suits target venues, not the protocol. Reaction strength: material negative on suit announcements; attribution clear, persistence unmeasured; digestion muted.",
+        "positive_change": {
+          "scenario": "Enforcement risk recedes (settlement, dismissal, permissive ruling)",
+          "effect": "venue-risk premium unwinds; recovery of enforcement-linked declines inferred",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "New suit or escalation against a major venue",
+          "effect": "BTC-USD falls with venue risk - observed drops",
+          "basis": "supported"
+        },
+        "business_as_usual": "Pending litigation with muted trading is unresolved risk, not inactivity.",
+        "ambiguity": "Venue risk (negative) versus BTC's carve-out (relative support); strengths unresolved; Ripple digestion was muted.",
+        "evidence_limits": "Two attributed drops with measured announcement windows unstated; classification-stance reports lack price responses; quiet states are not absence of risk.",
+        "observed_strength": [
+          {
+            "event": "SEC sues Binance",
+            "reported_response": "BTC down over 5% to a 10-week low; BTC and ETH described as taking a beating on the lawsuit news",
+            "limits": "Attributed move; approximate size; measured announcement window unspecified",
+            "evidence_ids": [
+              11246,
+              11226
+            ]
+          },
+          {
+            "event": "SEC sues Coinbase",
+            "reported_response": "BTC dropped as much as 1.5% to $25,350, lowest since mid-March, extending the prior decline; last down 0.5% at $25,610",
+            "limits": "Extends the prior decline; a less-negative last mark than the reported maximum decline; measured response window unspecified",
+            "evidence_ids": [
+              11494,
+              11481
+            ]
+          },
+          {
+            "event": "Ripple ruling digestion",
+            "reported_response": "Bitcoin trading remains fairly muted",
+            "limits": "quiet outcome; ruling concerns another asset",
+            "evidence_ids": [
+              21350
+            ]
+          },
+          {
+            "event": "Digestion of latest SEC actions",
+            "reported_response": "Bitcoin volatility at historic lows",
+            "limits": "quiet state, not a price response",
+            "evidence_ids": [
+              12680
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "sec",
+                "s.e.c.",
+                "securities and exchange commission",
+                "комиссия по ценным бумагам",
+                "комиссия по ценным бумагам и биржам"
+              ],
+              [
+                "sues",
+                "sue",
+                "sued",
+                "lawsuit",
+                "lawsuits",
+                "suit",
+                "suits",
+                "charges",
+                "charged",
+                "enforcement",
+                "enforcement action",
+                "files suit",
+                "legal action",
+                "action",
+                "подала в суд",
+                "подал в суд",
+                "подает в суд",
+                "подали в суд",
+                "иск",
+                "иска",
+                "иску",
+                "иском",
+                "иски",
+                "судебный иск",
+                "судебные иски",
+                "обвинения",
+                "обвинила",
+                "обвинил",
+                "предъявила иск"
+              ],
+              [
+                "binance",
+                "coinbase",
+                "crypto",
+                "cryptocurrency",
+                "exchange",
+                "exchanges",
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "крипто",
+                "криптовалюта",
+                "бинанс",
+                "коинбейс",
+                "биржа",
+                "биржи"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "binance lawsuit",
+                "binance lawsuit news",
+                "coinbase lawsuit",
+                "coinbase is sued",
+                "sued by sec",
+                "sec sues binance",
+                "sec sues coinbase",
+                "binance suit",
+                "coinbase suit",
+                "binance litigation",
+                "coinbase litigation",
+                "иска к binance",
+                "иска к coinbase",
+                "иск против binance",
+                "иск против coinbase",
+                "иск sec к binance",
+                "иск sec к coinbase"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "coinbase",
+                "коинбейс",
+                "binance",
+                "бинанс"
+              ],
+              [
+                "halt trading",
+                "halt",
+                "delist",
+                "delisted",
+                "delisting",
+                "delist everything",
+                "stop the trade",
+                "stop trading",
+                "suspend",
+                "suspended",
+                "everything except bitcoin",
+                "all cryptocurrency except bitcoin",
+                "all cryptocurrencies except bitcoin",
+                "non-bitcoin",
+                "other than bitcoin",
+                "securities",
+                "остановить торговлю",
+                "остановила торговлю",
+                "приостановить торговлю",
+                "приостановила торговлю",
+                "делистинг",
+                "исключить из листинга",
+                "исключить из торгов",
+                "все, кроме биткоина",
+                "все кроме биткоина",
+                "кроме биткоина",
+                "ценные бумаги",
+                "не является ценной бумагой"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sec",
+                "ripple",
+                "риппл",
+                "рипил",
+                "sec actions",
+                "действия sec",
+                "решение ripple",
+                "решение по ripple"
+              ],
+              [
+                "digest",
+                "digests",
+                "digested",
+                "digestion",
+                "muted",
+                "fairly muted",
+                "remains fairly muted",
+                "volatility at historic lows",
+                "historic lows",
+                "переваривает",
+                "переварил",
+                "переварила",
+                "переваривание",
+                "усвоение",
+                "затишье",
+                "вялая торговля",
+                "низкая волатильность",
+                "исторически низкая волатильность"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          11246,
+          11494
+        ]
+      },
+      {
+        "id": "derivatives-leverage-liquidation-amplifier",
+        "name": "Leverage, liquidation and dealer-positioning amplification",
+        "scope": "BTC-USD amplification by derivatives positioning - liquidations, open-interest build, market-maker flow - conditional on initiating shocks from other channels.",
+        "subtopics": [
+          "Liquidation tallies in declines and news-driven spikes",
+          "Open-interest build (pre-Terra levels; record CME)",
+          "Market-maker positioning during volatility spikes"
+        ],
+        "mechanism": "Elevated open interest and crowded positioning amplify initiating shocks rather than set direction: a $500M liquidation tally amid a report headlined roughly $1B crypto decimation, whose metric basis is unspecified; a $100M wave on the false-report jump to $30,000; market-maker positioning reportedly helped push BTC past $35,000 (shared with ETF optimism). Tallies don't identify initiating causes; observed triggers came from other channels - not independent confirmations. Lower leverage, two-sided positioning or exhausted forced sellers removes amplification. Reaction strength: unmeasured as an isolated return - dollar tallies and level breaches, conditional on shock direction and standing leverage; attribution shared.",
+        "positive_change": {
+          "scenario": "Positive initiating shock with supportive dealer positioning; the source does not establish crowded shorts",
+          "effect": "amplified upside: $30,000 jump; dealer flow helped breach $35,000",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Negative initiating shock with elevated long positioning",
+          "effect": "forced liquidations deepen declines (coincident $500M tally; amplification inferred)",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Record open interest persists between catalysts - a standing state, not a directional signal.",
+        "ambiguity": "Whether liquidations amplified or accompanied declines is unresolved; initiating triggers belong to other channels.",
+        "evidence_limits": "Dollar tallies and level breaches, not isolated returns; initiating causes unidentified in liquidation reports; few observations.",
+        "observed_strength": [
+          {
+            "event": "Volatility spike during the ETF-optimism rally",
+            "reported_response": "market-maker positioning helped push BTC past $35,000",
+            "limits": "shared attribution with ETF optimism; contribution size unmeasured",
+            "evidence_ids": [
+              47791
+            ]
+          },
+          {
+            "event": "Crypto decline episode",
+            "reported_response": "BTC liquidations topped $500 million; headline also describes $1 billion crypto decimation",
+            "limits": "tally; initiating cause not identified; not a price return",
+            "evidence_ids": [
+              28209
+            ]
+          },
+          {
+            "event": "False ETF approval report spike",
+            "reported_response": "a $100M wave of liquidations accompanied the jump to $30,000",
+            "limits": "amplifier within the ETF-channel episode; shared evidence, not an independent confirmation",
+            "evidence_ids": [
+              44828
+            ]
+          },
+          {
+            "event": "BlackRock ETF filing aftermath",
+            "reported_response": "BTC open interest surged to pre-Terra levels",
+            "limits": "positioning response attributed to the filing; not a price return; shared with ETF topic",
+            "evidence_ids": [
+              18292
+            ]
+          },
+          {
+            "event": "ETF-optimism period",
+            "reported_response": "CME open interest for crypto derivatives higher than ever",
+            "limits": "standing positioning state; no price response attributed",
+            "evidence_ids": [
+              47578
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "bitcoin",
+                "btc",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "биткойн",
+                "крипто",
+                "криптовалюта"
+              ],
+              [
+                "liquidation",
+                "liquidations",
+                "liquidation cascade",
+                "forced liquidation",
+                "forced selling",
+                "deleveraging",
+                "margin call",
+                "margin calls",
+                "short squeeze",
+                "long squeeze",
+                "short covering",
+                "decimation",
+                "ликвидации",
+                "ликвидация",
+                "ликвидаций",
+                "массовая ликвидация",
+                "принудительная ликвидация",
+                "разгром"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bitcoin",
+                "btc",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "биткойн",
+                "крипто",
+                "криптовалюта"
+              ],
+              [
+                "open interest",
+                "pre-terra levels",
+                "открытый интерес",
+                "объем открытых позиций",
+                "открытых позиций",
+                "рекордный открытый интерес"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "market maker",
+                "market makers",
+                "market-maker",
+                "dealer",
+                "dealers",
+                "jane street",
+                "virtu",
+                "jump trading",
+                "маркет-мейкер",
+                "маркет-мейкеры",
+                "маркетмейкер",
+                "маркетмейкеры",
+                "дилер",
+                "дилеры"
+              ],
+              [
+                "positioning",
+                "pushed",
+                "push",
+                "support",
+                "flow",
+                "помогли",
+                "позиционирование",
+                "поддержка",
+                "поток"
+              ],
+              [
+                "bitcoin",
+                "btc",
+                "биткоин",
+                "биткойн",
+                "GBTC",
+                "IBTC",
+                "Bitcoin Trust"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bitcoin",
+                "btc",
+                "crypto",
+                "cryptocurrency",
+                "биткоин",
+                "биткойн",
+                "крипто",
+                "криптовалюта"
+              ],
+              [
+                "volatility spike",
+                "volatility spikes",
+                "spike",
+                "spikes",
+                "всплеск волатильности",
+                "всплеск",
+                "резкий скачок",
+                "скачок волатильности"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          47791,
+          28209
+        ]
+      },
+      {
+        "id": "us-macro-financing-conditions",
+        "name": "US macro financing conditions",
+        "scope": "BTC-USD sensitivity to US financing conditions: bond yields, Fed rate policy, employment reports and fiscal events.",
+        "subtopics": [
+          "Bond yields co-cited with ETF optimism (direction unspecified)",
+          "Jobs-report and debt-ceiling digestion; BTC steady near $27,000",
+          "Fed rate-policy signals (conditional; no window episode)"
+        ],
+        "mechanism": "US macro conditions can shift financing costs and risk appetite for BTC, but transmission is inferred and both window attributions are shared: bond yields were co-cited with ETF optimism as spurring BTC FOMO (direction unspecified, no size), and BTC held $27,000 while digesting the jobs report and debt-ceiling deal - a level hold, not evidence of a muted catalyst effect or a measured zero. Fed rate signals share this path; no in-window Fed episode or response. Easier financing could amplify rallies; tightening offsets - no fixed beta or haven role assumed. Reaction strength: unmeasured - one shared rally spur, one quiet hold; sign conditional on macro coinciding with crypto catalysts; attribution shared.",
+        "positive_change": {
+          "scenario": "Financing eases or fiscal uncertainty resolves with crypto catalysts",
+          "effect": "Easier financing could support BTC; the cited FOMO report co-names yields without specifying their direction",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Data or fiscal stress tightens financing and risk appetite",
+          "effect": "offsetting pressure; no macro-attributed decline in-window",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Routine macro digestion with a quoted level is an ongoing state; it proves neither a quiet response nor macro irrelevance",
+        "ambiguity": "Both attributions shared; yield direction unspecified; independent sensitivity unresolved.",
+        "evidence_limits": "Two observations, both shared attribution; no measured macro-only BTC response; yield direction unspecified.",
+        "observed_strength": [
+          {
+            "event": "ETF optimism and bond yields",
+            "reported_response": "reported as spurring BTC FOMO (rally)",
+            "limits": "headline-level shared attribution; no size; yield direction unspecified",
+            "evidence_ids": [
+              47538
+            ]
+          },
+          {
+            "event": "May jobs report and debt-ceiling deal digestion",
+            "reported_response": "BTC holds on to $27,000",
+            "limits": "Quoted level during digestion; not a measured event return or proof of a quiet response",
+            "evidence_ids": [
+              10750
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "bond yields",
+                "treasury yields",
+                "yields",
+                "yield",
+                "доходность облигаций",
+                "доходности облигаций",
+                "доходность трежерис",
+                "доходности трежерис",
+                "доходность госдолга",
+                "доходности госдолга"
+              ],
+              [
+                "US",
+                "U.S.",
+                "Treasury",
+                "Treasuries",
+                "UST",
+                "T-note",
+                "T-bond",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "казначейский",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "jobs report",
+                "job report",
+                "jobs reports",
+                "payrolls",
+                "nonfarm payrolls",
+                "non-farm payrolls",
+                "employment report",
+                "employment data",
+                "jobs data",
+                "отчет по занятости",
+                "отчет о занятости",
+                "отчета по занятости",
+                "данные по занятости",
+                "статистика занятости",
+                "пейроллы"
+              ],
+              [
+                "US",
+                "U.S.",
+                "United States",
+                "nonfarm",
+                "non-farm",
+                "Bitcoin",
+                "BTC",
+                "США",
+                "американский",
+                "биткоин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "debt ceiling",
+                "debt-ceiling",
+                "debt limit",
+                "предел госдолга",
+                "предел долга",
+                "потолок долга",
+                "потолку долга",
+                "потолка долга",
+                "долговой потолок",
+                "сделка по пределу долга",
+                "соглашение по потолку долга"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "fed",
+                "federal reserve",
+                "fomc",
+                "powell",
+                "фрс",
+                "фрс сша",
+                "федеральная резервная система",
+                "федрезерв",
+                "пауэлл"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "rate hike",
+                "rate hikes",
+                "rate decision",
+                "rate path",
+                "policy rate",
+                "interest rate",
+                "interest rates",
+                "ключевая ставка",
+                "ставка",
+                "ставки",
+                "снижение ставки",
+                "повышение ставки",
+                "цикл ставок"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          47538,
+          10750
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Corporate and issuer accumulation (MicroStrategy purchases, Tether's announced 15%-of-profits BTC allocation, Cash App distribution volumes) and a reported SpaceX disposal carry no attributed BTC-USD price response; announced programs are commitments, not completed purchases.",
+      "Estate, seized and hacker-linked BTC (FTX recovered assets and exploiter swaps, Mt. Gox hack charges, FBI sale warning, Celsius plan, HMRC seizure plans, Bittrex bankruptcy BTC loan, DOJ transfer-cost report) show holdings, transfers and authorizations, not verified disposals or attributed responses.",
+      "Miner economics and policy (miner outflows at multi-month highs, revenue-driven liquidations, proposed 30% electricity tax, a mining ban, Tether's Uruguay mining plan, a Vanguard mining-linked report) lack attributed BTC-USD responses and a BTC bridge for miner-sector equities.",
+      "Sovereign and state-level adoption reports (Liechtenstein payment and reserve plans, North Carolina treasury bill, RFK dollar-backing pledge, El Salvador licences for Binance, Shanghai court recognition) are announcement-stage without attributed BTC-USD responses.",
+      "Exchange operational and network developments (Binance BTC withdrawal suspension during mempool congestion and its resumption, Swan custody outages, Lightning integrations, BTC staking, stablecoins-on-Bitcoin release, Ordinals/NFT marketplaces) lack attributed BTC-USD responses.",
+      "Non-spot product and channel access changes (Coinbase ending BTC-backed borrowing, Cboe margin on BTC futures, Coinbase futures approval, leveraged and futures-based BTC ETFs, CME ratio futures, ATM KYC bill, Australian spot filing) lack attributed BTC-USD responses; product volumes are not BTC returns.",
+      "Local benchmarks and activity metrics (Binance US BTC/ETH premiums; Q2 crypto volume lowest since 2019) lack a bridge to BTC-USD spot responses; turnover is not price."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

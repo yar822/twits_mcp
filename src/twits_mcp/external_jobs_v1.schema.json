@@ -1,0 +1,3095 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:twits-mcp:external-job-v1",
+  "title": "twits_mcp same-machine external jobs v1",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/action"
+    },
+    {
+      "$ref": "#/$defs/response"
+    },
+    {
+      "$ref": "#/$defs/background_recovery_action"
+    },
+    {
+      "$ref": "#/$defs/headline_recovery_action"
+    },
+    {
+      "$ref": "#/$defs/empty_headline_action"
+    },
+    {
+      "$ref": "#/$defs/preparation_recovery_action"
+    }
+  ],
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "utc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "T.*Z$"
+    },
+    "workflow": {
+      "enum": [
+        "asset_background",
+        "worldview_creation",
+        "worldview_judging"
+      ]
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "request_id",
+        "workflow",
+        "instrument",
+        "start_utc",
+        "end_exclusive_utc",
+        "evidence_cutoff_exclusive_utc",
+        "expected_configuration_sha256",
+        "input_bindings"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "workflow": {
+          "$ref": "#/$defs/workflow"
+        },
+        "instrument": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "start_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "end_exclusive_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "evidence_cutoff_exclusive_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "expected_configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "input_bindings": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "resources"
+          ],
+          "properties": {
+            "resources": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "$ref": "#/$defs/hash"
+              }
+            },
+            "sources": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "$ref": "#/$defs/hash"
+                }
+              }
+            },
+            "background": {
+              "$ref": "#/$defs/background_binding"
+            },
+            "worldview": {
+              "$ref": "#/$defs/worldview_binding"
+            }
+          }
+        },
+        "configuration_id": {
+          "enum": [
+            "windgate-gold-v1",
+            "windgate-gold-glm-v1"
+          ]
+        },
+        "preparation": {
+          "$ref": "#/$defs/empty_preparation"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "workflow": {
+                "const": "worldview_judging"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "required": [
+                  "sources"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "input_bindings": {
+                "not": {
+                  "required": [
+                    "sources"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "configuration_id"
+            ],
+            "properties": {
+              "workflow": {
+                "enum": [
+                  "worldview_creation",
+                  "worldview_judging"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "required": [
+                  "background"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "configuration_id"
+            ],
+            "properties": {
+              "workflow": {
+                "const": "worldview_judging"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "required": [
+                  "worldview"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "not": {
+              "required": [
+                "configuration_id"
+              ]
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "background"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "worldview"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "workflow": {
+                "const": "asset_background"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "background"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "worldview"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "workflow": {
+                "const": "worldview_creation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "input_bindings": {
+                "not": {
+                  "required": [
+                    "worldview"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "preparation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "configuration_id": {
+                "const": "windgate-gold-glm-v1"
+              },
+              "workflow": {
+                "const": "worldview_judging"
+              }
+            },
+            "required": [
+              "configuration_id"
+            ]
+          }
+        }
+      ]
+    },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "action_id",
+        "action",
+        "request_sha256",
+        "authorization"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "action": {
+          "enum": [
+            "execute",
+            "resume",
+            "construct",
+            "refine",
+            "resume_construct",
+            "resume_refine",
+            "finalize"
+          ]
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "authorization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inference",
+            "authorized_by",
+            "authorized_at_utc"
+          ],
+          "properties": {
+            "inference": {
+              "type": "boolean"
+            },
+            "authorized_by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "authorized_at_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "finalize"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "authorization": {
+                "properties": {
+                  "inference": {
+                    "const": false
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "authorization": {
+                "properties": {
+                  "inference": {
+                    "const": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "identity",
+        "path",
+        "sha256",
+        "available_at_utc"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "identity": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "available_at_utc": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/utc"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "job": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_id",
+        "request_sha256",
+        "workflow",
+        "instrument",
+        "state",
+        "run",
+        "configuration_sha256",
+        "workflow_version",
+        "effective_settings",
+        "execution_plan",
+        "computation_complete",
+        "counts",
+        "failures",
+        "in_flight_or_unknown_deliveries",
+        "actions",
+        "coverage",
+        "outputs",
+        "diagnostics",
+        "preparation_error",
+        "publication"
+      ],
+      "properties": {
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "workflow": {
+          "$ref": "#/$defs/workflow"
+        },
+        "instrument": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "run": {
+          "type": "string"
+        },
+        "configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "workflow_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effective_settings": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "execution_plan": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "runner_version": {
+              "type": "string"
+            },
+            "primary": {
+              "type": "object"
+            },
+            "backup": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "api_transport": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "worldview_sha256": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/hash"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "worldview_available_at_utc": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/utc"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "worldview_source": {
+              "$ref": "#/$defs/published_worldview_source"
+            }
+          }
+        },
+        "computation_complete": {
+          "type": "boolean"
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "failures": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "in_flight_or_unknown_deliveries": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "required": [
+            "start_utc",
+            "end_exclusive_utc",
+            "evidence_cutoff_exclusive_utc",
+            "completeness"
+          ],
+          "properties": {
+            "start_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "end_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "evidence_cutoff_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "completeness": {
+              "type": "string"
+            },
+            "complete": {
+              "type": "boolean"
+            }
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        },
+        "preparation_error": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "registry_checked"
+          ],
+          "properties": {
+            "state": {
+              "const": "not_requested_by_interface"
+            },
+            "registry_checked": {
+              "const": false
+            }
+          }
+        },
+        "configuration_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "applied_configuration_sha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/hash"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recovery": {
+          "$ref": "#/$defs/background_recovery_status"
+        },
+        "sonnet_backup": {
+          "type": "object",
+          "description": "Durable Sonnet 5.5 Low results for confirmed GLM 1301 batches.",
+          "properties": {
+            "policy_version": {
+              "const": "judge-sonnet-1301-v1"
+            },
+            "model": {
+              "const": "claude-sonnet-5-5"
+            },
+            "reasoning": {
+              "const": "low"
+            },
+            "affected_headlines": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recovered_headlines": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved_headlines": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "batches": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "recovered_source_ids": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "headline_recovery": {
+          "$ref": "#/$defs/headline_recovery_status"
+        },
+        "empty_completion": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "recovery_version": {
+                  "const": "external-empty-headline-v1"
+                },
+                "request_id": {
+                  "$ref": "#/$defs/id"
+                },
+                "request_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "scope": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "start_utc": {
+                      "$ref": "#/$defs/utc"
+                    },
+                    "end_exclusive_utc": {
+                      "$ref": "#/$defs/utc"
+                    },
+                    "evidence_cutoff_exclusive_utc": {
+                      "$ref": "#/$defs/utc"
+                    }
+                  },
+                  "required": [
+                    "start_utc",
+                    "end_exclusive_utc",
+                    "evidence_cutoff_exclusive_utc"
+                  ]
+                },
+                "raw_input_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "filter_eligible": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "eligible": {
+                  "const": 0
+                },
+                "accepted": {
+                  "const": 0
+                },
+                "unresolved": {
+                  "const": 0
+                },
+                "new_model_calls": {
+                  "const": 0
+                },
+                "explanation": {
+                  "const": "no eligible headlines"
+                },
+                "source_inventory_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "configuration_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "requested_configuration_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "workflow_version": {
+                  "type": "string"
+                },
+                "effective_settings": {
+                  "type": "object"
+                },
+                "worldview_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "coverage": {
+                  "type": "object"
+                },
+                "action_id": {
+                  "$ref": "#/$defs/id"
+                },
+                "action_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "plan_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "available_at_utc": {
+                  "$ref": "#/$defs/utc"
+                },
+                "computation_complete": {
+                  "const": true
+                },
+                "outputs": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "$ref": "#/$defs/artifact"
+                  }
+                },
+                "receipt_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "forensic": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "state": {
+                      "type": "string"
+                    },
+                    "preparation_error": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "state",
+                    "preparation_error"
+                  ]
+                },
+                "preparation_version": {
+                  "const": "verified-empty-preparation-v1"
+                },
+                "runner_version": {
+                  "type": "string"
+                },
+                "reference_sha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "worldview_available_at_utc": {
+                  "$ref": "#/$defs/utc"
+                },
+                "worldview_source": {
+                  "type": [
+                    "object",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "recovery_version",
+                "request_id",
+                "request_sha256",
+                "scope",
+                "raw_input_count",
+                "filter_eligible",
+                "eligible",
+                "accepted",
+                "unresolved",
+                "new_model_calls",
+                "explanation",
+                "source_inventory_sha256",
+                "configuration_sha256",
+                "requested_configuration_sha256",
+                "workflow_version",
+                "effective_settings",
+                "worldview_sha256",
+                "coverage",
+                "action_id",
+                "action_sha256",
+                "plan_sha256",
+                "available_at_utc",
+                "computation_complete",
+                "outputs",
+                "receipt_sha256",
+                "forensic",
+                "preparation_version",
+                "runner_version",
+                "reference_sha256",
+                "worldview_available_at_utc",
+                "worldview_source"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "recovery_version": {
+                  "const": "external-empty-headline-v1"
+                },
+                "state": {
+                  "const": "uncommitted"
+                },
+                "new_model_calls": {
+                  "const": 0
+                },
+                "next_allowed_action": {
+                  "const": "resume_same_local_action"
+                }
+              },
+              "required": [
+                "recovery_version",
+                "state",
+                "new_model_calls",
+                "next_allowed_action"
+              ]
+            }
+          ]
+        },
+        "preparation_recovery": {
+          "$ref": "#/$defs/preparation_recovery_status"
+        }
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "operation",
+        "result"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "operation": {
+          "enum": [
+            "discover",
+            "prepare",
+            "status",
+            "outputs",
+            "action",
+            "error",
+            "recovery_plan",
+            "recovery_action",
+            "background_view",
+            "headline_recovery_plan",
+            "headline_recovery_action",
+            "empty_headline_plan",
+            "empty_headline_action",
+            "preparation-recovery-plan"
+          ]
+        },
+        "result": {
+          "type": "object"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "enum": [
+                  "prepare",
+                  "status",
+                  "outputs"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/job"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "discover"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "configuration_sha256",
+                  "instruments"
+                ],
+                "properties": {
+                  "configuration_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "instruments": {
+                    "type": "object"
+                  },
+                  "preparations": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "version": {
+                          "type": "string"
+                        },
+                        "sha256": {
+                          "$ref": "#/$defs/hash"
+                        },
+                        "workflow": {
+                          "const": "worldview_judging"
+                        },
+                        "configuration_id": {
+                          "const": "windgate-gold-glm-v1"
+                        }
+                      },
+                      "required": [
+                        "version",
+                        "sha256",
+                        "workflow",
+                        "configuration_id"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "action"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "action_id",
+                  "action",
+                  "returncode",
+                  "finished_at_utc",
+                  "job"
+                ],
+                "properties": {
+                  "action_id": {
+                    "$ref": "#/$defs/id"
+                  },
+                  "action": {
+                    "type": "string"
+                  },
+                  "returncode": {
+                    "type": "integer"
+                  },
+                  "finished_at_utc": {
+                    "$ref": "#/$defs/utc"
+                  },
+                  "job": {
+                    "$ref": "#/$defs/job"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "error"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "error_type",
+                  "error"
+                ],
+                "properties": {
+                  "error_type": {
+                    "type": "string"
+                  },
+                  "error": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "recovery_plan"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/background_recovery_plan"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "recovery_action"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "action_id": {
+                    "$ref": "#/$defs/id"
+                  },
+                  "recovery_version": {
+                    "const": "external-background-recovery-v1"
+                  },
+                  "returncode": {
+                    "type": "integer"
+                  },
+                  "finished_at_utc": {
+                    "$ref": "#/$defs/utc"
+                  },
+                  "plan": {
+                    "$ref": "#/$defs/background_recovery_plan"
+                  }
+                },
+                "required": [
+                  "action_id",
+                  "recovery_version",
+                  "returncode",
+                  "finished_at_utc",
+                  "plan"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "background_view"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/background_view"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "headline_recovery_plan"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/headline_recovery_plan"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "headline_recovery_action"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/headline_recovery_receipt"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "empty_headline_plan"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/empty_headline_plan"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "empty_headline_action"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/empty_headline_receipt"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "preparation-recovery-plan"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "result": {
+                "$ref": "#/$defs/preparation_recovery_plan"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "upstream_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_id",
+        "request_sha256",
+        "outputs"
+      ],
+      "properties": {
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "outputs": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        }
+      }
+    },
+    "background_binding": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/upstream_binding"
+        },
+        {
+          "properties": {
+            "outputs": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "accepted_background"
+              ],
+              "properties": {
+                "accepted_background": {
+                  "$ref": "#/$defs/hash"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "worldview_binding": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/construction_job_worldview_binding"
+        },
+        {
+          "$ref": "#/$defs/published_worldview_binding"
+        }
+      ]
+    },
+    "construction_job_worldview_binding": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/upstream_binding"
+        },
+        {
+          "properties": {
+            "outputs": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "accepted_worldview",
+                "accepted_reference",
+                "accepted_reference_manifest"
+              ],
+              "properties": {
+                "accepted_worldview": {
+                  "$ref": "#/$defs/hash"
+                },
+                "accepted_reference": {
+                  "$ref": "#/$defs/hash"
+                },
+                "accepted_reference_manifest": {
+                  "$ref": "#/$defs/hash"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "published_worldview_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "worldview_id",
+        "worldview_sha256"
+      ],
+      "properties": {
+        "worldview_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "worldview_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "published_worldview_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "binding_version",
+        "worldview_id",
+        "worldview_sha256",
+        "construction_version",
+        "source_model",
+        "evidence_start_utc",
+        "cutoff_exclusive_utc",
+        "available_at_utc",
+        "reference_sha256",
+        "reference_manifest_sha256",
+        "evidence_sources",
+        "original_reference_judge_version"
+      ],
+      "properties": {
+        "kind": {
+          "const": "published_worldview"
+        },
+        "binding_version": {
+          "const": "published-worldview-job-binding-v1"
+        },
+        "worldview_id": {
+          "type": "string"
+        },
+        "worldview_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "construction_version": {
+          "type": "string"
+        },
+        "source_model": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "backend",
+            "model",
+            "reasoning"
+          ],
+          "properties": {
+            "backend": {
+              "type": "string",
+              "minLength": 1
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reasoning": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "evidence_start_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "cutoff_exclusive_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "reference_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "reference_manifest_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "evidence_sources": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "original_reference_judge_version": {
+          "type": "string"
+        }
+      }
+    },
+    "background_recovery_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "recovery_version": {
+          "const": "external-background-recovery-v1"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "additional_connections": {
+          "type": "object",
+          "additionalProperties": {
+            "const": 1
+          }
+        },
+        "authorization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inference",
+            "authorized_by",
+            "authorized_at_utc"
+          ],
+          "properties": {
+            "inference": {
+              "type": "boolean"
+            },
+            "authorized_by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "authorized_at_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "recovery_version",
+        "action_id",
+        "request_sha256",
+        "plan_sha256",
+        "additional_connections",
+        "authorization"
+      ]
+    },
+    "background_recovery_task": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "task_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "original_request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latest_request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "request_folder": {
+          "type": "string"
+        },
+        "original_phase": {
+          "type": "string"
+        },
+        "classification": {
+          "enum": [
+            "proven_pre_send",
+            "saved_response",
+            "unknown_delivery",
+            "protected_stop",
+            "request_rejected",
+            "recovery_action_delivery_unknown"
+          ]
+        },
+        "next_action": {
+          "enum": [
+            "retry_proven_pre_send",
+            "recover_saved_response",
+            "held"
+          ]
+        },
+        "connections_consumed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "connections_reserved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "connection_allowance_remaining": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "proposed_additional_connections": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "proposed_connection_allowance": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "correction_attempts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "correction_allowance_remaining": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "recoverable_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "task_id",
+        "source_ids",
+        "source_hashes",
+        "original_request_id",
+        "latest_request_id",
+        "request_folder",
+        "original_phase",
+        "classification",
+        "next_action",
+        "connections_consumed",
+        "connections_reserved",
+        "connection_allowance_remaining",
+        "proposed_additional_connections",
+        "proposed_connection_allowance",
+        "correction_attempts",
+        "correction_allowance_remaining",
+        "recoverable_source_ids"
+      ]
+    },
+    "background_recovery_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-background-recovery-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "parent_protocol_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "run": {
+          "type": "string"
+        },
+        "candidate_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "original_accepted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recovered_accepted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "protected_stop": {
+          "type": "boolean"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/background_recovery_task"
+          }
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "evidence_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "computation_complete": {
+          "type": "boolean"
+        },
+        "output": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "completion_ready": {
+          "type": "boolean"
+        },
+        "next_allowed_action": {
+          "enum": [
+            "recover",
+            "none"
+          ]
+        },
+        "requires_additional_authorization": {
+          "type": "boolean"
+        },
+        "adapter_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "recovery_version",
+        "request_id",
+        "request_sha256",
+        "parent_protocol_sha256",
+        "run",
+        "candidate_count",
+        "original_accepted",
+        "recovered_accepted",
+        "unresolved",
+        "protected_stop",
+        "tasks",
+        "blockers",
+        "history",
+        "evidence_sha256",
+        "computation_complete",
+        "output",
+        "completion_ready",
+        "next_allowed_action",
+        "requires_additional_authorization",
+        "adapter_sha256",
+        "plan_sha256"
+      ]
+    },
+    "background_recovery_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-background-recovery-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "parent_protocol_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "run": {
+          "type": "string"
+        },
+        "candidate_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "original_accepted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recovered_accepted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "protected_stop": {
+          "type": "boolean"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/background_recovery_task"
+          }
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "evidence_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "computation_complete": {
+          "type": "boolean"
+        },
+        "output": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "completion_ready": {
+          "type": "boolean"
+        },
+        "next_allowed_action": {
+          "enum": [
+            "recover",
+            "none"
+          ]
+        },
+        "requires_additional_authorization": {
+          "type": "boolean"
+        },
+        "adapter_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "recovery_version",
+        "request_id",
+        "request_sha256",
+        "parent_protocol_sha256",
+        "run",
+        "candidate_count",
+        "original_accepted",
+        "recovered_accepted",
+        "unresolved",
+        "protected_stop",
+        "tasks",
+        "blockers",
+        "history",
+        "computation_complete",
+        "output",
+        "completion_ready",
+        "next_allowed_action",
+        "requires_additional_authorization",
+        "adapter_sha256",
+        "plan_sha256"
+      ]
+    },
+    "background_view": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "view_version": {
+          "const": "external-background-view-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "source_artifact": {
+          "$ref": "#/$defs/artifact"
+        },
+        "descriptor": {
+          "type": "object"
+        },
+        "view_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "candidate_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "accepted_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actual_available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "verification": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "view_version",
+        "request_id",
+        "request_sha256",
+        "source_artifact",
+        "descriptor",
+        "view_sha256",
+        "candidate_count",
+        "accepted_count",
+        "actual_available_at_utc",
+        "verification"
+      ]
+    },
+    "headline_recovery_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "recovery_version": {
+          "const": "external-headline-recovery-v1"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "authorization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inference",
+            "authorized_by",
+            "authorized_at_utc"
+          ],
+          "properties": {
+            "inference": {
+              "const": false
+            },
+            "authorized_by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "authorized_at_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "recovery_version",
+        "action_id",
+        "request_sha256",
+        "plan_sha256",
+        "authorization"
+      ]
+    },
+    "headline_recovery_candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_text_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "owning_request_token": {
+          "$ref": "#/$defs/id"
+        },
+        "owning_request_id": {
+          "$ref": "#/$defs/hash"
+        },
+        "response_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "response_available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "corrections_consumed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "corrections_remaining": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "edits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_id": {
+                "type": "integer"
+              },
+              "kind": {
+                "const": "remove_redundant_subtopic"
+              },
+              "removed": {
+                "type": "string"
+              },
+              "existing_parent": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source_id",
+              "kind",
+              "removed",
+              "existing_parent"
+            ]
+          }
+        },
+        "judgment_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "source_id",
+        "source_text_sha256",
+        "owning_request_token",
+        "owning_request_id",
+        "response_sha256",
+        "response_available_at_utc",
+        "corrections_consumed",
+        "corrections_remaining",
+        "edits",
+        "judgment_sha256"
+      ]
+    },
+    "headline_recovery_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-headline-recovery-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "run": {
+          "type": "string"
+        },
+        "parent_protocol_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "validator_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "reference_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "checkpoint_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "accepted_cohort_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "source_inventory_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "workflow_version": {
+          "type": "string"
+        },
+        "runner_version": {
+          "type": "string"
+        },
+        "validator_version": {
+          "type": "string"
+        },
+        "model": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "backend": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "reasoning": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "backend",
+            "model",
+            "reasoning"
+          ]
+        },
+        "worldview_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "start_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "end_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "cutoff_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          },
+          "required": [
+            "start_utc",
+            "end_exclusive_utc",
+            "cutoff_exclusive_utc"
+          ]
+        },
+        "original_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "accepted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "total",
+            "accepted",
+            "unresolved"
+          ]
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/headline_recovery_candidate"
+          }
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_id": {
+                "type": "integer"
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source_id",
+              "reason"
+            ]
+          }
+        },
+        "completion_ready": {
+          "type": "boolean"
+        },
+        "new_model_calls": {
+          "const": 0
+        },
+        "adapter_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "repair_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "dependency_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "evidence_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "next_allowed_action": {
+          "enum": [
+            "headline-recovery-apply",
+            "none"
+          ]
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "committed_revision": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "action_id",
+            "receipt_sha256",
+            "available_at_utc",
+            "computation_complete",
+            "effective_counts"
+          ],
+          "properties": {
+            "action_id": {
+              "$ref": "#/$defs/id"
+            },
+            "receipt_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "available_at_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "computation_complete": {
+              "type": "boolean"
+            },
+            "effective_counts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "total": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "accepted": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unresolved": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "total",
+                "accepted",
+                "unresolved"
+              ]
+            }
+          }
+        }
+      },
+      "required": [
+        "recovery_version",
+        "request_id",
+        "request_sha256",
+        "run",
+        "parent_protocol_sha256",
+        "validator_sha256",
+        "reference_sha256",
+        "checkpoint_sha256",
+        "accepted_cohort_sha256",
+        "source_inventory_sha256",
+        "workflow_version",
+        "runner_version",
+        "validator_version",
+        "model",
+        "worldview_sha256",
+        "scope",
+        "original_counts",
+        "candidates",
+        "blockers",
+        "completion_ready",
+        "new_model_calls",
+        "adapter_sha256",
+        "repair_sha256",
+        "dependency_sha256",
+        "evidence_sha256",
+        "next_allowed_action",
+        "plan_sha256"
+      ]
+    },
+    "headline_recovery_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-headline-recovery-v1"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "action_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "new_model_calls": {
+          "const": 0
+        },
+        "original_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "accepted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "total",
+            "accepted",
+            "unresolved"
+          ]
+        },
+        "effective_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "accepted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "total",
+            "accepted",
+            "unresolved"
+          ]
+        },
+        "recovered_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        },
+        "computation_complete": {
+          "type": "boolean"
+        },
+        "files": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        },
+        "receipt_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "recovery_version",
+        "action_id",
+        "action_sha256",
+        "request_id",
+        "request_sha256",
+        "plan_sha256",
+        "available_at_utc",
+        "new_model_calls",
+        "original_counts",
+        "effective_counts",
+        "recovered_source_ids",
+        "computation_complete",
+        "files",
+        "outputs",
+        "receipt_sha256"
+      ]
+    },
+    "headline_recovery_status": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "recovery_version": {
+              "const": "external-headline-recovery-v1"
+            },
+            "action_id": {
+              "$ref": "#/$defs/id"
+            },
+            "action_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "request_id": {
+              "$ref": "#/$defs/id"
+            },
+            "request_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "plan_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "available_at_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "new_model_calls": {
+              "const": 0
+            },
+            "original_counts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "total": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "accepted": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unresolved": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "total",
+                "accepted",
+                "unresolved"
+              ]
+            },
+            "effective_counts": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "total": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "accepted": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unresolved": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "total",
+                "accepted",
+                "unresolved"
+              ]
+            },
+            "recovered_source_ids": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "computation_complete": {
+              "type": "boolean"
+            },
+            "outputs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/artifact"
+              }
+            },
+            "receipt_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "forensic": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "state": {
+                  "type": "string"
+                },
+                "counts": {
+                  "type": "object"
+                },
+                "failures": {
+                  "type": "array"
+                }
+              },
+              "required": [
+                "state",
+                "counts",
+                "failures"
+              ]
+            }
+          },
+          "required": [
+            "recovery_version",
+            "action_id",
+            "action_sha256",
+            "request_id",
+            "request_sha256",
+            "plan_sha256",
+            "available_at_utc",
+            "new_model_calls",
+            "original_counts",
+            "effective_counts",
+            "recovered_source_ids",
+            "computation_complete",
+            "outputs",
+            "receipt_sha256",
+            "forensic"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "recovery_version": {
+              "const": "external-headline-recovery-v1"
+            },
+            "state": {
+              "enum": [
+                "uncommitted",
+                "plan_required"
+              ]
+            },
+            "new_model_calls": {
+              "const": 0
+            },
+            "next_allowed_action": {
+              "enum": [
+                "resume_same_local_action",
+                "headline-recovery-plan"
+              ]
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "action_id",
+                  "request_sha256",
+                  "plan_sha256"
+                ],
+                "properties": {
+                  "action_id": {
+                    "$ref": "#/$defs/id"
+                  },
+                  "request_sha256": {
+                    "$ref": "#/$defs/hash"
+                  },
+                  "plan_sha256": {
+                    "$ref": "#/$defs/hash"
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "recovery_version",
+            "state",
+            "new_model_calls",
+            "next_allowed_action"
+          ]
+        }
+      ]
+    },
+    "empty_preparation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": "verified-empty-preparation-v1"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      },
+      "required": [
+        "version",
+        "sha256"
+      ]
+    },
+    "empty_headline_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "external-job-v1"
+        },
+        "recovery_version": {
+          "const": "external-empty-headline-v1"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "authorization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inference",
+            "authorized_by",
+            "authorized_at_utc"
+          ],
+          "properties": {
+            "inference": {
+              "const": false
+            },
+            "authorized_by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "authorized_at_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "recovery_version",
+        "action_id",
+        "request_sha256",
+        "plan_sha256",
+        "authorization"
+      ]
+    },
+    "empty_headline_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-empty-headline-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "start_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "end_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "evidence_cutoff_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          },
+          "required": [
+            "start_utc",
+            "end_exclusive_utc",
+            "evidence_cutoff_exclusive_utc"
+          ]
+        },
+        "raw_input_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "filter_eligible": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible": {
+          "const": 0
+        },
+        "accepted": {
+          "const": 0
+        },
+        "unresolved": {
+          "const": 0
+        },
+        "new_model_calls": {
+          "const": 0
+        },
+        "explanation": {
+          "const": "no eligible headlines"
+        },
+        "source_inventory_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "requested_configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "workflow_version": {
+          "type": "string"
+        },
+        "effective_settings": {
+          "type": "object"
+        },
+        "worldview_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "coverage": {
+          "type": "object"
+        },
+        "run": {
+          "type": "string"
+        },
+        "original_state": {
+          "enum": [
+            "preparation_failed",
+            "prepared_empty"
+          ]
+        },
+        "preparation_version": {
+          "const": "verified-empty-preparation-v1"
+        },
+        "runner_version": {
+          "type": "string"
+        },
+        "filter_inventory_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "reference_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "worldview_available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "routing": {
+          "type": "object"
+        },
+        "message_filter": {
+          "type": "object"
+        },
+        "evidence_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "verifier_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "adapter_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "durable_helpers_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "next_allowed_action": {
+          "enum": [
+            "empty-headline-apply",
+            "none"
+          ]
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "committed_revision": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "action_id": {
+              "$ref": "#/$defs/id"
+            },
+            "receipt_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "available_at_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          },
+          "required": [
+            "action_id",
+            "receipt_sha256",
+            "available_at_utc"
+          ]
+        },
+        "worldview_source": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "recovery_version",
+        "request_id",
+        "request_sha256",
+        "scope",
+        "raw_input_count",
+        "filter_eligible",
+        "eligible",
+        "accepted",
+        "unresolved",
+        "new_model_calls",
+        "explanation",
+        "source_inventory_sha256",
+        "configuration_sha256",
+        "requested_configuration_sha256",
+        "workflow_version",
+        "effective_settings",
+        "worldview_sha256",
+        "coverage",
+        "run",
+        "original_state",
+        "preparation_version",
+        "runner_version",
+        "filter_inventory_sha256",
+        "reference_sha256",
+        "worldview_available_at_utc",
+        "routing",
+        "message_filter",
+        "evidence_sha256",
+        "verifier_sha256",
+        "adapter_sha256",
+        "durable_helpers_sha256",
+        "next_allowed_action",
+        "plan_sha256",
+        "worldview_source"
+      ]
+    },
+    "empty_headline_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recovery_version": {
+          "const": "external-empty-headline-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "start_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "end_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            },
+            "evidence_cutoff_exclusive_utc": {
+              "$ref": "#/$defs/utc"
+            }
+          },
+          "required": [
+            "start_utc",
+            "end_exclusive_utc",
+            "evidence_cutoff_exclusive_utc"
+          ]
+        },
+        "raw_input_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "filter_eligible": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible": {
+          "const": 0
+        },
+        "accepted": {
+          "const": 0
+        },
+        "unresolved": {
+          "const": 0
+        },
+        "new_model_calls": {
+          "const": 0
+        },
+        "explanation": {
+          "const": "no eligible headlines"
+        },
+        "source_inventory_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "requested_configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "workflow_version": {
+          "type": "string"
+        },
+        "effective_settings": {
+          "type": "object"
+        },
+        "worldview_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "coverage": {
+          "type": "object"
+        },
+        "action_id": {
+          "$ref": "#/$defs/id"
+        },
+        "action_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "computation_complete": {
+          "const": true
+        },
+        "files": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        },
+        "receipt_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "preparation_version": {
+          "const": "verified-empty-preparation-v1"
+        },
+        "runner_version": {
+          "type": "string"
+        },
+        "reference_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "worldview_available_at_utc": {
+          "$ref": "#/$defs/utc"
+        },
+        "worldview_source": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "recovery_version",
+        "request_id",
+        "request_sha256",
+        "scope",
+        "raw_input_count",
+        "filter_eligible",
+        "eligible",
+        "accepted",
+        "unresolved",
+        "new_model_calls",
+        "explanation",
+        "source_inventory_sha256",
+        "configuration_sha256",
+        "requested_configuration_sha256",
+        "workflow_version",
+        "effective_settings",
+        "worldview_sha256",
+        "coverage",
+        "action_id",
+        "action_sha256",
+        "plan_sha256",
+        "available_at_utc",
+        "computation_complete",
+        "files",
+        "outputs",
+        "receipt_sha256",
+        "preparation_version",
+        "runner_version",
+        "reference_sha256",
+        "worldview_available_at_utc",
+        "worldview_source"
+      ]
+    },
+    "preparation_recovery_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "request_id",
+        "plan_sha256"
+      ],
+      "properties": {
+        "version": {
+          "const": "external-preparation-recovery-v1"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "plan_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "preparation_recovery_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "request_sha256",
+        "original_files",
+        "seal"
+      ],
+      "properties": {
+        "version": {
+          "const": "external-preparation-recovery-v1"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "original_files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "request.json",
+            "receipt.json"
+          ],
+          "properties": {
+            "request.json": {
+              "$ref": "#/$defs/hash"
+            },
+            "receipt.json": {
+              "$ref": "#/$defs/hash"
+            }
+          }
+        },
+        "seal": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "preparation_recovery_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "request_id",
+        "request_sha256",
+        "original_files",
+        "configuration_sha256",
+        "new_model_calls",
+        "reason",
+        "plan_sha256"
+      ],
+      "properties": {
+        "version": {
+          "const": "external-preparation-recovery-v1"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "original_files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "request.json",
+            "receipt.json"
+          ],
+          "properties": {
+            "request.json": {
+              "$ref": "#/$defs/hash"
+            },
+            "receipt.json": {
+              "$ref": "#/$defs/hash"
+            }
+          }
+        },
+        "configuration_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "new_model_calls": {
+          "const": 0
+        },
+        "reason": {
+          "type": "string"
+        },
+        "plan_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    }
+  }
+}

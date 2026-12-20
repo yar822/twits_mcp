@@ -1,0 +1,146 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 59,
+  "word_budgets": [
+    {
+      "id": "opec-supply-policy",
+      "name": "OPEC+ output policy vs expectations",
+      "narrative_words": 285,
+      "observed_strength_words": 155,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "israel-iran-war-risk",
+      "name": "Israel-Iran war risk premium",
+      "narrative_words": 575,
+      "observed_strength_words": 204,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "iran-nuclear-sanctions",
+      "name": "Iran nuclear diplomacy and sanctions",
+      "narrative_words": 271,
+      "observed_strength_words": 130,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "russia-sanctions-diplomacy",
+      "name": "US pressure on Russian oil flows",
+      "narrative_words": 259,
+      "observed_strength_words": 159,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "ukraine-strikes-russian-energy",
+      "name": "Ukraine strikes on Russian energy",
+      "narrative_words": 281,
+      "observed_strength_words": 120,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "us-inventory-surprises",
+      "name": "US inventory surprises",
+      "narrative_words": 232,
+      "observed_strength_words": 159,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "trade-policy-demand",
+      "name": "Trade policy demand channel",
+      "narrative_words": 221,
+      "observed_strength_words": 124,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "macro-fed-fx-demand",
+      "name": "Macro, Fed and dollar transmission",
+      "narrative_words": 261,
+      "observed_strength_words": 137,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "oversupply-forecasts",
+      "name": "Oversupply forecasts and supply-growth signals",
+      "narrative_words": 390,
+      "observed_strength_words": 99,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "iraq-kurdistan-flows",
+      "name": "Iraq/Kurdistan export flows",
+      "narrative_words": 243,
+      "observed_strength_words": 52,
+      "over180": true,
+      "evidence_limits_words": 14
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "vegetable_oil",
+          "text": "PALM OIL FUTURES RISE ON LOWER HARVEST ESTIMATES",
+          "event_class": "vegetable_oil",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "generic_bank",
+          "text": "BANK CUTS MORTGAGE RATES",
+          "event_class": "generic_bank",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "stock_only",
+          "text": "OIL PRODUCER SHARES RISE AFTER CEO APPOINTMENT",
+          "event_class": "stock_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gas_only",
+          "text": "LNG EXPORT TERMINAL REOPENS",
+          "event_class": "gas_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "6de84887d8342855aa55fac3c290cabc44dd76d5ad1fa703e9d79ef0eda86ce8",
+  "suite_sha256": "0ca8efa0a6934f2da3fee5eb00041509049b5109db7c21280c2297fbf0f19a28"
+}

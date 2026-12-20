@@ -1,0 +1,2463 @@
+{
+  "version": "universal-worldview-v6.3-simple-source-reviewed-max-series-v1",
+  "prompt_version": "universal-worldview-v6.3-simple",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "mx",
+  "instrument": "MX1!",
+  "start_inclusive_utc": "2025-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-06T11:54:25.219055+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-simple-constructor-v1.1",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "1578ba3220ef521b3db4d3b1231956d9933f571e2322cebdf5f0f01b0d8be994",
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\mx\\mx_v63_gold_cutoffs_glm_max_20261206_v1\\2025-07-01\\run",
+    "protocol_sha256": "4c76aa51b515b5ee9b5fab7a165f1d1b2b911d8945b673b12fa3b4973ac6c9d2",
+    "native_recovered_sha256": "52e638158527a5e027307aa3e81f010d53cc5b798a4c4b08438c5f4e2dd65351",
+    "corrected_simple_sha256": "e37b9cfaa034e7da8af6981ac5bd625d272330f6df861ef693e5216de6b37bfb",
+    "source_review_sha256": "4f650813dc10c62c8fde2729309f21f46cebaa0b766a500d40ca4691bbcc3442",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "review_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68"
+  },
+  "retrieval_config": {
+    "version": "mx-series-direct-admission-v1",
+    "asset": "mx",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "direct_asset_retrieval": {
+      "asset": "mx",
+      "purpose": "Candidate admission only, including uncalibrated roles; never assigns a reaction strength, economic card or direction.",
+      "keyword_rules": [
+        [
+          [
+            "IMOEX",
+            "MX1!",
+            "MOEX Russia Index",
+            "Russian stock market index",
+            "Russian equities",
+            "Russian stocks",
+            "Russian equity market",
+            "российские акции",
+            "рынок акций РФ",
+            "Russian stock market",
+            "Russian equity index",
+            "акции РФ",
+            "акции России",
+            "фондовый рынок России",
+            "фондовый рынок РФ",
+            "рынок российских акций"
+          ]
+        ],
+        {
+          "include": [
+            [
+              "MOEX equity index",
+              "MOEX stock index",
+              "MOEX stock market index",
+              "MOEX's equity index",
+              "Moscow Exchange equity index",
+              "Moscow Exchange stock index",
+              "индекс акций Мосбиржи",
+              "индекс акций Московской биржи",
+              "фондовый индекс Мосбиржи"
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "индекс Мосбиржи",
+              "индекс ММВБ"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "индекс Мосбиржи государственных облигаций",
+                "индекс Мосбиржи гособлигаций",
+                "индекс Мосбиржи корпоративных облигаций"
+              ]
+            ]
+          ]
+        },
+        [
+          [
+            "российский рынок акций",
+            "российского рынка акций",
+            "российский фондовый рынок",
+            "российского фондового рынка",
+            "акции компаний РФ"
+          ]
+        ],
+        [
+          [
+            {
+              "kind": "regex",
+              "pattern": "(?<!\\w)#акции(?!\\w)",
+              "field": "original"
+            }
+          ],
+          [
+            {
+              "kind": "regex",
+              "pattern": "(?<!\\w)#россия(?!\\w)",
+              "field": "original"
+            }
+          ]
+        ],
+        [
+          [
+            "отсечки",
+            "отсечка",
+            "отсечку",
+            "отсечкой",
+            "отсечек",
+            "отсечкам",
+            "отсечках",
+            "дивидендные отсечки",
+            "дивидендная отсечка",
+            "дивидендных отсечек",
+            "дивидендных отсечках",
+            "ex-dividend",
+            "ex-div",
+            "экс-дивиденд",
+            "экс-дивидендная",
+            "экс-дивидендную",
+            "dividend cutoff",
+            "dividend cut-off",
+            "ex-date",
+            "ex date"
+          ],
+          [
+            "SBER",
+            "Сбербанк",
+            "Сбербанка",
+            "Сбербанку",
+            "Сбербанком",
+            "Мосбиржи",
+            "IMOEX",
+            "индекс Мосбиржи",
+            "России",
+            "Россю",
+            "Россию",
+            "Россией",
+            "Россия",
+            "РФ",
+            "российского",
+            "российской",
+            "российских",
+            "российский",
+            "Russia",
+            "Russian",
+            "акции РФ",
+            "российских акций"
+          ]
+        ]
+      ],
+      "scope": "Strong equity-market aliases or phrases binding the exchange to an equity-index object. Exclusions remain local to the ambiguous Russian shorthand branch. Mixed legitimate equity/bond reports remain candidates; no grades."
+    },
+    "matcher_version": "shared-typed-keyword-matcher-v2",
+    "uncalibrated_mechanism_routes": [
+      {
+        "id": "tp_ex_dividend_adjustment",
+        "keyword_rules": [
+          [
+            [
+              "отсечки",
+              "отсечка",
+              "отсечку",
+              "отсечкой",
+              "отсечек",
+              "отсечкам",
+              "отсечках",
+              "дивидендные отсечки",
+              "дивидендная отсечка",
+              "дивидендных отсечек",
+              "дивидендных отсечках",
+              "ex-dividend",
+              "ex-div",
+              "экс-дивиденд",
+              "экс-дивидендная",
+              "экс-дивидендную",
+              "dividend cutoff",
+              "dividend cut-off",
+              "ex-date",
+              "ex date"
+            ],
+            [
+              "SBER",
+              "Сбербанк",
+              "Сбербанка",
+              "Сбербанку",
+              "Сбербанком",
+              "Мосбиржи",
+              "IMOEX",
+              "индекс Мосбиржи",
+              "России",
+              "Россю",
+              "Россию",
+              "Россией",
+              "Россия",
+              "РФ",
+              "российского",
+              "российской",
+              "российских",
+              "российский",
+              "Russia",
+              "Russian",
+              "акции РФ",
+              "российских акций"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "result": {
+    "summary": "Reports link Russian-equity reactions to Ukraine-settlement hopes, policy and cash-rotation expectations, sanctions outcomes, oil and a possible receipt-conversion overhang. Attribution is often shared; weekend broker quotes, broad equities and IMOEX must remain distinct. Earlier December returns are context, not fresh January-to-June events.",
+    "coverage_gaps": [
+      "Domestic systemic banking risk: one report has IMOEX above 2800 after a Bloomberg systemic-banking-crisis warning; reaction direction ambiguous and sensitivity uncalibrated.",
+      "Trump trade wars and 'Trumponomics' shocks: cited only as prospective volatility warnings without an observed index response.",
+      "Actual partial US sanctions relief: expected as a demand driver, but no observed in-window reaction to concrete relief steps.",
+      "Unspecified triggers: a Kremlin announcement and 'moratorium' comments drove sharp moves whose content is unreported, limiting mechanism assignment.",
+      "Issuer-level reactions and exact dividend or index adjustments: not supplied; evidence covers broad indices and unspecified 'RF stocks', including weekend/OTC broker quotes."
+    ],
+    "topics": [
+      {
+        "id": "ukraine-settlement-expectations",
+        "name": "Ukraine settlement expectations compressing the geopolitical risk premium",
+        "scope": "Russian equity index exposure; benchmark and window distinctions are retained in the mechanism.",
+        "subtopics": [
+          "US-Russia contact and Trump-Putin meeting expectations",
+          "truce announcements and violations",
+          "ceasefire preconditions before direct talks",
+          "escalations ahead of negotiation rounds"
+        ],
+        "mechanism": "Reports link broad Russian-equity buying to settlement and talks expectations, and selling to setbacks or escalation. A compressed risk premium is inferred; fund inflows are accompanying observations, not proof that every negotiation headline caused new demand or an independent confirmation. Supporting path: Concrete signals - truce announcements, planned meetings, sides signalling continued talks - sustain expectation-driven buying and renewed equity-fund inflows after corrections. Opposing path: Demands for a 30-day ceasefire precondition, truce violations, pre-talks attacks on Russian infrastructure and discouraging commentary stall rallies and produce down days. Reversal: Confirmed talks collapse or fresh escalation re-widens the geopolitical discount; a credible framework agreement or summit would compress it further. Reaction strength: Two-way and news-sensitive: roughly +2% average on a weekend broker session after the Easter truce announcement and roughly -2% on a weekend session before the Istanbul round; attribution is qualitative, several triggers are unspecified, and weekend/OTC quotes are not regular IMOEX sessions.",
+        "positive_change": {
+          "scenario": "Concrete signals - truce announcements, planned meetings, sides signalling continued talks - sustain expectation-driven buying and renewed equity-fund inflows after corrections.",
+          "effect": "Potential equity support, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Demands for a 30-day ceasefire precondition, truce violations, pre-talks attacks on Russian infrastructure and discouraging commentary stall rallies and produce down days.",
+          "effect": "Potential equity pressure, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without a material change in the stated conditions, no additional directional signal is inferred.",
+        "ambiguity": "Channels and episodes can overlap; response and attribution limits remain in the mechanism.",
+        "evidence_limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Reaction-strength summary",
+            "reported_response": "Two-way and news-sensitive: roughly +2% average on a weekend broker session after the Easter truce announcement and roughly -2% on a weekend session before the Istanbul round; attribution is qualitative, several triggers are unspecified, and weekend/OTC quotes are not regular IMOEX sessions.",
+            "limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+            "evidence_ids": [
+              104104,
+              114531,
+              119464
+            ]
+          }
+        ],
+        "evidence_ids": [
+          104104,
+          114531,
+          119464
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Путин",
+              "Путина",
+              "Путину",
+              "Путине",
+              "Путином",
+              "Putin",
+              "Зеленский",
+              "Зеленского",
+              "Зеленским",
+              "Зеленскому",
+              "Zelensky"
+            ],
+            [
+              "саммит",
+              "саммита",
+              "саммите",
+              "саммитов",
+              "саммиту",
+              "summit",
+              "summits",
+              "звонок",
+              "звонка",
+              "звонку",
+              "звонком",
+              "call",
+              "calls",
+              "встреча",
+              "встречи",
+              "встречу",
+              "встрече",
+              "встречей",
+              "meeting",
+              "meetings",
+              "переговоры",
+              "переговоров",
+              "переговорах",
+              "переговорам",
+              "talks",
+              "negotiations",
+              "заявление",
+              "заявления",
+              "заявлением",
+              "заявлений",
+              "заявил",
+              "заявила",
+              "statement",
+              "statements",
+              "анонс",
+              "анонса",
+              "анонсом",
+              "announcement"
+            ],
+            [
+              "Ukraine",
+              "Ukrainian",
+              "Kyiv",
+              "Kiev",
+              "Zelensky",
+              "Zelenskiy",
+              "Zelenskyy",
+              "Umerov",
+              {
+                "kind": "regex",
+                "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bЗеленск[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bКиев[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "Trump",
+              {
+                "kind": "regex",
+                "pattern": "\\bТрамп[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "US",
+              "U.S.",
+              "США",
+              "IMOEX",
+              "Russian stocks",
+              "Russian equities",
+              "акции РФ",
+              "российские акции",
+              "российских акций",
+              "Мосбиржи",
+              "Russia-US",
+              "Russia–US",
+              "US-Russia",
+              "US–Russia",
+              "российско-американские",
+              "российско-американских"
+            ]
+          ],
+          [
+            [
+              "Кремль",
+              "Кремля",
+              "Кремле",
+              "Кремлю",
+              "Кремлем",
+              "Kremlin",
+              "Kremlin's"
+            ],
+            [
+              "анонс",
+              "анонса",
+              "анонсом",
+              "анонсы",
+              "заявление",
+              "заявления",
+              "заявлением",
+              "заявлений",
+              "заявил",
+              "заявила",
+              "объявил",
+              "объявили",
+              "объявление",
+              "объявления",
+              "сообщение",
+              "сообщения",
+              "прояснения",
+              "прояснение",
+              "прояснений",
+              "statement",
+              "statements",
+              "announcement",
+              "announcements",
+              "clarification",
+              "clarifications"
+            ],
+            [
+              "Ukraine",
+              {
+                "kind": "regex",
+                "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "Trump",
+              {
+                "kind": "regex",
+                "pattern": "\\bТрамп[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "US",
+              "United States",
+              "США",
+              "IMOEX",
+              "Russian stocks",
+              "Russian equities",
+              "Russian equity",
+              "акции РФ",
+              "российские акции",
+              "российских акций",
+              "Мосбиржи"
+            ]
+          ],
+          [
+            [
+              "переговоры",
+              "переговоров",
+              "переговорах",
+              "переговорам",
+              "перемирие",
+              "перемирия",
+              "перемирию",
+              "перемирием",
+              "прекращение огня",
+              "прекращения огня",
+              "прекращению огня",
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "talks",
+              "negotiations",
+              "встреча президентов",
+              "встречи президентов",
+              "встречу президентов",
+              "встрече президентов",
+              "встречей президентов",
+              "presidents' meeting",
+              "геополитической напряженности",
+              "геополитическая напряженность",
+              "geopolitical tension",
+              "geopolitical tensions"
+            ],
+            [
+              "Ukraine",
+              "Ukrainian",
+              "Kyiv",
+              "Kiev",
+              "Zelensky",
+              "Zelenskiy",
+              "Zelenskyy",
+              "Umerov",
+              {
+                "kind": "regex",
+                "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bЗеленск[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bКиев[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "IMOEX",
+              "Russian stocks",
+              "Russian equities",
+              "акции РФ",
+              "российские акции",
+              "российских акций",
+              "Мосбиржи",
+              "Russia-US",
+              "Russia–US",
+              "US-Russia",
+              "US–Russia",
+              "российско-американские",
+              "российско-американских"
+            ]
+          ],
+          [
+            [
+              "удар",
+              "удары",
+              "удара",
+              "ударов",
+              "налет",
+              "налеты",
+              "налета",
+              "налетов",
+              "дрон",
+              "дрона",
+              "дроны",
+              "дронов",
+              "дронами",
+              "drone",
+              "drones",
+              "drone strikes",
+              "атака",
+              "атаки",
+              "атак",
+              "атакам",
+              "теракт",
+              "теракты",
+              "теракта",
+              "взорван",
+              "взорвана",
+              "взорваны",
+              "взрыв",
+              "взрывы",
+              "обстрел",
+              "обстрелы",
+              "airstrikes",
+              "air strikes",
+              "attack",
+              "attacks"
+            ],
+            [
+              "России",
+              "Россию",
+              "Россией",
+              "Россия",
+              "РФ",
+              "российского",
+              "российской",
+              "российского рынка",
+              "российский",
+              "российских",
+              "российским",
+              "российскую",
+              "российскими",
+              "на территории РФ",
+              "Russian",
+              "Russia",
+              "Мосбиржи",
+              "IMOEX"
+            ]
+          ],
+          [
+            [
+              "соглашение по Украине",
+              "соглашения по Украине",
+              "соглашению по Украине",
+              "соглашением по Украине",
+              "сделка по Украине",
+              "сделку по Украине",
+              "сделке по Украине",
+              "сделкой по Украине",
+              "мирного соглашения",
+              "мирная сделка",
+              "мирный план",
+              "peace deal",
+              "peace agreement",
+              "peace plan",
+              "Ukraine deal",
+              "Ukraine settlement",
+              "ПИС ДИЛ",
+              "ПИС ДИЛЕ",
+              "пис дил",
+              "пис диле"
+            ],
+            [
+              "Ukraine",
+              "Ukrainian",
+              "Kyiv",
+              "Kiev",
+              "Zelensky",
+              "Zelenskiy",
+              "Zelenskyy",
+              "Umerov",
+              {
+                "kind": "regex",
+                "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bЗеленск[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bКиев[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "IMOEX",
+              "Russian stocks",
+              "Russian equities",
+              "акции РФ",
+              "российские акции",
+              "российских акций",
+              "Мосбиржи",
+              "Russia-US",
+              "Russia–US",
+              "US-Russia",
+              "US–Russia",
+              "российско-американские",
+              "российско-американских"
+            ]
+          ],
+          {
+            "include": [
+              [
+                "Putin",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bПутин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Trump",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bТрамп[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "summit",
+                "talks",
+                "negotiations",
+                "ceasefire",
+                "cease-fire",
+                "truce",
+                "meeting",
+                "call",
+                "settlement",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:саммит[а-яё]{0,6}|переговор[а-яё]{0,6}|перемири[а-яё]{0,6}|встреч[а-яё]{0,6}|звон[а-яё]{0,6})\\b",
+                  "field": "original"
+                },
+                "прекращение огня",
+                "прекращения огня",
+                "peace plan",
+                "peace deal",
+                "meet",
+                "met",
+                "разговор",
+                "разговора",
+                "разговору",
+                "разговором",
+                "созвон",
+                "созвона",
+                "phone call",
+                "phone conversation"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Putin",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bПутин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Alaska",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bАляск[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "summit",
+                "talks",
+                "negotiations",
+                "ceasefire",
+                "cease-fire",
+                "truce",
+                "meeting",
+                "call",
+                "settlement",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:саммит[а-яё]{0,6}|переговор[а-яё]{0,6}|перемири[а-яё]{0,6}|встреч[а-яё]{0,6}|звон[а-яё]{0,6})\\b",
+                  "field": "original"
+                },
+                "прекращение огня",
+                "прекращения огня",
+                "peace plan",
+                "peace deal"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Tomahawk",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bтомагавк[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Russia",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bросси[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "strike",
+                "strikes",
+                "attack",
+                "attacks",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:удар|атак|обстрел)[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "prisoner exchange",
+                "prisoner swap",
+                "prisoner-of-war exchanges",
+                "prisoner‑of‑war exchanges",
+                "prisoners of war",
+                "POW exchange",
+                "обмен пленными",
+                "обмена пленными",
+                "обмен военнопленными",
+                "возвращение пленных"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "meetings",
+                "agreement",
+                "соглашения",
+                "соглашение",
+                "достичь соглашения"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                "Ukrainian",
+                "Kyiv",
+                "Kiev",
+                "Zelensky",
+                "Zelenskiy",
+                "Zelenskyy",
+                "Umerov",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bЗеленск[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bКиев[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "talk",
+                "talks",
+                "negotiation",
+                "negotiations",
+                "meeting",
+                "meetings",
+                "meet",
+                "met",
+                "call",
+                "ceasefire",
+                "cease-fire",
+                "truce",
+                "peace",
+                "settlement",
+                "security guarantees",
+                "war",
+                "missile",
+                "missiles",
+                "troops",
+                "strike",
+                "strikes",
+                "attack",
+                "attacks",
+                "drone",
+                "drones",
+                "drone attack",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:урегулировани|переговор|перемири|встреч|звон|обстрел|удар|ракет|конфликт)[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Putin",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bПутин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "peace talks",
+                "peace efforts",
+                "truce",
+                "ceasefire",
+                "cease-fire",
+                "Easter truce",
+                "иммунитет",
+                "мирные переговоры"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Alaska",
+                "Аляске",
+                "Аляска",
+                "Аляски"
+              ],
+              [
+                "summit",
+                "саммит",
+                "саммита",
+                "саммите"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Дружба",
+                "Druzhba",
+                "Брянской области"
+              ],
+              [
+                "pipeline",
+                "нефтепровод",
+                "нефтепроводу",
+                "удар",
+                "attack",
+                "strike"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Россия",
+                "России",
+                "РФ"
+              ],
+              [
+                "Istanbul",
+                "Стамбуле",
+                "Стамбул"
+              ],
+              [
+                "talks",
+                "negotiations",
+                "переговоры",
+                "переговоров",
+                "переговорах"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Kremlin",
+                "Кремль",
+                "Кремля"
+              ],
+              [
+                "peace efforts",
+                "peace talks",
+                "ceasefire",
+                "cease-fire"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Kremlin",
+                "Кремль",
+                "Кремля"
+              ],
+              [
+                "US",
+                "U.S.",
+                "США"
+              ],
+              [
+                "meeting",
+                "meetings",
+                "встреча",
+                "встречи",
+                "встречу",
+                "переговоры",
+                "переговоров"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Crimea",
+                "Крым",
+                "Крыма"
+              ],
+              [
+                "peace talks",
+                "peace plan",
+                "settlement",
+                "мирные переговоры",
+                "мирного соглашения"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                "Ukrainian",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bUkraine[\\x27’]s\\b",
+                  "field": "original"
+                },
+                "Украиной",
+                "Украине",
+                "Украина",
+                "Зеленским",
+                "Зеленский"
+              ],
+              [
+                "memorandum",
+                "non-nuclear",
+                "nuclear weapons",
+                "поговорю",
+                "поговорит",
+                "поговорить"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Kremlin",
+                "Кремль",
+                "Кремля"
+              ],
+              [
+                "Trump",
+                "Трамп",
+                "Трампа",
+                "Трампу"
+              ],
+              [
+                "call",
+                "calls",
+                "phone conversation",
+                "разговор",
+                "разговора",
+                "звонок",
+                "созвон"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                "Украине",
+                "Украина",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?украин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "progress",
+                "прогресс",
+                "поставок оружия",
+                "поставки оружия",
+                "поставках оружия",
+                "военной помощи",
+                "arms supplies",
+                "arms deliveries"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine conflict",
+                "conflict in Ukraine",
+                "Ukraine war",
+                "war in Ukraine"
+              ]
+            ]
+          },
+          [
+            [
+              "российском рынке",
+              "российского рынка",
+              "российский рынок",
+              "индекс Мосбиржи",
+              "Мосбиржи",
+              "IMOEX",
+              "MOEX",
+              "РБК Инвестиции",
+              "акции РФ",
+              "российских акций",
+              "Russian market",
+              "Russian stocks",
+              "Russian equity",
+              "Russian equities",
+              "Russian equity shorts"
+            ],
+            [
+              "маржин-колл",
+              "маржин-коллы",
+              "маржин-колла",
+              "маржин-коллов",
+              "маржин-коллам",
+              "маржин-коллами",
+              "margin call",
+              "margin calls",
+              "шорт-позиций",
+              "шорт-позиции",
+              "шорт-позициям",
+              "шорт-позициях",
+              "шорт-позициями",
+              "short positions",
+              "short position"
+            ]
+          ],
+          {
+            "include": [
+              [
+                "LQDT",
+                "отток из кэша",
+                "оттока из кэша"
+              ],
+              [
+                "приток",
+                "притоки",
+                "притока",
+                "притоков",
+                "притоках",
+                "притокам",
+                "отток",
+                "оттока",
+                "оттоки",
+                "оттоков",
+                "оттоках",
+                "оттокам",
+                "всплеск",
+                "направлена",
+                "направлены",
+                "направляются",
+                "inflow",
+                "inflows",
+                "outflow",
+                "outflows",
+                "rotation",
+                "redirected"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "LQDT",
+                "фонды акций",
+                "фондах акций",
+                "в фонды акций",
+                "притоки в фонды",
+                "притоках в фонды",
+                "отток из кэша",
+                "оттока из кэша",
+                "фонд денежного рынка",
+                "денежного рынка",
+                "equity funds",
+                "equity fund",
+                "money market",
+                "money-market",
+                "фонды акций РФ"
+              ],
+              [
+                "приток",
+                "притоки",
+                "притока",
+                "притоков",
+                "притоках",
+                "притокам",
+                "отток",
+                "оттока",
+                "оттоки",
+                "оттоков",
+                "оттоках",
+                "оттокам",
+                "всплеск",
+                "направлена",
+                "направлены",
+                "направляются",
+                "inflow",
+                "inflows",
+                "outflow",
+                "outflows",
+                "rotation",
+                "redirected"
+              ],
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "IMOEX",
+                "Russian stocks",
+                "Russian equities",
+                "Russian equity",
+                "акции РФ",
+                "российские акции",
+                "российских акций",
+                "Мосбиржи"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cbr-easing-liquidity-rotation",
+        "name": "CBR easing expectations and cash-to-equity liquidity rotation",
+        "scope": "Russian equity index exposure; benchmark and window distinctions are retained in the mechanism.",
+        "subtopics": [
+          "rate peak passed, cut expectations",
+          "money-fund and deposit outflows",
+          "record inflows and trading volumes",
+          "inflation acceleration as offset"
+        ],
+        "mechanism": "Reports jointly link the advance to a perceived rate peak, lower bank deposit rates and cash rotation, alongside geopolitical and sanctions hopes. Another report records gains despite a hawkish meeting. Flow observations support context but do not isolate household or policy effects. Supporting path: Continued cut expectations and accelerating money-fund outflows feed persistent equity demand, record volumes and higher-highs. Opposing path: Inflation acceleration or hawkish CBR signalling that delays easing cools the rotation; experts linked the sub-3100 break partly to the worsening economic backdrop. Reversal: A hawkish surprise or inflation spike that kills cut expectations reverses the rotation toward cash; post-cut selling was alternatively attributed to receipt auto-conversion. Reaction strength: Material positive examples with shared attribution: IMOEX gained 4% alongside money-fund outflows despite a prior hawkish meeting, and 2.5% on a day with several supportive narratives. The December 11.8% return is earlier-period context; policy-specific sensitivity remains unmeasured.",
+        "positive_change": {
+          "scenario": "Continued cut expectations and accelerating money-fund outflows feed persistent equity demand, record volumes and higher-highs.",
+          "effect": "Potential equity support, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Inflation acceleration or hawkish CBR signalling that delays easing cools the rotation; experts linked the sub-3100 break partly to the worsening economic backdrop.",
+          "effect": "Potential equity pressure, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without a material change in the stated conditions, no additional directional signal is inferred.",
+        "ambiguity": "Channels and episodes can overlap; response and attribution limits remain in the mechanism.",
+        "evidence_limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Reaction-strength summary",
+            "reported_response": "Material positive examples with shared attribution: IMOEX gained 4% alongside money-fund outflows despite a prior hawkish meeting, and 2.5% on a day with several supportive narratives. The December 11.8% return is earlier-period context; policy-specific sensitivity remains unmeasured.",
+            "limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+            "evidence_ids": [
+              106975,
+              108640,
+              111559
+            ]
+          }
+        ],
+        "evidence_ids": [
+          106975,
+          108640,
+          111559
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "CBR",
+                "Bank of Russia",
+                "Central Bank of Russia",
+                "ЦБ РФ",
+                "Банк России",
+                "Банка России",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "Nabiullina",
+                "ЦБР"
+              ],
+              [
+                "cut",
+                "cuts",
+                "cutting",
+                "hike",
+                "hikes",
+                "raised",
+                "raises",
+                "hold",
+                "holds",
+                "kept",
+                "easing",
+                "tightening",
+                "guidance",
+                "forecast",
+                "rate decision",
+                "rate meeting",
+                "key-rate decision",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:снизи[а-яё]{0,6}|снижа[а-яё]{0,6}|снижен[а-яё]{0,6}|повыс[а-яё]{0,6}|повыш[а-яё]{0,6}|сохран[а-яё]{0,6}|смягч[а-яё]{0,6}|ужесточ[а-яё]{0,6})\\b",
+                  "field": "original"
+                },
+                "решение по ставке",
+                "заседание по ставке",
+                "денежно-кредитная политика",
+                "ДКП"
+              ],
+              [
+                "rate",
+                "rates",
+                "interest rate",
+                "interest rates",
+                "policy",
+                "monetary",
+                "easing",
+                "tightening",
+                "ДКП",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bстав[коч][а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bденежно-кредитн[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "IMOEX",
+                "Russian stocks",
+                "Russian equities",
+                "Russian equity",
+                "акции РФ",
+                "российские акции",
+                "российских акций",
+                "Мосбиржи"
+              ],
+              [
+                "easing prospects",
+                "rate-cut prospects",
+                "снижения ставки",
+                "снижение ставки",
+                "снижения ключевой ставки"
+              ],
+              [
+                "faded",
+                "prospects",
+                "ожидания",
+                "улетучились",
+                "перспективы"
+              ],
+              [
+                "CBR",
+                "Bank of Russia",
+                "ЦБ РФ",
+                "Банк России",
+                "ЦБР",
+                "Набиуллина",
+                "Набиуллиной"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CBR",
+                "Bank of Russia",
+                "ЦБ РФ",
+                "Банк России",
+                "Банка России",
+                "ЦБР",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "inflation",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bинфляци[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "ценовые ожидания",
+                "ценовых ожиданий"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sanctions-desensitization",
+        "name": "Sanctions desensitization and anticipation of relief",
+        "scope": "Russian equity index exposure; benchmark and window distinctions are retained in the mechanism.",
+        "subtopics": [
+          "EU 16th package counter-reaction",
+          "new EU/UK packages met with buying",
+          "Trump sanctions threat bought back",
+          "Western buying ahead of relief"
+        ],
+        "mechanism": "Reports record gains after new packages and recovery during uncertainty about US sanctions. One describes market isolation and alleged Western buying ahead of relief; these are reported narratives, not verified capital flows. A priced-in explanation is inferred, not established by the sign alone. Supporting path: Each new EU/UK package met with index gains and a stronger ruble reinforces the priced-in narrative and relief-anticipation buying. Opposing path: Genuinely restrictive measures could pressure prices; the source does not isolate what caused the initial morning loss. Reversal: Measures that materially block remaining flows, or confirmed harsh US sanctions, would turn the counterintuitive rally into risk-off selling. Reaction strength: Mixed-to-positive responses: IMOEX and RTSI each gained 0.5% after the EU package, while another report records recovery of morning losses during US-sanctions uncertainty. The same-news timing does not measure restrictions or relief sensitivity, and actual relief is unobserved.",
+        "positive_change": {
+          "scenario": "Each new EU/UK package met with index gains and a stronger ruble reinforces the priced-in narrative and relief-anticipation buying.",
+          "effect": "Potential equity support, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Genuinely restrictive measures could pressure prices; the source does not isolate what caused the initial morning loss.",
+          "effect": "Potential equity pressure, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without a material change in the stated conditions, no additional directional signal is inferred.",
+        "ambiguity": "Channels and episodes can overlap; response and attribution limits remain in the mechanism.",
+        "evidence_limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Reaction-strength summary",
+            "reported_response": "Mixed-to-positive responses: IMOEX and RTSI each gained 0.5% after the EU package, while another report records recovery of morning losses during US-sanctions uncertainty. The same-news timing does not measure restrictions or relief sensitivity, and actual relief is unobserved.",
+            "limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+            "evidence_ids": [
+              107723,
+              118196,
+              118909
+            ]
+          }
+        ],
+        "evidence_ids": [
+          107723,
+          118196,
+          118909
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "sanction",
+                "sanctions",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?санкци[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "IMOEX",
+                "Russian stocks",
+                "Russian equities",
+                "Russian equity",
+                "акции РФ",
+                "российские акции",
+                "российских акций",
+                "Мосбиржи",
+                "Gazprom",
+                "Газпром",
+                "Gazprom-owned"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sanctions against Russia",
+                "sanctions on Russia",
+                "санкции против России",
+                "санкций против России"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "frozen Russian assets",
+                "frozen Russian reserves",
+                "замороженных российских активов",
+                "замороженные российские активы"
+              ],
+              [
+                "EU",
+                "EC",
+                "ЕC",
+                "ЕК",
+                "Евросоюз",
+                "конфискация",
+                "конфискации",
+                "confiscation",
+                "Ukraine",
+                "Украине"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "confiscation",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?конфискаци[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "замороженным активам",
+                "замороженных активов",
+                "замороженные активы"
+              ],
+              [
+                "confiscation",
+                "конфискация",
+                "конфискации",
+                "решение",
+                "решения",
+                "решению",
+                "proposal",
+                "proposes",
+                "proposed",
+                "discusses",
+                "обсуждает",
+                "обсуждается",
+                "обсуждают",
+                "обсудят",
+                "судьба",
+                "судьбы",
+                "юридическое",
+                "закон",
+                "принимать",
+                "принять"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian energy",
+                "Russian gas",
+                "Russia energy",
+                "российского газа",
+                "российские энергоносители",
+                "энергоносителей из России",
+                "нефть и газ из РФ"
+              ],
+              [
+                "ban",
+                "prohibit",
+                "restrictions",
+                "запрет",
+                "запрета",
+                "запретить",
+                "ограничения",
+                "ограничений"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                "России"
+              ],
+              [
+                "shadow fleet",
+                "теневой флот",
+                "теневого флота"
+              ],
+              [
+                "investigating",
+                "investigation",
+                "inspection",
+                "detention",
+                "detained",
+                "задержание",
+                "расследование",
+                "задержан"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian oil",
+                "российскую нефть",
+                "российской нефти",
+                "нефти России",
+                "нефть у России"
+              ],
+              [
+                "Modi",
+                "Моди",
+                "Индии",
+                "India",
+                "China",
+                "Китая"
+              ],
+              [
+                "unaware",
+                "not aware",
+                "не подтвердил",
+                "не подтвердила",
+                "не подтверждает",
+                "consequences",
+                "последствиями",
+                "threatens",
+                "пригрозил",
+                "conversation"
+              ]
+            ]
+          },
+          [
+            [
+              "НДС",
+              "VAT",
+              "налог на добавленную стоимость",
+              "налога на добавленную стоимость"
+            ],
+            [
+              "повышение",
+              "повышения",
+              "повышением",
+              "повысить",
+              "повысят",
+              "рост",
+              "роста",
+              "обсуждается",
+              "обсуждают",
+              "обсуждает",
+              "рассматривается",
+              "discussed",
+              "discusses",
+              "discuss",
+              "hike",
+              "increase",
+              "increased",
+              "raised",
+              "raising",
+              "введен",
+              "введена",
+              "введут",
+              "ввести",
+              "отмена",
+              "отмену",
+              "отмены",
+              "льготы",
+              "льгот",
+              "освобождение",
+              "освобождения",
+              "снижение",
+              "снижения",
+              "возврат",
+              "вернуть",
+              "reduction",
+              "cut",
+              "exemption",
+              "withdrawal"
+            ],
+            [
+              "Russia",
+              "Russian",
+              "РФ",
+              {
+                "kind": "regex",
+                "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                "field": "original"
+              },
+              "IMOEX",
+              "Russian stocks",
+              "Russian equities",
+              "Russian equity",
+              "акции РФ",
+              "российские акции",
+              "российских акций",
+              "Мосбиржи"
+            ]
+          ],
+          {
+            "include": [
+              [
+                "российская нефть",
+                "российскую нефть",
+                "российской нефти",
+                "Russian oil"
+              ],
+              [
+                "ЕС",
+                "EU",
+                "Евросоюз"
+              ],
+              [
+                "ограничений",
+                "ограничения",
+                "исключена",
+                "исключение",
+                "exempt",
+                "excluded",
+                "exemption",
+                "restrictions"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oil-conditional-passthrough",
+        "name": "Oil price pass-through, conditional on market isolation",
+        "scope": "Russian equity index exposure; benchmark and window distinctions are retained in the mechanism.",
+        "subtopics": [
+          "oil rise as rally driver",
+          "weak oil in multi-day slides",
+          "isolation muting commodity drag"
+        ],
+        "mechanism": "Oil is listed as a rally driver when prices rise and as a drag in multi-day slides attributed to weak oil, yet the same reporting stresses market isolation - falling oil and weak global equities did not stop gains - so the pass-through is conditional and often overridden by domestic liquidity and geopolitics. Supporting path: Higher oil could support commodity-linked earnings, conditional on ruble, policy and geopolitical conditions. Opposing path: Weak oil can compound selling, while geopolitical or liquidity support can outweigh it. Reversal: A deep sustained oil slump alongside failed talks would compound selling; firm oil plus intact easing expectations removes the drag. Reaction strength: Present but never isolated: no oil-only move is quantified; a +2.5% day came despite falling oil, and a four-day slide was jointly attributed to weak oil and peace-deal disappointment.",
+        "positive_change": {
+          "scenario": "Higher oil could support commodity-linked earnings, conditional on ruble, policy and geopolitical conditions.",
+          "effect": "Potential equity support, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Weak oil can compound selling, while geopolitical or liquidity support can outweigh it.",
+          "effect": "Potential equity pressure, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without a material change in the stated conditions, no additional directional signal is inferred.",
+        "ambiguity": "Channels and episodes can overlap; response and attribution limits remain in the mechanism.",
+        "evidence_limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Reaction-strength summary",
+            "reported_response": "Present but never isolated: no oil-only move is quantified; a +2.5% day came despite falling oil, and a four-day slide was jointly attributed to weak oil and peace-deal disappointment.",
+            "limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+            "evidence_ids": [
+              116363,
+              108640,
+              103234
+            ]
+          }
+        ],
+        "evidence_ids": [
+          116363,
+          108640,
+          103234
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "oil price",
+                "oil prices",
+                "oil output",
+                "oil production",
+                "oil supply",
+                "oil supplies",
+                "oil inventories",
+                "oil inventory",
+                "oil demand",
+                "oil exports",
+                "oil rises",
+                "oil falls",
+                "oil jumps",
+                "oil steadies",
+                "oil stabilizes",
+                "oil rebounds",
+                "oil rebounded",
+                "oil stabilises",
+                "oil slips",
+                "oil slid",
+                "oil fell",
+                "oil rose",
+                "demand for oil",
+                "oil reserves",
+                "oil rig",
+                "oil and gas rig",
+                "oil-licensing",
+                "oil licensing",
+                "oil license",
+                "oil hits",
+                "oil spiking",
+                "oil recovers",
+                "oil recovered",
+                "oil supply glut"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "palm oil",
+                  "cooking oil",
+                  "food oil",
+                  "vegetable oil",
+                  "olive oil",
+                  "sunflower oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ],
+              [
+                [
+                  "palm oil",
+                  "crude palm oil",
+                  "cooking oil",
+                  "vegetable oil",
+                  "food oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "нефть",
+                "нефти",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#нефть\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "цены",
+                "цена",
+                "цен",
+                "слабой",
+                "слабая",
+                "давлением",
+                "давление",
+                "падение",
+                "падают",
+                "падали",
+                "снижение",
+                "подорожала",
+                "подешевела",
+                "растет",
+                "растёт",
+                "выросла",
+                "рост",
+                "запасы",
+                "запасов",
+                "добычи",
+                "экспорт",
+                "поставки",
+                "восстанавливается",
+                "восстановилась",
+                "резерв",
+                "резерва",
+                "пополнять",
+                "пополнение",
+                "бурить",
+                "бурение",
+                "скважин"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "palm oil",
+                  "cooking oil",
+                  "food oil",
+                  "vegetable oil",
+                  "olive oil",
+                  "sunflower oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ],
+              [
+                [
+                  "palm oil",
+                  "crude palm oil",
+                  "cooking oil",
+                  "vegetable oil",
+                  "food oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Brent crude",
+                "Brent oil",
+                "WTI crude",
+                "WTI oil",
+                "WTI futures",
+                "Brent futures",
+                "Urals crude",
+                "нефть Brent",
+                "нефти Brent",
+                "нефть Urals",
+                "нефтяных цен",
+                "petroleum futures"
+              ]
+            ],
+            "exclude": []
+          },
+          {
+            "include": [
+              [
+                "petroleum",
+                "crude oil",
+                "нефть",
+                "нефти",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#нефть\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "EIA",
+                "ОПЕК",
+                "OPEC",
+                "OPEC+",
+                "inventory",
+                "inventories",
+                "production",
+                "output",
+                "запасы",
+                "запасов",
+                "добычи"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "palm oil",
+                  "crude palm oil",
+                  "cooking oil",
+                  "vegetable oil",
+                  "food oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "crude"
+              ],
+              [
+                "output",
+                "production",
+                "cargo",
+                "premium",
+                "BBL",
+                "barrel",
+                "barrels"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "crude steel"
+                ]
+              ],
+              [
+                [
+                  "palm oil",
+                  "crude palm oil",
+                  "cooking oil",
+                  "vegetable oil",
+                  "food oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Strait of Hormuz",
+                "Hormuz Strait",
+                "Ормузского пролива",
+                "Ормузский пролив"
+              ],
+              [
+                "closure",
+                "close",
+                "closed",
+                "closing",
+                "blockade",
+                "закрытие",
+                "закрытия",
+                "перекрыть",
+                "перекрытия"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian oil",
+                "российскую нефть",
+                "российской нефти",
+                "нефть РФ",
+                "нефти РФ",
+                "нефть у России",
+                "нефти России",
+                "нефть и газ из РФ"
+              ],
+              [
+                "buy",
+                "buying",
+                "purchases",
+                "imports",
+                "exports",
+                "stop",
+                "ban",
+                "покупать",
+                "покупки",
+                "покупку",
+                "закупок",
+                "закупку",
+                "закупки",
+                "отказываться",
+                "прекратить",
+                "запрет",
+                "пошлин",
+                "пошлины",
+                "пошлин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Guyanese oil",
+                "Guyanese crude",
+                "гайанскую нефть",
+                "гайанской нефти"
+              ],
+              [
+                "buy",
+                "buys",
+                "купили",
+                "закупки",
+                "refiners",
+                "НПЗ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ruble",
+                "rouble"
+              ],
+              [
+                "strengthened",
+                "strengthens",
+                "strengthening",
+                "stronger",
+                "strong",
+                "weakened",
+                "weakening",
+                "weak",
+                "exchange rate",
+                "forecast",
+                "range"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "USD/RUB",
+                "USDRUB",
+                "RUB/USD",
+                "курс доллара",
+                "курс рубля",
+                "рубль остается",
+                "рубль остаётся",
+                "рубль укрепился",
+                "рубль укрепляется",
+                "рубль ослаб",
+                "рубль ослабел",
+                "укрепление рубля",
+                "ослабление рубля",
+                "укрепления рубля",
+                "ослабления рубля",
+                "сильный рубль",
+                "крепкий рубль"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "доллар",
+                "доллара"
+              ],
+              [
+                "диапазоне",
+                "диапазон",
+                "за доллар",
+                "укрепился",
+                "ослаб"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "за доллар"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CNYRUB",
+                "CNY/RUB",
+                "EURRUB",
+                "EUR/RUB",
+                "рублей за доллар",
+                "руб. за доллар",
+                "доллар на межбанке"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "продаже валютной выручки",
+                "продажи валютной выручки",
+                "продажу валютной выручки",
+                "mandatory FX sales",
+                "exporter FX conversion"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "crude oil"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "palm oil",
+                  "crude palm oil",
+                  "cooking oil",
+                  "vegetable oil",
+                  "food oil",
+                  "пальмовое масло",
+                  "растительное масло"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "receipt-autoconversion-overhang",
+        "name": "Depositary-receipt auto-conversion supply overhang (inferred)",
+        "scope": "Russian equity index exposure; benchmark and window distinctions are retained in the mechanism.",
+        "subtopics": [
+          "second conversion round after CBR cut",
+          "roughly one-month conversion window"
+        ],
+        "mechanism": "Some experts attribute post-rate-cut equity selling not to the cut but to the CBR launching a second round of depositary-receipt auto-conversion, a process of no more than a month, implying a technical supply overhang - an inferred bridge from qualitative attribution, not measured flows. Supporting path: Completion or absorption of saleable supply could remove technical pressure, if the conversion explanation is correct. Opposing path: Receipt conversion could add selling pressure, conditional on actual saleable supply and investor actions. Reversal: Completion of the round or evidence the supply has been absorbed removes the overhang. Reaction strength: Adverse, unmeasured and hedged: some experts linked post-cut broad-equity selling to the second auto-conversion round. Supply transmission is inferred; no actual flow or index-return magnitude is measured, and timing alone does not identify the cause.",
+        "positive_change": {
+          "scenario": "Completion or absorption of saleable supply could remove technical pressure, if the conversion explanation is correct.",
+          "effect": "Potential equity support, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Receipt conversion could add selling pressure, conditional on actual saleable supply and investor actions.",
+          "effect": "Potential equity pressure, conditional on the stated mechanism.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without a material change in the stated conditions, no additional directional signal is inferred.",
+        "ambiguity": "Channels and episodes can overlap; response and attribution limits remain in the mechanism.",
+        "evidence_limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+        "observed_strength": [
+          {
+            "event": "Reaction-strength summary",
+            "reported_response": "Adverse, unmeasured and hedged: some experts linked post-cut broad-equity selling to the second auto-conversion round. Supply transmission is inferred; no actual flow or index-return magnitude is measured, and timing alone does not identify the cause.",
+            "limits": "Source-reported benchmarks/windows and attribution limits apply; examples are not isolated causal sensitivities.",
+            "evidence_ids": [
+              120293
+            ]
+          }
+        ],
+        "evidence_ids": [
+          120293
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "РФ",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)#?росси[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "IMOEX",
+                "Russian stocks",
+                "Russian equities",
+                "Russian equity",
+                "акции РФ",
+                "российские акции",
+                "российских акций",
+                "Мосбиржи"
+              ],
+              [
+                "depositary receipt",
+                "depositary receipts",
+                "depository receipt",
+                "depository receipts",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bдепозитарн[а-яё]{0,6}\\s{1,2}распис[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "conversion",
+                "auto-conversion",
+                "autoconversion",
+                "converted",
+                "converting",
+                "convert",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:авто)?конверт[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "exchange",
+                "exchanges",
+                "exchanging",
+                "swap",
+                "swaps",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bобмен[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "frozen foreign securities",
+                "frozen securities",
+                "foreign securities",
+                "ИЦБ",
+                "замороженных иностранных ценных бумаг",
+                "замороженных ценных бумаг",
+                "иностранных ценных бумаг",
+                "замороженных бумаг"
+              ],
+              [
+                "Russian shares",
+                "Russian assets",
+                "type-C shares",
+                "type-C accounts",
+                "type C accounts",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bроссийск[а-яё]{0,6}\\s{1,2}(?:акци|актив)[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bтипа\\s{1,2}[СC]\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "обмен замороженных активов",
+                "обмена замороженных активов",
+                "обменом замороженных активов",
+                "frozen-asset swap",
+                "exchange of frozen assets"
+              ],
+              [
+                "Russian shares",
+                "Russian assets",
+                "type-C shares",
+                "type-C accounts",
+                "type C accounts",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bроссийск[а-яё]{0,6}\\s{1,2}(?:акци|актив)[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bтипа\\s{1,2}[СC]\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "type-C shares",
+                "type C shares",
+                "type-C accounts",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bсчет[а-яё]{0,6}\\s{1,2}типа\\s{1,2}[СC]\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "shares",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bакци[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "exchange",
+                "exchanges",
+                "exchanging",
+                "swap",
+                "swaps",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bобмен[а-яё]{0,6}\\b",
+                  "field": "original"
+                },
+                "conversion",
+                "auto-conversion",
+                "autoconversion",
+                "converted",
+                "converting",
+                "convert",
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:авто)?конверт[а-яё]{0,6}\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "частному обмену замороженными активами",
+                "частный обмен замороженными активами",
+                "обмена заблокированными активами",
+                "обмен заблокированными активами",
+                "private exchange of frozen assets"
+              ],
+              [
+                "брокеры",
+                "брокеров",
+                "brokers"
+              ],
+              [
+                "навес",
+                "рынке акций",
+                "share supply",
+                "equity overhang"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "частный обмен",
+                "частного обмена",
+                "частному обмену",
+                "private exchange"
+              ],
+              [
+                "активы",
+                "активами",
+                "бумаг",
+                "бумаги",
+                "securities",
+                "assets"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "обмен ицб",
+                "обмене ицб",
+                "обмена ицб",
+                "обмен ИЦБ",
+                "обмен на заблокированные активы",
+                "обмена на заблокированные активы"
+              ],
+              [
+                "Сбера",
+                "Сбер",
+                "Sber",
+                "акции",
+                "акций",
+                "shares"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "счетов «С»",
+                "счетов «C»",
+                "со счетов С",
+                "со счетов C"
+              ],
+              [
+                "обмену активами",
+                "обмена активами",
+                "asset exchange"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

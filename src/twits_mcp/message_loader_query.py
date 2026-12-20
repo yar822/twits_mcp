@@ -10,7 +10,8 @@ import json
 from pathlib import Path
 import sqlite3
 
-from .message_loader import VERSION as LOADER_VERSION, _instant, _ready, _sha
+from .message_loader import VERSION as LEGACY_LOADER_VERSION
+from .message_loader_v2 import VERSION as LOADER_VERSION, _instant, _ready, _sha
 
 
 def count_duplicate_links(connection, channel_id, identity, message_ids, *,
@@ -18,6 +19,9 @@ def count_duplicate_links(connection, channel_id, identity, message_ids, *,
     """Count saved links for the supplied originals in one accepted build."""
     if not message_ids:
         return {}
+    state = connection.execute('SELECT policy_json FROM message_duplicate_filter_state WHERE channel_id=?', (channel_id,)).fetchone()
+    if state and json.loads(state[0]).get('name') == 'markettwits-content-only-v1':
+        return {mid: None for mid in message_ids}
     connection.create_function('publication_utc', 1, lambda value: _instant(value).isoformat(timespec='microseconds'))
     counts = {}
     for offset in range(0, len(message_ids), 500):
@@ -40,8 +44,21 @@ def count_duplicate_links(connection, channel_id, identity, message_ids, *,
     return counts
 
 
+def filter_metadata(c, channel_id, identity, raw_matches, total, digest_skips, duplicate_skips):
+    """One reporting contract for original and normalized MCP query engines."""
+    policy=json.loads(c.execute('SELECT policy_json FROM message_duplicate_filter_state WHERE channel_id=?',(channel_id,)).fetchone()[0])
+    content_only=policy.get('name')=='markettwits-content-only-v1'
+    metadata={**identity,'loader_version':LOADER_VERSION if content_only else LEGACY_LOADER_VERSION,'digest_policy':policy['digest_filter'],
+        'scorer':policy['scorer'],'threshold_percent':None if content_only else policy['threshold']*100,'window_minutes':policy['window_minutes'],
+        'counts':{'raw_matches':raw_matches,'eligible_matches':total,'digest_excluded':digest_skips,'duplicate_excluded':duplicate_skips}}
+    if content_only:
+        metadata.update(content_policy=policy['content_filter'],deduplication_enabled=False,duplicate_count_status='disabled')
+        metadata['counts'].update(content_excluded=digest_skips,digest_excluded=0)
+    return metadata
+
+
 def query_messages(database, *, channel_id, start, end, query='', limit=1000,
-                   before=None, expected_filter=None, as_of=None):
+                   before=None, expected_filter=None, as_of=None, _text_match=None):
     begin,finish=_instant(start),_instant(end)
     if begin>finish or type(limit)is not int or limit<1:raise ValueError('Invalid filtered query range/limit')
     low=(begin.date()-timedelta(days=1)).isoformat()
@@ -71,7 +88,9 @@ def query_messages(database, *, channel_id, start, end, query='', limit=1000,
             if (_sha(row['message'].encode())!=row['input_hash'] or row['message_datetime']!=row['input_datetime']
                 or any(row[k]!=identity[k]for k in ('policy_hash','build_id'))):
                 raise ValueError('Stale message/filter identity; reconcile filtering before reading headlines')
-            if folded and folded not in row['message'].casefold():continue
+            if _text_match is not None:
+                if not _text_match(row):continue
+            elif folded and folded not in row['message'].casefold():continue
             raw_matches+=1
             if row['skip_processing']:
                 if row['digest_decision']=='skip':digest_skips+=1
@@ -84,10 +103,7 @@ def query_messages(database, *, channel_id, start, end, query='', limit=1000,
         identity['result_sha256']=fingerprint.hexdigest()
         if expected_filter is not None and (any(expected_filter.get(k)!=v for k,v in identity.items())or expected_filter.get('limit')!=limit):
             raise ValueError('Filtered results or policy changed; restart pagination with a fresh query')
-        policy=json.loads(c.execute('SELECT policy_json FROM message_duplicate_filter_state WHERE channel_id=?',(channel_id,)).fetchone()[0])
-        metadata={**identity,'loader_version':LOADER_VERSION,'digest_policy':policy['digest_filter'],
-            'scorer':policy['scorer'],'threshold_percent':policy['threshold']*100,'window_minutes':policy['window_minutes'],
-            'counts':{'raw_matches':raw_matches,'eligible_matches':total,'digest_excluded':digest_skips,'duplicate_excluded':duplicate_skips}}
+        metadata=filter_metadata(c,channel_id,identity,raw_matches,total,digest_skips,duplicate_skips)
         rows = page[:limit]
         duplicate_counts = count_duplicate_links(
             c, channel_id, identity, [row['message_id'] for row in rows], as_of=as_of,

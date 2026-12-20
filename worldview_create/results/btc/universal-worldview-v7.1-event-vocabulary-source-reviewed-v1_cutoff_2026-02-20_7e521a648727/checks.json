@@ -1,0 +1,208 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 50,
+  "word_budgets": [
+    {
+      "id": "etf-institutional-flows",
+      "name": "Institutional spot-ETF flows and access cycle",
+      "narrative_words": 300,
+      "observed_strength_words": 132,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "corporate-treasury-demand",
+      "name": "Corporate treasury accumulation and financing constraints",
+      "narrative_words": 309,
+      "observed_strength_words": 152,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "fed-rates-macro",
+      "name": "Fed policy expectations, data and dollar",
+      "narrative_words": 299,
+      "observed_strength_words": 128,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "trade-war-tariff-shock",
+      "name": "US-China trade escalation shock",
+      "narrative_words": 395,
+      "observed_strength_words": 116,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "risk-sentiment-haven",
+      "name": "Risk sentiment and BTC haven-versus-beta role",
+      "narrative_words": 410,
+      "observed_strength_words": 184,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "leverage-liquidation-amplifier",
+      "name": "Liquidation and deleveraging amplifier",
+      "narrative_words": 380,
+      "observed_strength_words": 116,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "whale-lth-supply",
+      "name": "Whale and long-term-holder supply behavior",
+      "narrative_words": 270,
+      "observed_strength_words": 110,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "miner-revenue-selling",
+      "name": "Miner revenue stress and selling",
+      "narrative_words": 273,
+      "observed_strength_words": 73,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "government-btc-holdings",
+      "name": "Government holdings, seizures and reserve policy",
+      "narrative_words": 316,
+      "observed_strength_words": 133,
+      "over180": true,
+      "evidence_limits_words": 16
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "btc_etf_flows",
+          "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+          "expected_match": true,
+          "event_class": "btc_etf_flows",
+          "matched_topics": [
+            {
+              "id": "etf-institutional-flows",
+              "name": "Institutional spot-ETF flows and access cycle"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "btc_etf_decision",
+          "text": "SEC APPROVES SPOT BITCOIN ETF",
+          "expected_match": true,
+          "event_class": "btc_etf_decision",
+          "matched_topics": [
+            {
+              "id": "etf-institutional-flows",
+              "name": "Institutional spot-ETF flows and access cycle"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "fed_upstream",
+          "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+          "expected_match": true,
+          "event_class": "fed_upstream",
+          "matched_topics": [
+            {
+              "id": "fed-rates-macro",
+              "name": "Fed policy expectations, data and dollar"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "company_rate_negative",
+          "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+          "expected_match": false,
+          "event_class": "company_rate_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gold_fund_negative",
+          "text": "GOLD ETFS RECEIVE NET INFLOWS",
+          "expected_match": false,
+          "event_class": "gold_fund_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "not_run": 0,
+      "total": 5
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "fomc_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+          "expected_match": true,
+          "event_class": "fomc_guidance",
+          "matched_topics": [
+            {
+              "id": "fed-rates-macro",
+              "name": "Fed policy expectations, data and dollar"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gbtc_outflows",
+          "text": "GBTC REPORTS NET OUTFLOWS",
+          "expected_match": true,
+          "event_class": "gbtc_outflows",
+          "matched_topics": [
+            {
+              "id": "etf-institutional-flows",
+              "name": "Institutional spot-ETF flows and access cycle"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "issuer_without_btc",
+          "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+          "expected_match": false,
+          "event_class": "issuer_without_btc",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "unrelated_tech",
+          "text": "A SCHOOL INTRODUCES AN AI COURSE",
+          "expected_match": false,
+          "event_class": "unrelated_tech",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "0e52efccd66d11f52777c5c98cf2dfdaffdf153266c9a900ad3546d5e25f76a1",
+  "suite_sha256": "ccaf407b6d564dcde2a2c82711475f08bdbf9354187c8901f13db929c52f6334"
+}

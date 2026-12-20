@@ -1,0 +1,140 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 41,
+  "word_budgets": [
+    {
+      "id": "exporter-fx-supply-conversion",
+      "name": "Exporter FX-revenue conversion supply",
+      "narrative_words": 636,
+      "observed_strength_words": 201,
+      "over180": true,
+      "evidence_limits_words": 27
+    },
+    {
+      "id": "import-fx-demand",
+      "name": "Import-driven FX demand",
+      "narrative_words": 192,
+      "observed_strength_words": 87,
+      "over180": true,
+      "evidence_limits_words": 21
+    },
+    {
+      "id": "budget-rule-fx-operations",
+      "name": "Budget-rule FX operations (Minfin/CBR CNY sales)",
+      "narrative_words": 257,
+      "observed_strength_words": 113,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "cny-liquidity-shortage",
+      "name": "CNY liquidity shortage (CNYRUB)",
+      "narrative_words": 511,
+      "observed_strength_words": 122,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "exit-deal-fx-purchases",
+      "name": "Exit-deal FX purchases",
+      "narrative_words": 219,
+      "observed_strength_words": 105,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "household-fx-demand",
+      "name": "Household FX demand and deposit conversion",
+      "narrative_words": 349,
+      "observed_strength_words": 103,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "speculation-microstructure",
+      "name": "Speculation and futures microstructure amplification",
+      "narrative_words": 187,
+      "observed_strength_words": 72,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "global-usd-strength",
+      "name": "External USD strength (dollar leg)",
+      "narrative_words": 152,
+      "observed_strength_words": 22,
+      "over180": false,
+      "evidence_limits_words": 12
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "budget-rule-fx-operations",
+              "name": "Budget-rule FX operations (Minfin/CBR CNY sales)"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "exporter-fx-supply-conversion",
+              "name": "Exporter FX-revenue conversion supply"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "a47f09c26efc67447ac84a9f3083dfde528d8c088ad82f8775ee03b92a9de6ea",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

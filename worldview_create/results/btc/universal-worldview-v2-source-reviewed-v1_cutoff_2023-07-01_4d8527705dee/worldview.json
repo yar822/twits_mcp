@@ -1,0 +1,691 @@
+{
+  "version": "universal-worldview-v2-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v2",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2023-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T16:42:00.765966+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.0-universal-profile",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "1a4ad399238e65b564a0dab3ef495484c90b8f178e69f8aad1f1477abd81bb6f",
+  "grouping_review": {
+    "audit_sha256": "7092457ed445ad6d73109397056181aa7e06f9c3f92e7ed6d827315c5ad2e6f2",
+    "review_sha256": "7a2d6b3e3b4bf0095f015b731d31878c112e5783fa6a8e7b0bb3fd99adbbb917"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_universal_v2_glm_max_series_20261203_v1\\runs\\2023-07-01",
+    "protocol_sha256": "3b664e20f41755e2a71c3c25754eb02c41e51587551b7c7b31ff9f0b041d8c59",
+    "raw_refinement_sha256": "86cd7055c96982f6d03bbbc0978b38d2b4afc6c9b2bb9158f0d177e0b926f0e0",
+    "raw_audit_sha256": "7092457ed445ad6d73109397056181aa7e06f9c3f92e7ed6d827315c5ad2e6f2",
+    "refinement_subdirectory": "clean_scope_v1",
+    "review_spec_sha256": "5a64f62de028a8ec8b73a4e3f32e0943454869964935cd305f357d8b4882af17",
+    "acceptance_component": "universal-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "76e32f95ddde19ff6c113c823c7ea5c5197a0faa296447457feee3fd2a4ab234",
+    "source_identity_map_sha256": "24faf32f6cf2959be76a303e4de1eabee97a9fb4e1d1519226f55db1d5eae94a"
+  },
+  "result": {
+    "summary": "BTCUSD mechanisms with attributed responses: US enforcement suits against venues (sharp drops); spot ETF filing expectations (+1.7% on Fidelity news); traditional bank distress distrust bid; crypto infrastructure stress; macro policy round trip; on chain usage support. Accumulation, disposals, positioning and product launches lack attributed responses.",
+    "topics": [
+      {
+        "id": "us-crypto-enforcement-venue-risk",
+        "name": "US enforcement suits on crypto venues",
+        "scope": "BTCUSD spot; US enforcement against crypto venues; exchange equities are context.",
+        "subtopics": [
+          "SEC suits vs Binance, Coinbase",
+          "earlier SEC notice resilience",
+          "low volatility aftermath",
+          "CFTC commodity context"
+        ],
+        "mechanism": "US enforcement against a major venue raises access and operations risk, prompting BTC selling. On the SEC Binance suit, BTC fell over 5%, a 10 week low; next day's Coinbase suit: BTC fell as much as 1.5% to $25,350, last down 0.5% at $25,610; separate marks, not additive. Suits target venue conduct, not the protocol. During an earlier SEC notice, BTC held up better than the exchange stock; post suit volatility hit historic lows, then quiet. CFTC commodity framing could soften pressure; escalation extends it. Reaction strength: negative on escalation; a fall of over 5% (Binance), as much as -1.5% intraday and -0.5% last (Coinbase); quiet aftermath.",
+        "positive_change": {
+          "scenario": "Suits settled, narrowed, or friendlier signals",
+          "effect": "Access risk relief for BTC",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "New or escalated suits or freezes",
+          "effect": "BTC sells off sharply",
+          "basis": "supported"
+        },
+        "business_as_usual": "Suits pending; post suit calm is quiet, not a closed channel.",
+        "ambiguity": "Headline attribution; venue versus market effects not split; CFTC view may offset.",
+        "evidence_limits": "Headline attribution, USD spot; earlier episode relative only; volatility is a state.",
+        "observed_strength": [
+          {
+            "event": "SEC sues Binance",
+            "reported_response": "BTC down over 5%, to a 10 week low, after the suit",
+            "limits": "headline attribution; intraday; USD spot",
+            "evidence_ids": [
+              45907,
+              45887
+            ]
+          },
+          {
+            "event": "SEC sues Coinbase (following day)",
+            "reported_response": "BTC dropped as much as 1.5% to $25,350, lowest since mid March; last down 0.5% at $25,610",
+            "limits": "last mark; partial intraday recovery; separate from Binance move, marks not additive",
+            "evidence_ids": [
+              46155,
+              46142
+            ]
+          },
+          {
+            "event": "Earlier SEC notice period",
+            "reported_response": "BTC and ETH held up better than Coinbase stock",
+            "limits": "relative comparison only; equity is not a BTC return",
+            "evidence_ids": [
+              24030
+            ]
+          },
+          {
+            "event": "Digestion after SEC actions",
+            "reported_response": "BTC volatility at historic lows as market digested latest SEC actions",
+            "limits": "volatility state, not a directional return",
+            "evidence_ids": [
+              47341
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "sec sues",
+              "sec sued",
+              "sues binance",
+              "sues coinbase",
+              "sec lawsuit",
+              "sec lawsuits",
+              "binance lawsuit",
+              "coinbase lawsuit",
+              "sec notice",
+              "sec charges",
+              "sec action",
+              "enforcement action",
+              "regulatory lawsuit",
+              "cftc orders",
+              "are commodities",
+              "commodity classification",
+              "исп против binance",
+              "иск sec",
+              "sec подала в суд",
+              "иск против binance",
+              "иск против coinbase",
+              "иск к binance",
+              "иск к coinbase",
+              "иск к криптобирже",
+              "предписание cftc"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "binance",
+              "coinbase",
+              "биткоин",
+              "крипто",
+              "криптовалют"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          45907,
+          46155,
+          47341
+        ]
+      },
+      {
+        "id": "spot-btc-etf-filing-expectations",
+        "name": "Spot Bitcoin ETF filing expectations",
+        "scope": "BTCUSD spot; US spot Bitcoin ETF filings and approval expectations.",
+        "subtopics": [
+          "BlackRock filing",
+          "Fidelity refiling",
+          "issuer wave: Invesco, WisdomTree",
+          "approval path detail",
+          "Grayscale ruling anticipation",
+          "SEC pushback"
+        ],
+        "mechanism": "Credible spot Bitcoin ETF filings reprice expected institutional access; anticipated approval can lift BTC before any launch. On Fidelity spot ETF news, BTC rose, last up 1.7% at $30,801; BlackRock's filing and the wider issuer wave carried no reported moves. Filings are proposals, not purchases; realized flows and ETF share volumes are not BTC returns. Contrary path: the SEC reportedly called the filings inadequate; approval was not expected soon, which can cap or reverse the bid. Reaction strength: positive on filing and approval expectation news; +1.7% last (Fidelity); other steps unmeasured.",
+        "positive_change": {
+          "scenario": "Credible filings, refilings, or approval expectation news",
+          "effect": "BTC rises on expected spot access",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "SEC calls filings inadequate, delays, or denies",
+          "effect": "Access bid capped or reversed",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Filing and review queue active; no launch, approval, or realized flows.",
+        "ambiguity": "One attributed rise; filings are proposals; pushback versus approval speculation unresolved.",
+        "evidence_limits": "One quantified move; most filing steps lack price text; pushback unmeasured; no realized flows.",
+        "observed_strength": [
+          {
+            "event": "Fidelity spot ETF news",
+            "reported_response": "BTC rose, last up 1.7% at $30,801",
+            "limits": "single attributed move in window; last mark; filing is not approval",
+            "evidence_ids": [
+              51950
+            ]
+          },
+          {
+            "event": "BlackRock filing and issuer wave; Fidelity refiling",
+            "reported_response": "no direct BTC price response reported in supplied texts",
+            "limits": "filings and speculation only",
+            "evidence_ids": [
+              49255,
+              50443,
+              52428
+            ]
+          },
+          {
+            "event": "SEC reportedly calls filings inadequate; approval not expected soon",
+            "reported_response": "no direct BTC price response reported",
+            "limits": "contrary signal; unmeasured",
+            "evidence_ids": [
+              52540,
+              43516
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "spot bitcoin etf",
+              "spot bitcoin etfs",
+              "bitcoin etf",
+              "bitcoin etfs",
+              "btc etf",
+              "btc etfs",
+              "spot btc etf",
+              "spot btc etfs",
+              "spot bitcoin",
+              "bitcoin trust",
+              "спотовый биткоин-etf",
+              "биткоин-etf",
+              "etf на биткоин",
+              "фонд на биткоин"
+            ]
+          ],
+          [
+            [
+              "blackrock files",
+              "fidelity files",
+              "fidelity refiles",
+              "refiling",
+              "refiles",
+              "files for spot",
+              "etf filing",
+              "etf filings",
+              "etf news",
+              "etf bid",
+              "etf application",
+              "grayscale",
+              "invesco",
+              "wisdomtree",
+              "bitwise",
+              "hashdex",
+              "vaneck",
+              "ishares",
+              "blackrock подала",
+              "fidelity подала",
+              "заявка на etf",
+              "заявление на etf"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "биткоин"
+            ]
+          ],
+          [
+            [
+              "etf inflows",
+              "etf outflows",
+              "net inflows",
+              "net outflows",
+              "etf flows",
+              "etf volumes",
+              "etf aum"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "биткоин"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          51950,
+          49255,
+          52540
+        ]
+      },
+      {
+        "id": "traditional-banking-distress-bid",
+        "name": "Traditional bank distress distrust bid",
+        "scope": "BTCUSD spot; distress at traditional, non crypto serving banks and trust in the banking sector.",
+        "subtopics": [
+          "regional bank crash with BTC surge",
+          "distrust narrative; BTC leads Ether",
+          "First Republic failure volatility"
+        ],
+        "mechanism": "Traditional bank failures can erode deposit and banking trust, raising allocation to perceived alternatives like BTC. While bank stocks crashed, BTC was reported surging, and kept leading Ether as stated distrust grew. The confidence/allocation link is inferred from the reported narrative, not measured flows. Around failing First Republic, BTC showed volatility, direction unreported; haven bidding versus risk off is conditional. Distress at crypto serving institutions instead hit BTC negatively; hawkish policy can offset the bid; banking stabilization could weaken it (inferred reversal). Reaction strength: positive during traditional bank distress; surge unmeasured; Ether leadership relative; First Republic volatility, direction unreported.",
+        "positive_change": {
+          "scenario": "Traditional bank failures or deposit flight deepen distrust",
+          "effect": "BTC bid higher, leading crypto",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Banking stabilization or restored confidence",
+          "effect": "Alternative store bid fades",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Stress episodes recurred; distrust narrative persisted while it lasted.",
+        "ambiguity": "Sign flips by distressed sector; haven bid versus risk off undecomposed; leadership is relative, not an isolated premium.",
+        "evidence_limits": "Co movement and narrative attribution; no magnitudes; volatility observation lacks direction.",
+        "observed_strength": [
+          {
+            "event": "Bank stocks crash (regional bank stress)",
+            "reported_response": "BTC surging while bank stocks crashed",
+            "limits": "co movement framing; no magnitude",
+            "evidence_ids": [
+              19948
+            ]
+          },
+          {
+            "event": "Distrust narrative period",
+            "reported_response": "BTC continued to lead Ether as distrust in traditional banking grew",
+            "limits": "relative leadership; not an absolute BTC return",
+            "evidence_ids": [
+              21159
+            ]
+          },
+          {
+            "event": "First Republic failure news",
+            "reported_response": "BTC volatility on the news; direction not stated",
+            "limits": "analysis framing; volatility, not a return",
+            "evidence_ids": [
+              34538
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "bank stocks",
+              "banks are crashing",
+              "banking crisis",
+              "banking sector",
+              "regional bank",
+              "first republic",
+              "bank failure",
+              "bank failures",
+              "bank crash",
+              "deposit flight",
+              "банковский сектор",
+              "банки рушатся",
+              "банковский кризис",
+              "кризис в банковском секторе",
+              "падение акций банков"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "биткоин",
+              "крипто"
+            ]
+          ],
+          [
+            [
+              "first republic fails",
+              "failing bank",
+              "failing first republic",
+              "банкротство регионального банка",
+              "банкротство банка"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          19948,
+          21159,
+          34538
+        ]
+      },
+      {
+        "id": "crypto-sector-infrastructure-stress",
+        "name": "Crypto sector infrastructure stress",
+        "scope": "BTCUSD spot; distress at crypto sector institutions: crypto serving banks, insolvent exchanges, conglomerates.",
+        "subtopics": [
+          "Silvergate wind down fallout",
+          "FTX insolvency shortfall",
+          "DCG sale consideration",
+          "estate and trust actions"
+        ],
+        "mechanism": "Distress at crypto sector institutions damages plumbing and confidence; USD rails shrink and risk off spreads. Amid the Silvergate fallout, BTC slid with the wider crypto market. Unattributed context: FTX reportedly owed customers $1.6B in BTC against $1M held; DCG considered portfolio sales; forced sales can add overhang, but no BTC moves were attributed. Distinct from traditional bank failures, which can bid BTC up; the reported cases differ by distressed sector; this does not fix a future price sign. Orderly resolution or restored rails could contain spillover. Reaction strength: negative on crypto infrastructure distress; Silvergate slide unmeasured, market wide.",
+        "positive_change": {
+          "scenario": "Orderly resolution, restored rails, contained spillover",
+          "effect": "Selling pressure eases; possible relief",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Crypto serving bank wind down or insolvency revelations",
+          "effect": "BTC slides with wider crypto",
+          "basis": "supported"
+        },
+        "business_as_usual": "Post fallout conditions persist; firms adapt rails, estates pursue claims; channel remains active.",
+        "ambiguity": "One attributed episode; sign flips by sector; related reports unattributed.",
+        "evidence_limits": "Single qualitative episode; market wide co movement; size unmeasured; related reports unattributed.",
+        "observed_strength": [
+          {
+            "event": "Silvergate fallout",
+            "reported_response": "BTC slid with wider crypto markets amid the fallout",
+            "limits": "market wide co movement; no size",
+            "evidence_ids": [
+              17183
+            ]
+          },
+          {
+            "event": "FTX balance sheet revelations; DCG sale consideration; estate actions",
+            "reported_response": "FTX reportedly owed customers $1.6B in BTC against $1M held; DCG considering portfolio sales; no BTC price response attributed",
+            "limits": "unattributed context within the same stress family",
+            "evidence_ids": [
+              17960,
+              3088,
+              17790
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "silvergate",
+              "silvergate fallout",
+              "ftx",
+              "ftx debtors",
+              "ftx balance sheet",
+              "dcg",
+              "digital currency group",
+              "crypto bank",
+              "crypto serving bank",
+              "криптобанк",
+              "последствия silvergate"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "биткоин",
+              "крипто"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          17183,
+          17960,
+          3088
+        ]
+      },
+      {
+        "id": "macro-financial-conditions",
+        "name": "Macro financing conditions",
+        "scope": "BTCUSD spot; US monetary rhetoric and macro data affecting financing conditions and risk appetite.",
+        "subtopics": [
+          "hawkish Fed rhetoric round trip",
+          "payrolls and debt ceiling digestion"
+        ],
+        "mechanism": "Monetary and macro fiscal news reaches BTC through financing conditions and risk appetite, with no fixed beta. On hawkish Fed talk, BTC slid then regained the losses: the initial decline is consistent with tighter-rate pressure (inferred), but the cause of the recovery is unreported. Later, BTC held $27K while the market digested a jobs report and debt ceiling deal, a quiet level, not an inactive channel. Dovish shifts ease the negative leg; macro stress could raise alternative-store demand (inferred competing path, not an observed recovery explanation). Reaction strength: mixed, transient; slide then recovery unmeasured; steady $27K level, not a return.",
+        "positive_change": {
+          "scenario": "Dovish shift or macro stress raising alternative store demand",
+          "effect": "Offset or recovery (seen once)",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Hawkish surprises tighten financing, dampen risk appetite",
+          "effect": "Initial downward pressure on BTC",
+          "basis": "supported"
+        },
+        "business_as_usual": "Fed path and data flow continuously; quiet outcomes possible.",
+        "ambiguity": "Sign conditional; recovery driver unattributed; no stable risk asset or haven label.",
+        "evidence_limits": "One round trip, unmeasured; one quiet level; no sensitivities established.",
+        "observed_strength": [
+          {
+            "event": "Hawkish Fed talk",
+            "reported_response": "BTC slid, then regained the losses",
+            "limits": "round trip; unmeasured; window unspecified",
+            "evidence_ids": [
+              18150
+            ]
+          },
+          {
+            "event": "May jobs report and debt ceiling deal",
+            "reported_response": "BTC held on to $27K while digesting both",
+            "limits": "quiet level; not a return",
+            "evidence_ids": [
+              45411
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "fed",
+              "federal reserve",
+              "fomc",
+              "hawkish fed",
+              "dovish fed",
+              "fed talk",
+              "rate hike",
+              "rate hikes",
+              "rate cut",
+              "rate cuts",
+              "rate path",
+              "interest rate",
+              "interest rates",
+              "basis points",
+              "jobs report",
+              "payrolls",
+              "nonfarm",
+              "debt ceiling",
+              "cpi",
+              "inflation",
+              "macroeconomic",
+              "федрезерв",
+              "фрс",
+              "федеральная резервная система",
+              "повышение ставки",
+              "понижение ставки",
+              "ставка федрезерва",
+              "ключевая ставка",
+              "отчёт по занятости",
+              "нонфарм",
+              "потолок долга",
+              "инфляция"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          18150,
+          45411
+        ]
+      },
+      {
+        "id": "onchain-network-activity",
+        "name": "Bitcoin on chain activity",
+        "scope": "BTCUSD spot; Bitcoin network usage and throughput (transactions, addresses, mempool) and withdrawal operations.",
+        "subtopics": [
+          "transaction and address growth",
+          "year high activity",
+          "mempool congestion; Binance withdrawal suspension and resumption"
+        ],
+        "mechanism": "Network usage growth could support a fundamental demand case (inferred): a BTC rally was mapped to a 'very healthy uptick' in transaction counts and new addresses; activity hit a year high. The link is a reported mapping of usage to price strength, not verified causation. At capacity, the same activity becomes congestion: mempool backlogs led a major exchange to suspend, then resume BTC withdrawals; congestion does not establish insolvency; settlement friction could amplify stress, though no price response was reported. Falling usage weakens support; resolved congestion removes friction. Reaction strength: positive rally/usage mapping reported, with unmeasured size and unestablished causal contribution; year high activity and congestion without price responses.",
+        "positive_change": {
+          "scenario": "Rising transactions, new addresses, year high activity",
+          "effect": "Fundamental demand support",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Usage fades, or congestion suspends withdrawals",
+          "effect": "Support weakens; friction may amplify stress",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Usage elevated, congestion recurring, exchanges adapting; no unchanged price assumption.",
+        "ambiguity": "Usage price link is a reported mapping; congestion price effect unobserved.",
+        "evidence_limits": "Qualitative mapping; no magnitudes; congestion episode without price response.",
+        "observed_strength": [
+          {
+            "event": "Rally period",
+            "reported_response": "BTC rally mapped to 'very healthy uptick' in transaction counts and new addresses",
+            "limits": "qualitative mapping; no magnitudes",
+            "evidence_ids": [
+              23109
+            ]
+          },
+          {
+            "event": "Network activity highest in a year",
+            "reported_response": "activity level reported; no BTC price response reported",
+            "limits": "state observation",
+            "evidence_ids": [
+              31326
+            ]
+          },
+          {
+            "event": "Mempool congestion; Binance BTC withdrawal suspension and resumption",
+            "reported_response": "withdrawals suspended, then resumed; all pending transactions processed; no BTC price response reported",
+            "limits": "operational episode; congestion, not insolvency; unmeasured market effect",
+            "evidence_ids": [
+              36796,
+              36906,
+              36965
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "on-chain",
+              "onchain",
+              "network activity",
+              "transaction count",
+              "transaction counts",
+              "new addresses",
+              "active addresses",
+              "mempool",
+              "congestion",
+              "btc withdrawals",
+              "btc withdrawal",
+              "bitcoin withdrawals",
+              "bitcoin withdrawal",
+              "withdrawals suspended",
+              "withdrawals resumed",
+              "withdrawals closed",
+              "pending transactions",
+              "ончейн",
+              "активность сети биткоин",
+              "мемпул",
+              "затор в сети",
+              "новые адреса",
+              "количество транзакций",
+              "вывод биткоинов",
+              "вывод биткоина",
+              "приостановлены выводы биткоин"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          23109,
+          31326,
+          36906
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Corporate accumulation and allocation plans (executed MicroStrategy 6,455 and 1,045 BTC purchases; announced Tether profit allocation) and state reserve proposals (Liechtenstein, North Carolina) showed no attributed BTC responses; a BTC treasury sale headline class also lacks a card.",
+      "US government seized BTC disposals (9,800 sold; 41,500 planned) lacked attributed responses; overhang unmeasured.",
+      "Derivatives positioning (funding declines, elevated open interest), leveraged BTC fund products and BTC backed credit changes lacked attributed moves.",
+      "Access and product launches (Cboe futures margin, Hong Kong retail plan, CME and LSEG contracts, marketplaces, fee changes, venue premia) lacked attributed responses; premia are local basis, not global returns.",
+      "Mining policy and costs, miner outflows, custody outages and hack related charges lacked attributed responses; miner finances do not mechanically change protocol issuance."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

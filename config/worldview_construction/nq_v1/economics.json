@@ -1,0 +1,25 @@
+{
+  "profile_version": "nq-mechanism-profile-v1",
+  "asset_key": "ndx",
+  "instrument": "NQ1!",
+  "target": "Nasdaq-100 futures (NQ1!)",
+  "headline_languages": [
+    "en",
+    "ru"
+  ],
+  "direction_definition": "Positive is upward Nasdaq-100 futures price pressure. Negative is downward pressure.",
+  "admissible_response_scope": [
+    "Actual attributed NQ futures or named NDX cash observations, retaining the native benchmark."
+  ],
+  "benchmark_boundaries": [
+    "Separate Nasdaq Composite and ambiguous Nasdaq reports, ETF proxies, broad equity returns, sectors and constituent moves from NQ/NDX.",
+    "Separate actual market returns from forecasts, positions, earnings surprises and company guidance."
+  ],
+  "nonbinding_transmission_considerations": [
+    "Rates, real yields and risk appetite may compete with expected growth and earnings.",
+    "Large constituent earnings or guidance can transmit through index weighting or peer expectations; require an explicit index bridge.",
+    "Trade, export controls and regulatory changes can change market access, costs or earnings expectations. Keep proposals and implemented rules separate.",
+    "Concentration, breadth, positioning, volatility and rebalancing can amplify or offset a move."
+  ],
+  "evidence_rule": "These considerations are hypotheses only. Discover mechanisms from the frozen original messages."
+}

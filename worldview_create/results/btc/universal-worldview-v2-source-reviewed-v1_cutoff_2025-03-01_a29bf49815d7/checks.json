@@ -1,0 +1,232 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 45,
+  "word_budgets": [
+    {
+      "id": "us-election-crypto-repricing",
+      "name": "US election crypto repricing",
+      "narrative_words": 187,
+      "observed_strength_words": 135,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "spot-btc-etf-flow-demand",
+      "name": "Spot Bitcoin ETF flow demand",
+      "narrative_words": 192,
+      "observed_strength_words": 147,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "government-btc-reserve-policy",
+      "name": "Government strategic reserve policy",
+      "narrative_words": 188,
+      "observed_strength_words": 140,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "corporate-treasury-btc-accumulation",
+      "name": "Corporate treasury BTC accumulation",
+      "narrative_words": 191,
+      "observed_strength_words": 168,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "fed-policy-and-macro-data",
+      "name": "Fed policy and macro data",
+      "narrative_words": 195,
+      "observed_strength_words": 89,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "geopolitical-war-headline-shocks",
+      "name": "Geopolitical war headline shocks",
+      "narrative_words": 186,
+      "observed_strength_words": 68,
+      "over180": true,
+      "evidence_limits_words": 8
+    },
+    {
+      "id": "crypto-infrastructure-security-stress",
+      "name": "Crypto infrastructure security stress",
+      "narrative_words": 185,
+      "observed_strength_words": 64,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "sec-regulatory-regime-shift",
+      "name": "SEC regulatory regime shift",
+      "narrative_words": 183,
+      "observed_strength_words": 81,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "leveraged-liquidation-cascades",
+      "name": "Leveraged liquidation cascades",
+      "narrative_words": 194,
+      "observed_strength_words": 72,
+      "over180": true,
+      "evidence_limits_words": 11
+    },
+    {
+      "id": "tech-equity-risk-contagion",
+      "name": "Tech equity risk contagion",
+      "narrative_words": 195,
+      "observed_strength_words": 53,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "altcoin-memecoin-contagion",
+      "name": "Altcoin and memecoin contagion",
+      "narrative_words": 188,
+      "observed_strength_words": 52,
+      "over180": true,
+      "evidence_limits_words": 19
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-policy-and-macro-data",
+              "name": "Fed policy and macro data"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-policy-and-macro-data",
+              "name": "Fed policy and macro data"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-flow-demand",
+              "name": "Spot Bitcoin ETF flow demand"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "corporate-treasury-btc-accumulation",
+              "name": "Corporate treasury BTC accumulation"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "leveraged-liquidation-cascades",
+              "name": "Leveraged liquidation cascades"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 2,
+      "failed": 2,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "2376548aa6a893579b2a61438f02e94062af643ff6ba31cb4e09bd50472870ce",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

@@ -1,0 +1,104 @@
+{
+  "version": "usdrub-direct-retrieval-v1.1-price-reactions",
+  "asset": "si",
+  "direct_asset_retrieval": {
+    "version": "usdrub-direct-mention-v1.1-price-reactions",
+    "asset": "si",
+    "scope": "Private candidate admission for USD/RUB, SI and Russian ruble FX. Interpret the actual benchmark from the original.",
+    "keyword_rules": [
+      {
+        "include": [
+          [
+            "USD/RUB",
+            "USDRUB",
+            "USD-RUB",
+            "USDRUB_TOM",
+            "SI1!",
+            "рублей за доллар",
+            "курс доллара",
+            "курс рубля",
+            "российский рубль",
+            "Russian ruble",
+            "Russian rouble"
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            "ruble",
+            "rouble",
+            "рубль",
+            "рубля",
+            "рублю",
+            "рублем",
+            "рублём"
+          ],
+          [
+            "dollar",
+            "USD",
+            "доллар",
+            "валюта",
+            "валюты",
+            "курс",
+            "ослаб",
+            "укрепление"
+          ]
+        ]
+      },
+      {
+        "include": [
+          [
+            {
+              "kind": "regex",
+              "pattern": "\\b(?:рубль|ruble|rouble)\\b",
+              "field": "original"
+            }
+          ],
+          [
+            "падение",
+            "падением",
+            "падает",
+            "упал",
+            "упала",
+            "снижение",
+            "снизился",
+            "обвал",
+            "обвалился",
+            "ослабление",
+            "ослаб",
+            "ослабел",
+            "ослабевает",
+            "укрепление",
+            "укрепился",
+            "укрепляется",
+            "вырос",
+            "выросла",
+            "рост",
+            "подорожал",
+            "подешевел",
+            "rises",
+            "falls",
+            "slumps",
+            "plunges",
+            "weakens",
+            "strengthens"
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              "цифровой рубль",
+              "цифрового рубля",
+              "цифровом рубле",
+              "цифровых рублях",
+              "digital ruble",
+              "digital rouble",
+              "CBDC"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

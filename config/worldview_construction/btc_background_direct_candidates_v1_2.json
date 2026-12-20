@@ -1,0 +1,21 @@
+{
+  "version": "btc-marketfeed-direct-candidates-v1.2-plurals",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "direct_btc",
+      "pattern": "\\b(?:bitcoins?|BTC|XBT|BTCUSD|XBTUSD|BTCUSDT|XBTUSDT|BTCUSDC)\\b|\\b(?:BTC|XBT)\\s*[/_-]\\s*(?:USD|USDT|USDC)\\b|битко[ий]н\\w*"
+    }
+  ],
+  "diagnostic_sample": {
+    "seed": "btc-universal-marketfeed-v1-20261203",
+    "total": 300,
+    "targets": {
+      "direct_btc": 300
+    },
+    "purpose": "User clarification: original text must explicitly mention Bitcoin/BTC/XBT (including pairs and Russian variants). No proxy-only funds/issuers, no generic crypto or broad cross-market additions. Same seed preserves original240direct sampled sources."
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2023-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:23:49.935202+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "79233a5095ca20854f89b36f450e5714e6156a9ac1f417aac1e4c8ddb754c2f5",
+  "grouping_review": {
+    "audit_sha256": "b8625cd332e2289c9f57dd70dae3f0bce28d9d8eab719835d671e9eae7901e6d",
+    "review_sha256": "982e1e51c6ab668c490befa15a7dc3d6f548c436535010f72fb4172dc3e57840"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_20261208_v1\\preflight_20230701",
+    "protocol_sha256": "3a91d894caebe369a3c8cab3c2fadf6f90a9fd8b04ae9a18571759c355a77b49",
+    "raw_refinement_sha256": "6c3925aaedb6b518ae8ff0a2e088407226ad737b57c98769f077ee7644438b4d",
+    "raw_audit_sha256": "b8625cd332e2289c9f57dd70dae3f0bce28d9d8eab719835d671e9eae7901e6d",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "c05948da4330c3ad769af034520a747c93e4788cb5edbf1d084801c3f227d40d",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "0a5ce84ba17ddacb767d4be43dcb76ec36c94df4451b7500f7637784ee0f6ba3",
+    "source_identity_map_sha256": "24faf32f6cf2959be76a303e4de1eabee97a9fb4e1d1519226f55db1d5eae94a",
+    "compression_review_sha256": "ccfaadda27ac2faef0ba3857408a5c5cff0b8f8e9900c66e8aef89c4f10a21be",
+    "upstream_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "dependency_accounting_sha256": "1772227d2d892d9dfbf15a617eb624055b82dd9bbe6385d9689e6ca20edc0220"
+  },
+  "result": {
+    "summary": "Four reports identify four triggers: Nvidia guidance, US jobs data, a bank-deposit backstop and softer yields alongside strong tech. All reported moves were positive. Each driver has only one supporting report.",
+    "topics": [
+      {
+        "id": "nvidia-guidance-index-weight",
+        "name": "Mega-cap guidance shock via index weight",
+        "scope": "NQ1! (Nasdaq-100 futures) response to guidance or earnings surprises from top-weight Nasdaq-100 constituents (NVIDIA observed); company-to-index transmission via index weighting and peer expectations; single-stock moves without an index bridge excluded.",
+        "subtopics": [
+          "Revenue guidance surprise",
+          "Constituent weighting and peer read-across",
+          "Guidance cuts or later misses"
+        ],
+        "mechanism": "An above-estimate revenue forecast from a large constituent can lift its stock and peers, supporting the Nasdaq-100. Higher yields, weaker peer results or general risk aversion could offset it. A guidance cut or later earnings miss could reverse it. Reaction strength: positive and unquantified. One headline described a Nasdaq futures spike alongside Nvidia's guidance of $6.50 billion against a $6.35 billion estimate. It gives no futures contract or response window.",
+        "positive_change": {
+          "scenario": "A top-weight constituent (e.g., NVIDIA) guides revenue above consensus",
+          "effect": "Expected index earnings rise; Nasdaq futures spike upward through index weighting and peer repricing",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Guidance at or below consensus, later cut or withdrawn, or realized results missing the guide",
+          "effect": "Expected index earnings fall; futures decline through the same weight channel",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Outside guidance events the index trades on macro, rates and sector flows; the weighting channel is conditional, not inactive — no assumption of unchanged prices or prior pricing.",
+        "ambiguity": "The futures spike is paired contemporaneously with the guidance in one report; other same-moment drivers unreported; the index-weight transmission is an inferred bridge; 'NASDAQ FUTS' shorthand is not explicitly 'Nasdaq 100'.",
+        "evidence_limits": "Single contemporaneous report; no futures size, session, contract or roll; no intraday path; estimate comparison as sourced; weighting bridge inferred.",
+        "observed_strength": [
+          {
+            "event": "NVIDIA 1Q revenue guidance $6.50B ±2% vs $6.35B estimate",
+            "reported_response": "Nasdaq futures spiking (positive; 'NASDAQ FUTS' shorthand)",
+            "limits": "No size, session or contract mark; single contemporaneous report; Nasdaq-futures identity ambiguous, preserved",
+            "evidence_ids": [
+              14732
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "NVIDIA",
+                "Nvidia",
+                "nvidia",
+                "NVDA",
+                "Нвидиа",
+                "НВИДИА",
+                "нвидиа",
+                "Энвидиа",
+                "ЭНВИДИА",
+                "энвидиа"
+              ],
+              [
+                "SEES",
+                "sees",
+                "Sees",
+                "guidance",
+                "GUIDANCE",
+                "Guidance",
+                "guides",
+                "guided",
+                "guide",
+                "forecast",
+                "forecasts",
+                "outlook",
+                "revenue",
+                "revenues",
+                "REV",
+                "прогноз",
+                "прогноза",
+                "прогнозы",
+                "прогнозу",
+                "выручка",
+                "выручки",
+                "выручку",
+                "прогнозирует"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "NASDAQ-100",
+                "Nasdaq 100",
+                "NASDAQ 100",
+                "Nasdaq100",
+                "NASDAQ100",
+                "NDX",
+                "NQ futures",
+                "NQ FUTURES",
+                "NQ1!",
+                "E-mini Nasdaq-100",
+                "Nasdaq-100 futures",
+                "NASDAQ-100 FUTURES",
+                "NASDAQ 100 FUTURES",
+                "Nasdaq 100 futures",
+                "индекс Nasdaq 100",
+                "Насдак-100",
+                "НАСДАК-100",
+                "Насдак 100",
+                "НАСДАК 100",
+                "фьючерсы Nasdaq 100",
+                "фьючерсы на индекс Nasdaq 100"
+              ],
+              [
+                "earnings",
+                "EARNINGS",
+                "Earnings",
+                "guidance",
+                "GUIDANCE",
+                "Guidance",
+                "results",
+                "RESULTS",
+                "Results",
+                "revenue outlook",
+                "REVENUE OUTLOOK",
+                "forecast",
+                "forecasts",
+                "outlook",
+                "отчет",
+                "отчёт",
+                "ОТЧЕТ",
+                "ОТЧЁТ",
+                "прибыль",
+                "ПРИБЫЛЬ",
+                "результаты",
+                "РЕЗУЛЬТАТЫ",
+                "прогноз выручки",
+                "прогнозирует"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          14732
+        ]
+      },
+      {
+        "id": "us-jobs-data-futures",
+        "name": "US jobs data — growth vs rates repricing",
+        "scope": "NQ1! futures reaction to US employment ('jobs') data releases during futures trading; growth versus policy-rate channels; separate from the ongoing yield-regime channel and policy guarantees.",
+        "subtopics": [
+          "Employment surprise",
+          "Growth versus rates repricing",
+          "Volatile reversal"
+        ],
+        "mechanism": "Jobs data can shift both the earnings outlook and expected Fed policy. Strong jobs can support growth but raise yields. Weak jobs can lower rates while hurting demand expectations. The next data or policy reading can reverse either path. Reaction strength: positive in one report. Nasdaq-100 futures turned positive in volatile trading and were last up 0.7% after jobs data. The surprise and release-to-quote move are unknown.",
+        "positive_change": {
+          "scenario": "Jobs data consistent with resilient growth and/or easing rate expectations",
+          "effect": "NQ futures turn positive and extend",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Strong data lifting rate expectations, or weak data hurting the earnings outlook",
+          "effect": "NQ futures fall or reverse initial post-release gains",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Between releases futures trade on positioning, carry and other macro news; the release channel is dormant between events, and the ongoing state implies neither unchanged prices nor a closed channel.",
+        "ambiguity": "Report strength/direction unstated, so growth-versus-rates dominance is unresolved; 'last up 0.7%' is a partial mark inside a volatile session; the whole US futures complex co-moved, so attribution is to the release rather than a tech-specific factor.",
+        "evidence_limits": "One episode; 0.7% is a last mark during volatile trading, not a completed release return; report composition and surprises unreported.",
+        "observed_strength": [
+          {
+            "event": "US jobs data release",
+            "reported_response": "US stock index futures turned positive in volatile trading; Nasdaq-100 futures last up 0.7%",
+            "limits": "Last mark during volatile trading; report composition unstated; broad futures complex co-moved",
+            "evidence_ids": [
+              19298
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "nonfarm payrolls",
+                "Nonfarm payrolls",
+                "NONFARM PAYROLLS",
+                "non-farm payrolls",
+                "Non-farm payrolls",
+                "NON-FARM PAYROLLS",
+                "NFP",
+                "US jobs report",
+                "U.S. jobs report",
+                "US jobs data",
+                "U.S. jobs data",
+                "US jobs numbers",
+                "U.S. jobs numbers",
+                "US employment report",
+                "U.S. employment report",
+                "US payrolls",
+                "U.S. payrolls",
+                "US labor report",
+                "U.S. labor report",
+                "данные по занятости в США",
+                "данные о занятости в США",
+                "отчет по занятости в США",
+                "отчёт по занятости в США",
+                "отчет о занятости в США",
+                "отчёт о занятости в США",
+                "показатели занятости в США",
+                "данные по рынку труда США",
+                "данные рынка труда США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "JOBS DATA",
+                "Jobs data",
+                "jobs data",
+                "JOBS REPORT",
+                "Jobs report",
+                "jobs report",
+                "JOBS NUMBERS",
+                "jobs numbers",
+                "Jobs numbers",
+                "employment report",
+                "EMPLOYMENT REPORT",
+                "Employment report",
+                "employment data",
+                "EMPLOYMENT DATA",
+                "payroll data",
+                "Payroll data",
+                "PAYROLL DATA",
+                "payrolls",
+                "PAYROLLS",
+                "unemployment rate",
+                "UNEMPLOYMENT RATE",
+                "Unemployment rate",
+                "jobless claims",
+                "JOBLESS CLAIMS",
+                "Jobless claims",
+                "занятость",
+                "занятости",
+                "занятостью",
+                "безработица",
+                "безработицы",
+                "уровень безработицы",
+                "данные по занятости",
+                "показатели занятости",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bpayrolls?\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "U.S.A.",
+                "United States",
+                "UNITED STATES",
+                "American",
+                "AMERICAN",
+                "american",
+                "Wall Street",
+                "WALL STREET",
+                "Washington",
+                "WASHINGTON",
+                "Fed",
+                "FED",
+                "Federal Reserve",
+                "США",
+                "американская",
+                "американской",
+                "американский",
+                "Вашингтон",
+                "ВАШИНГТОН",
+                "ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "rate cut",
+                "rate-cut",
+                "RATE CUT",
+                "rate cuts",
+                "rate hike",
+                "rate-hike",
+                "RATE HIKE",
+                "rate hikes",
+                "rate expectations",
+                "RATE EXPECTATIONS",
+                "rate path",
+                "rate projections",
+                "rate futures",
+                "RATE FUTURES",
+                "rate bets",
+                "RATE BETS",
+                "rate-cut expectations",
+                "rate cut expectations",
+                "RATE CUT EXPECTATIONS",
+                "rate-hike expectations",
+                "понижение ставок",
+                "повышение ставок",
+                "ставки",
+                "СТАВКИ",
+                "ставок",
+                "ожидания по ставкам",
+                "ожидания ставок"
+              ],
+              [
+                "JOBS REPORT",
+                "jobs report",
+                "JOBS DATA",
+                "jobs data",
+                "payrolls",
+                "PAYROLLS",
+                "employment report",
+                "EMPLOYMENT REPORT",
+                "nonfarm payrolls",
+                "NONFARM PAYROLLS",
+                "занятость",
+                "отчет по занятости",
+                "отчёт по занятости"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          19298
+        ]
+      },
+      {
+        "id": "bank-deposit-backstop-risk-relief",
+        "name": "Bank-deposit backstop — risk relief",
+        "scope": "NQ1! futures reaction to US banking-system deposit guarantees/backstops resolving systemic stress; broad equity risk-premium compression rather than tech-specific drivers.",
+        "subtopics": [
+          "Deposit guarantee",
+          "Contagion relief",
+          "Renewed stress or withdrawal"
+        ],
+        "mechanism": "A credible deposit backstop can reduce fears of bank runs and contagion, easing the equity risk premium. Doubts about coverage or a new bank failure could offset or reverse that relief. Reaction strength: one large positive mark. Nasdaq-100 futures rose 2% after the US backstopped bank deposits, and S&P 500 futures gained 1.8%. The report does not measure a separate tech response.",
+        "positive_change": {
+          "scenario": "US guarantees bank deposits during acute banking stress",
+          "effect": "Systemic risk premium compresses; NQ futures jump",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Guarantee doubted, narrowed or withdrawn; bank stress resumes",
+          "effect": "Risk premium rebuilds; NQ futures fall",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Without active banking stress the systemic-risk channel is conditional; futures respond to other drivers until a guarantee or stress headline reactivates it — the state alone implies no price direction.",
+        "ambiguity": "Attribution is to the backstop headline, but the move is broad-based (S&P futures +1.8% co-reported) and embeds non-tech sectors; backstop scope, durability and the preceding stress episode are unreported.",
+        "evidence_limits": "One headline; 2% jump without session, contract or roll details; preceding stress not supplied; S&P co-move is context only.",
+        "observed_strength": [
+          {
+            "event": "US backstops bank deposits",
+            "reported_response": "Nasdaq-100 futures jumped 2%",
+            "limits": "Single headline; no session/contract details; S&P futures +1.8% co-reported as broad-market context, not a target response",
+            "evidence_ids": [
+              19684
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "backstop",
+                "backstops",
+                "backstopped",
+                "backstopping",
+                "BACKSTOP",
+                "BACKSTOPS",
+                "BACKSTOPPED",
+                "BACKSTOPPING",
+                "Backstop",
+                "Backstops",
+                "guarantee",
+                "guarantees",
+                "guaranteed",
+                "GUARANTEE",
+                "GUARANTEES",
+                "GUARANTEED",
+                "insures",
+                "insured",
+                "insure",
+                "INSURES",
+                "INSURED",
+                "гарантия",
+                "гарантии",
+                "гарантию",
+                "гарантирует",
+                "гарантировали",
+                "гарантирование",
+                "ГАРАНТИЯ",
+                "ГАРАНТИИ",
+                "страхование вкладов",
+                "страхованию вкладов"
+              ],
+              [
+                "deposits",
+                "DEPOSITS",
+                "Deposits",
+                "deposit",
+                "DEPOSIT",
+                "Deposit",
+                "bank deposits",
+                "BANK DEPOSITS",
+                "Bank deposits",
+                "вклады",
+                "ВКЛАДЫ",
+                "вкладов",
+                "вкладам",
+                "депозиты",
+                "ДЕПОЗИТЫ",
+                "депозитов",
+                "депозитам",
+                "банковские депозиты",
+                "банковских депозитов"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "U.S.A.",
+                "United States",
+                "UNITED STATES",
+                "Washington",
+                "WASHINGTON",
+                "FDIC",
+                "Federal Deposit",
+                "Federal Reserve",
+                "Fed",
+                "FED",
+                "Treasury",
+                "TREASURY",
+                "США",
+                "Соединенные Штаты",
+                "СОЕДИНЕННЫЕ ШТАТЫ",
+                "Вашингтон",
+                "ВАШИНГТОН",
+                "американские",
+                "американских",
+                "правительства США",
+                "ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "BACKSTOPS BANK DEPOSITS",
+                "backstops bank deposits",
+                "BACKSTOP BANK DEPOSITS",
+                "backstop bank deposits",
+                "guarantees all deposits",
+                "guaranteed all deposits",
+                "guarantee all deposits",
+                "insures all deposits",
+                "гарантирует банковские депозиты",
+                "гарантирует все депозиты",
+                "гарантирует все вклады",
+                "гарантировали все вклады",
+                "депозиты гарантированы",
+                "вклады гарантированы"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "United States",
+                "Washington",
+                "FDIC",
+                "Federal Deposit",
+                "Federal Reserve",
+                "Fed",
+                "Treasury",
+                "США",
+                "Соединенные Штаты",
+                "Вашингтон",
+                "американские",
+                "правительства США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "bank",
+                "BANK",
+                "Bank",
+                "banks",
+                "BANKS",
+                "Banks",
+                "banking",
+                "BANKING",
+                "Banking",
+                "lender",
+                "LENDER",
+                "Lender",
+                "lenders",
+                "LENDERS",
+                "credit market",
+                "CREDIT MARKET",
+                "funding market",
+                "FUNDING MARKET",
+                "financial system",
+                "FINANCIAL SYSTEM",
+                "Financial system",
+                "банк",
+                "БАНК",
+                "Банк",
+                "банки",
+                "БАНКИ",
+                "Банки",
+                "банковский",
+                "банковская",
+                "банковской",
+                "кредитор",
+                "КРЕДИТОР"
+              ],
+              [
+                "bank run",
+                "bank runs",
+                "bank failure",
+                "bank failures",
+                "bank collapse",
+                "bank collapses",
+                "bank rescue",
+                "bank bailouts",
+                "deposit flight",
+                "DEPOSIT FLIGHT",
+                "deposit outflows",
+                "DEPOSIT OUTFLOWS",
+                "deposit withdrawals",
+                "depositor run",
+                "depositor runs",
+                "depositor flight",
+                "liquidity crisis",
+                "LIQUIDITY CRISIS",
+                "Liquidity crisis",
+                "funding stress",
+                "FUNDING STRESS",
+                "emergency lending",
+                "EMERGENCY LENDING",
+                "emergency liquidity",
+                "failures",
+                "FAILURES",
+                "failure",
+                "FAILURE",
+                "collapse",
+                "COLLAPSE",
+                "Collapse",
+                "rescue",
+                "RESCUE",
+                "Rescue",
+                "bailout",
+                "BAILOUT",
+                "Bailout",
+                "bailouts",
+                "contagion",
+                "CONTAGION",
+                "Contagion",
+                "банкротство банка",
+                "банкротства банков",
+                "банкротство банков",
+                "бегство вкладчиков",
+                "бегства вкладчиков",
+                "отток вкладов",
+                "ОТТОК ВКЛАДОВ",
+                "кризис ликвидности",
+                "КРИЗИС ЛИКВИДНОСТИ",
+                "спасение",
+                "СПАСЕНИЕ",
+                "спасают",
+                "спасли"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "United States",
+                "США",
+                "Соединенные Штаты",
+                "Washington",
+                "Fed",
+                "FED",
+                "Federal Reserve",
+                "FDIC",
+                "ECB",
+                "systemic",
+                "SYSTEMIC",
+                "Systemic",
+                "global",
+                "GLOBAL",
+                "Global",
+                "contagion",
+                "CONTAGION",
+                "deposit",
+                "deposits",
+                "вклады",
+                "вкладчиков",
+                "депозиты",
+                "regional bank",
+                "regional banks",
+                "REGIONAL BANKS",
+                "Wall Street"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          19684
+        ]
+      },
+      {
+        "id": "nq-ndx-yield-discount-channel",
+        "name": "Treasury-yield discount-rate channel — NQ/NDX",
+        "scope": "NQ1! futures and named NDX cash response to Treasury-yield repricing (softening or rising) through the discount-rate channel, with mega-cap leadership as conditional amplifier; distinct from data-release and policy-guarantee triggers.",
+        "subtopics": [
+          "Discount-rate relief from softening yields (observed)",
+          "Discount-rate pressure from rising/jumping yields (inferred opposing direction)",
+          "Big-tech concentration leadership (co-cited, shared attribution)",
+          "Index-level highs/recap class",
+          "Cash benchmark vs NQ futures linkage (qualification)"
+        ],
+        "mechanism": "Falling yields can help growth-stock valuations, while stronger large-cap technology shares can reinforce the move. Weak earnings can offset it, and rising yields or fading tech leadership can reverse it. Reaction strength: positive and unquantified. The Nasdaq-100 reached a one-year high in a report that cited softer yields and big-tech support. The headline provides no percentage gain.",
+        "positive_change": {
+          "scenario": "Treasury yields soften while big tech is supported",
+          "effect": "Discount-rate relief extends named NDX cash — and conditionally NQ futures — toward multi-month or year highs",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Treasury yields jump or re-steepen, or mega-cap leadership fades",
+          "effect": "Valuation pressure drags NQ/NDX lower even if earnings hold",
+          "basis": "inferred"
+        },
+        "business_as_usual": "With yields rangebound and leadership mixed the index consolidates; the channel stays conditional, and the state alone implies no price direction.",
+        "ambiguity": "Attribution shared between yields and big tech; 'eventually softened' gives no precise timing; benchmark is NDX cash, not a futures mark; unidentified upcoming risk events could be the actual driver; the yield-jump direction is inferred, not observed.",
+        "evidence_limits": "One recap; named NDX cash level with no return size; window unspecified; shared attribution; risk events unidentified.",
+        "observed_strength": [
+          {
+            "event": "Wall Street session recap: yields eventually softened, big tech supported",
+            "reported_response": "S&P 500 and Nasdaq 100 rose to their highest levels in a year (named NDX cash observation)",
+            "limits": "Qualitative level, no return size; cash index not futures; shared attribution; S&P co-move is broad-market context",
+            "evidence_ids": [
+              47836
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "NASDAQ 100",
+                "Nasdaq 100",
+                "NASDAQ100",
+                "Nasdaq100",
+                "Nasdaq-100",
+                "NASDAQ-100",
+                "NDX",
+                "NQ futures",
+                "NQ FUTURES",
+                "NQ1!",
+                "Nasdaq-100 futures",
+                "NASDAQ-100 FUTURES",
+                "NASDAQ 100 FUTURES",
+                "Nasdaq 100 futures",
+                "E-mini Nasdaq-100",
+                "индекс Nasdaq 100",
+                "Насдак-100",
+                "НАСДАК-100",
+                "Насдак 100",
+                "НАСДАК 100",
+                "фьючерсы Nasdaq 100",
+                "фьючерсы на индекс Nasdaq 100"
+              ],
+              [
+                "yields",
+                "YIELDS",
+                "Yields",
+                "yield",
+                "YIELD",
+                "Yield",
+                "Treasury",
+                "TREASURY",
+                "Treasuries",
+                "TREASURIES",
+                "Treasury yields",
+                "TREASURY YIELDS",
+                "доходности",
+                "ДОХОДНОСТИ",
+                "доходность",
+                "ДОХОДНОСТЬ",
+                "доходностям",
+                "мягчение доходностей",
+                "смягчение доходностей",
+                "рост доходностей"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Treasury",
+                "TREASURY",
+                "U.S. Treasury",
+                "US Treasury",
+                "Treasury note",
+                "TREASURY NOTE",
+                "Treasury bond",
+                "TREASURY BOND",
+                "Treasuries",
+                "TREASURIES",
+                "10-YR",
+                "10-year",
+                "2-year",
+                "30-year",
+                "гособлигации США",
+                "казначейские облигации",
+                "казначейство США"
+              ],
+              [
+                "yield",
+                "YIELD",
+                "yields",
+                "YIELDS",
+                "доходность",
+                "доходности"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          47836
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "No negative responses or typical move sizes can be established from the four reports.",
+      "The Nvidia headline leaves the futures contract and size unspecified.",
+      "The jobs surprise and the individual contributions from technology and yields are unreported."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

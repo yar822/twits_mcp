@@ -504,6 +504,27 @@ def validate_export(project,path):
     m,rows=read_snapshot(str(project),relative,sha(path),stat(path),stat(data))
     if m.get('version')!='light-judge-mcp-snapshot-v2':raise ValueError('New registrations require v2 immutable snapshots')
     validate_entry({'configurations':{m['asset']:{m['configuration_version']:m['configuration']}}},m['asset'],m['dataset_id'],{'configuration_version':m['configuration_version']},m)
+    if 'btc_publication' in m:
+        from .judge_promotion_btc_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'mx_publication' in m:
+        from .judge_promotion_mx_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'mx_series_publication' in m:
+        from .judge_promotion_mx_series_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'oil_publication' in m:
+        from .judge_promotion_oil_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'si_publication' in m:
+        from .judge_promotion_si_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'nq_publication' in m:
+        from .judge_promotion_nq_v1 import validate_source_export
+        validate_source_export(project, m, rows)
+    if 'nq_high_upgrade_publication' in m:
+        from .judge_promotion_nq_upgrades_v1 import validate_source_export
+        validate_source_export(project, m, rows)
     if 'supplemental_runs' in m:
         expected, expected_rows = supplemental_export(project, m)
         if m != expected or rows != expected_rows:
@@ -523,6 +544,14 @@ def validate_export(project,path):
             source=manifest(project,original)
             if s['configuration']!=reg['configurations'][m['asset']][original['configuration_version']]:raise ValueError('Warmup parent configuration mismatch')
             world_source = source
+            if s.get('warmup_source_mode') == 'btc_exact_scope_retrospective':
+                if 'btc_publication' not in m:
+                    raise ValueError('BTC warmup requires audited BTC publication provenance')
+                world_source = next((v for v in source['segments'] if v['worldview_sha256'] == s['worldview_sha256']), {})
+            if s.get('warmup_source_mode') == 'mx_exact_scope_retrospective':
+                if 'mx_publication' not in m:
+                    raise ValueError('MX warmup requires audited MX publication provenance')
+                world_source = next((v for v in source['segments'] if v['worldview_sha256'] == s['worldview_sha256']), {})
             if s.get('warmup_source_mode') == 'new_judgments_user_authorized_lookahead':
                 from worldview_judge.job import frozen_protocol
                 from worldview_judge.unattended_v24 import validate_retrospective_authorization
@@ -553,7 +582,10 @@ def validate_export(project,path):
         for key in ['worldview_cutoff_exclusive_utc','worldview_available_at_utc','worldview_version','worldview_id']:
             if key in s and row.get(key)!=s[key]:raise ValueError('Row worldview metadata mismatch: '+key)
         config = s.get('configuration', m)
-        if row.get('judge_version') != config['judge_version']:
+        if (row.get('judge_version') != config['judge_version']
+                and not (any(key in m for key in ('mx_publication', 'mx_series_publication',
+                                                  'nq_high_upgrade_publication')) and row.get('judge_version') in
+                         config.get('inherited_judge_versions', []))):
             raise ValueError('Row configuration mismatch: judge_version')
         binding = {key: row.get(key) for key in ('model', 'backend', 'reasoning')}
         if binding not in list(config.get('model_bindings', {'default': {

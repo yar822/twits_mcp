@@ -1,0 +1,277 @@
+{
+  "version": "gold-light-worldview-v2.5.13-glm-sol-reviewed-v1",
+  "prompt_version": "light-worldview-v2.5.13",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2023-09-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-03-01T00:00:00Z",
+  "available_at_utc": "2026-12-02T21:24:03.423762Z",
+  "harness": "construction-sol-stage-recovery-v1",
+  "backend": "zcode_cli + codex_cli",
+  "model": "GLM-5.3 (construction); gpt-6.1-sol (refinement)",
+  "reasoning_effort": "max (GLM); medium (Sol)",
+  "source_payload_sha256": "4685a0734b614a2cce652c305c17d22fd11bf1ba7791b2102fc46834c7bc8e4d",
+  "application": "retrospective_source_bounded",
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20240301_max_r2_20261202_v1",
+    "protocol_sha256": "669a6fff416e0b67b501a8daccc680068bdcc616bdfa08ae84eeba9051c586da",
+    "raw_refinement_sha256": "06b2bbab5b777e3604a829152d9745e23d5cfc14e983015ebab042452f99c5e0",
+    "review_spec_sha256": "d0be535bd36f00908169586e936cfbd36341eae677ca2254a25ecc37bb506cec",
+    "recovery_artifacts": {},
+    "parent_run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20240301_max_r2_20261202_v1",
+    "continuation_manifest_sha256": "b0f555f7cf8e002230cc01268bb16db8d017c82d9039a9918dc063603e25fdd9",
+    "stage_result_run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20240301_max_r2_20261202_v1/recoveries/sol_refinement_v5"
+  },
+  "result": {
+    "summary": "US rate-path repricing has distinct, two-sided USD Gold reaction evidence. Geopolitical haven demand remains economically plausible, but supplied reactions do not establish material strength clearly enough for a standalone driver. Physical demand, official reserves, investment flows and supply developments lack attributed global price reactions; local prices and premia remain separate.",
+    "topics": [
+      {
+        "id": "us_rate_path_expectations",
+        "name": "US rate-path expectations: data, decisions and guidance",
+        "scope": "US inflation, employment and Federal Reserve policy repricing.",
+        "subtopics": [
+          "Inflation and employment reports",
+          "Policy decisions versus guidance",
+          "Rate expectations, dollar and yields"
+        ],
+        "mechanism": "US data or Fed decisions/guidance can shift expected rates. Higher expected rates can increase gold's holding opportunity cost; dollar strength may reinforce downward USD Gold pressure; these transmission links are inferred. Easing expectations can support gold. Contrary data or guidance can reverse repricing; improved risk sentiment can reinforce declines. A decision and accompanying guidance need not convey the same signal. Reaction strength: clear two-sided spot direction, including a reported $10 decline after an NFP beat and an unquantified jump after a miss. After a Fed decision, spot pared gains, last up 0.6%; this is not a decision return. Windows are unspecified; dollar and sentiment complicate attribution.",
+        "positive_change": {
+          "scenario": "Data or guidance lowers expected US rates.",
+          "effect": "Possible gold support through lower opportunity cost.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Data or guidance raises expected US rates.",
+          "effect": "Possible gold pressure through higher opportunity cost.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Data releases and policy communication continue shaping expectations.",
+        "ambiguity": "Dollar and sentiment effects can complicate attribution.",
+        "evidence_limits": "Real yields and causal sensitivity are unmeasured; CPI surprise directions are unspecified.",
+        "observed_strength": [
+          {
+            "event": "Consensus-beating NFP figures",
+            "reported_response": "Spot gold slid $10; Fed swaps priced higher odds of another rate hike that year.",
+            "limits": "No percentage or response window supplied; swaps support repricing, not a measured causal decomposition.",
+            "evidence_ids": [
+              448252
+            ]
+          },
+          {
+            "event": "NFP missed expectations",
+            "reported_response": "DXY slid and spot gold jumped.",
+            "limits": "Magnitude and response window unspecified; co-movement does not establish dollar causation.",
+            "evidence_ids": [
+              458615
+            ]
+          },
+          {
+            "event": "US CPI releases",
+            "reported_response": "One report describes DXY rising shortly and spot gold dropping; another reports DXY falling while spot gold jumped.",
+            "limits": "Separate releases; neither supplies the inflation surprise direction or gold magnitude. No comparable response windows.",
+            "evidence_ids": [
+              440438,
+              469940
+            ]
+          },
+          {
+            "event": "US Fed decision",
+            "reported_response": "Spot gold pared gains after the decision, last up 0.6%.",
+            "limits": "The last mark is not a measured decision return; decision details, guidance contribution and retracement cause are unspecified.",
+            "evidence_ids": [
+              442620
+            ]
+          },
+          {
+            "event": "Strong labor data and receding early rate-cut bets",
+            "reported_response": "Spot gold fell below $2,000, reversing from earlier record highs.",
+            "limits": "A price level, not an event return; resilient dollar, economic strength and improved risk sentiment were concurrent cited weights.",
+            "evidence_ids": [
+              469528
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "US",
+              "U.S.",
+              "United States",
+              "American"
+            ],
+            [
+              "CPI",
+              "consumer price index",
+              "consumer prices",
+              "inflation report",
+              "inflation data",
+              "inflation reading",
+              "inflation readings",
+              "inflation figures",
+              "inflation print",
+              "core inflation"
+            ]
+          ],
+          [
+            [
+              "NFP",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "non farm payrolls"
+            ]
+          ],
+          [
+            [
+              "US",
+              "U.S.",
+              "United States",
+              "American"
+            ],
+            [
+              "payrolls",
+              "jobs report",
+              "jobs data",
+              "employment report",
+              "employment data",
+              "unemployment rate",
+              "labor market data",
+              "labour market data",
+              "labor data",
+              "labour data",
+              "hiring figures"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "Powell",
+              "US central bank",
+              "U.S. central bank"
+            ],
+            [
+              "rate",
+              "rates",
+              "monetary policy",
+              "policy decision",
+              "policy guidance",
+              "dovish",
+              "hawkish",
+              "easing",
+              "tightening",
+              "loosening",
+              "policy outlook",
+              "dot plot"
+            ]
+          ],
+          [
+            [
+              "Fed decision",
+              "Fed meeting",
+              "Fed minutes",
+              "Fed guidance",
+              "FOMC decision",
+              "FOMC meeting",
+              "FOMC minutes",
+              "FOMC signals"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "US",
+              "U.S.",
+              "Treasury",
+              "DXY",
+              "dollar"
+            ],
+            [
+              "rate-cut bets",
+              "rate cut bets",
+              "rate-hike bets",
+              "rate hike bets",
+              "cut expectations",
+              "hike expectations",
+              "rate path",
+              "rate expectations",
+              "rate repricing",
+              "higher for longer",
+              "easing expectations",
+              "Fed swaps"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion",
+              "XAU"
+            ],
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Powell"
+            ],
+            [
+              "pares gains",
+              "pared gains",
+              "gives back",
+              "gave back",
+              "reverses",
+              "reversed",
+              "retreats",
+              "retreated",
+              "jumps",
+              "jumped",
+              "falls",
+              "fell"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          448252,
+          458615,
+          442620
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Geopolitical haven demand: 448653 reports gold beginning higher at reopening after a deadly attack, alongside oil and T-note futures, but supplies neither a precise gold benchmark nor magnitude. This supports a possible haven connection without clearly establishing material USD Gold reaction strength. The sub-$2,000 observation in 469528 combines improved sentiment, strong labor data and dollar strength; it is shared evidence, not an independent geopolitical reversal. De-escalation effects and persistence remain inferred. No standalone card retained.",
+      "Physical and official demand: reserve additions and consumption quantities in 438620, 438797, 448458, 459530, 475934, 475936, 481362, 482970 and 485266 do not establish attributed global price reactions. Reserve valuations differ from purchases; repeated reports are not independent episodes. Official demand offsetting ETF losses is not established.",
+      "Local market boundaries: 441084 reports a $120-per-ounce domestic futures premium, not a global gold increase. 458575 reports nearly 7% cumulative October appreciation in the Shanghai Gold Exchange benchmark, not an isolated demand-event return. 444780 and 470116 concern premia. Import-curb relief in 441530 has no reported subsequent flow or price response; executed arbitrage is unknown.",
+      "Investment flows: weekly BofA/EPFR reports, including 437018, 465273 and 477940, measure flows without attributed price responses. The annual ETF holdings decline in 482970 is a different measurement. Neither establishes crowding, liquidation or forced selling. The gold ETF/Bitcoin relationship is explicitly unclear in 490396.",
+      "Retail demand: 445189 and 471498 report Costco sales; 437993 and 438008 attribute Japanese buying to inflation concerns; 468349 describes investment preferences. None supplies an attributed USD Gold reaction. In 467825, falling coin sales accompany a global price upswing attributed to expected Fed loosening, not retail demand.",
+      "Supply and access: 452250 reports maintenance-related mine output losses; 482970 supplies annual production and recycling changes. Neither attributes a price reaction. Ecuador's proposed reserve sale in 471473 is not an executed sale. Sanctions suspension in 453257 does not establish subsequent gold supply or transactions.",
+      "Shanghai gold rose 1.5% after dovish FOMC signals in 470668. This is a local observation with unspecified contract and currency; it is not evidence of a 1.5% USD spot response.",
+      "The tokenized offering in 457796 supplies no demonstrated demand or price transmission. No supplied sources establish gold crowding surveys, margin, collateral, leverage or tax changes. Trade-policy, Treasury-auction and bank-funding diagnostics cannot establish additional mechanisms."
+    ]
+  },
+  "stage_models": [
+    {
+      "stage": "initial_construction",
+      "backend": "zcode_cli",
+      "model": "GLM-5.3",
+      "reasoning": "max",
+      "result": "completed"
+    },
+    {
+      "stage": "GLM_refinement",
+      "backend": "zcode_cli",
+      "model": "GLM-5.3",
+      "reasoning": "max",
+      "result": "output_limited_partial"
+    },
+    {
+      "stage": "final_refinement_or_correction",
+      "backend": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "result": "completed_and_source_reviewed"
+    }
+  ]
+}

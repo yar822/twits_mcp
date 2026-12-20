@@ -1,0 +1,1300 @@
+{
+  "version": "oil-brent-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "oil-brent-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "oil",
+  "instrument": "BRN1!",
+  "start_inclusive_utc": "2024-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-07T10:33:13.593098+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "oil-worldview-runner-v1-marketfeed",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "f8008bd2f3f867777718dc96898b4bcfc80c1f9e3b5927d69fb00893df24246e",
+  "grouping_review": {
+    "audit_sha256": "ee5f761f053e724fd0740bbe121bc560fdd1d4b7b2e921b97b037ce93ae84403",
+    "review_sha256": "cd364bc6daf994553180ba7e85f897425fef5ea4470cdc6db17416739992d87e"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\oil\\oil_brent_worldview_pilots_20261207_v1\\2024-07-01\\run",
+    "protocol_sha256": "3673d9b7b14927edc685e07e13b92a77b80c8ffccc9b14cd8775c0a08b1f318d",
+    "raw_refinement_sha256": "21d9b811f57ebfbe03e10cd2055c9faacfbf0bb96b8720d12026f837c3bb9e63",
+    "raw_audit_sha256": "ee5f761f053e724fd0740bbe121bc560fdd1d4b7b2e921b97b037ce93ae84403",
+    "refinement_subdirectory": "local_source_scope_review_v1",
+    "review_spec_sha256": "fddc067e240d8babce2c2cdd1eb717e36d2bf10e1033747b5a903961ca5bdc8b",
+    "acceptance_component": "oil-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "a713437f7130ed4d076549fd37dd3b5e6fc86085ebced1aadc2919fb33cecd60",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "5329c984e485d50bf24b1130c284777b77a88323bd33b4214227420a2a5a3af0",
+    "source_identity_map_sha256": "5e9a30a339b7c0658de5a9611bdcbbe19d3ea6e9cb57583e9d542ba6ab938d8e",
+    "compression_review_sha256": "4ad10547814b16d4ad6914bec391df1e1f2bf5b87c5ee30e680100bc0c2cecae",
+    "upstream_dependencies_sha256": "c9a02d2df08c20a8f8b3ba0b10500502aad6145fcc1d00c36a81380de5805518",
+    "dependency_accounting_sha256": "3cf4dc8770974c43b5a24ac79841b18e633c0d00c85d1e4d1da4b0eb6f08a6e9"
+  },
+  "result": {
+    "summary": "Three cards cite a reported Brent direction or level: Red Sea transit risk, regional escalation, and the Libyan field shutdown. The other five use attributed but unspecified crude or futures evidence. The two March balance/refinery cards share one reported move. The evidence supports conditional paths, with Brent reaction sizes unmeasured.",
+    "topics": [
+      {
+        "id": "red-sea-houthi-transit-risk",
+        "name": "Red Sea / Houthi transit-risk premium",
+        "scope": "Brent outright; Red Sea transit and freight/insurance risk premium from Houthi attacks on shipping and US-led strikes on Yemen; no documented lost barrels.",
+        "subtopics": [
+          "Houthi attacks on tankers/vessels in the Red Sea",
+          "US-UK / US-led airstrikes on Houthi targets in Yemen",
+          "Houthi vows to escalate if the Israel-Hamas war continues",
+          "freight/insurance and diversion-cost transmission (qualified)",
+          "reversal via attack pause, transit reopening or Gaza truce"
+        ],
+        "mechanism": "Houthi attacks on commercial vessels, vows to step up attacks if the Israel-Hamas war continues, and US/UK retaliatory strikes on Houthi targets in Yemen raise perceived risk to Red Sea crude transit. Intermediate path: expected freight, insurance and diversion costs rise, adding a route-risk premium to crude futures; no lost barrels are documented, so the lift is expectations-based. Opposing path: diversion or substitution can mute freight pass-through, and strikes read as degrading Houthi capability could lower the premium. Reversal: attacks pause, transit normalizes or reopens, or a Gaza truce removes the vow's escalation condition. Qualified upstream context — Containerized freight futures surge (Europe service): Persistently higher freight and insurance on the Europe route signal durable transit risk that can reinforce the route premium on crude; sustained softer freight rates would let that leg fade. Reported basis (association): INE containerized freight index (Europe service) futures jumped 4.6% as Houthis vowed to step up Red Sea attacks if the Israel-Hamas war continues, and rose 4.75% the next session after Wednesday's surge; softer freight rates were separately cited alongside Urals support. Limits: Freight-to-Brent pass-through is inferred; no Brent response is attributed to freight alone; the 4.75% is a next-session freight move with no fresh causal attribution in that original, while INE crude co-moves are unattributed; the +4.4% freight open belongs to the separate April 19 escalation round, not this class. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — Gaza war continuation condition for Houthi attacks: If Gaza talks deliver de-escalation, the stated condition for Houthi escalation weakens and the Red Sea route premium can fade alongside the broader war premium; continued war sustains attack risk. Reported basis (reported link): Houthis vowed to step up Red Sea attacks if the Israel-Hamas war continues; separately, Iran signalled progress in Gaza talks while Hamas sources reported no progress in Cairo. Limits: Whether talks actually curb Houthi attacks is unobserved; the link is stated only by the vow's condition; no target response is attributed to this condition alone, and Cairo reports conflicted. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: material reported broad-crude rise on escalation, with Brent magnitude unmeasured — oil up over 2.5% on US-UK strikes on Yemen (unspecified benchmark, overlapping wires), Brent to $80 after airstrikes on Houthis, global crude futures up more than $1/bbl at Monday's open after a tanker attack; INE +1.4%/+1.12% are unattributed local co-movements. Brent-specific sizes unmeasured; strength conditional on continued escalation.",
+        "positive_change": {
+          "scenario": "New Houthi attack on shipping, escalation vow, or US-led strikes on Yemen",
+          "effect": "Route, freight and insurance premium lifts crude futures including Brent",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Attacks pause, transit reopens, or a Gaza truce removes the escalation condition",
+          "effect": "Route-risk premium unwinds, easing crude",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Ongoing Red Sea attack risk keeps a route premium embedded; no fresh attack headline does not imply the premium cleared or the channel went inactive.",
+        "ambiguity": "Expectations premium with no documented lost barrels; freight pass-through to Brent is indirect and divertible; retaliatory strikes are readable as suppressing or broadening conflict.",
+        "evidence_limits": "Headline-level attributions; Brent sizes mostly unreported; several moves are unspecified-crude or local INE benchmarks; no barrels quantified.",
+        "observed_strength": [
+          {
+            "event": "US-UK strikes on Yemen (overlapping wires)",
+            "reported_response": "Oil up over 2.5%",
+            "limits": "unspecified crude; not a Brent return",
+            "evidence_ids": [
+              2940
+            ]
+          },
+          {
+            "event": "Airstrikes target Yemen's Houthis",
+            "reported_response": "Brent hits $80",
+            "limits": "price level; no percentage size",
+            "evidence_ids": [
+              3174
+            ]
+          },
+          {
+            "event": "Attack on oil tanker in Red Sea",
+            "reported_response": "Global crude futures rise more than $1/bbl at Monday's open",
+            "limits": "unspecified global crude contracts",
+            "evidence_ids": [
+              7106
+            ]
+          },
+          {
+            "event": "Red Sea risk increase after militant attacks",
+            "reported_response": "Oil surges",
+            "limits": "no size; unspecified benchmark",
+            "evidence_ids": [
+              7107
+            ]
+          },
+          {
+            "event": "Houthis vow to step up Red Sea attacks",
+            "reported_response": "INE crude +1.4%",
+            "limits": "local INE; attributed clause is the freight jump, crude co-move unattributed",
+            "evidence_ids": [
+              9775
+            ]
+          },
+          {
+            "event": "Red Sea shipping context (next session)",
+            "reported_response": "INE crude +1.12%",
+            "limits": "local INE; unattributed co-movement",
+            "evidence_ids": [
+              10203
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Red Sea",
+                "Red-Sea",
+                "REDSEA",
+                "Houthi",
+                "Houthis",
+                "Хуситы",
+                "Хуситов",
+                "Хуситам",
+                "Красное море",
+                "Красного моря",
+                "Красном море"
+              ],
+              [
+                "attack",
+                "attacks",
+                "attacked",
+                "strike",
+                "strikes",
+                "airstrike",
+                "airstrikes",
+                "vow",
+                "vows",
+                "vowed",
+                "risk",
+                "risks",
+                "shipping",
+                "судоходство",
+                "атака",
+                "атаки",
+                "атак",
+                "атаках",
+                "атаку",
+                "удар",
+                "удары",
+                "ударов",
+                "ударами",
+                "авиаудар",
+                "авиаудары",
+                "обещали",
+                "обещала",
+                "риск",
+                "риски",
+                "риска"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "tanker",
+                "tankers",
+                "oil tanker",
+                "танкер",
+                "танкеры",
+                "танкеров",
+                "танкера",
+                "судно",
+                "суда"
+              ],
+              [
+                "attack",
+                "attacks",
+                "attacked",
+                "атака",
+                "атаки",
+                "атак",
+                "нападение",
+                "нападения",
+                "нападении"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Yemen",
+                "Yemen's",
+                "Йемен",
+                "Йемена",
+                "Йемене",
+                "Йемену"
+              ],
+              [
+                "airstrike",
+                "airstrikes",
+                "strikes",
+                "strike",
+                "авиаудар",
+                "авиаудары",
+                "удар",
+                "удары"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US-led",
+                "US-UK",
+                "U.S.-led",
+                "U.S.-UK"
+              ],
+              [
+                "airstrikes",
+                "airstrike",
+                "strikes",
+                "strike",
+                "авиаудары",
+                "авиаудар",
+                "удары",
+                "удар"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Red Sea",
+                "Suez",
+                "Houthi",
+                "Houthis",
+                "Хуситы",
+                "Красное море",
+                "Красного моря"
+              ],
+              [
+                "reopen",
+                "reopens",
+                "reopened",
+                "passage resumed",
+                "normalized",
+                "truce",
+                "перемирие",
+                "возобновление",
+                "навигация",
+                "проход"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Houthis",
+                "Houthi",
+                "Хуситы",
+                "Хуситов",
+                "Red Sea",
+                "Красное море",
+                "Красного моря",
+                "containerized freight index",
+                "Containerized Freight Index",
+                "INE containerized freight index"
+              ],
+              [
+                "freight",
+                "freight rates",
+                "freight index",
+                "shipping",
+                "судоходство",
+                "фрахт",
+                "фрахтовые ставки",
+                "jump",
+                "jumps",
+                "surge",
+                "surged",
+                "рост",
+                "взлетели",
+                "выросли"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Gaza",
+                "Israel-Hamas",
+                "Израиль-Хамас",
+                "ХАМАС",
+                "Hamas",
+                "Хамас",
+                "Houthis",
+                "Хуситы",
+                "Хуситов"
+              ],
+              [
+                "war",
+                "war continues",
+                "talks",
+                "negotiations",
+                "progress",
+                "ceasefire",
+                "truce",
+                "война",
+                "войны",
+                "войну",
+                "переговоры",
+                "переговоров",
+                "прогресс",
+                "перемирие"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          7106,
+          3174,
+          2940
+        ]
+      },
+      {
+        "id": "iran-israel-escalation-premium",
+        "name": "Iran-Israel escalation premium",
+        "scope": "Brent outright; regional supply-disruption risk premium from Iran-Israel military escalation and its de-escalation via Gaza talks; no documented lost barrels.",
+        "subtopics": [
+          "Iran's strike on Israel",
+          "Israeli airstrikes on Iran; explosions reported in Iran, Syria, Iraq",
+          "Iran signals Gaza talks progress (reversal)",
+          "weekend without material escalation (premium fade)",
+          "priced-in anticipation (INE local print)"
+        ],
+        "mechanism": "Direct military exchanges between Iran and Israel, with explosions also reported in Syria and Iraq, raise the perceived probability of disruption to Iranian and wider regional crude production. Iran's strike on Israel pushed Brent up to $91.05/bbl. A later escalation round — explosions reported in Iran, Syria and Iraq, and Israeli airstrikes on Iran — drove oil up over 3% (unspecified benchmark) and Brent above $90, with Brent above $88 also reported; these wires are overlapping updates, not independent moves. The premium is expectations-based; no lost barrels are documented and the Syria/Iraq supply link is unstated. Reversal: Iran signalling Gaza talks progress (oil fell after a weekly gain) and weekends without material escalation (WTI and Brent pressured) unwind it, though Hamas sources simultaneously reported no Cairo progress, so de-escalation signals can conflict. Anticipated escalation can be priced in (INE crude -0.4%). Reaction strength: two-sided and unmeasured for Brent. Escalation brought Brent to $91.05 in one report and above $90 in another, both levels. A wire quoted oil up over 3% without naming the benchmark. Reported relief responses were negative in this sample.",
+        "positive_change": {
+          "scenario": "New direct Iran-Israel exchange or explosions in Iran/Syria/Iraq escalate regional conflict",
+          "effect": "Supply-disruption risk premium lifts Brent outright",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Gaza talks progress signalled by Iran, or a weekend without material escalation",
+          "effect": "War premium unwinds, pressuring WTI and Brent",
+          "basis": "supported"
+        },
+        "business_as_usual": "Standing Iran-Israel conflict risk keeps a disruption premium embedded; a quiet weekend neither confirms premium removal nor channel inactivity, and negotiation reports conflict.",
+        "ambiguity": "Risk premium versus physical disruption not separated; Syria/Iraq supply link unstated; de-escalation signals conflicted; priced-in anticipation can mute reactions.",
+        "evidence_limits": "Episodic headlines, no continuous series; mixed benchmarks (unspecified oil, Brent levels, INE); reversal sizes unreported; no physical loss documented.",
+        "observed_strength": [
+          {
+            "event": "Iran's strike on Israel",
+            "reported_response": "Brent up to $91.05 per barrel",
+            "limits": "price level; no percentage size",
+            "evidence_ids": [
+              20550
+            ]
+          },
+          {
+            "event": "Israeli airstrikes on Iran",
+            "reported_response": "Oil surges over 3%",
+            "limits": "unspecified crude benchmark",
+            "evidence_ids": [
+              21667
+            ]
+          },
+          {
+            "event": "Explosions reported in Iran, Syria, Iraq",
+            "reported_response": "Brent climbs above $88",
+            "limits": "price level; Syria/Iraq supply link unstated",
+            "evidence_ids": [
+              21625
+            ]
+          },
+          {
+            "event": "Mideast conflict concerns",
+            "reported_response": "Brent surges above $90",
+            "limits": "price level",
+            "evidence_ids": [
+              21677
+            ]
+          },
+          {
+            "event": "Iran signals Gaza talks progress",
+            "reported_response": "Oil falls after weekly gain",
+            "limits": "No size, unspecified benchmark. The report mentions a preceding weekly gain and does not give a measured window for the decline.",
+            "evidence_ids": [
+              10927
+            ]
+          },
+          {
+            "event": "No material weekend escalation",
+            "reported_response": "WTI and Brent pressured",
+            "limits": "Brent-attributed direction, no size; geopolitical theater unspecified",
+            "evidence_ids": [
+              19914
+            ]
+          },
+          {
+            "event": "Iran's attack on Israel (priced in)",
+            "reported_response": "INE crude -0.4%",
+            "limits": "local INE benchmark; anticipation dynamic",
+            "evidence_ids": [
+              20574
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Iran",
+                "Iran's",
+                "Iranian",
+                "Israel",
+                "Israel's",
+                "Israeli",
+                "Иран",
+                "Ирана",
+                "Ирану",
+                "Ираном",
+                "Израиль",
+                "Израиля",
+                "Израилю",
+                "Израилем"
+              ],
+              [
+                "strike",
+                "strikes",
+                "airstrike",
+                "airstrikes",
+                "attack",
+                "attacks",
+                "attacked",
+                "hit",
+                "hits",
+                "удар",
+                "удары",
+                "ударов",
+                "атака",
+                "атаки",
+                "атак",
+                "атаку",
+                "авиаудар",
+                "авиаудары"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Iran",
+                "Syria",
+                "Iraq",
+                "Iran's",
+                "Syria's",
+                "Iraq's",
+                "Иран",
+                "Сирия",
+                "Сирии",
+                "Ирак",
+                "Ирака"
+              ],
+              [
+                "explosions",
+                "explosion",
+                "взрывы",
+                "взрыв",
+                "взрывов",
+                "взрывах"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Gaza",
+                "Газа",
+                "Газе"
+              ],
+              [
+                "talks",
+                "negotiations",
+                "truce",
+                "ceasefire",
+                "переговоры",
+                "переговоров",
+                "переговорам",
+                "перемирие",
+                "прекращение огня"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Iran",
+                "Tehran",
+                "Иран",
+                "Тегеран"
+              ],
+              [
+                "signals",
+                "signalled",
+                "signaled",
+                "signal",
+                "прогресс",
+                "сигнализирует",
+                "сообщает",
+                "прогресс в переговорах"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Middle East",
+                "Mideast",
+                "geopolitical",
+                "geopolitics",
+                "geopolitically",
+                "Ближний Восток",
+                "геополитика",
+                "геополитические",
+                "геополитических",
+                "геополитической"
+              ],
+              [
+                "escalate",
+                "escalated",
+                "escalation",
+                "tensions",
+                "de-escalation",
+                "conflict",
+                "conflicts",
+                "risks",
+                "risk",
+                "эскалация",
+                "эскалации",
+                "напряженность",
+                "напряженности",
+                "конфликт",
+                "риски",
+                "риск"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Iran",
+                "Iranian",
+                "Иран",
+                "Ирана"
+              ],
+              [
+                "Israel",
+                "Israeli",
+                "Израиль",
+                "Израиля"
+              ],
+              [
+                "ceasefire",
+                "cease-fire",
+                "truce",
+                "de-escalation",
+                "перемирие",
+                "прекращение огня"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          20550,
+          21667,
+          10927
+        ]
+      },
+      {
+        "id": "libya-field-shutdown",
+        "name": "Libya field shutdown",
+        "scope": "Brent outright; physical Libyan production outage at a single field; volume and duration unreported.",
+        "subtopics": [
+          "start of Libyan oilfield shutdown",
+          "outage size, duration and export impact unknown"
+        ],
+        "mechanism": "A shutdown starting at a Libyan oil field raises the prospect of lost production; expected tighter output supports Brent outright, and Brent hit a session high as the field started shutdown. The report gives no volume, duration or export impact, so the tightening's scale is unknown and the reaction is attributed but unmeasured. Opposing path: if the outage is small relative to global balances or offset by other producers' supply, the effect fades. Reversal: field restart or restored Libyan output eases the tightening; deeper Libyan disruption would extend it. Reaction strength: attributed unmeasured — a session high on the shutdown start; strength conditional on outage size and duration, which the source does not report.",
+        "positive_change": {
+          "scenario": "Libyan field shuts down or Libyan outage deepens",
+          "effect": "A shutdown may remove barrels and tighten expected supply. The headline reports a Brent session high and leaves realized losses unmeasured.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Field restarts or Libyan output is restored",
+          "effect": "Supply tightening reverses, easing Brent",
+          "basis": "inferred"
+        },
+        "business_as_usual": "If the outage persists, tighter supply continues to support; persistence beyond the shutdown start is not documented.",
+        "ambiguity": "Outage volume unknown; no export data; other producers' supply could offset; no competing path reported.",
+        "evidence_limits": "Single headline; no volume, duration or export impact reported.",
+        "observed_strength": [
+          {
+            "event": "Libya field starts shutdown",
+            "reported_response": "Brent hits session high",
+            "limits": "level/high only; no size",
+            "evidence_ids": [
+              457
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Libya",
+                "Libya's",
+                "Libyan",
+                "Ливия",
+                "Ливии",
+                "ливийский",
+                "ливийские",
+                "ливийского"
+              ],
+              [
+                "field",
+                "fields",
+                "oilfield",
+                "oil field",
+                "oil fields",
+                "месторождение",
+                "месторождения",
+                "месторождений",
+                "месторождению"
+              ],
+              [
+                "shutdown",
+                "shutdowns",
+                "shut",
+                "shuts",
+                "halt",
+                "halts",
+                "closure",
+                "closures",
+                "outage",
+                "закрытие",
+                "закрытия",
+                "остановка",
+                "остановку",
+                "остановлено",
+                "restart",
+                "restarts",
+                "reopens",
+                "resumes",
+                "restores",
+                "возобновление"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          457
+        ]
+      },
+      {
+        "id": "opec-policy-signals-iraq",
+        "name": "OPEC+ policy signaling (Iraq)",
+        "scope": "Brent outright; OPEC+ policy communication and compliance signaling; measured output changes are not in evidence.",
+        "subtopics": [
+          "Iraq's mixed messages on OPEC+ policy",
+          "quota/export intention ambiguity",
+          "reaffirmation or clarification as reversal"
+        ],
+        "mechanism": "Iraq's mixed public messages put the spotlight on OPEC+ supply policy. Ambiguous statements about quotas or export intentions change expected OPEC+ supply: read as weaker commitment to output restraint or higher exports, expected supply rises and crude eases — oil edged lower on the report (unspecified benchmark). Read as reaffirmed discipline, the pressure reverses. The report documents signaling, not an output change; no quota decision or volume data appears, so the bearish interpretation is inferred from the price action rather than stated. Reversal: clarification or reaffirmation of restraint unwinds the pressure. Reaction strength: attributed unmeasured — oil edged lower, direction only; strength depends on whether firmer policy signals follow.",
+        "positive_change": {
+          "scenario": "Iraq or OPEC+ clarifies and reaffirms output restraint",
+          "effect": "Policy-uncertainty discount unwinds, supporting Brent",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Mixed messages read as weaker cuts or higher exports",
+          "effect": "Expected OPEC+ supply rises, easing crude",
+          "basis": "supported"
+        },
+        "business_as_usual": "OPEC+ policy uncertainty persists between meetings; the episode establishes no output change and no inactive policy channel.",
+        "ambiguity": "Why prices fell on 'mixed messages' is unstated — a weaker-cut read or a policy-uncertainty discount; no quota or export detail given.",
+        "evidence_limits": "Single headline; direction-only reaction; no size, quota, output or export detail.",
+        "observed_strength": [
+          {
+            "event": "Iraq's mixed messages put spotlight on OPEC+",
+            "reported_response": "Oil edges lower",
+            "limits": "no size; unspecified crude benchmark",
+            "evidence_ids": [
+              25093
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Iraq",
+                "Iraq's",
+                "Iraqi",
+                "Ирак",
+                "Ирака",
+                "Ираку"
+              ],
+              [
+                "mixed messages",
+                "mixed message",
+                "mixed",
+                "смешанные сигналы",
+                "смешанные сообщения",
+                "смешанные"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "OPEC",
+                "OPEC+",
+                "ОПЕК",
+                "ОПЕК+"
+              ],
+              [
+                "spotlight",
+                "quota",
+                "quotas",
+                "output",
+                "outputs",
+                "production",
+                "exports",
+                "cuts",
+                "pledge",
+                "pledges",
+                "compliance",
+                "квоты",
+                "квот",
+                "квота",
+                "добыча",
+                "добычи",
+                "экспорт",
+                "экспорта",
+                "сокращение",
+                "сокращения",
+                "политика",
+                "соблюдение"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          25093
+        ]
+      },
+      {
+        "id": "speculative-positioning-flows",
+        "name": "Speculative positioning flows",
+        "scope": "Brent outright; financial flows and futures positioning; not a physical supply or demand channel.",
+        "subtopics": [
+          "easing of speculator selling pressure",
+          "renewed speculative selling (reversal)"
+        ],
+        "mechanism": "OPEC reported that oil futures prices rose in January as selling pressure from speculators eased. When speculative selling abates, futures lift without any physical-supply change; renewed selling presses prices down and can offset fundamental support. This flow transmission is distinct from supply, demand and geopolitical channels and can amplify or offset them. The commentary does not establish whether the easing reflected short covering or reduced new selling, and does not isolate Brent. Reversal: rebuilding speculative selling reverses the lift. Reaction strength: attributed unmeasured — a monthly OPEC observation of futures rising as speculator selling eased; size, positioning data and benchmark split unreported.",
+        "positive_change": {
+          "scenario": "Speculator selling pressure eases",
+          "effect": "Flow lift raises crude futures without physical change",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Speculators rebuild selling pressure",
+          "effect": "Renewed flow supply presses crude futures down",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Positioning evolves continuously; the January observation establishes neither current speculator behavior nor an inactive flow channel.",
+        "ambiguity": "OPEC attribution without positioning data; flow moves may themselves reflect fundamental news; Brent split unknown.",
+        "evidence_limits": "Single monthly OPEC commentary; no positioning data or Brent-specific size.",
+        "observed_strength": [
+          {
+            "event": "January futures move (OPEC commentary)",
+            "reported_response": "Oil futures prices rose as selling pressure from speculators eased",
+            "limits": "monthly observation; no size; benchmark unspecified",
+            "evidence_ids": [
+              11286
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "speculators",
+                "speculator",
+                "speculative",
+                "спекулянты",
+                "спекулянтов",
+                "спекулятивные",
+                "спекулятивного",
+                "спекулятивных"
+              ],
+              [
+                "selling pressure",
+                "selling",
+                "sold",
+                "short covering",
+                "cover",
+                "продажи",
+                "продавцов",
+                "давление продавцов",
+                "закрытие коротких позиций"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "OPEC",
+                "ОПЕК"
+              ],
+              [
+                "futures prices",
+                "prices rose",
+                "monthly report",
+                "market report",
+                "фьючерсные цены",
+                "цены выросли",
+                "цены на фьючерсы"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          11286
+        ]
+      },
+      {
+        "id": "us-crude-inventory-draws",
+        "name": "US crude inventory draws",
+        "scope": "Brent outright; US weekly crude inventory data as a physical-balance signal; surprise versus expectations not stated.",
+        "subtopics": [
+          "falling US crude inventories",
+          "surprise versus expectations not stated"
+        ],
+        "mechanism": "Falling US crude inventories signal a tightening physical balance — supply falling short of demand or draws from storage — and lift crude futures. Oil jumped 2% on falling US inventories, jointly attributed with drone strikes on Russian refineries, so the inventory contribution cannot be isolated and the 2% is an unspecified crude move, not a Brent return. The report does not state whether the draw surprised relative to expectations, so part of the repricing may reflect anticipation rather than new information. Opposing path: inventory builds reverse the signal; macro weakness can offset it. Reversal: resumed storage accumulation eases pressure. Reaction strength: material jointly attributed broad-oil move, with its individual Brent sensitivity unmeasured — oil +2% (unspecified benchmark); the isolated inventory-driven Brent response is unmeasured.",
+        "positive_change": {
+          "scenario": "US crude inventories fall (weekly data)",
+          "effect": "Tighter balance signal lifts crude futures",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "US inventories build or stop drawing",
+          "effect": "Balance signal reverses, easing crude",
+          "basis": "inferred"
+        },
+        "business_as_usual": "The weekly inventory cycle continues; one draw report establishes neither a trend nor a persistently tight balance.",
+        "ambiguity": "Joint attribution with Russian refinery strikes; surprise element unknown; macro offsets possible.",
+        "evidence_limits": "Single headline with joint attribution; benchmark unspecified; surprise unknown.",
+        "observed_strength": [
+          {
+            "event": "Falling US inventories (jointly with Russian refinery strikes)",
+            "reported_response": "Oil jumps 2%",
+            "limits": "joint attribution; unspecified crude benchmark",
+            "evidence_ids": [
+              17617
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\binventor(?:y|ies)\\b",
+                  "field": "original"
+                },
+                "crude stocks",
+                "oil stocks",
+                "запасы",
+                "запасов",
+                "запасах"
+              ],
+              [
+                "falling",
+                "fell",
+                "fall",
+                "draw",
+                "draws",
+                "drawdown",
+                "drawdowns",
+                "drop",
+                "dropped",
+                "decline",
+                "declined",
+                "lower",
+                "снижение",
+                "падение",
+                "сократились",
+                "упали",
+                "снизились",
+                "уменьшились"
+              ],
+              [
+                "crude",
+                "oil",
+                "Brent",
+                "WTI",
+                "Cushing",
+                "нефть",
+                "нефти",
+                "нефтяные",
+                "нефтяных"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\binventor(?:y|ies)\\b",
+                  "field": "original"
+                },
+                "crude stocks",
+                "oil stocks",
+                "запасы",
+                "запасов",
+                "запасах"
+              ],
+              [
+                "build",
+                "builds",
+                "buildup",
+                "rose",
+                "rise",
+                "rises",
+                "rising",
+                "increase",
+                "increased",
+                "higher",
+                "рост",
+                "выросли",
+                "увеличились",
+                "повысились"
+              ],
+              [
+                "crude",
+                "oil",
+                "Brent",
+                "WTI",
+                "Cushing",
+                "нефть",
+                "нефти",
+                "нефтяные",
+                "нефтяных"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "EIA",
+                "CUSHING",
+                "API"
+              ],
+              [
+                "CRUDE",
+                "BRENT",
+                "WTI"
+              ],
+              [
+                "BUILD",
+                "BUILDS",
+                "DRAW",
+                "DRAWS",
+                "STORAGE DATA",
+                "STOCKPILE"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          17617
+        ]
+      },
+      {
+        "id": "russian-refinery-strikes",
+        "name": "Russian refinery drone strikes",
+        "scope": "Brent outright; product-side outages from attacks on Russian refining, with an opposing crude-demand path.",
+        "subtopics": [
+          "drone strikes on Russian refineries",
+          "product-tightness path",
+          "lost crude runs / possible crude export diversion counterpath"
+        ],
+        "mechanism": "Drone strikes on Russian refineries can interrupt refining, activating two opposing intermediate paths: product supply tightens and can lift the crude complex, while struck refineries run less crude, reducing crude demand, and unrefined barrels may be exported instead, adding crude supply. The reported reaction was positive — oil jumped 2% jointly attributed to the strikes and falling US inventories — but the joint attribution prevents isolating the refinery component, and the report does not establish which path dominated. Repairs, restored runs or an end to strikes reverse the tightening; persistent outages keep products tight while crude runs stay reduced. Reaction strength: material jointly attributed broad-oil move, with its individual Brent sensitivity unmeasured — oil +2% (unspecified crude benchmark, not a Brent return); the isolated refinery-strike response and the crude-demand counterweight are unmeasured.",
+        "positive_change": {
+          "scenario": "Drone strikes remove Russian refining capacity and the product-tightness path outweighs lost crude runs",
+          "effect": "Product tightness may support crude when it outweighs lost crude runs. The shared broad-oil episode does not establish a Brent return or which path dominated.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Lost crude runs or crude export diversion dominate, or refineries are repaired",
+          "effect": "Crude demand loss or added crude supply eases prices",
+          "basis": "inferred"
+        },
+        "business_as_usual": "If outages persist, products stay tight while crude runs stay reduced; both effects remain active until repairs or an end to strikes.",
+        "ambiguity": "Product tightness versus lost crude runs unresolved; joint attribution with inventories; export diversion not documented.",
+        "evidence_limits": "Same joint headline as inventories; isolated contribution unmeasured; product cracks not reported.",
+        "observed_strength": [
+          {
+            "event": "Drone strikes on Russian refineries (jointly with US inventory draws)",
+            "reported_response": "Oil jumps 2%",
+            "limits": "joint attribution; isolated refinery component unmeasured; unspecified crude benchmark",
+            "evidence_ids": [
+              17617
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "refinery",
+                "refineries",
+                "НПЗ",
+                "нефтеперерабатывающий завод",
+                "нефтеперерабатывающие заводы"
+              ],
+              [
+                "drone",
+                "drones",
+                "strike",
+                "strikes",
+                "attack",
+                "attacks",
+                "hit",
+                "hits",
+                "удар",
+                "удары",
+                "атака",
+                "атаки",
+                "атак",
+                "дрон",
+                "дронов",
+                "дрона",
+                "беспилотники",
+                "беспилотник"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "Russia's",
+                "России",
+                "Россия",
+                "РФ",
+                "российских",
+                "российские",
+                "российская"
+              ],
+              [
+                "refinery",
+                "refineries",
+                "НПЗ",
+                "нефтеперерабатывающий завод",
+                "нефтеперерабатывающие заводы",
+                "переработка"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Russian",
+                "Russia's",
+                "России",
+                "РФ",
+                "российских",
+                "российские"
+              ],
+              [
+                "refinery",
+                "refineries",
+                "НПЗ",
+                "нефтеперерабатывающий завод"
+              ],
+              [
+                "outage",
+                "outages",
+                "restart",
+                "restarts",
+                "shutdown",
+                "repair",
+                "repairs",
+                "runs",
+                "crude intake",
+                "остановка",
+                "рестарт",
+                "ремонт",
+                "ремонта"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          17617
+        ]
+      },
+      {
+        "id": "macro-pmi-fed-channels",
+        "name": "Macro PMI demand vs Fed rate path",
+        "scope": "Brent outright; manufacturing PMI demand expectations with a Fed rates/USD offset; distinct from supply and geopolitical channels.",
+        "subtopics": [
+          "US and Chinese manufacturing PMI data",
+          "hot US ISM trimming Fed rate-cut bets",
+          "strong dollar (DXY ~105) as inferred offset"
+        ],
+        "mechanism": "US and Chinese manufacturing PMI data feed crude demand expectations: stronger activity data raise expected oil demand, and crude futures recently gained on the back of US and Chinese PMI data, jointly with geopolitical tensions, then remained afloat. Competing macro path: hot US ISM data trimmed Fed rate-cut bets and DXY sat on a 105 handle; tighter financial conditions and a stronger dollar are a headwind that can offset the demand signal. That offset is reported macro context, not an attributed crude driver; the net effect depends on which channel dominates. Weak data would press crude via demand; a stronger hawkish repricing via rates and FX. Qualified upstream context — Fed rate-cut repricing and dollar strength: Hawkish repricing tightens financial conditions and supports the dollar, a headwind that can offset the PMI demand signal for crude; renewed cut expectations or a softer dollar would ease the offset. Reported basis (association): Hot US ISM manufacturing PMI saw markets trim Fed rate-cut bets; DXY sat on a 105 handle with USD strength and USD/JPY extending upside. Limits: No crude move is attributed to rates or FX in the original; the offset direction is inferred; which macro channel dominates is unresolved. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: attributed unmeasured — a qualitative gain on PMI data with shared attribution; size and Brent-specific response unreported; 'remained afloat' is a quiet follow-on, not a measured hold.",
+        "positive_change": {
+          "scenario": "Stronger US/Chinese manufacturing PMI data",
+          "effect": "Higher demand expectations lift crude futures",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Weak data, or hot data that further trims Fed cut bets and lifts the dollar",
+          "effect": "Demand or rates/FX headwind presses crude",
+          "basis": "inferred"
+        },
+        "business_as_usual": "The data and central-bank commentary calendar keeps both macro channels active; the wrap does not establish which currently dominates.",
+        "ambiguity": "Demand channel versus rates/FX offset unresolved; PMI attribution shared with geopolitical tensions; PMI values unreported.",
+        "evidence_limits": "Single morning wrap; qualitative co-attribution; no Brent-specific size or PMI values.",
+        "observed_strength": [
+          {
+            "event": "US and Chinese PMI data (with geopolitical tensions)",
+            "reported_response": "Crude futures gained, then remained afloat",
+            "limits": "joint attribution with geopolitics; no size; unspecified crude",
+            "evidence_ids": [
+              19386
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "PMI",
+                "PMIs",
+                "ISM",
+                "ПМИ"
+              ],
+              [
+                "manufacturing",
+                "data",
+                "print",
+                "обрабатывающая промышленность",
+                "данные",
+                "показатель"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "ФРС",
+                "Федеральная резервная система"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "rate cut bets",
+                "rate-cut",
+                "rates",
+                "ставки",
+                "ставок",
+                "снижение ставок"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US",
+                "U.S.",
+                "China",
+                "Chinese",
+                "США",
+                "Китай",
+                "китайские",
+                "китайских"
+              ],
+              [
+                "PMI",
+                "ISM",
+                "ПМИ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "ФРС",
+                "ISM",
+                "DXY"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "rate cut bets",
+                "rate-cut",
+                "rate-cut bets",
+                "yields",
+                "dollar",
+                "ставки",
+                "снижение ставок",
+                "доллар"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          19386
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Urals rose amid stronger Brent and softer freight (7237): downstream grade co-movement with no independent Brent driver; kept outside the target benchmark.",
+      "No documented lost barrels for Red Sea or Iran-Israel episodes; risk-premium magnitude versus physical disruption is unquantified.",
+      "No OPEC+ quota decision, output or export data in the window; only Iraq policy signaling observed.",
+      "Many attributed reactions are unspecified 'oil' moves or local INE prints; Brent-specific return sizes largely unreported.",
+      "No continuous Brent price series in the window; scattered headlines cannot establish dominance ordering or a typical reaction size."
+    ]
+  },
+  "retrieval_config": {
+    "version": "oil-direct-retrieval-v2",
+    "asset": "oil",
+    "direct_asset_retrieval": {
+      "version": "oil-direct-mention-v2",
+      "asset": "oil",
+      "scope": "Candidate admission only. A narrow crude branch remains eligible in MarketFeed wraps that also discuss vegetable oils. Generic oil prices or futures require food-oil exclusions.",
+      "keyword_rules": [
+        [
+          [
+            "Brent crude",
+            "Brent oil",
+            "Brent futures",
+            "Brent",
+            "WTI",
+            "crude oil",
+            "crude futures",
+            "West Texas Intermediate",
+            "BRN1!",
+            "BR1!",
+            "CL1!",
+            "USOIL",
+            "UKOIL",
+            "нефть",
+            "нефти",
+            "нефть марки Brent",
+            "цены на нефть"
+          ]
+        ],
+        {
+          "include": [
+            [
+              "oil prices",
+              "oil futures"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "palm oil",
+                "soybean oil",
+                "sunflower oil",
+                "vegetable oil",
+                "cooking oil",
+                "olive oil",
+                "coconut oil",
+                "rapeseed oil"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -181,9 +181,14 @@ def test_changed_resource_during_copy_leaves_no_run(active, monkeypatch):
 
 def test_real_active_choices_and_snapshots(tmp_path):
     active = w.load_active()
-    for workflow,resource in [('asset_background','background_selection_bundle'),('worldview_creation','construction_bundle'),('worldview_judging','judge_bundle')]:
-        bundle=w.read(w.PROJECT/active['resources'][resource]['path'])
-        assert active['instruments']['gold']['workflows'][workflow]['version']==bundle['version']
+    # Instrument-scoped workflows select their own resource names and contract
+    # paths; legacy global construction_bundle/judge_bundle aliases may be absent.
+    for selected in active['instruments']['gold']['workflows'].values():
+        for contract in selected.get('contracts', []):
+            value=w.read(w.PROJECT/active['resources'][contract['resource']]['path'])
+            for key in contract['keys']:
+                value=value[key]
+            assert value==contract['equals']
     for workflow in w.WORKFLOWS:
         r = w.snapshot_run(tmp_path / workflow, workflow, "gold")
         assert r["active_settings_sha256"] == w.digest((w.PROJECT / w.ACTIVE).read_bytes())

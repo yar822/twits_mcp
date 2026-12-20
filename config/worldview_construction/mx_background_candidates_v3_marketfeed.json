@@ -1,0 +1,25 @@
+{
+  "version": "mx-direct-response-candidates-v3-contextual-equities",
+  "asset": "mx",
+  "instrument": "MX1!",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "candidate_groups": [
+    {
+      "name": "named_index",
+      "pattern": "\\bIMOEX2?\\b|\\bMX1!?|(?:MOEX(?:\\s+RUSSIA)?|MOSCOW\\s+EXCHANGE).{0,25}INDEX|индекс\\w*\\s+(?:мосбирж\\w*|московск\\w*\\s+бирж\\w*)"
+    },
+    {
+      "name": "russian_equities",
+      "pattern": "RUSSIAN\\s+(?:(?:STOCK|EQUITY)\\s+MARKET|EQUITIES|STOCKS)|(?:российск\\w*|отечественн\\w*)\\s+(?:фондов\\w*\\s+рын\\w*|рын\\w*\\s+акци\\w*|акци\\w*)|(?:рын\\w*\\s+акци\\w*|фондов\\w*\\s+рын\\w*)\\s+(?:РФ|России)"
+    },
+    {
+      "name": "equity_tagged_market_context",
+      "pattern": "(?s)(?=.*#акции\\b)(?=.*\\bрын\\w*\\s+(?:РФ|России)\\b)"
+    },
+    {
+      "name": "equity_tagged_russian_market",
+      "pattern": "(?s)(?=.*#акции\\b)(?=.*\\bроссийск\\w*\\s+рын\\w*\\b)"
+    }
+  ]
+}

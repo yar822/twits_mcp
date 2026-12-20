@@ -1,5 +1,43 @@
 # Light judge output recovery and corrective rounds
 
+2026-12-02T07:43:45Z — Verified empty selection is not a judgment recovery. Use new
+`verified-empty-preparation-v1` request pin for future GLM Wind Gate requests;
+standard shared-reader/routing checks still run, and only exact verified zero
+work finishes without inference. Existing v2.18 failed preparations have no
+protocol/checkpoint: `external-empty-headline-v1` plans from saved input/flags,
+settings and literal routing, then commits a separate local empty revision under
+the same request ID. Never synthesize a protocol, reprepare/reidentify old jobs,
+or turn missing/unready input into zero. Keep raw/filter-retained/routed counts
+separate; raw13/matched0 is not13 unrelated/excluded judgments. Local completeness
+is not collection completeness. Empty artifacts use the normal kinds, actual
+final commit time, primary model and original worldview provenance. Wind Gate's
+output verifier accepts them; its future request allowlist needs optional
+preparation version/SHA support. No production apply/default/service changes.
+[Guide](../../docs/agent_windgate_empty_headlines.md).
+
+2026-12-02T06:18:02Z — Supersedes only the earlier missing-public-commit limitation:
+`external-headline-recovery-v1` now provides opt-in standalone read-only plan and
+explicit local apply. Latest owning completed delivery, exact response/reference/
+validator, accepted cohort, full sources and budgets are hash-bound. Same-action
+crash recovery uses copied code; receipt-last activation exposes merged effective
+outputs while preserving original forensic checkpoint and all3/3 corrections.
+Exact-job clone reaches90/90 with89 originals unchanged and0new calls; production
+remains unapplied. Receipt availability is actual final commit, separately from
+response/local validation times. Unknown/protected/ambiguous/semantic cases stay
+held; no fourth correction or default promotion. Future corrective feedback
+needs a new runner, not edits to frozen2.18. [Guide](../../docs/agent_windgate_headline_recovery.md).
+
+2026-12-02T05:45:17Z — Offline candidate `topic-hierarchy-recovery-v1` proves a
+narrow exception to the earlier no-label-repair rule, not an active policy change:
+remove an exact redundant subtopic only when its unique frozen parent is already
+selected, then validate the entire row. Child-only/ambiguous/invented labels,
+duplicate topics/IDs and remaining semantic errors stay held. Gold1087635 passes
+with0calls,89accepted rows and3/3budget unchanged;54offline checks,831frozen pins.
+Generic correction prompts omitted actual invalid labels; future versioned
+corrections should supply errors, allowed values and rejected outputs. A public
+sealed local recovery commit is still needed; do not edit the live checkpoint or
+reset corrections. [Evidence](D:/PY/202607_algo_llm/agent-windgate/runs/20261202_stable_headline_recovery_v1/REPORT.md).
+
 2026-11-01T11:25:55.541585Z — Flash research runner1.1durable-seed persists fully validated native evidence bound to exact model/prompt/worldview/layout/validator. Same-binding transport recovery retains seed/learned9cap10; changed binding orcorrupt/incompleteevidence requiresnewseed.29checks,519accepted imported,deadlinepreserved. Ordinary selected runner notretroactivelychanged. [Verification](../../research/reviews/gold/glm53_flash_low_same600_20261101_v4_seed/VERIFICATION.json).
 
 2026-11-01T09:44:41.460086Z — Standing preference: new headline jobs and model pilots inherit current instrument adaptive concurrency from active settings (Gold8start/cap10), never a separate2worker override without explicit user request. Snapshots stay immutable; current Flash handed off through audited drained continuation reusing40accepted, source-owned unsent proofs and original native-progress deadline. [Plan](../../research/reviews/gold/glm53_flash_low_same600_20261101_v2_adaptive/plan.json).

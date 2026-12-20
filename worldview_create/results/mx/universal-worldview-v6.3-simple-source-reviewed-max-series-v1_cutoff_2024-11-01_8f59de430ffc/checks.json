@@ -1,0 +1,318 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "9ef5886bff19c433e561439d49a3140030a9371b9d18ce00b115c0f0055692b3",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "dividend_mechanics"
+      ],
+      "actual_topics": [
+        "dividend_mechanics"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "dividend_mechanics"
+      ],
+      "actual_topics": [
+        "dividend_mechanics"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "dividend_mechanics"
+      ],
+      "actual_topics": [
+        "dividend_mechanics"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "tax_0",
+      "text": "Индекс Мосбиржи: налоговая реформа.",
+      "required_topics": [
+        "tax_burden"
+      ],
+      "actual_topics": [
+        "tax_burden"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "tax_1",
+      "text": "Russian stocks rise as corporate tax reform is softened.",
+      "required_topics": [
+        "tax_burden"
+      ],
+      "actual_topics": [
+        "tax_burden"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "tax_2",
+      "text": "Russian stocks decline on corporate tax increases.",
+      "required_topics": [
+        "tax_burden"
+      ],
+      "actual_topics": [
+        "tax_burden"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "rate_crowding_out"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "rate_crowding_out"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 14,
+  "all_selected_originals": [
+    {
+      "source_id": 44062,
+      "origin_source_id": "markettwits:284167",
+      "source_text_sha256": "b3e508014609541cdf8fab0aca17c37c60fc9a836a9ffc2e57b81eb5a194334b",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics",
+        "geopolitical_headlines"
+      ]
+    },
+    {
+      "source_id": 44269,
+      "origin_source_id": "markettwits:284392",
+      "source_text_sha256": "6c7a3f576e8647a812f72e2e1f57e4142c72de5923cf127cf26086c1105dab60",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 46108,
+      "origin_source_id": "markettwits:286421",
+      "source_text_sha256": "01c41cc5657107dbb0d53079585acca5d1bd3bc45d566c1b3016f4fdf04c4e75",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 46922,
+      "origin_source_id": "markettwits:287306",
+      "source_text_sha256": "c0fdfb3fdf10785299546914db634d405e680c42c3e748dd7d0a7e0da0092c0a",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics"
+      ]
+    },
+    {
+      "source_id": 49409,
+      "origin_source_id": "markettwits:290077",
+      "source_text_sha256": "3dffc5accb13d26e514b35935c562cd0150d5356e7bc825f9e09dfde3dc24e1c",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics"
+      ]
+    },
+    {
+      "source_id": 49544,
+      "origin_source_id": "markettwits:290225",
+      "source_text_sha256": "30d84f324b28846944bc09464daad6d1a1be98bcb7fa7a38b9cd5e04cb0c950e",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 49991,
+      "origin_source_id": "markettwits:290727",
+      "source_text_sha256": "9ea52e0aa6b4014345b1f34c541025e90c65f9526683b577629876ba0c87fabb",
+      "candidate": true,
+      "topic_ids": [
+        "geopolitical_headlines"
+      ]
+    },
+    {
+      "source_id": 51047,
+      "origin_source_id": "markettwits:291902",
+      "source_text_sha256": "11959de630a61baf017d5f52f0b52fcafe8b7d36d07aed7fde17a077a4324aee",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 51063,
+      "origin_source_id": "markettwits:291919",
+      "source_text_sha256": "1aa15b2f529eb8e048478d8262388f6ff38327bd96985a7192b4c58f822ce6d2",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 51953,
+      "origin_source_id": "markettwits:292948",
+      "source_text_sha256": "978c83dcb404512158ec4957c9719a51a213d20f94cf8044ae1c93a5ffabedc8",
+      "candidate": true,
+      "topic_ids": [
+        "geopolitical_headlines",
+        "commodity_ruble"
+      ]
+    },
+    {
+      "source_id": 52592,
+      "origin_source_id": "markettwits:293662",
+      "source_text_sha256": "523a413faf55e544abefb44b6487f4276e9d5b57d8d942ad529f7ccccec8e105",
+      "candidate": true,
+      "topic_ids": [
+        "rate_crowding_out",
+        "commodity_ruble"
+      ]
+    },
+    {
+      "source_id": 53092,
+      "origin_source_id": "markettwits:294226",
+      "source_text_sha256": "f0b4c36c1ddcf23dcd8dd583892a5c98b48e1dbbfba8e63b35759f9c4fa6794a",
+      "candidate": true,
+      "topic_ids": [
+        "commodity_ruble"
+      ]
+    },
+    {
+      "source_id": 53197,
+      "origin_source_id": "markettwits:294344",
+      "source_text_sha256": "fd4dad8375bf9bdfd1460e2455a7c05292c3221760db4083cf96b3dca5789f47",
+      "candidate": true,
+      "topic_ids": [
+        "commodity_ruble"
+      ]
+    },
+    {
+      "source_id": 53847,
+      "origin_source_id": "markettwits:295073",
+      "source_text_sha256": "3e3fd8a53c3a5081f2067e5864353942e2d448aa33a85c36c60a2639546559bd",
+      "candidate": true,
+      "topic_ids": [
+        "tax_burden"
+      ]
+    },
+    {
+      "source_id": 54045,
+      "origin_source_id": "markettwits:295298",
+      "source_text_sha256": "40bab1aa0778521d2f03fae63caa2d9145a520c9e77b121335be8d74fe4144c6",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 54305,
+      "origin_source_id": "markettwits:295588",
+      "source_text_sha256": "07a67f1d51df9f92dff0ace82ab11045704c4dbc3d7901d4a18c2398ba9ad92f",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics"
+      ]
+    },
+    {
+      "source_id": 54978,
+      "origin_source_id": "markettwits:296333",
+      "source_text_sha256": "6abe06c9dfad92735e8a353b7a6b05e67cc121baf79d212fcf17e3947d8fec0a",
+      "candidate": true,
+      "topic_ids": [
+        "rate_crowding_out"
+      ]
+    },
+    {
+      "source_id": 55680,
+      "origin_source_id": "markettwits:297134",
+      "source_text_sha256": "cf235cd5cd45c0282bc38411600bdc198b8f13766cf3c4af2e06d424ad9de8ce",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics",
+        "commodity_ruble"
+      ]
+    },
+    {
+      "source_id": 57004,
+      "origin_source_id": "markettwits:298602",
+      "source_text_sha256": "dc7ecb81cd4a92fc591da537c7c183854f66815a4926384d25ac0a502580575d",
+      "candidate": true,
+      "topic_ids": [
+        "dividend_mechanics"
+      ]
+    },
+    {
+      "source_id": 57915,
+      "origin_source_id": "markettwits:299605",
+      "source_text_sha256": "51f969031f766e95364a1039218c735eafb714db9a2da86c7bed8d75f688742a",
+      "candidate": true,
+      "topic_ids": [
+        "rate_crowding_out"
+      ]
+    }
+  ],
+  "candidate_packet_count": 22,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

@@ -1,0 +1,226 @@
+{
+  "version": "usdrub-background-5x-ranked-review-v1",
+  "target_count": 1145,
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "start_utc": "2023-01-01T00:00:00Z",
+  "sources": {
+    "markettwits": {
+      "archive_path": "data/market_twits.sqlite3",
+      "channel_id": -1001203560567,
+      "end_exclusive_utc": "2026-12-02T11:53:26.000001Z"
+    },
+    "marketfeed": {
+      "archive_path": "data/market_twits.sqlite3",
+      "channel_id": -1001263412188,
+      "end_exclusive_utc": "2026-12-08T13:35:08.000001Z"
+    }
+  },
+  "inputs": [
+    {
+      "path": "research/background_reviews/usdrub_background_retrieval_20261208_v1/markettwits_candidates.json",
+      "sha256": "2454f558090af07a6e52a0bebce20481674e583cb4099c141cd197932cf3ff3c",
+      "label": "baseline_queue"
+    },
+    {
+      "path": "research/background_reviews/usdrub_background_retrieval_20261208_v1/marketfeed_candidates.json",
+      "sha256": "38306ca873ac9a7f46427560900faecd5d138eeaa9c7e90f93c5d14f2dfb5ef5",
+      "label": "baseline_queue"
+    },
+    {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/markettwits_typed_matches.json",
+      "sha256": "4258e6cd500b89b6f463783c9e2662d3525074471fe77c0cd43d7de3d33a0e2a"
+    },
+    {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/context/markettwits_typed_matches.json",
+      "sha256": "970d5e965954c682318a7e061d15040069373430ffb4574db71c3365568fdde0"
+    },
+    {
+      "path": "research/background_reviews/usdrub_5x_review_20261208_v1/marketfeed_typed_matches.json",
+      "sha256": "bd1de9377329986fa5dd40c25c5cf10bcf75eb821c2020a1e1a8c2d3d8e29bda"
+    }
+  ],
+  "reviewed_recovery_ids": [
+    "markettwits:252475",
+    "markettwits:245061",
+    "markettwits:278548",
+    "markettwits:285738",
+    "markettwits:294815",
+    "markettwits:366654",
+    "marketfeed:556718"
+  ],
+  "lane_priority": [
+    "baseline_queue",
+    "previous_recall_review",
+    "direct_pair_screen",
+    "ruble_move_screen",
+    "local_fx_context_screen"
+  ],
+  "signal_weights": {
+    "named_dollar_rate": 8,
+    "source_driver_wording": 4,
+    "specific_fx_factor": 4,
+    "observed_move_wording": 3,
+    "forecast_or_positioning": -3,
+    "prices_or_results_on_other_asset": -3
+  },
+  "rank_topics": [
+    {
+      "id": "named_dollar_rate",
+      "keyword_rules": [
+        [
+          [
+            {
+              "kind": "regex",
+              "pattern": "\\bUSD[ /_-]?RUB(?:TOD|TOM|F|_TOD|_TOM|_F)?(?!\\w)",
+              "field": "original"
+            },
+            {
+              "kind": "regex",
+              "pattern": "\\bSI1!(?!\\w)",
+              "field": "original"
+            },
+            {
+              "kind": "regex",
+              "pattern": "[0-9.,]{2,7}[ ]?руб[.]?/[ ]?\\$",
+              "field": "original"
+            },
+            "рублей за доллар",
+            "курс доллара",
+            "котировки доллара",
+            "биржевой курс доллара",
+            "официальный курс доллара",
+            "доллар к рублю",
+            "рубль против доллара",
+            "ruble against the dollar",
+            "to U.S. dollar",
+            "per dollar",
+            "vs dollar",
+            "dollar ruble exchange rate"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "source_driver_wording",
+      "keyword_rules": [
+        [
+          [
+            "на фоне",
+            "из-за",
+            "из за",
+            "благодаря",
+            "за счёт",
+            "этому способствует",
+            "связано с",
+            "объясняется",
+            "вызвано",
+            "довели",
+            "привели",
+            "дисбаланс спроса и предложения",
+            "due to",
+            "because",
+            "driven by",
+            "supported by",
+            "on the back of",
+            "amid"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "specific_fx_factor",
+      "keyword_rules": [
+        [
+          [
+            "валютная выручка",
+            "спрос на валюту",
+            "предложение валюты",
+            "продажи валюты",
+            "покупки валюты",
+            "снижение импорта",
+            "репатриация выручки",
+            "валютная интервенция",
+            "дефицит валюты",
+            "торговый баланс",
+            "налоговый период",
+            "FX sales",
+            "FX demand",
+            "export proceeds",
+            "dollar shortage",
+            "foreign currency supply"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "observed_move_wording",
+      "keyword_rules": [
+        [
+          [
+            "завершил неделю ростом",
+            "с начала года вырос",
+            "с начала года ослаб",
+            "снизился",
+            "подешевел",
+            "опустился",
+            "вернулся",
+            "вырос",
+            "спустился",
+            "впервые с",
+            "достиг максимума",
+            "достиг минимума",
+            "укрепился",
+            "ослабел",
+            "отыграл",
+            "fell",
+            "rose",
+            "slipped",
+            "weakened",
+            "strengthened",
+            "first time since",
+            "gained"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "forecast_or_positioning",
+      "keyword_rules": [
+        [
+          [
+            "может укрепиться",
+            "может ослабнуть",
+            "прогноз курса",
+            "ожидается на уровне",
+            "опрос аналитиков",
+            "нетто лонг",
+            "нетто шорт",
+            "открытый интерес",
+            "forecast",
+            "would reach",
+            "could fall",
+            "could rise",
+            "net long",
+            "net short"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "prices_or_results_on_other_asset",
+      "keyword_rules": [
+        [
+          [
+            "рост цен на товары",
+            "рост прибыли",
+            "выручка компании",
+            "производитель поднимет цены",
+            "курс доллара США на мировом рынке",
+            "dollar index",
+            "DXY"
+          ]
+        ]
+      ]
+    }
+  ]
+}

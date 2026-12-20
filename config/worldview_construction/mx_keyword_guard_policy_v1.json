@@ -1,0 +1,182 @@
+{
+  "version": "mx-keyword-sense-guard-policy-v1",
+  "asset": "mx",
+  "cases": [
+    {
+      "id": "palm",
+      "text": "Palm oil prices rise.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "cooking",
+      "text": "Cooking oil prices rose.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "steel",
+      "text": "Crude steel output rose.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "palm_ru",
+      "text": "Цены на пальмовое масло выросли.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "steel_ru",
+      "text": "Производство сырой стали выросло.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "coupon",
+      "text": "Bond offer: this oil company pays a coupon of CBR key rate plus five percentage points. Subscribe now.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "coupon_ru",
+      "text": "Реклама облигаций нефтяной компании: купон равен ключевой ставке ЦБ РФ плюс пять процентов. Подпишитесь.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "exchange",
+      "text": "Russia frozen assets remain held as sovereign reserves. Officials announced a prisoner exchange.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "exchange_ru",
+      "text": "Замороженные активы России остаются в резервах. Представители объявили об обмене пленными.",
+      "expected_match": false,
+      "route": "topics"
+    },
+    {
+      "id": "petroleum",
+      "text": "Brent crude oil prices rose.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "petroleum_ru",
+      "text": "Цена нефти Brent выросла.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "prospective",
+      "text": "OPEC announces an oil production increase for next month; no price response is reported.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "prospective_ru",
+      "text": "ОПЕК объявила об увеличении добычи нефти в следующем месяце. Реакция цен не сообщается.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "mixed_oil",
+      "text": "Palm oil prices fell, while Brent crude oil prices rose.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "mixed_oil_ru",
+      "text": "Пальмовое масло подешевело, а нефть Brent подорожала.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "mixed_cbr",
+      "text": "The Bank of Russia cut its key rate. A separate bond offer quotes coupons linked to the CBR rate.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "mixed_cbr_ru",
+      "text": "Банк России снизил ключевую ставку. В отдельной рекламе купон облигаций привязан к ставке ЦБ РФ.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "conversion",
+      "text": "Russia plans automatic conversion of depositary receipts into shares; no price move is reported.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "conversion_ru",
+      "text": "Россия: объявлен новый этап автоконвертации депозитарных расписок в акции.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "mixed_exchange",
+      "text": "Russian depositary receipts will be converted into shares. Separately, officials announced a prisoner exchange.",
+      "expected_match": true,
+      "route": "topics"
+    },
+    {
+      "id": "bond_index",
+      "text": "The MOEX government bond index rose today.",
+      "expected_match": false,
+      "route": "direct"
+    },
+    {
+      "id": "bond_index_ru",
+      "text": "Индекс государственных облигаций Мосбиржи вырос.",
+      "expected_match": false,
+      "route": "direct"
+    },
+    {
+      "id": "bond_index_prefix",
+      "text": "Индекс Мосбиржи государственных облигаций снизился.",
+      "expected_match": false,
+      "route": "direct"
+    },
+    {
+      "id": "corp_index",
+      "text": "The Moscow Exchange corporate bond index fell.",
+      "expected_match": false,
+      "route": "direct"
+    },
+    {
+      "id": "issuer",
+      "text": "MOEX shares will trade ex-dividend next week.",
+      "expected_match": false,
+      "route": "direct"
+    },
+    {
+      "id": "imoex",
+      "text": "IMOEX rose while the government bond index fell.",
+      "expected_match": true,
+      "route": "direct"
+    },
+    {
+      "id": "equity_index",
+      "text": "The MOEX equity index rose while the bond index fell.",
+      "expected_match": true,
+      "route": "direct"
+    },
+    {
+      "id": "equity_index_ru",
+      "text": "Индекс акций Мосбиржи вырос, а индекс гособлигаций снизился.",
+      "expected_match": true,
+      "route": "direct"
+    },
+    {
+      "id": "mixed_index_ru",
+      "text": "IMOEX вырос. Индекс государственных облигаций Московской биржи снизился.",
+      "expected_match": true,
+      "route": "direct"
+    }
+  ],
+  "scope": "Exposed lexical/scope controls; no asset-price-response or importance gate.",
+  "acceptance": "Exact content and direct-policy binding, branch sense/exclusion decisions, retained AND removed original-text review, no unresolved lost evidence."
+}

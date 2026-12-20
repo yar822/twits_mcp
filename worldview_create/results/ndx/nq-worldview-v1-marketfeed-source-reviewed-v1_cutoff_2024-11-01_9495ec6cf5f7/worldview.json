@@ -1,0 +1,403 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2024-05-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-11-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:09:13.247163+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "2e4720ac8863e5c017186a9038c9dcd55fdd6d489210a087e1a1791ad8ab154c",
+  "grouping_review": {
+    "audit_sha256": "0451a97dc4cd5d90d55256f52c344ac8f7d74814ee0ab14266a85899687cb725",
+    "review_sha256": "cdceb3d85a378a06ed083564aa06402c370040d10e310540f42f9d635b24533f"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2024-11-01\\run",
+    "protocol_sha256": "58ab95e8f66bd4da4f979d8614117cb0ceb7c07d3a5e7b830cbbf2fd4d5acf7f",
+    "raw_refinement_sha256": "52968623f429182b232302ef73e7ec1b8c03070de09074f2de48419257de0b64",
+    "raw_audit_sha256": "0451a97dc4cd5d90d55256f52c344ac8f7d74814ee0ab14266a85899687cb725",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "5d56742f64a3b18a6fa75c6a9e5b76d9708567c6f83cb38af056571bf07b7621",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "99f741410e40c4f99d172dd3287abc35bc1a1fbd803502582796a9001717db89",
+    "source_identity_map_sha256": "d18d89f9684449ded4a2a32f9cb3b2cc33e1b7a56f99d006a5493d6b35b6b8cf",
+    "compression_review_sha256": "2f60fa1179a78106299f507becdbe52e4f2047f79c486ccf2b5341942d2de455",
+    "upstream_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "dependency_accounting_sha256": "5b2d74052a86864cb0a284e96162e95cdd4d8da39e37636bd696ac3a4ee61a22"
+  },
+  "result": {
+    "summary": "Six reports support three drivers: Fed rate easing, mega-cap leadership and ADP employment data. Several reports refer to Nasdaq futures without identifying the contract.",
+    "topics": [
+      {
+        "id": "fed-rate-easing-path",
+        "name": "Fed easing path lifting Nasdaq-100 benchmarks",
+        "scope": "NQ1! and named Nasdaq-100 reactions to Fed policy and easing expectations; other central banks and non-Fed data excluded.",
+        "subtopics": [
+          "Implemented 50-bp Fed cut",
+          "Further-cut anticipation (shared attribution)",
+          "Hawkish or higher-yield repricing (inferred reversal)"
+        ],
+        "mechanism": "A Fed cut or higher expectations of further cuts can lower discount rates and support the Nasdaq-100. Growth worries can offset the effect, and a hawkish pause or higher yields can reverse it. Reaction strength: positive in the reported easing episodes. The Nasdaq-100 gained 1% after a 50 bp cut, while a report on the same decision put unspecified Nasdaq futures up 2%. The index gained 0.3% in a later session as traders anticipated further cuts.",
+        "positive_change": {
+          "scenario": "Fed cuts or further easing priced",
+          "effect": "Nasdaq-100 benchmarks rise via lower expected rates",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Pause, hawkish pushback or higher yields",
+          "effect": "Easing gains give back; growth fears dominate",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Easing expectations persist between policy events; follow-on modest gains show an active expectation state.",
+        "ambiguity": "Rate relief versus growth-alarm reading; +1% and ~2% mark one episode; +0.3% co-attributed cash.",
+        "evidence_limits": "Two reports of one episode; instruments and windows unspecified; follow-on gain modest, cash, shared attribution.",
+        "observed_strength": [
+          {
+            "event": "Fed 50-bp interest rate cut",
+            "reported_response": "Nasdaq 100 rose 1% after the cut (instrument unspecified); a Europe wrap reported ~2% on generic 'Nasdaq futures' for the same big cut",
+            "limits": "Same episode, two reports with differing marks; instruments, contracts and windows unspecified; not independent returns",
+            "evidence_ids": [
+              23341,
+              23551
+            ]
+          },
+          {
+            "event": "Anticipation of further cuts after the half-point reduction (later session)",
+            "reported_response": "Nasdaq 100 cash +0.3%; S&P 500 +0.3% near record; Dow and equal-weighted S&P at records",
+            "limits": "Shared attribution across a broad multi-index rally; modest magnitude; cash benchmark; distinct later session",
+            "evidence_ids": [
+              24768
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "FED",
+                "FED'S",
+                "FEDERAL RESERVE",
+                "FOMC",
+                "POWELL",
+                "ФРС",
+                "ФЕД",
+                "ФЕДРЕЗЕРВ",
+                "ФЕДЕРАЛЬНАЯ РЕЗЕРВНАЯ СИСТЕМА",
+                "ФЕДЕРАЛЬНОЙ РЕЗЕРВНОЙ СИСТЕМЫ",
+                "ФЕДЕРАЛЬНЫЙ РЕЗЕРВ",
+                "ПАУЭЛЛ",
+                "ПАУЭЛЛА",
+                "ПОУЭЛЛ",
+                "ПОУЭЛЛА"
+              ],
+              [
+                "INTEREST RATE CUT",
+                "INTEREST RATE CUTS",
+                "RATE CUT",
+                "RATE CUTS",
+                "RATE-CUT",
+                "FED CUT",
+                "BIG FED CUT",
+                "50-BP INTEREST RATE CUT",
+                "HALF-PERCENTAGE-POINT REDUCTION",
+                "FURTHER INTEREST RATE CUTS",
+                "RATE HIKE",
+                "RATE HIKES",
+                "RATE-HIKE",
+                "INTEREST RATE HIKE",
+                "INTEREST RATE HIKES",
+                "FED PAUSE",
+                "PAUSE",
+                "PAUSES",
+                "HAWKISH",
+                "DOVISH",
+                "ПОНИЖЕНИЕ СТАВОК",
+                "СНИЖЕНИЕ СТАВОК",
+                "ПОНИЖЕНИЕ СТАВКИ",
+                "СНИЖЕНИЕ СТАВКИ",
+                "СНИЖЕНИЕ ПРОЦЕНТНОЙ СТАВКИ",
+                "ПОНИЖЕНИЕ ПРОЦЕНТНОЙ СТАВКИ",
+                "СНИЖЕНИЕ ПРОЦЕНТНЫХ СТАВОК",
+                "ПОНИЖЕНИЕ ПРОЦЕНТНЫХ СТАВОК",
+                "СНИЖЕНИЕ КЛЮЧЕВОЙ СТАВКИ",
+                "ПОНИЖЕНИЕ КЛЮЧЕВОЙ СТАВКИ",
+                "СНИЖЕНИЕ БАЗОВОЙ СТАВКИ",
+                "ПОНИЖЕНИЕ БАЗОВОЙ СТАВКИ",
+                "СНИЖЕНИЕ СТАВКИ ФРС",
+                "ПОНИЖЕНИЕ СТАВКИ ФРС",
+                "СНИЖЕНИЕ СТАВОК ФРС",
+                "ПОВЫШЕНИЕ СТАВКИ",
+                "ПОВЫШЕНИЕ СТАВОК",
+                "ПОВЫШЕНИЕ ПРОЦЕНТНОЙ СТАВКИ",
+                "ПОВЫШЕНИЕ КЛЮЧЕВОЙ СТАВКИ",
+                "ПАУЗА ФРС",
+                "СНИЗИЛА СТАВКУ",
+                "СНИЗИЛ СТАВКУ",
+                "СНИЗИТЬ СТАВКУ",
+                "ПОНИЗИЛА СТАВКУ",
+                "ПОНИЗИЛ СТАВКУ",
+                "ПОВЫСИЛА СТАВКУ",
+                "ПОВЫСИЛ СТАВКУ",
+                "ПОВЫСИТЬ СТАВКУ",
+                {
+                  "kind": "regex",
+                  "pattern": "\\brate[\\s-]?(?:cuts?|hikes?)\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NASDAQ 100",
+                "NASDAQ 100 FUTURES",
+                "NASDAQ FUTURES",
+                "NASDAQ-100",
+                "NASDAQ-100 FUTURES",
+                "NQ FUTURES",
+                "NQ",
+                "E-MINI NASDAQ-100",
+                "E-MINI NASDAQ",
+                "NQ1!",
+                "NDX",
+                "НАСДАК 100",
+                "ИНДЕКС НАСДАК 100",
+                "ФЬЮЧЕРС НАСДАК",
+                "ФЬЮЧЕРСЫ НАСДАК",
+                "ФЬЮЧЕРС НА ИНДЕКС НАСДАК",
+                "ФЬЮЧЕРСЫ НА ИНДЕКС НАСДАК"
+              ],
+              [
+                "TREASURY YIELD",
+                "TREASURY YIELDS",
+                "YIELD",
+                "YIELDS",
+                "RATE EXPECTATIONS",
+                "RATE-CUT EXPECTATIONS",
+                "RATE CUT EXPECTATIONS",
+                "RATE CUT BETS",
+                "RATE-CUT BETS",
+                "RATE FUTURES",
+                "RATE PATH",
+                "ДОХОДНОСТЬ",
+                "ДОХОДНОСТИ",
+                "ДОХОДНОСТЬ ТРЕЖЕРИС",
+                "ДОХОДНОСТИ ТРЕЖЕРИС",
+                "ОЖИДАНИЯ ПО СТАВКАМ",
+                "ОЖИДАНИЯ ПО СТАВКЕ",
+                "ОЖИДАНИЯ СНИЖЕНИЯ СТАВОК",
+                "ОЖИДАНИЯ ПОНИЖЕНИЯ СТАВОК",
+                "ОЖИДАНИЯ ПОВЫШЕНИЯ СТАВОК"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "NASDAQ COMPOSITE",
+                  "COMPOSITE",
+                  "IXIC",
+                  "QQQ",
+                  "КОМПОЗИТНЫЙ",
+                  "СВОДНЫЙ ИНДЕКС НАСДАК"
+                ]
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          23341,
+          23551,
+          24768
+        ]
+      },
+      {
+        "id": "mega-cap-constituent-weight",
+        "name": "Mega-cap weight transmission to Nasdaq-100 futures",
+        "scope": "NQ1! futures; high-weight Nasdaq-100 constituents transmitting own moves via index weighting (observed: Microsoft, Meta, Amazon); macro drivers excluded.",
+        "subtopics": [
+          "Microsoft/Meta weakness drag (unmeasured)",
+          "Amazon after-the-bell rally lift",
+          "Constituent catalysts unreported"
+        ],
+        "mechanism": "Large constituents can lift or drag the index through their weights. Broader weakness or gains elsewhere can offset that effect. Leadership reverses as those names give back their recent moves. Reaction strength: two-sided. Unspecified Nasdaq futures gained 0.3% as Amazon rallied after the bell and fell by an unreported amount when Microsoft and Meta weakened.",
+        "positive_change": {
+          "scenario": "A heavyweight (e.g. Amazon) rallies after the bell",
+          "effect": "Futures rise (~0.3% observed) via index repricing",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Heavyweights (e.g. Microsoft, Meta) weaken together",
+          "effect": "Futures dragged lower; observed case unmeasured",
+          "basis": "supported"
+        },
+        "business_as_usual": "Heavyweight rotation and co-movement keep shaping the index; the channel stays available.",
+        "ambiguity": "Catalysts unreported; weight arithmetic vs sector moves; after-the-bell vs cash timing.",
+        "evidence_limits": "Drag unmeasured; one quantified lift; catalysts, weights and contracts unreported.",
+        "observed_strength": [
+          {
+            "event": "Microsoft and Meta weakness (Europe wrap)",
+            "reported_response": "Generic 'Nasdaq futures' dragged down",
+            "limits": "No magnitude, catalyst or contract specified",
+            "evidence_ids": [
+              42728
+            ]
+          },
+          {
+            "event": "Amazon rally after the bell",
+            "reported_response": "Generic 'Nasdaq futures' +0.3%; S&P 500 e-minis +0.1%",
+            "limits": "Single quantified move; catalyst and contract unstated; index contribution not quantified; after-hours context",
+            "evidence_ids": [
+              43015
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures",
+                "фьючерсы на Насдак"
+              ],
+              [
+                "Microsoft",
+                "MSFT",
+                "Meta",
+                "Amazon",
+                "AMZN",
+                "Alphabet",
+                "Nvidia",
+                "Apple",
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "tech giants",
+                "технологические гиганты"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          42728,
+          43015
+        ]
+      },
+      {
+        "id": "adp-labor-data-repricing",
+        "name": "ADP employment report repricing Nasdaq-100 futures",
+        "scope": "NQ1! futures; ADP private-employment releases with inferred rates-or-growth transmission; Fed policy actions and payrolls reports excluded.",
+        "subtopics": [
+          "ADP release pushing futures to session low",
+          "Rates-versus-growth transmission unresolved",
+          "Surprise direction unknown"
+        ],
+        "mechanism": "An ADP employment reading can change growth expectations and expected Fed policy. Strong jobs can support earnings while reducing hopes of lower rates. Weak jobs can weigh on expected demand while easing rate pressure. A later jobs report or policy statement can reverse either repricing. Reaction strength: negative and unquantified in one report. Nasdaq-100 futures fell to a session low after ADP, with no reading or measured return.",
+        "positive_change": {
+          "scenario": "Weak-enough print triggers duration relief",
+          "effect": "NQ could rise via lower yields; unobserved",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Strong print trims cut hopes; weak stokes fears",
+          "effect": "NQ falls; observed drop to session low",
+          "basis": "supported"
+        },
+        "business_as_usual": "ADP recurs monthly; between releases the channel is dormant — no unchanged-price implication.",
+        "ambiguity": "Unknown surprise direction and dominant path; timing-based attribution; no rates context.",
+        "evidence_limits": "Single headline; no ADP value, move size or rates context.",
+        "observed_strength": [
+          {
+            "event": "ADP employment report",
+            "reported_response": "Nasdaq 100 futures fell to session low after the report",
+            "limits": "Unmeasured; report value, surprise direction and rates context absent; timing-based attribution",
+            "evidence_ids": [
+              21056
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "ADP"
+              ],
+              [
+                "jobs report",
+                "private payrolls",
+                "private employment",
+                "US payrolls",
+                "payrolls data",
+                "данные ADP",
+                "занятость в США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ADP"
+              ],
+              [
+                "report",
+                "employment",
+                "jobs",
+                "payrolls"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures",
+                "US stocks"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          21056
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "The ADP reading, surprise and futures move size are unreported.",
+      "The reasons behind the constituent rallies or declines are unreported.",
+      "Two reports cover one Fed cut. The window does not calibrate a response to a Fed hike or a CPI surprise."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

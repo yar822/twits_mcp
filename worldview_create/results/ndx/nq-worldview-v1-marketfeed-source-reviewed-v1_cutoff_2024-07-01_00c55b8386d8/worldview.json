@@ -1,0 +1,360 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2024-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:03:58.304067+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "5b3c1065f1f4be064ab7b05ee2194f3f3a1993bf072715adc1808a28cc01b38d",
+  "grouping_review": {
+    "audit_sha256": "ab5280f65f1cece33687ab967d7deca286013d0225aba1d8484506bac1a3871a",
+    "review_sha256": "b1a54e5418649449f683cd4929ecac07c4ed222ea36d4cd58fef4e030559a33e"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_gold_aligned_20261208_v1\\2024-07-01\\run",
+    "protocol_sha256": "9e29316f96411fb2a3d171d734418dee0d3dae27647de57ea2baef1966878d61",
+    "raw_refinement_sha256": "6a0a43b114146870e771112a967cbd4c6be21e6f6a2f08b66435e3ec6ed008f8",
+    "raw_audit_sha256": "ab5280f65f1cece33687ab967d7deca286013d0225aba1d8484506bac1a3871a",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "2635939b1e8d9d739ae59ff39a0ac3943b7d5629302542a1c5829a59cd8f671a",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "d05a6b4ff0eab0da64f30722b4dc9180dde12a597a9cba2531f62b95dc70f446",
+    "source_identity_map_sha256": "5e9a30a339b7c0658de5a9611bdcbbe19d3ea6e9cb57583e9d542ba6ab938d8e",
+    "compression_review_sha256": "e5aa7a91deb59c7a3641ae3a2ebedf39e73b82582742b1107f6a41d59c1218b9",
+    "upstream_dependencies_sha256": "cafa0d0a9d4adce539ea79ae5fb23f82787eaa491265cdb127464a3567ca9513",
+    "dependency_accounting_sha256": "c4a4b4da75017306ff5bf963bd27b28d70c3582198cca44f0996bee62eec4f9a"
+  },
+  "result": {
+    "summary": "Three reports show positive moves alongside ISM data, a TSMC rally and a joint Meta/Amazon surge. The ISM headline names the Nasdaq-100. Both technology reports refer to Nasdaq futures without identifying the contract.",
+    "topics": [
+      {
+        "id": "us-ism-data-repricing",
+        "name": "US ISM data repricing the Nasdaq-100",
+        "scope": "Nasdaq-100 response to US ISM business-survey releases; single-episode evidence; reported instrument 'NASDAQ 100', cash-versus-futures unspecified.",
+        "subtopics": [
+          "ISM release, survey type unspecified (manufacturing or services)",
+          "growth/earnings-expectations path",
+          "rates-and-valuation competing path",
+          "extension of pre-release gains"
+        ],
+        "mechanism": "An ISM release can shift growth expectations and the policy outlook. Stronger activity can support earnings while higher yields can offset that benefit. A later report or a shift in the dominant channel could reverse the effect. Reaction strength: positive in one report. The Nasdaq-100 and S&P 500 extended session gains to 0.6% after ISM data, with no survey reading or return measured from the release.",
+        "positive_change": {
+          "scenario": "ISM data read as growth-supportive, extending existing index gains (reading and survey type unreported).",
+          "effect": "Upward pressure on the Nasdaq-100 / NQ futures.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "A weak ISM reading raises earnings-growth fears, or a strong reading lifts yields and compresses tech valuations.",
+          "effect": "Downward pressure on the Nasdaq-100 / NQ futures, partially offset on weak data by rate-cut hopes.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Between ISM releases the channel awaits the next print; single-name tech moves and Asian-session sentiment can dominate day-to-day pricing; no assumption of unchanged prices or channel closure.",
+        "ambiguity": "Survey type, level and surprise unreported; growth-versus-rates transmission unresolved; instrument ambiguous (cash versus futures); +0.6% is a cumulative mark including pre-release gains.",
+        "evidence_limits": "One episode; attribution timing-based and shared with S&P 500; survey type, level, consensus and release-specific increment unreported; instrument not stated.",
+        "observed_strength": [
+          {
+            "event": "S&P 500 and Nasdaq-100 extend gains to 0.6% after ISM data",
+            "reported_response": "Nasdaq-100 +0.6% (cumulative level after release, extending prior gains; S&P 500 +0.6% co-cited)",
+            "limits": "Release-attributed increment not isolated; instrument (cash versus futures) not stated; survey type, reading and consensus unreported",
+            "evidence_ids": [
+              1175
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "ISM",
+              "ISM data",
+              "ISM report",
+              "ISM print",
+              "ISM index",
+              "ISM PMI",
+              "ISM manufacturing",
+              "ISM services",
+              "ISM non-manufacturing",
+              "Institute for Supply Management",
+              {
+                "kind": "regex",
+                "pattern": "\\bISM\\b",
+                "field": "original"
+              }
+            ]
+          ],
+          [
+            [
+              "Индекс деловой активности",
+              "индекс деловой активности",
+              "Индекс менеджеров по закупкам",
+              "индекс менеджеров по закупкам"
+            ],
+            [
+              "США",
+              "американской",
+              "американского",
+              "американские",
+              "американских",
+              "US",
+              "U.S."
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          1175
+        ]
+      },
+      {
+        "id": "asia-tsmc-chip-sentiment",
+        "name": "TSMC Asia chip-sentiment lift on Nasdaq futures",
+        "scope": "Nasdaq futures response to TSMC and Asian semiconductor leadership during Asian sessions; sentiment/peer channel; direct index-weight link unsupported.",
+        "subtopics": [
+          "TSMC rally (named driver)",
+          "broad Asian equity advance (co-cited, associated upstream context)",
+          "US chip-peer sentiment channel (inferred)"
+        ],
+        "mechanism": "A TSMC rally can lift US chipmaker expectations through semiconductor read-across. Broad Asian risk appetite can contribute, and regional weakness or a disappointing chip signal can reverse the lift. Qualified upstream context — Broad Asian equity risk appetite: Broad Asian risk appetite could influence US tech futures. A regional selloff could offset a TSMC-led lift. Reported basis (association): Asia wrap reports Asian stocks gaining as TSMC rallies, with Nasdaq futures also gaining; no causal ordering between Asian stocks and futures is stated. Limits: The shared headline gives neither causal ordering nor a separate futures move attributable to regional equities. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: positive and unquantified in one Asian-session report that linked gains in Asian equities and unspecified Nasdaq futures to TSMC.",
+        "positive_change": {
+          "scenario": "TSMC rallies during Asian hours; the Asia wrap attributes concurrent Nasdaq futures gains to the rally.",
+          "effect": "Upward pressure on NQ futures via semiconductor/tech sentiment and peers.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "TSMC declines or Asian chip sentiment sours during Asian hours.",
+          "effect": "Downward drag on NQ futures through the same sentiment/peer channel.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Absent a TSMC or Asia-chip catalyst, the channel is dormant in Asian hours and futures key off US-side drivers; no assumption of unchanged prices or channel closure.",
+        "ambiguity": "Transmission channel (US chip peers, direct exposure, or regional risk appetite) unstated; futures gain size unmeasured; contract and window unstated.",
+        "evidence_limits": "One Asia-wrap episode; futures direction attributed to TSMC with no size; transmission channel and session details not stated.",
+        "observed_strength": [
+          {
+            "event": "Asian stocks and Nasdaq futures gain as TSMC rallies (Asia market wrap)",
+            "reported_response": "Nasdaq futures gain (direction only)",
+            "limits": "Size unmeasured; attribution shared with broad Asian equity gains; catalyst, contract, roll and window unreported",
+            "evidence_ids": [
+              4966
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "TSMC",
+              "TSMC's",
+              "Taiwan Semiconductor",
+              "Taiwan Semiconductor Manufacturing",
+              "TSM",
+              "Тайваньская полупроводниковая",
+              "Тайваньской полупроводниковой",
+              "Тайваньские полупроводники",
+              "полупроводники Тайваня",
+              "Тайваньская полупроводниковая компания",
+              "Тайваньской полупроводниковой компании"
+            ]
+          ],
+          [
+            [
+              "Asian stocks",
+              "Asia stocks",
+              "Asian shares",
+              "Asian markets",
+              "Asian equities",
+              "азиатские акции",
+              "азиатских акций",
+              "азиатские рынки",
+              "азиатских рынках",
+              "азиатские биржи",
+              "акции Азии"
+            ],
+            [
+              "semiconductors",
+              "semiconductor",
+              "chips",
+              "chip stocks",
+              "chipmakers",
+              "полупроводники",
+              "полупроводников",
+              "полупроводниковые",
+              "полупроводникового",
+              "чипы",
+              "чипов",
+              "чиповые",
+              "производители чипов",
+              "производители полупроводников",
+              {
+                "kind": "regex",
+                "pattern": "\\bsemiconductors?\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bchips?\\b",
+                "field": "original"
+              }
+            ]
+          ],
+          {
+            "include": [
+              [
+                "Asian stocks",
+                "Asia stocks",
+                "Asian shares",
+                "Asian markets",
+                "Asian equities",
+                "азиатские акции",
+                "азиатские рынки",
+                "акции Азии"
+              ],
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures",
+                "фьючерсы на Насдак"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          4966
+        ]
+      },
+      {
+        "id": "us-megacap-constituent-weight",
+        "name": "Meta/Amazon mega-cap weighting surge",
+        "scope": "Nasdaq futures response to Meta and Amazon mega-cap surges via index weighting; US futures quote, contract unspecified.",
+        "subtopics": [
+          "Meta surge",
+          "Amazon surge",
+          "Nasdaq-versus-S&P futures spread as concentration signal"
+        ],
+        "mechanism": "A rally in large constituents can lift a weighted index, while moves in other names, rates or broader risk appetite can offset that effect. A give-back by the leaders can reverse it. Reaction strength: one positive report showed Nasdaq futures up 0.9% alongside Meta and Amazon, with S&P 500 futures up 0.5%. The Nasdaq contract and each stock's contribution were unspecified.",
+        "positive_change": {
+          "scenario": "Meta and Amazon surge; the headline attributes Nasdaq futures gains to the two surges.",
+          "effect": "Upward pressure on NQ futures via large constituent weights; concentration visible in the futures spread.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Meta and/or Amazon plunge while other index components hold.",
+          "effect": "Downward drag on NQ futures amplified by index concentration, potentially exceeding broad-market declines.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "When these names trade quietly, their weights transmit little idiosyncratic movement; index pricing shifts to macro data and other single-name drivers; no assumption of unchanged prices.",
+        "ambiguity": "Weighting versus broad tech risk-on not decomposed (S&P 500 futures +0.5% co-move); surge catalysts unreported; per-name contributions unavailable.",
+        "evidence_limits": "One episode; attribution explicit but weighting channel inferred; surge catalyst, per-name split, session and contract unreported.",
+        "observed_strength": [
+          {
+            "event": "Nasdaq futures up 0.9% on Meta, Amazon surge",
+            "reported_response": "Nasdaq futures +0.9%; S&P 500 futures +0.5%",
+            "limits": "Per-name and broad-versus-specific decomposition unavailable; surge catalysts, contract and window unreported",
+            "evidence_ids": [
+              8646
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Meta",
+              "Meta's",
+              "Meta Platforms",
+              "MetaPlatforms",
+              "Metaplatforms",
+              "Facebook",
+              "Amazon",
+              "Amazon's",
+              "Amazon.com",
+              "AMZN",
+              "Мета",
+              "Меты",
+              "Мете",
+              "Мету",
+              "Метаплатформы",
+              "Амазон",
+              "Амазона",
+              "Амазону",
+              "Амазоне",
+              "Амазоном",
+              "Фейсбук",
+              "Мета и Амазон",
+              {
+                "kind": "regex",
+                "pattern": "\\bMeta\\b",
+                "field": "original"
+              },
+              {
+                "kind": "regex",
+                "pattern": "\\bAMZN\\b",
+                "field": "original"
+              }
+            ]
+          ],
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "tech giants"
+              ],
+              [
+                "guidance",
+                "earnings",
+                "outlook",
+                "forecast"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          8646
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "The window has no quantified TSMC reaction or standalone yield or CPI event.",
+      "The ISM result, yield moves and causes of the individual company rallies were unspecified.",
+      "Each driver has a single report, with no observed negative or quiet response."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

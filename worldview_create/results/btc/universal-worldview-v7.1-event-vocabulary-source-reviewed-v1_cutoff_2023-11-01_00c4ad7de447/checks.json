@@ -1,0 +1,168 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 56,
+  "word_budgets": [
+    {
+      "id": "us-spot-btc-etf-approval-expectations",
+      "name": "US spot Bitcoin ETF approval expectations",
+      "narrative_words": 237,
+      "observed_strength_words": 200,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "us-sec-enforcement-venue-risk",
+      "name": "US SEC enforcement and BTC legal standing",
+      "narrative_words": 219,
+      "observed_strength_words": 101,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "derivatives-leverage-liquidation-amplifier",
+      "name": "Leverage, liquidation and dealer-positioning amplification",
+      "narrative_words": 223,
+      "observed_strength_words": 114,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "us-macro-financing-conditions",
+      "name": "US macro financing conditions",
+      "narrative_words": 236,
+      "observed_strength_words": 46,
+      "over180": true,
+      "evidence_limits_words": 13
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "btc_etf_flows",
+          "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+          "expected_match": true,
+          "event_class": "btc_etf_flows",
+          "matched_topics": [
+            {
+              "id": "us-spot-btc-etf-approval-expectations",
+              "name": "US spot Bitcoin ETF approval expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "btc_etf_decision",
+          "text": "SEC APPROVES SPOT BITCOIN ETF",
+          "expected_match": true,
+          "event_class": "btc_etf_decision",
+          "matched_topics": [
+            {
+              "id": "us-spot-btc-etf-approval-expectations",
+              "name": "US spot Bitcoin ETF approval expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "fed_upstream",
+          "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+          "expected_match": true,
+          "event_class": "fed_upstream",
+          "matched_topics": [
+            {
+              "id": "us-macro-financing-conditions",
+              "name": "US macro financing conditions"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "company_rate_negative",
+          "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+          "expected_match": false,
+          "event_class": "company_rate_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gold_fund_negative",
+          "text": "GOLD ETFS RECEIVE NET INFLOWS",
+          "expected_match": false,
+          "event_class": "gold_fund_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "not_run": 0,
+      "total": 5
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "fomc_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+          "expected_match": true,
+          "event_class": "fomc_guidance",
+          "matched_topics": [
+            {
+              "id": "us-macro-financing-conditions",
+              "name": "US macro financing conditions"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gbtc_outflows",
+          "text": "GBTC REPORTS NET OUTFLOWS",
+          "expected_match": true,
+          "event_class": "gbtc_outflows",
+          "matched_topics": [
+            {
+              "id": "us-spot-btc-etf-approval-expectations",
+              "name": "US spot Bitcoin ETF approval expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "issuer_without_btc",
+          "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+          "expected_match": false,
+          "event_class": "issuer_without_btc",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "unrelated_tech",
+          "text": "A SCHOOL INTRODUCES AN AI COURSE",
+          "expected_match": false,
+          "event_class": "unrelated_tech",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "d25ce1a0d9f540e594f356df9fd8c9c6f3770ef1b8e7683bc9b8e93fbd497f65",
+  "suite_sha256": "ccaf407b6d564dcde2a2c82711475f08bdbf9354187c8901f13db929c52f6334"
+}

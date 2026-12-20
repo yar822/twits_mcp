@@ -1,0 +1,24 @@
+{
+  "version": "oil-background-response-only-v1",
+  "instrument": "BRN1!",
+  "asset_name": "crude oil prices with Brent as the primary benchmark",
+  "asset_aliases": [
+    "oil",
+    "crude",
+    "Brent",
+    "WTI",
+    "West Texas Intermediate",
+    "BRN1!",
+    "BR1!",
+    "CL1!",
+    "USOIL",
+    "UKOIL",
+    "нефть"
+  ],
+  "evidence_reference_pattern": "\\b(?:oil|crude|brent|wti|west texas intermediate|brn1|br1|cl1|usoil|ukoil|нефт\\w*)\\b",
+  "profile": [
+    "Require an actually reported change in outright crude oil price. Flatness, unspecified pressure or weakness, positioning, differentials and calendar spreads alone cannot qualify. Actual directional wording suffices without a number. Keep the benchmark, contract, window and reported size. WTI-only reports may supply related crude evidence and must be described as WTI. An unspecified crude move stays unspecified. Never silently turn either into a Brent move.",
+    "The original must explain what drove that specific move. A named inventory surprise, change in crude production or exports, policy decision, or concrete repricing may qualify when tied to an actual crude response. Future releases, scheduled events, technical ticks and speculation next to a quote do not establish attribution. Preserve reported or tentative status. Physical-market news without an explained actual price change is excluded.",
+    "Distinguish crude from oil-company shares, vegetable oils, gasoline, diesel, heating oil, gas and LNG. A refinery outage can tighten refined-product supply while reducing crude demand. Distinguish inventories from output and expected quotas from realized production. Do not invent a transmission link or take a driver from an adjacent asset or another original."
+  ]
+}

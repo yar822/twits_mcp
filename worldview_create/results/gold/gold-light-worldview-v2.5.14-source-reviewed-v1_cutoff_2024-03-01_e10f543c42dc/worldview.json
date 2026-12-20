@@ -1,0 +1,407 @@
+{
+  "version": "gold-light-worldview-v2.5.14-source-reviewed-v1",
+  "prompt_version": "light-worldview-v2.5.14",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2023-09-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-03-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T04:55:24.858830Z",
+  "harness": "worldview-construction-runner-v1.16-mechanism-grouping",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "source_payload_sha256": "4685a0734b614a2cce652c305c17d22fd11bf1ba7791b2102fc46834c7bc8e4d",
+  "application": "retrospective_source_bounded",
+  "grouping_review": {
+    "audit_sha256": "4f775e2b969317984d337e3f99634f143ca33afcf6a585b232e59c7bd90b2272",
+    "review_sha256": "d93056485ee94b40b506a5beba8b7d282a6be6f8650ba4baf8a96ac4fe8e99e6"
+  },
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_14_20240301_glm_max_r2_20261203_v1",
+    "protocol_sha256": "eaf8e745e8ee600dbf7f3d0f54623d6dae0ee118379e2dd5b62062952a638e73",
+    "raw_refinement_sha256": "a6451f7d8eefc6cf6b0fa2a7b740e79768016830134379f5c32f25d77d17a064",
+    "raw_audit_sha256": "d3ec054d461bf07c991fe09ae35c80ffd7c89ea56d66bb6224bba6112266c936",
+    "review_spec_sha256": "10ab9c837616b9d871dcc32dc21dacab4368006b689cd47c2edf170965689150",
+    "preserved_parent_runs": [],
+    "effective_output_tokens": 65536
+  },
+  "result": {
+    "summary": "Supplied reports clearly attribute material two-sided USD Gold reactions only to US rate-path repricing: CPI, payrolls and Fed events moving gold through Treasury yields and the dollar. Geopolitical haven demand, official-sector and retail physical demand, local Chinese premia, fund flows, supply and policy changes lack an attributed material global price response and remain conditional coverage gaps.",
+    "topics": [
+      {
+        "id": "us_rate_path_dollar_gold",
+        "name": "US rate expectations, Treasury yields and dollar transmission to Gold",
+        "scope": "US inflation, employment (payrolls, unemployment, jobless claims) and Fed policy events that reprice the expected rate path, Treasury yields and the dollar, moving USD spot Gold; non-rate currency catalysts, physical demand and supply sit outside.",
+        "subtopics": [
+          "CPI inflation surprises",
+          "Payrolls, unemployment and jobless claims",
+          "FOMC decisions and Fed guidance",
+          "Rate cut/hike bet repricing"
+        ],
+        "mechanism": "US data and Fed decisions or guidance can reprice expected rates. Higher expected rates and Treasury yields raise Gold's opportunity cost; dollar strength can add pressure, while easing expectations can support Gold. Opposite data or guidance can reverse those paths. Payrolls, unemployment and jobless claims have different economic signs; interpret the measurement before calling a surprise strong or weak. A decision and its guidance can differ. Possible haven demand may offset rate pressure, but a material global haven response is unestablished here. Reaction strength: two-sided, with reported $10 spot declines after payroll beats and an unquantified jump after a miss. Spot also pared gains after a Fed decision, last up 0.6%; that is not a decision return. CPI-related spot/dollar co-moves leave the surprise direction unstated. Response windows and separate contributions are mostly unmeasured; the Shanghai +1.5% FOMC observation is local, not a global USD return.",
+        "positive_change": {
+          "scenario": "Weaker payrolls, rising unemployment or jobless claims, softer inflation, or dovish Fed guidance lowers expected rates.",
+          "effect": "Lower expected rates and yields or a softer dollar could support USD Gold; competing catalysts can offset the effect and persistence is unmeasured.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Stronger payrolls, lower unemployment or jobless claims, hotter inflation, or hawkish guidance raises expected rates.",
+          "effect": "Higher yields and a firmer dollar could pressure USD Gold; reported payroll-beat episodes show spot declines, without isolating each intermediate contribution.",
+          "basis": "supported"
+        },
+        "business_as_usual": "In-line releases and an on-hold Fed leave the path little repriced; this implies neither unchanged prices nor a dormant channel — haven or physical-demand news can still move gold, and any surprise within these reports is a new fact.",
+        "ambiguity": "Yield and dollar contributions are unisolated; improved risk sentiment also weighed in one report. Decision/guidance effects remain uncertain. A possible haven offset is conditional; the supplied opening rise and local Shanghai return do not establish material global haven strength.",
+        "evidence_limits": "Single-source wire reports with co-moving DXY; windows and benchmarks often unspecified; one local Shanghai observation; bank-note price-level attribution; CPI surprise direction unstated in three reports.",
+        "observed_strength": [
+          {
+            "event": "Consensus-beating NFP",
+            "reported_response": "Spot gold slid $10/oz; Fed swaps priced higher odds of another hike this year",
+            "limits": "Spot benchmark; response window unstated; the dollar contribution is not isolated.",
+            "evidence_ids": [
+              448252
+            ]
+          },
+          {
+            "event": "Consensus-beating NFP (separate month)",
+            "reported_response": "Spot gold fell $10/oz; DXY jumped to 103.4",
+            "limits": "No window reported; distinct episode from the other NFP slide",
+            "evidence_ids": [
+              484077
+            ]
+          },
+          {
+            "event": "NFP miss",
+            "reported_response": "DXY slid; spot gold jumped",
+            "limits": "Spot benchmark; magnitude and response window unstated; accompanying DXY change does not isolate its contribution.",
+            "evidence_ids": [
+              458615
+            ]
+          },
+          {
+            "event": "US CPI release",
+            "reported_response": "DXY fell; spot gold jumped",
+            "limits": "Surprise direction not stated; no magnitude reported",
+            "evidence_ids": [
+              469940
+            ]
+          },
+          {
+            "event": "US August CPI release",
+            "reported_response": "DXY rose shortly; spot gold dropped",
+            "limits": "Spot benchmark; CPI surprise direction, size and response window unstated.",
+            "evidence_ids": [
+              440438
+            ]
+          },
+          {
+            "event": "US CPI surprise",
+            "reported_response": "Spot gold fell; 10-year yield above 4%",
+            "limits": "Surprise direction not stated; gold move size unreported",
+            "evidence_ids": [
+              477425
+            ]
+          },
+          {
+            "event": "Strong labor data; early-2024 cut bets receding",
+            "reported_response": "Spot gold fell below $2,000/oz in Asian trade, sharp reversal from the prior week's record; resilient dollar, US strength and improved risk sentiment cited",
+            "limits": "Multi-day move; combined attribution, not an isolated release response",
+            "evidence_ids": [
+              469528
+            ]
+          },
+          {
+            "event": "Fed decision",
+            "reported_response": "Spot gold pared gains, last up 0.6%",
+            "limits": "Pre-existing gains; decision versus guidance not separated; window unstated",
+            "evidence_ids": [
+              442620
+            ]
+          },
+          {
+            "event": "Dovish FOMC signals",
+            "reported_response": "Shanghai gold rose 1.5% (silver +2.6%)",
+            "limits": "Local exchange benchmark; contract and currency unspecified; broad commodity rally same session",
+            "evidence_ids": [
+              470668
+            ]
+          },
+          {
+            "event": "Fed loosening anticipation",
+            "reported_response": "Record close ~$2,071/oz, later ~$2,043/oz; ING attributes the upswing to anticipated loosening and expects speculative buying to continue",
+            "limits": "Bank-note attribution of price levels, not an event return; the response window is unmeasured and expected speculative buying is not an executed flow.",
+            "evidence_ids": [
+              467825
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "CPI",
+              "consumer price index",
+              "consumer prices",
+              "core CPI",
+              "US inflation",
+              "inflation data",
+              "inflation report",
+              "inflation reading",
+              "PCE",
+              "price pressures"
+            ],
+            [
+              "beats",
+              "beat",
+              "misses",
+              "miss",
+              "surprise",
+              "surprises",
+              "hotter",
+              "cooler",
+              "higher than expected",
+              "lower than expected",
+              "above expectations",
+              "below expectations",
+              "consensus-beating",
+              "beats forecast",
+              "misses forecast",
+              "beats estimates",
+              "misses estimates",
+              "less than forecast",
+              "more than forecast",
+              "above forecast",
+              "below forecast",
+              "accelerates",
+              "slows",
+              "cools",
+              "comes in below",
+              "comes in above",
+              "rises less than",
+              "rises more than"
+            ]
+          ],
+          [
+            [
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "NFP",
+              "jobs report",
+              "payrolls",
+              "unemployment rate",
+              "jobs data",
+              "jobless claims",
+              "initial jobless claims",
+              "weekly jobless claims",
+              "employment report",
+              "employment data",
+              "labor market data",
+              "ADP employment"
+            ],
+            [
+              "beat",
+              "beats",
+              "miss",
+              "misses",
+              "consensus-beating",
+              "stronger than expected",
+              "weaker than expected",
+              "higher than expected",
+              "lower than expected",
+              "above expectations",
+              "below expectations",
+              "above forecast",
+              "below forecast",
+              "beats forecast",
+              "misses forecast",
+              "beats estimates",
+              "misses estimates",
+              "jump",
+              "jumps",
+              "fall",
+              "falls",
+              "improve",
+              "weakens",
+              "strengthens",
+              "surprise",
+              "surprises",
+              "comes in below",
+              "comes in above"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "Powell",
+              "Fed chair",
+              "Fed chairman",
+              "Fed chairwoman",
+              "US central bank",
+              "policymakers"
+            ],
+            [
+              "rate hike",
+              "rate cut",
+              "rate decision",
+              "policy decision",
+              "raises rates",
+              "raise rates",
+              "hikes rates",
+              "cut rates",
+              "cuts rates",
+              "holds rates",
+              "leaves rates unchanged",
+              "lifts rates",
+              "lowers rates",
+              "cuts interest rates",
+              "hikes interest rates",
+              "raises interest rates",
+              "benchmark rate",
+              "policy rate",
+              "leaves policy unchanged",
+              "stands pat",
+              "holds policy steady",
+              "basis points"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Powell",
+              "Fed chair",
+              "Fed officials",
+              "central bank officials",
+              "policymakers",
+              "FOMC minutes",
+              "Fed minutes"
+            ],
+            [
+              "says",
+              "said",
+              "comments",
+              "remarks",
+              "signals",
+              "signals fewer",
+              "signals more",
+              "guidance",
+              "policy signal",
+              "dot plot",
+              "policy path",
+              "outlook",
+              "testimony",
+              "speech",
+              "press conference",
+              "higher for longer",
+              "rates to remain",
+              "remain high",
+              "sees rates",
+              "forecasts rates",
+              "projects rates",
+              "expects rates",
+              "fewer rate cuts",
+              "more rate cuts",
+              "dovish",
+              "hawkish",
+              "inflation risks remain"
+            ]
+          ],
+          [
+            [
+              "rate cut bets",
+              "rate hike bets",
+              "rate cut expectations",
+              "rate hike expectations",
+              "rate cut odds",
+              "rate hike odds",
+              "rate cut pricing",
+              "rate hike pricing",
+              "early rate cut bets",
+              "rate path repricing",
+              "policy easing bets",
+              "policy tightening bets",
+              "markets price rate cuts",
+              "traders price in rate cuts",
+              "investors bet on rate cuts",
+              "Fed swaps",
+              "swaps pricing",
+              "rate cut forecasts",
+              "rate hike forecasts"
+            ]
+          ],
+          [
+            [
+              "10-year yield",
+              "10-year Treasury yield",
+              "Treasury yield",
+              "10-year Treasury",
+              "US 10-year",
+              "10-year note",
+              "T-note yield",
+              "bond yield",
+              "government bond yields",
+              "benchmark Treasury"
+            ],
+            [
+              "rises",
+              "falls",
+              "tops",
+              "jumps",
+              "slides",
+              "climbs",
+              "drops",
+              "advances",
+              "slips",
+              "higher",
+              "lower",
+              "above 4%",
+              "below 4%"
+            ]
+          ],
+          [
+            [
+              "DXY",
+              "dollar index",
+              "US dollar",
+              "greenback",
+              "dollar strength",
+              "dollar weakness"
+            ],
+            [
+              "jumps",
+              "slides",
+              "rises",
+              "falls",
+              "strengthens",
+              "weakens",
+              "firmer",
+              "softer",
+              "climbs",
+              "drops",
+              "advances",
+              "slips"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          448252,
+          458615,
+          469528
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Geopolitical haven demand: gold began higher at the reopen with Treasuries and oil after the multi-front Hamas attack, attributed to flight to safety and geopolitical concerns, but with no magnitude or instrument detail — an attributed direction, not a demonstrated material reaction. WGC commentary said heightened geopolitical risks would likely keep supporting (including Chinese) safe-haven demand; the Shanghai benchmark's ~+7% cumulative October rise is local, multi-factor and partly forward-looking, not a global USD response. Conditional path mapped (escalation to risk-off to haven bids; de-escalation or recovered risk appetite fades them), and the rate and haven channels shared the October–December window. Not retained standalone; omission is not proof of no effect, and a later attributable sharp global move could restore eligibility. Evidence: 448653, 458575.",
+      "Central-bank reserve accumulation: PBOC added gold for a 10th–15th consecutive month (0.29–0.93 million ounces monthly; +224.88t in 2023) and record global official buying was reported. Conditional mechanism (official-sector diversification, reduced dollar reliance) is mapped, but reports give tonnage and reserve value with no global USD gold price response; the Shanghai record is a local benchmark. Evidence: 438620, 438797, 448458, 459530, 475934, 475936, 481362, 482970, 458575. One digest's month label conflicts with the adjacent reserve sequence.",
+      "China local premium and import rules: Chinese gold futures traded at a record ~$120/oz premium to international prices amid currency defense; temporary import curbs were lifted as the renminbi recovered; HK net gold exports to the mainland were 34.76t in September (prior 39.02t). Mechanism mapped (import restrictions raise local premia and skew local prices; lifting restores arbitrage), but no global gold price response reported. Evidence: 441084, 441530, 444780, 455775.",
+      "Fund flows: BofA-EPFR weekly gold flows were mostly outflows ($0.3–1.2bn) with occasional inflows ($500mn; $700mn, biggest since May); WGC reported a third consecutive annual ETF holding decline (-244t). Flow measurements, not price reactions; no gold move is attributed to any flow report, including the largest inflow week. Evidence: 437018, 438966, 456303, 465273, 473374, 475650, 482970.",
+      "Retail bar and coin demand: US Mint Eagle sales fell to 47,000oz in November from October's 108,000oz as gold hit records; Costco bars sold out and exceeded $100mn over three months; Japanese and young-Chinese retail buying reported (uncertain collection). Demand indicators without attributed global price reactions; the record price was attributed to Fed expectations. Evidence: 467825, 445189, 471498, 437993, 468349, 470116.",
+      "Mine supply, official sales and sanctions: Newcrest quarterly output fell on maintenance; Ecuador stated an intention to sell reserves to raise $300mn; the US suspended some Venezuela gold-sector sanctions; WGC reported 2023 mine production +1% and recycling +9%. No global gold price response reported; the Ecuador sale is an unexecuted intention. Evidence: 452250, 471473, 453257, 482970.",
+      "Crypto substitution and market access: gold ETF outflows alongside rising Bitcoin fund assets were described by analysts as 'not clear cut'; HSBC launched a gold-focused tokenization offering. Uncertain mechanism status, no reaction evidence. Evidence: 490396, 457796.",
+      "No non-rate dollar catalyst (e.g., FX intervention or ex-US policy action) appears in the supplied set; every reported DXY move accompanied a CPI, payrolls or Fed event, so the dollar leg stays inside the rate-path topic rather than a separate currency process. No supplied source links trade policy, fiscal or funding stress, or bank stress to Gold, so no conditional mechanism or retrieval is created for those classes."
+    ]
+  }
+}

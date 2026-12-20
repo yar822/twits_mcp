@@ -1,0 +1,42 @@
+{
+  "version": "ndx-source-review-v1",
+  "cited_sources_reviewed": [
+    18693,
+    24329,
+    34906,
+    38697,
+    42377
+  ],
+  "findings": [
+    "Compared the five cited originals against every final reported response. Only IDs 18693, 24329 and 34906 explicitly name the Nasdaq-100. The remaining two use unspecified Nasdaq futures.",
+    "The refiner considered a two-topic alternative but retained four distinct transmissions. Weighting differs from non-constituent semiconductor sentiment, and survey expectations differ from Chair communication. Sparse calibration is explicit on each card.",
+    "The ISM mark is a cumulative session gain. The Powell mark is concurrent and his stance is unknown. The TSMC report and the tech-led milestone are unquantified.",
+    "Replaced generic index-high matching with bounded mega-cap guidance matching and required Nasdaq context for the TSMC story. All five original routes were preserved and seven scope controls passed."
+  ],
+  "refinement_subdirectory": "local_review_v1",
+  "omission_reviews": {},
+  "documented_direct_only_cases": {
+    "explicit_nq_rates": "The cutoff window lacks a CPI/yield response for this asset. The pinned direct-NQ rule admits this explicit benchmark report without inventing a topic."
+  },
+  "raw_refinement_sha256": "4c175b6f5952635f5f984a2e48f2fb97252a2263a208cd83c61dfb88ee125990",
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_omission_flag_ids": [],
+  "retrieval_companion": {
+    "path": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_20261208_v1\\2024-03-01\\run\\settings\\files\\config\\worldview_construction\\nq_v1\\direct_retrieval.json",
+    "sha256": "f0adaf72a150f1d1b532a49697e05a168f4d8c9213fb032090e4784067819b19"
+  },
+  "raw_audit_sha256": "1709e25fabd314a73aa1091714a2e341d126c188d148ff5b64061ccc062fdcc2",
+  "compression_review_sha256": "de31b278cd12be05426baf04c9164cf20dc89d87e149160ecca24c647b847458",
+  "context_dependencies_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "dependency_accounting_sha256": "94b99bf1ce704f656b2895aa16b166da5ff18bfb2b0c500aa74835edf2f7ff0a",
+  "reviewed_at_utc": "2026-12-08T07:27:07.433260+00:00",
+  "accepted_sha256": "4c175b6f5952635f5f984a2e48f2fb97252a2263a208cd83c61dfb88ee125990",
+  "diagnostics_sha256": "b0541280d3d15bcbb16270882961725cd25da17de52a81f8f277e518ac1cc0f9",
+  "corrections_sha256": "43c59736eeb2c768ed746092bad584e98e75f6358d788575b4f51d8732545eed",
+  "live_use_approved": false,
+  "publication_authorized": true,
+  "status": "source_reviewed_accepted_reference",
+  "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+  "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26"
+}

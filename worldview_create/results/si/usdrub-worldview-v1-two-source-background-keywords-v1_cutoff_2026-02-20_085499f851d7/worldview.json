@@ -1,0 +1,5106 @@
+{
+  "version": "usdrub-worldview-v1-two-source-background-keywords-v1",
+  "prompt_version": "usdrub-worldview-v1-two-source",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "si",
+  "instrument": "USDRUB",
+  "start_inclusive_utc": "2025-08-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-02-20T00:00:00Z",
+  "available_at_utc": "2026-12-09T08:47:08.255772Z",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.9-two-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "2f849b8c559706dd884f91ee2641021002b8e0ce66a59fe6a931ca486335b5b9",
+  "grouping_review": {
+    "audit_sha256": "05fca492f9957c60af504d4e66e55dd3b6cff90f53486b1725ca92de0865cf5e",
+    "review_sha256": "bb8f72b95305146dbaabbcc5ce6397ae0e11ce109a3b92c0fe7ce0232e1de013"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\si\\usdrub_gold_aligned_20261209_v1\\2026-02-20\\run",
+    "protocol_sha256": "2070c8b560773380eff5a3f80e9fe3dea87e8b8b0cc491cca59ca4e33c0f8141",
+    "raw_refinement_sha256": "8fd797b82a6dde1d2d3da1dfe8622abade8638df8d976202a04c0c1a23ce2cf9",
+    "raw_audit_sha256": "05fca492f9957c60af504d4e66e55dd3b6cff90f53486b1725ca92de0865cf5e",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "2e4279fa6c8a7537c6e85a7ec6e2ecbe52aaeb0947a3bae93d638020fcc92af3",
+    "acceptance_component": "universal-worldview-review-acceptance-v10-two-source",
+    "acceptance_component_sha256": "8baa2d3c5e956fd4fb6633aa45487d16bcc6f486337963d5d2437c0eaf52d4da",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "d085ac164ac608430ea0b9936fa835388d9ddf06d2c7ac3781436db81988e334",
+    "source_identity_map_sha256": "34ccba4e323671cbd5d37a0d2c870aabb76875c6c26e03fc0237229fdcf549de",
+    "compression_review_sha256": "73ff1021ac7394592b21627a37b5ac818e3c350e638f8fc0eade13f0d69965b3",
+    "upstream_dependencies_sha256": "4a841abe90a8a955fff834cf6c6fb832095333549c35ecb80bfb2f2c305fccac",
+    "dependency_accounting_sha256": "afb24202ec16b5e3669f21f2a2e14077d3b9f8cb8ffca98c67caca6b47ac9f51",
+    "keyword_refresh": {
+      "version": "usdrub-keyword-refresh-all-v1",
+      "parent_worldview_id": "si/usdrub-worldview-v1-two-source-source-reviewed-v1_cutoff_2026-02-20_d8d4e53e026f",
+      "parent_worldview_sha256": "d8d4e53e026f1a2a54f6af7cdc2d002d2ada6c2bd82a1ce4538a48eb662d4900",
+      "route_review_sha256": "e5704a5271ef2d44ec5fd596f79a5c670d8ee8cffa1ca8803958155b4d60c685",
+      "replay_sha256": "7466a7ff417dff62158b16b9176a6a8afa5b4881071de2f524ea9193cc6ba6d7",
+      "new_model_calls": 0
+    },
+    "background_keyword_revision": {
+      "version": "background-keywords-v1",
+      "parent_worldview_id": "si/usdrub-worldview-v1-two-source-keyword-refresh-all-v1_cutoff_2026-02-20_e030e2c06dec",
+      "replay_sha256": "9cf8b47ea7d2b090528e614eabd161f72422ac74248cc6e75b51a9e54c8f83c6",
+      "review_sha256": "6c81a506a79dca8c3a5dea7be37ad4c4523ce6c5e1b5042105781fd08ac23edf",
+      "new_model_calls": 0
+    }
+  },
+  "result": {
+    "summary": "Six conditional mechanisms cover exporter conversion, official net FX operations, domestic rates, import and foreign-asset demand, Russia-US risk repricing and outward-transfer controls. Most reactions are broad-RUB and unquantified. Annual yuan performance and settlement announcements do not establish numeric USD/RUB sensitivities.",
+    "topics": [
+      {
+        "id": "exporter-fx-conversion-supply",
+        "name": "Exporter FX conversion regime and FX supply",
+        "scope": "USD/RUB; exporter conversion as domestic FX supply; CNY/RUB secondary local cross",
+        "subtopics": [
+          "mandatory norm zeroing (Cabinet, Aug 14)",
+          "post-norm FX purchases and hoarding",
+          "CBR monthly exporter net-sales reviews",
+          "December exporter re-supply"
+        ],
+        "mechanism": "Exporter conversion adds domestic FX supply and can lower USD/RUB. Relaxed sale requirements make conversion more discretionary; retention abroad, FX buying or low ruble-funding needs can reduce supply. Stronger receipts, payment obligations or resumed conversion can restore it, while official sales and private demand can offset it. Qualified upstream context — Goods trade balance and export proceeds: Weaker export proceeds can shrink the FX available for exporter conversion, tightening domestic supply and pressuring USD/RUB up; a parallel fall in import demand would offset the pressure. Reported basis (association): Q4 2025 goods trade surplus was below 2024; goods exports fell while imports stayed stable (CBR). Limits: The proceeds-to-conversion link is inferred, not stated; currency mix, settlement and conversion behavior are unreported; no ruble move is attributed to the surplus decline. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: attributed December RUB strengthening, unquantified and shared with Russia-US dialogue. The earlier yuan high was only paired with a reminder of norm removal, not causally measured. Exporter purchase growth and lower monthly sales are flows, not currency returns.",
+        "positive_change": {
+          "scenario": "Relaxed norms persist; hoarding and FX purchases continue",
+          "effect": "Domestic FX supply contracts; USD/RUB up (RUB weaker)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Norms re-imposed; exporters resume net FX sales",
+          "effect": "Supply recovers; USD/RUB down (RUB stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Zeroed norms leave conversion discretionary; hoarding or re-supply varies with expectations and obligations — no unchanged-price assumption.",
+        "ambiguity": "Weight versus official sales, household demand and import compression unresolved; autumn weakening unattributed.",
+        "evidence_limits": "Flows and one paired local-cross high; USD/RUB size unreported; December attribution shared.",
+        "observed_strength": [
+          {
+            "event": "Aug 14 norm zeroing paired with CNY/RUB high",
+            "reported_response": "CNY/RUB at 20-day maximum — RUB weaker on the local cross",
+            "limits": "timing-based pairing, not a measured causal effect; USD/RUB transfer conditional",
+            "evidence_ids": [
+              106974
+            ]
+          },
+          {
+            "event": "Exporter FX purchases after norm removal (RBC)",
+            "reported_response": "purchases +116% to 69 bn RUB, week of Aug 18-24",
+            "limits": "flow, not a price response",
+            "evidence_ids": [
+              109769
+            ]
+          },
+          {
+            "event": "Corporate FX balances (Kommersant)",
+            "reported_response": "record above 3.1 trn RUB, fastest growth since 2022; hoarding amid cancelled mandatory sale, expecting further weakening",
+            "limits": "stock and expectations, not a price move",
+            "evidence_ids": [
+              115622
+            ]
+          },
+          {
+            "event": "CBR monthly FX-flow reviews",
+            "reported_response": "exporter net sales -31% m/m (Aug); -21% m/m to $4.9 bn (Sept)",
+            "limits": "flows; no same-period USD/RUB attribution",
+            "evidence_ids": [
+              108739,
+              112786
+            ]
+          },
+          {
+            "event": "Autumn commentary (Kommersant)",
+            "reported_response": "'ruble opened the selling season'; leading currencies at multi-month highs vs RUB",
+            "limits": "no driver attribution in the source",
+            "evidence_ids": [
+              109118
+            ]
+          },
+          {
+            "event": "December reversal (Kommersant)",
+            "reported_response": "increased exporter FX supply contributed to RUB strengthening (with the Russia-US dialogue)",
+            "limits": "shared attribution; no size",
+            "evidence_ids": [
+              119520
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Кабмин",
+                "Кабинет министров",
+                "правительства",
+                "правительство",
+                "Cabinet",
+                "government"
+              ],
+              [
+                "обнулил нормативы",
+                "обнуление нормативов",
+                "нормативы обязательной репатриации",
+                "нормативов обязательной репатриации",
+                "обязательной репатриации",
+                "репатриации",
+                "продажи валютной выручки",
+                "продажу валютной выручки",
+                "обязательной продажи валютной выручки",
+                "отмены норматива",
+                "отмена норматива",
+                "отмены обязательной продажи",
+                "отмены ее обязательной продажи",
+                "repatriation",
+                "mandatory sale",
+                "mandatory FX sales",
+                "FX proceeds"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспортеры",
+                "экспортеров",
+                "экспортера",
+                "экспортер",
+                "экспортерами",
+                "экспортёры",
+                "экспортёров",
+                "крупнейших экспортеров",
+                "exporters"
+              ],
+              [
+                "покупки валюты",
+                "покупок валюты",
+                "чистых продаж валюты",
+                "продажи валюты",
+                "продаж валюты",
+                "валютной выручки",
+                "валютную выручку",
+                "FX purchases",
+                "FX sales",
+                "currency proceeds"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "юридических лиц",
+                "юридических",
+                "валютных счетах юридических лиц",
+                "корпоративных"
+              ],
+              [
+                "валютных остатков",
+                "средств на валютных счетах",
+                "накопления иностранной валюты",
+                "накапливается",
+                "сохранивших валюту",
+                "накоплении",
+                "накопления"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "exporters",
+                "exporter"
+              ],
+              [
+                "foreign currency revenues",
+                "FX proceeds",
+                "export revenue"
+              ],
+              [
+                "convert",
+                "conversion",
+                "sell",
+                "selling"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ЦБ",
+                "ЦБ РФ",
+                "Банк России",
+                "Центрального банка",
+                "Bank of Russia"
+              ],
+              [
+                "торгового баланса",
+                "торговый баланс",
+                "профицит торгового баланса",
+                "сальдо торгового баланса",
+                "положительное сальдо торгового баланса",
+                "trade balance",
+                "trade surplus"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспорт товаров",
+                "экспорта товаров",
+                "экспорт",
+                "экспорта"
+              ],
+              [
+                "профицит торгового баланса",
+                "сальдо торгового баланса",
+                "положительное сальдо торгового баланса",
+                "торгового баланса",
+                "торговый баланс"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Кабмин",
+                "Кабинет министров",
+                "правительства",
+                "правительство",
+                "Cabinet",
+                "government"
+              ],
+              [
+                "обнулил нормативы",
+                "обнуление нормативов",
+                "нормативы обязательной репатриации",
+                "нормативов обязательной репатриации",
+                "обязательной репатриации",
+                "репатриации",
+                "продажи валютной выручки",
+                "продажу валютной выручки",
+                "обязательной продажи валютной выручки",
+                "отмены норматива",
+                "отмена норматива",
+                "отмены обязательной продажи",
+                "отмены ее обязательной продажи",
+                "repatriation",
+                "mandatory sale",
+                "mandatory FX sales",
+                "FX proceeds"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспортеры",
+                "экспортеров",
+                "экспортера",
+                "экспортер",
+                "экспортерами",
+                "экспортёры",
+                "экспортёров",
+                "крупнейших экспортеров",
+                "exporters"
+              ],
+              [
+                "покупки валюты",
+                "покупок валюты",
+                "чистых продаж валюты",
+                "продажи валюты",
+                "продаж валюты",
+                "валютной выручки",
+                "валютную выручку",
+                "FX purchases",
+                "FX sales",
+                "currency proceeds",
+                "FX purchase",
+                "FX buys",
+                "FX buying",
+                "forex purchases",
+                "foreign exchange buys",
+                "FX sale",
+                "FX selling",
+                "forex sales",
+                "foreign exchange sales"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "юридических лиц",
+                "юридических",
+                "валютных счетах юридических лиц",
+                "корпоративных"
+              ],
+              [
+                "валютных остатков",
+                "средств на валютных счетах",
+                "накопления иностранной валюты",
+                "накапливается",
+                "сохранивших валюту",
+                "накоплении",
+                "накопления"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "exporters",
+                "exporter"
+              ],
+              [
+                "foreign currency revenues",
+                "FX proceeds",
+                "export revenue"
+              ],
+              [
+                "convert",
+                "conversion",
+                "sell",
+                "selling"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ЦБ",
+                "ЦБ РФ",
+                "Банк России",
+                "Центрального банка",
+                "Bank of Russia",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                }
+              ],
+              [
+                "торгового баланса",
+                "торговый баланс",
+                "профицит торгового баланса",
+                "сальдо торгового баланса",
+                "положительное сальдо торгового баланса",
+                "trade balance",
+                "trade surplus"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспорт товаров",
+                "экспорта товаров",
+                "экспорт",
+                "экспорта"
+              ],
+              [
+                "профицит торгового баланса",
+                "сальдо торгового баланса",
+                "положительное сальдо торгового баланса",
+                "торгового баланса",
+                "торговый баланс"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ЦБ",
+                "ЦБ РФ",
+                "Банк России",
+                "Центрального банка",
+                "Bank of Russia",
+                "банк россии",
+                "банка россии",
+                "банке россии",
+                "банку россии",
+                "банком россии"
+              ],
+              [
+                "торгового баланса",
+                "торговый баланс",
+                "профицит торгового баланса",
+                "сальдо торгового баланса",
+                "положительное сальдо торгового баланса",
+                "trade balance",
+                "trade surplus"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспортеры",
+                "экспортёры",
+                "экспортеров",
+                "экспортерами"
+              ],
+              [
+                "конверсионные операции",
+                "репатриация выручки",
+                "валютная выручка",
+                "продажи иностранной валюты",
+                "продажа валютной выручки"
+              ],
+              [
+                "конверсионные операции",
+                "чистые продажи",
+                "сократили",
+                "упали",
+                "увеличили",
+                "репатриация выручки"
+              ],
+              [
+                "Россия",
+                "РФ",
+                "российский",
+                "RUB",
+                "рублевая ликвидность",
+                "ЦБ РФ",
+                "Банк России",
+                "Мосбиржа"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian exporters",
+                "Russian exporter"
+              ],
+              [
+                "FX conversion",
+                "currency conversion",
+                "net FX sales",
+                "FX proceeds repatriation"
+              ],
+              [
+                "cuts",
+                "cut",
+                "reduce",
+                "reduced",
+                "increase",
+                "rise",
+                "resume",
+                "suspend"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          119520,
+          106974,
+          109769
+        ]
+      },
+      {
+        "id": "official-budget-rule-fx-operations",
+        "name": "Official budget-rule FX operations",
+        "scope": "USD/RUB; official budget-rule and NWF FX operations",
+        "subtopics": [
+          "monthly sale-schedule changes",
+          "NWF ruble-investment folded into CBR operations",
+          "2026 smaller-sales guidance (Nabiullina)",
+          "Kostin attribution"
+        ],
+        "mechanism": "Net official sales add FX supply and can support RUB. Ministry schedules require compatible CBR offsets; smaller net sales or net purchases can remove support. Exporter supply and import or outward-transfer demand can dominate. Reaction strength: jointly attributed RUB strength, without a measured schedule-change return. Kostin named government yuan sales alongside low imports, and CBR commentary named NWF sales among strengthening factors. Monthly schedules describe announced flows; forecasts of lower future sales do not demonstrate a realized weakening response.",
+        "positive_change": {
+          "scenario": "Sales cut, shifted to purchases, or smaller 2026 volumes",
+          "effect": "Official support withdraws; USD/RUB up (RUB weaker)",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Daily sales raised; NWF investment adds sales",
+          "effect": "Official FX support; USD/RUB down (RUB stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Monthly announcements continue; CBR executes adjusted volumes — no unchanged-price or idle-channel assumption.",
+        "ambiguity": "Executed net flows unconfirmed; contribution split unresolved; December increase coincided with control-removal stabilization.",
+        "evidence_limits": "Schedules and shared attribution; no move tied to a change; 2026 items are guidance.",
+        "observed_strength": [
+          {
+            "event": "Kostin interview (RTRS)",
+            "reported_response": "government yuan sales among strengthening causes (with low imports)",
+            "limits": "shared attribution; official statement; no size",
+            "evidence_ids": [
+              119031
+            ]
+          },
+          {
+            "event": "CBR fundamental factors",
+            "reported_response": "NWF sales listed among fundamental strengthening factors",
+            "limits": "shared list; statement, not a measured move",
+            "evidence_ids": [
+              116287
+            ]
+          },
+          {
+            "event": "Schedule sequence Sept-Feb",
+            "reported_response": "CBR 10.34 from 9.24 bn RUB/day (Sept); 9.54/0.6 (Oct); 9.04/0.1 (Nov); 14.54 and MinFin 5.6 (Dec); 17.42/12.8 (Jan); 16.5 with 226.8 bn monthly (Feb)",
+            "limits": "announcements; no attributed price move; reposts counted once",
+            "evidence_ids": [
+              108365,
+              112243,
+              116152,
+              119286,
+              123647,
+              126109
+            ]
+          },
+          {
+            "event": "NWF operation arithmetic (CBR release)",
+            "reported_response": "H1-2026 daily operations = budget-rule volumes plus NWF ruble-investment sales (540.8 bn RUB; 4.62 bn/day); 10.22 bn/day on Jan 12-15",
+            "limits": "flow arithmetic; no price response",
+            "evidence_ids": [
+              121916
+            ]
+          },
+          {
+            "event": "Nabiullina 2026 guidance",
+            "reported_response": "budget-rule FX sales in 2026 will be smaller",
+            "limits": "guidance, not outcome or response",
+            "evidence_ids": [
+              115349
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "МИНФИН",
+                "Минфин",
+                "Минфина",
+                "Минфином",
+                "Минфин России",
+                "MinFin",
+                "Ministry of Finance",
+                "ЦБ",
+                "ЦБ РФ",
+                "ЦБР",
+                "Банк России",
+                "Банка России",
+                "Центробанк",
+                "Bank of Russia",
+                "CBR"
+              ],
+              [
+                "бюджетному правилу",
+                "бюджетного правила",
+                "рамках бюджетного правила",
+                "по бюджетному правилу",
+                "продажу валюты",
+                "продажи валюты",
+                "продажу валюты и золота",
+                "продажи валюты и золота",
+                "продажу валюты/золота",
+                "покупку или продажу иностранной валюты",
+                "budget rule",
+                "FX sales",
+                "FX and gold sales"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ФНБ",
+                "Фонда национального благосостояния",
+                "средств ФНБ",
+                "средства ФНБ",
+                "NWF",
+                "National Wealth Fund"
+              ],
+              [
+                "операций",
+                "операции",
+                "операциях",
+                "инвестирования",
+                "чистого инвестирования",
+                "продаж валюты",
+                "благосостояния"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Костин",
+                "правительством",
+                "юаней",
+                "Набиуллина",
+                "Набиуллиной",
+                "Набиуллину",
+                "Kostin"
+              ],
+              [
+                "продажу валюты",
+                "продажи валюты",
+                "продажа валюты",
+                "бюджетному правилу",
+                "продажи валюты по бюджетному правилу",
+                "бюджетного правила"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "МИНФИН",
+                "Минфин",
+                "Минфина",
+                "Минфином",
+                "Минфин России",
+                "MinFin",
+                "Ministry of Finance",
+                "ЦБ",
+                "ЦБ РФ",
+                "ЦБР",
+                "Банк России",
+                "Банка России",
+                "Центробанк",
+                "Bank of Russia",
+                "CBR",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                }
+              ],
+              [
+                "бюджетному правилу",
+                "бюджетного правила",
+                "рамках бюджетного правила",
+                "по бюджетному правилу",
+                "продажу валюты",
+                "продажи валюты",
+                "продажу валюты и золота",
+                "продажи валюты и золота",
+                "продажу валюты/золота",
+                "покупку или продажу иностранной валюты",
+                "budget rule",
+                "FX sales",
+                "FX and gold sales",
+                "FX sale",
+                "FX selling",
+                "forex sales",
+                "foreign exchange sales"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ФНБ",
+                "Фонда национального благосостояния",
+                "средств ФНБ",
+                "средства ФНБ",
+                "NWF",
+                "National Wealth Fund"
+              ],
+              [
+                "операций",
+                "операции",
+                "операциях",
+                "инвестирования",
+                "чистого инвестирования",
+                "продаж валюты",
+                "благосостояния"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Костин",
+                "правительством",
+                "юаней",
+                "Набиуллина",
+                "Набиуллиной",
+                "Набиуллину",
+                "Kostin",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ],
+              [
+                "продажу валюты",
+                "продажи валюты",
+                "продажа валюты",
+                "бюджетному правилу",
+                "продажи валюты по бюджетному правилу",
+                "бюджетного правила"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Банк России",
+                "ЦБ РФ",
+                "Минфин России",
+                "Минфин РФ",
+                "Минфин",
+                "Силуанов",
+                "Заботкин",
+                "Russian Finance Ministry",
+                "Russia's Finance Ministry",
+                "Russia’s Finance Ministry",
+                "Russian Ministry of Finance",
+                "Russian central bank",
+                "Bank of Russia",
+                "CBR",
+                "Russian state",
+                "ФНБ",
+                "Банка России",
+                "Банке России",
+                "Банку России",
+                "Банком России"
+              ],
+              [
+                "валюта",
+                "валюты",
+                "валюту",
+                "валютой",
+                "иностранная валюта",
+                "юань",
+                "юаней",
+                "юаня",
+                "FX",
+                "forex",
+                "foreign exchange",
+                "foreign currency",
+                "yuan"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:покуп(?:ка|ки|ку|ке|кой|кам|ками|ках|ок|ать|ает|ают|ал|али)|куп(?:ит|ят|ил|или)|продаж(?:а|и|у|е|ей|ам|ами|ах)?|прода(?:ть|ет|ёт|ют|вал|вали|вать|вая|ст|дут)|конверт(?:ировать|ированы|ировал|ировали|ировало|ация|ации|ацию|ацией|ациях|аций))\\b",
+                  "field": "original"
+                },
+                "buy",
+                "buys",
+                "buying",
+                "bought",
+                "purchase",
+                "purchases",
+                "purchasing",
+                "sell",
+                "sells",
+                "selling",
+                "sold",
+                "sale",
+                "sales",
+                "operations",
+                "interventions",
+                "операция",
+                "операции",
+                "операций",
+                "осуществляет",
+                "проводит",
+                "возобновляет"
+              ],
+              [
+                "РФ",
+                "Россия",
+                "России",
+                "российский",
+                "российские",
+                "RUB",
+                "рубль",
+                "рубля",
+                "рублей",
+                "рублях",
+                "руб.",
+                "Russia",
+                "Russian",
+                "ruble",
+                "rouble",
+                "Bank of Russia",
+                "Банк России",
+                "ЦБ РФ",
+                "ФНБ",
+                "Набиуллина",
+                "Заботкин",
+                "Силуанов",
+                "Банка России",
+                "Банке России",
+                "Банку России",
+                "Банком России"
+              ],
+              [
+                "покупка валюты",
+                "покупки валюты",
+                "покупок валюты",
+                "продажа валюты",
+                "продажи валюты",
+                "продаж валюты",
+                "покупка юаней",
+                "продажа юаней",
+                "операции с валютой",
+                "конвертированы в юани",
+                "FX purchases",
+                "FX buying",
+                "FX buys",
+                "FX sales",
+                "forex purchases",
+                "forex buys",
+                "foreign exchange purchases",
+                "foreign exchange buys",
+                "foreign exchange sales",
+                "foreign currency purchases",
+                "foreign currency sales",
+                "FX interventions",
+                "foreign exchange intervention",
+                {
+                  "kind": "regex",
+                  "field": "original",
+                  "pattern": "\\b(?:покупает|купит|продаёт|продает|продаст)[ \\t]{1,3}(?:валюту|юани)\\b"
+                },
+                {
+                  "kind": "regex",
+                  "field": "original",
+                  "pattern": "\\b(?:purchase|buy|sell)[ \\t]{1,3}(?:forex|FX|foreign exchange|foreign currency)\\b"
+                },
+                "roubles of forex",
+                "rubles of forex",
+                "roubles of foreign exchange",
+                "rubles of foreign currency"
+              ],
+              [
+                "Russian finance ministry",
+                "Russia's finance ministry",
+                "Russia’s finance ministry",
+                "Russian state net foreign exchange",
+                "Russian central bank",
+                "Bank of Russia",
+                "бюджетное правило",
+                "бюджетному правилу",
+                "бюджетного правила",
+                "ФНБ",
+                {
+                  "kind": "regex",
+                  "field": "original",
+                  "pattern": "\\b(?:ЦБ РФ|Банк России|Минфин(?: России| РФ)?)[ :]{1,2}(?:купит|продаст|покупает|продаёт|продает|увеличит|сократит|нарастит|снизит|возобновит|приостановит)\\b"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Минфин Японии",
+                  "Минфина Японии",
+                  "Минфин США",
+                  "Минфина США",
+                  "Минфин Китая",
+                  "ЦБ Японии",
+                  "Japan finance ministry",
+                  "Japan's finance ministry",
+                  "US finance ministry",
+                  "China finance ministry"
+                ]
+              ]
+            ],
+            "unless": [
+              [
+                [
+                  "Минфин РФ",
+                  "Минфин России",
+                  "Банк России",
+                  "Банка России",
+                  "Банке России",
+                  "ЦБ РФ",
+                  "Russian finance ministry",
+                  "Russia's finance ministry",
+                  "Bank of Russia",
+                  "Russian central bank",
+                  "Russian state",
+                  "ФНБ",
+                  "Силуанов",
+                  "Заботкин"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Банк России",
+                "ЦБ РФ",
+                "Минфин России",
+                "Минфин РФ",
+                "Минфин",
+                "Силуанов",
+                "Заботкин",
+                "Russian Finance Ministry",
+                "Russia's Finance Ministry",
+                "Russia’s Finance Ministry",
+                "Russian Ministry of Finance",
+                "Russian central bank",
+                "Bank of Russia",
+                "CBR",
+                "Russian state",
+                "ФНБ",
+                "Банка России",
+                "Банке России",
+                "Банку России",
+                "Банком России"
+              ],
+              [
+                "бюджетное правило",
+                "бюджетном правиле",
+                "бюджетного правила",
+                "бюджетному правилу",
+                "budget rule",
+                "fiscal rule"
+              ],
+              [
+                "параметры",
+                "предложение",
+                "поддержал",
+                "снижение",
+                "повышение",
+                "цена",
+                "приостановка",
+                "возобновление",
+                "отмена",
+                "changes",
+                "change",
+                "parameters",
+                "rejects",
+                "resume",
+                "suspend",
+                "reform"
+              ],
+              [
+                "РФ",
+                "Россия",
+                "России",
+                "российский",
+                "российские",
+                "RUB",
+                "рубль",
+                "рубля",
+                "рублей",
+                "рублях",
+                "руб.",
+                "Russia",
+                "Russian",
+                "ruble",
+                "rouble",
+                "Bank of Russia",
+                "Банк России",
+                "ЦБ РФ",
+                "ФНБ",
+                "Набиуллина",
+                "Заботкин",
+                "Силуанов",
+                "Банка России",
+                "Банке России",
+                "Банку России",
+                "Банком России"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "Минфин Японии",
+                  "Минфина Японии",
+                  "Минфин США",
+                  "Минфина США",
+                  "Минфин Китая",
+                  "ЦБ Японии",
+                  "Japan finance ministry",
+                  "Japan's finance ministry",
+                  "US finance ministry",
+                  "China finance ministry"
+                ]
+              ]
+            ],
+            "unless": [
+              [
+                [
+                  "Минфин РФ",
+                  "Минфин России",
+                  "Банк России",
+                  "Банка России",
+                  "Банке России",
+                  "ЦБ РФ",
+                  "Russian finance ministry",
+                  "Russia's finance ministry",
+                  "Bank of Russia",
+                  "Russian central bank",
+                  "Russian state",
+                  "ФНБ",
+                  "Силуанов",
+                  "Заботкин"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Банк России",
+                "ЦБ РФ",
+                "российский ЦБ"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "field": "original",
+                  "pattern": "\\bне[ \\t]{1,3}прода(?:вал|ёт|ет)\\b"
+                },
+                "приостановил продажи",
+                "возобновил продажи"
+              ],
+              [
+                "валюту",
+                "юани",
+                "иностранную валюту"
+              ],
+              [
+                "на внутреннем рынке",
+                "бюджетное правило",
+                "ФНБ",
+                "с расчетами"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Bank of Russia",
+                "Russian central bank"
+              ],
+              [
+                "FX sales",
+                "foreign currency sales",
+                "yuan sales"
+              ],
+              [
+                "did not sell",
+                "paused",
+                "suspended",
+                "resumed",
+                "resumes"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          119031,
+          108365,
+          121916
+        ]
+      },
+      {
+        "id": "cbr-tight-policy-ruble-attractiveness",
+        "name": "CBR tight policy and ruble attractiveness",
+        "scope": "USD/RUB; CBR stance via ruble attractiveness and FX demand",
+        "subtopics": [
+          "Nabiullina easing-weakening attribution",
+          "Siluanov dual attribution",
+          "household FX purchases low",
+          "CBR volatility characterization"
+        ],
+        "mechanism": "High domestic rates can favor ruble assets and restrain FX demand. Easing can remove part of that support; import compression and official sales can offset it. The evidence does not establish an open international carry channel. Reaction strength: two-sided qualitative attribution. Nabiullina linked summer RUB strength to tight policy and said RUB weakened somewhat as monetary conditions eased. No percentage or specific cross was supplied. Household purchase totals and low volatility provide context, not separate spot returns.",
+        "positive_change": {
+          "scenario": "Easing deepens; rate cuts revive FX demand",
+          "effect": "Carry erodes; USD/RUB up (RUB weaker)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Tightening or renewed restriction",
+          "effect": "FX demand suppressed; USD/RUB down (RUB stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Restrictive stance with low FX demand persists; a continuing state implies neither unchanged prices nor an idle channel.",
+        "ambiguity": "Contribution split versus import compression and official sales; easing-weakening episode modest and pair-unspecified.",
+        "evidence_limits": "Official statements and demand flows; sizes unreported; attribution shared with structural factors.",
+        "observed_strength": [
+          {
+            "event": "Nabiullina statement",
+            "reported_response": "summer strengthening largely from tight policy; ruble 'weakened somewhat' as conditions eased; fundamentally can stay firm",
+            "limits": "official characterization; pair unspecified; no numeric size",
+            "evidence_ids": [
+              110317
+            ]
+          },
+          {
+            "event": "Siluanov",
+            "reported_response": "strengthening linked to tighter policy and fewer imports",
+            "limits": "shared attribution",
+            "evidence_ids": [
+              113566
+            ]
+          },
+          {
+            "event": "Household FX demand (Izvestia; CBR review)",
+            "reported_response": "purchases 1.7x lower y/y, low despite vacation season and leaders'-meeting news; Sept net purchases flat at 88.9 bn RUB",
+            "limits": "flows and quiet-demand state, not price responses",
+            "evidence_ids": [
+              107070,
+              112786
+            ]
+          },
+          {
+            "event": "CBR stability characterization",
+            "reported_response": "volatility at minimum since 2022; tight policy keeps ruble investments attractive",
+            "limits": "state description, not a spot return; shared attribution",
+            "evidence_ids": [
+              118619
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Набиуллина",
+                "Набиуллиной",
+                "Набиуллину",
+                "ЦБ",
+                "ЦБ РФ",
+                "ЦБР",
+                "Банк России",
+                "Банка России",
+                "Bank of Russia",
+                "CBR"
+              ],
+              [
+                "денежно-кредитной политики",
+                "денежно-кредитной",
+                "жесткой денежно-кредитной",
+                "жесткой ДКП",
+                "ДКП",
+                "смягчаться",
+                "смягчении",
+                "смягчение",
+                "ставки",
+                "ключевой ставки",
+                "ставку",
+                "monetary policy",
+                "tight policy",
+                "key rate",
+                "rate cut",
+                "easing"
+              ],
+              [
+                "курс",
+                "курса",
+                "курсе",
+                "курсы",
+                "рубля",
+                "рубль",
+                "рублей",
+                "руб",
+                "укрепление",
+                "ослабление",
+                "RUB",
+                "ruble"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "физических лиц",
+                "физлиц",
+                "Россияне",
+                "россияне",
+                "граждан",
+                "населения",
+                "households",
+                "retail"
+              ],
+              [
+                "спрос",
+                "покупки валюты",
+                "нетто-покупки",
+                "нетто-покупки валюты",
+                "купили",
+                "приобрели",
+                "demand",
+                "purchases"
+              ],
+              [
+                "валюты",
+                "валюту",
+                "иностранной валюты",
+                "валют",
+                "currency"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "высоких ставок",
+                "высокие ставки",
+                "ставки",
+                "ставок",
+                "ставках",
+                "rates"
+              ],
+              [
+                "рубля",
+                "рубль",
+                "рублей",
+                "ruble",
+                "RUB"
+              ],
+              [
+                "привлекательнее",
+                "привлекателен",
+                "привлекательность",
+                "привлекательным",
+                "привлекательны",
+                "attractive",
+                "attractiveness"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Набиуллина",
+                "Набиуллиной",
+                "Набиуллину",
+                "ЦБ",
+                "ЦБ РФ",
+                "ЦБР",
+                "Банк России",
+                "Банка России",
+                "Bank of Russia",
+                "CBR",
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                }
+              ],
+              [
+                "денежно-кредитной политики",
+                "денежно-кредитной",
+                "жесткой денежно-кредитной",
+                "жесткой ДКП",
+                "ДКП",
+                "смягчаться",
+                "смягчении",
+                "смягчение",
+                "ставки",
+                "ключевой ставки",
+                "ставку",
+                "monetary policy",
+                "tight policy",
+                "key rate",
+                "rate cut",
+                "easing"
+              ],
+              [
+                "курс",
+                "курса",
+                "курсе",
+                "курсы",
+                "рубля",
+                "рубль",
+                "рублей",
+                "руб",
+                "укрепление",
+                "ослабление",
+                "RUB",
+                "ruble"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "физических лиц",
+                "физлиц",
+                "Россияне",
+                "россияне",
+                "граждан",
+                "населения",
+                "households",
+                "retail"
+              ],
+              [
+                "спрос",
+                "покупки валюты",
+                "нетто-покупки",
+                "нетто-покупки валюты",
+                "купили",
+                "приобрели",
+                "demand",
+                "purchases"
+              ],
+              [
+                "валюты",
+                "валюту",
+                "иностранной валюты",
+                "валют",
+                "currency"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "высоких ставок",
+                "высокие ставки",
+                "ставки",
+                "ставок",
+                "ставках",
+                "rates"
+              ],
+              [
+                "рубля",
+                "рубль",
+                "рублей",
+                "ruble",
+                "RUB"
+              ],
+              [
+                "привлекательнее",
+                "привлекателен",
+                "привлекательность",
+                "привлекательным",
+                "привлекательны",
+                "attractive",
+                "attractiveness"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          110317,
+          113566,
+          107070
+        ]
+      },
+      {
+        "id": "import-compression-structural-fx-demand",
+        "name": "Import compression and structural FX demand",
+        "scope": "USD/RUB; private FX demand for imports and foreign assets",
+        "subtopics": [
+          "import substitution (Tremasov)",
+          "utilization fee (Oreshkin)",
+          "foreign-asset limits, settlement share, debt repayment",
+          "November importer-demand decline",
+          "contrary August corporate demand"
+        ],
+        "mechanism": "Import substitution, import restrictions and reduced access to foreign assets can lower FX demand and support RUB. Ruble invoicing and earlier debt repayment can reinforce that balance; renewed imports or reopened outward-investment channels can reverse it. Exporter receipts and official sales provide competing supply effects. Reaction strength: persistent strengthening with shared attribution, unquantified against USD. November importer-demand support was reported alongside RUB leading G20 appreciation against USD. The separate almost20% gain was against yuan over all of2025, a retrospective annual aggregate extending beyond this evidence window. Neither figure isolates an import-policy sensitivity.",
+        "positive_change": {
+          "scenario": "Imports revive; sanctions relief reopens foreign assets",
+          "effect": "FX demand recovers; USD/RUB up (RUB weaker)",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Further restrictions, substitution, fees",
+          "effect": "FX demand falls; USD/RUB down (RUB stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Compression and ruble-settlement growth persist; structural low demand implies neither unchanged USD/RUB nor a dormant channel.",
+        "ambiguity": "Split versus policy and official sales unresolved; corporate demand episodically rises; sanctions relief cuts premia while lifting demand.",
+        "evidence_limits": "Shared attributions; one USD-referenced rank; annual figure on CNY cross; 2026 views are forecasts.",
+        "observed_strength": [
+          {
+            "event": "November RUB vs USD",
+            "reported_response": "largest strengthening vs the dollar among G20 currencies in November",
+            "limits": "relative rank, not absolute size; driver attribution supplied by the CBR review",
+            "evidence_ids": [
+              118881
+            ]
+          },
+          {
+            "event": "CBR November review",
+            "reported_response": "November RUB supported by reduced FX demand from importers",
+            "limits": "one of several support factors; no size",
+            "evidence_ids": [
+              120221
+            ]
+          },
+          {
+            "event": "2025 annual outcome",
+            "reported_response": "almost +20% vs CNY; best year in 30; CBR credits import substitution, debt repayment, import restrictions, sanctions-limited asset demand and tight policy",
+            "limits": "CNY/RUB cross — percentage not transferable; retrospective aggregate; shared attribution",
+            "evidence_ids": [
+              122329
+            ]
+          },
+          {
+            "event": "Import-policy attributions",
+            "reported_response": "Tremasov: import substitution greatly influences the rate; Oreshkin: utilization fee supports RUB via lower import FX demand; Kostin: low imports first",
+            "limits": "official attributions, no sizes",
+            "evidence_ids": [
+              115250,
+              119101,
+              119031
+            ]
+          },
+          {
+            "event": "Contrary flow (CBR review)",
+            "reported_response": "August legal-entity FX demand (ex-banks) +30% m/m; household -25%",
+            "limits": "compression not uniform",
+            "evidence_ids": [
+              108739
+            ]
+          },
+          {
+            "event": "Recovery to early-September levels",
+            "reported_response": "ruble strengthened back to levels preceding the early-September weakening",
+            "limits": "uncertain-class; no driver or size",
+            "evidence_ids": [
+              113286
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "импортозамещения",
+                "импортозамещение",
+                "Импортозамещение",
+                "import substitution"
+              ],
+              [
+                "курс",
+                "курса",
+                "курсе",
+                "курс рубля",
+                "курсу рубля",
+                "рубля",
+                "рубль",
+                "спрос на иностранную валюту",
+                "спрос на валюту",
+                "валюту",
+                "RUB",
+                "ruble"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "импорт",
+                "импорта",
+                "импорту",
+                "импортеров",
+                "импортеры",
+                "импортера",
+                "агрессивного импорта",
+                "агрессивный импорт",
+                "низкий импорт",
+                "меньше импорта",
+                "ограничения на импорт",
+                "ограничениях на импорт",
+                "imports",
+                "importers"
+              ],
+              [
+                "спрос",
+                "спрос на валюту",
+                "спрос на иностранную валюту",
+                "для закупки импорта",
+                "закупку импорта",
+                "валюту под импорт",
+                "сокращая спрос"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "утильсбора",
+                "утильсбор",
+                "повышение утильсбора",
+                "утильсбора на автомобили",
+                "утильсбор на автомобили",
+                "utilization fee",
+                "recycling fee"
+              ],
+              [
+                "курсу рубля",
+                "курс рубля",
+                "спрос на валюту",
+                "валюту под импорт",
+                "укреплению",
+                "укрепление"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "иностранных активов",
+                "на иностранные активы",
+                "внешних расчетах",
+                "во внешних расчетах",
+                "доля рубля",
+                "нацвалют",
+                "нацвалюты",
+                "нацвалюты дружественных стран",
+                "foreign assets",
+                "settlements"
+              ],
+              [
+                "спрос",
+                "сокращение",
+                "падает",
+                "растет",
+                "санкционных",
+                "санкционных ограничений",
+                "расчеты",
+                "упрощают"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "импортозамещения",
+                "импортозамещение",
+                "Импортозамещение",
+                "import substitution"
+              ],
+              [
+                "курс",
+                "курса",
+                "курсе",
+                "курс рубля",
+                "курсу рубля",
+                "рубля",
+                "рубль",
+                "спрос на иностранную валюту",
+                "спрос на валюту",
+                "валюту",
+                "RUB",
+                "ruble"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "импорт",
+                "импорта",
+                "импорту",
+                "импортеров",
+                "импортеры",
+                "импортера",
+                "агрессивного импорта",
+                "агрессивный импорт",
+                "низкий импорт",
+                "меньше импорта",
+                "ограничения на импорт",
+                "ограничениях на импорт",
+                "imports",
+                "importers"
+              ],
+              [
+                "спрос",
+                "спрос на валюту",
+                "спрос на иностранную валюту",
+                "для закупки импорта",
+                "закупку импорта",
+                "валюту под импорт",
+                "сокращая спрос"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "утильсбора",
+                "утильсбор",
+                "повышение утильсбора",
+                "утильсбора на автомобили",
+                "утильсбор на автомобили",
+                "utilization fee",
+                "recycling fee"
+              ],
+              [
+                "курсу рубля",
+                "курс рубля",
+                "спрос на валюту",
+                "валюту под импорт",
+                "укреплению",
+                "укрепление"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "иностранных активов",
+                "на иностранные активы",
+                "внешних расчетах",
+                "во внешних расчетах",
+                "доля рубля",
+                "нацвалют",
+                "нацвалюты",
+                "нацвалюты дружественных стран",
+                "foreign assets",
+                "settlements"
+              ],
+              [
+                "спрос",
+                "сокращение",
+                "падает",
+                "растет",
+                "санкционных",
+                "санкционных ограничений",
+                "расчеты",
+                "упрощают"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          118881,
+          120221,
+          122329
+        ]
+      },
+      {
+        "id": "russia-us-dialogue-usd-settlement",
+        "name": "Russia-US dialogue and USD settlement normalization",
+        "scope": "USD/RUB; Russia-US dialogue and geopolitical risk repricing",
+        "subtopics": [
+          "December strengthening jointly credited (with exporter supply)",
+          "leaders'-meeting news context",
+          "conditional 75 RUB/$ forecast",
+          "USD settlement/venue reports as qualified context"
+        ],
+        "mechanism": "Russia-US dialogue can lower geopolitical risk premia and FX hedging demand, supporting RUB. Escalation or failed talks can reverse that support. Reopened payment or settlement channels might also revive dollar demand, offsetting premium relief. Qualified upstream context — USD settlement and trading restoration reports: If dollar settlement and exchange trading are restored, USD liquidity and demand could revive, offsetting the dialogue's risk-premium relief and pushing USD/RUB up; OTCM-to-CETS migration changes venue and series comparability for the USD/RUB benchmark without a demonstrated price direction. Reported basis (reported link): MOEX moves USD/RUB operations from OTC OTCM to anonymous exchange regime CETS from Feb 16; USDRUB_TOM quotes reportedly reappearing in the order book; a 'dollar-analog' instrument to simplify official-rate calculation; BBG (Feb 12) reported Russia considering a return to dollar settlement within a broad US partnership; Peskov: dollar settlements would not contradict national-currency principles. Limits: No price response is attributed to these reports. Some framing is speculative; the supplied captions do not resolve whether a dollar-analog instrument or deliverable spot is involved. Do not infer restored deliverable USD trading or a comparable continuous series. Changes in settlement demand and risk premia may offset each other. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: unquantified December RUB strengthening jointly attributed to dialogue and exporter supply. Conditional forecasts of75 RUB per dollar are not realized moves. Reported trading and settlement changes have no attributed price response and cannot inherit the dialogue episode’s strength.",
+        "positive_change": {
+          "scenario": "Talks stall or escalate; restored USD channels revive demand faster than premia fall",
+          "effect": "Risk premium and/or USD demand rise; USD/RUB up",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Dialogue deepens; escalation avoided",
+          "effect": "Risk premium falls; USD/RUB down (RUB stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Dialogue and venue migration proceed without attributed incremental moves; ongoing normalization implies no unchanged USD/RUB.",
+        "ambiguity": "Risk-premium support versus USD-demand reopening push opposingly; OTC versus CETS series not directly comparable.",
+        "evidence_limits": "One shared attribution; settlement and venue items unattributed, partly speculative; forecasts are not reactions.",
+        "observed_strength": [
+          {
+            "event": "December attribution (Kommersant)",
+            "reported_response": "RUB strengthening aided by continuing Russia-US dialogue and increased exporter FX supply; analysts see 75 RUB/$ and 10 RUB/CNY absent escalation",
+            "limits": "shared attribution; 75 RUB/$ is a forecast level, not a realized move; no size",
+            "evidence_ids": [
+              119520
+            ]
+          },
+          {
+            "event": "Leaders'-meeting news context (Izvestia)",
+            "reported_response": "household FX demand stayed low despite potential rate jumps around the RF-US leaders' meeting",
+            "limits": "quiet-demand observation; potential volatility noted, not observed",
+            "evidence_ids": [
+              107070
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "России и США",
+                "диалог между Россией и США",
+                "диалог",
+                "Диалог",
+                "встрече лидеров",
+                "встреча лидеров",
+                "лидеров РФ и США",
+                "экономического партнерства с Трампом",
+                "партнерства с Трампом",
+                "с Трампом",
+                "Трампом",
+                "Трампа",
+                "Trump",
+                "переговоры",
+                "summit",
+                "dialogue"
+              ],
+              [
+                "укреплению рубля",
+                "укрепление рубля",
+                "ослаблению рубля",
+                "ослабление рубля",
+                "курсы",
+                "курс",
+                "курса",
+                "курсе",
+                "курсы могут опуститься",
+                "рубля",
+                "рубль",
+                "доллара",
+                "юаня",
+                "эскалации",
+                "эскалация",
+                "ruble",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "USDRUB_TOM",
+                "OTCM",
+                "CETS",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московской бирже",
+                "MOEX",
+                "аналогом доллара",
+                "аналог доллара"
+              ],
+              [
+                "доллара США",
+                "доллар",
+                "доллара",
+                "USD",
+                "внебиржевого режима",
+                "биржевой анонимный режим",
+                "режиме торгов",
+                "переносятся",
+                "возвращению доллара",
+                "возвращение доллара",
+                "расчеты с США",
+                "в долларах",
+                "аналогом доллара",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "возвращению доллара",
+                "возвращение доллара",
+                "доллара США в Россию",
+                "расчеты с США"
+              ],
+              [
+                "доллара",
+                "доллар",
+                "USD",
+                "в долларах",
+                "курс",
+                "рубля",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "России и США",
+                "диалог между Россией и США",
+                "диалог",
+                "Диалог",
+                "встрече лидеров",
+                "встреча лидеров",
+                "лидеров РФ и США",
+                "экономического партнерства с Трампом",
+                "партнерства с Трампом",
+                "с Трампом",
+                "Трампом",
+                "Трампа",
+                "Trump",
+                "переговоры",
+                "summit",
+                "dialogue"
+              ],
+              [
+                "укреплению рубля",
+                "укрепление рубля",
+                "ослаблению рубля",
+                "ослабление рубля",
+                "курсы",
+                "курс",
+                "курса",
+                "курсе",
+                "курсы могут опуститься",
+                "рубля",
+                "рубль",
+                "доллара",
+                "юаня",
+                "эскалации",
+                "эскалация",
+                "ruble",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "USDRUB_TOM",
+                "OTCM",
+                "CETS",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московской бирже",
+                "MOEX",
+                "аналогом доллара",
+                "аналог доллара"
+              ],
+              [
+                "доллара США",
+                "доллар",
+                "доллара",
+                "USD",
+                "внебиржевого режима",
+                "биржевой анонимный режим",
+                "режиме торгов",
+                "переносятся",
+                "возвращению доллара",
+                "возвращение доллара",
+                "расчеты с США",
+                "в долларах",
+                "аналогом доллара",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "возвращению доллара",
+                "возвращение доллара",
+                "доллара США в Россию",
+                "расчеты с США"
+              ],
+              [
+                "доллара",
+                "доллар",
+                "USD",
+                "в долларах",
+                "курс",
+                "рубля",
+                "dollar"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Мосбиржа",
+                "Московская биржа",
+                "НКЦ",
+                "Банк России"
+              ],
+              [
+                "валютный рынок",
+                "валютные торги",
+                "свопами в долларах и евро",
+                "торгов юанем",
+                "торгов китайским юанем"
+              ],
+              [
+                "остановились",
+                "отменяет",
+                "расширяет",
+                "расширяется",
+                "приостановлены",
+                "временно недоступен",
+                "возобновляет"
+              ],
+              [
+                "торги",
+                "торгов",
+                "торговые сессии",
+                "торговых сессий",
+                "свопами"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "MOEX",
+                "Moscow Exchange"
+              ],
+              [
+                "FX trading",
+                "yuan trading"
+              ],
+              [
+                "halts",
+                "suspends",
+                "resumes",
+                "restores",
+                "extends"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          119520,
+          107070
+        ]
+      },
+      {
+        "id": "fx-transfer-controls-trapped-supply",
+        "name": "FX transfer controls and trapped onshore FX",
+        "scope": "USD/RUB; transfer restrictions and trapped onshore FX stock",
+        "subtopics": [
+          "Shvetsov trapped-FX mechanism",
+          "Dec 8 transfer-limit removal (CBR)",
+          "post-removal appreciation halt"
+        ],
+        "mechanism": "Restrictions on outward transfers can leave FX balances onshore; a source described this as an important RUB-support channel. Relaxation can let balances leave or reopen FX demand, while reimposed controls can restore the constraint. Import demand, official sales and rates can offset the effect. Reaction strength: an unquantified halt in RUB appreciation after partial transfer-limit removal. This is a reported timing association plus an expert mechanism claim, not a measured depreciation or proven isolated policy effect. The halt need not develop into sustained RUB weakness.",
+        "positive_change": {
+          "scenario": "Broader lifting of transfer/capital controls",
+          "effect": "Trapped FX exits; USD/RUB up (RUB weaker)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Re-imposition or tightening of restrictions",
+          "effect": "FX re-trapped; USD/RUB down (RUB stronger)",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Partial liberalization in force from Dec 8 with large trapped balances remaining; implies no unchanged USD/RUB.",
+        "ambiguity": "Trap's share of prior strengthening unknown; removal effect size unknown; halt need not become depreciation.",
+        "evidence_limits": "Mechanism statement, announcement, one trend-halt report; no magnitudes; duplicated cross-posts.",
+        "observed_strength": [
+          {
+            "event": "After Dec 8 partial removal",
+            "reported_response": "ruble stopped appreciating after partial removal of transfer limits (Kommersant)",
+            "limits": "trend cessation, no magnitude; causal wording is 'after'",
+            "evidence_ids": [
+              119785
+            ]
+          },
+          {
+            "event": "Mechanism statement and policy change",
+            "reported_response": "Shvetsov: FX that cannot be transferred abroad accumulates and pressures the rate — main strengthening factor; CBR lifts limits from Dec 8 for RF and friendly-country citizens",
+            "limits": "mechanism claim and announcement, not a measured move; cross-posted duplicate counted once",
+            "evidence_ids": [
+              119647,
+              119759
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "снимает ограничения",
+                "снятие ограничений",
+                "ограничения на перевод",
+                "ограничений на перевод",
+                "ограничения на переводы",
+                "ограничений на переводы",
+                "отмены части ограничений",
+                "отмена ограничений",
+                "перевод средств за рубеж",
+                "переводов за рубеж",
+                "с 8 декабря",
+                "transfer restrictions",
+                "capital controls"
+              ],
+              [
+                "Банк России",
+                "ЦБ",
+                "ЦБ РФ",
+                "граждан России",
+                "дружественных стран",
+                "валюты",
+                "переводы валюты",
+                "средств за рубеж",
+                "Bank of Russia"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "невозможность вывести",
+                "невозможностью вывести",
+                "вывести за рубеж",
+                "вывести за рубеж валюту",
+                "накапливается в России",
+                "давит на курс",
+                "давит на курс рубля",
+                "Швецов",
+                "Shvetsov"
+              ],
+              [
+                "валюту",
+                "рубля",
+                "курс",
+                "курса",
+                "России"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "перестал дорожать",
+                "перестала дорожать",
+                "перестали дорожать",
+                "перестал укрепляться",
+                "перестала укрепляться",
+                "stopped appreciating",
+                "stopped strengthening"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "снимает ограничения",
+                "снятие ограничений",
+                "ограничения на перевод",
+                "ограничений на перевод",
+                "ограничения на переводы",
+                "ограничений на переводы",
+                "отмены части ограничений",
+                "отмена ограничений",
+                "перевод средств за рубеж",
+                "переводов за рубеж",
+                "с 8 декабря",
+                "transfer restrictions",
+                "capital controls"
+              ],
+              [
+                "Банк России",
+                "ЦБ",
+                "ЦБ РФ",
+                "граждан России",
+                "дружественных стран",
+                "валюты",
+                "переводы валюты",
+                "средств за рубеж",
+                "Bank of Russia",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                }
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "невозможность вывести",
+                "невозможностью вывести",
+                "вывести за рубеж",
+                "вывести за рубеж валюту",
+                "накапливается в России",
+                "давит на курс",
+                "давит на курс рубля",
+                "Швецов",
+                "Shvetsov"
+              ],
+              [
+                "валюту",
+                "рубля",
+                "курс",
+                "курса",
+                "России"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "перестал дорожать",
+                "перестала дорожать",
+                "перестали дорожать",
+                "перестал укрепляться",
+                "перестала укрепляться",
+                "stopped appreciating",
+                "stopped strengthening"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "российские",
+                "российской",
+                "Russia",
+                "Russian",
+                "USD/RUB",
+                "USDRUB",
+                "RUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб.",
+                "руб./$",
+                "рублевой ликвидности",
+                "CNYRUB",
+                "CNY/RUB",
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Bank of Russia",
+                "CBR",
+                "Мосбиржа",
+                "Мосбирже",
+                "Московская биржа",
+                "MOEX",
+                "НКЦ",
+                "ФНБ",
+                "Набиуллина",
+                "Набиуллиной",
+                "Силуанов",
+                "Заботкин",
+                "Орешкин",
+                "Решетников",
+                "Тремасов",
+                "Сбербанк",
+                "Сбер",
+                "ВТБ",
+                "Роснефть",
+                "Лукойл",
+                {
+                  "kind": "regex",
+                  "pattern": "(?<!\\w)(?:банк[^\\S\\r\\n]{1,3}россии|банка[^\\S\\r\\n]{1,3}россии|банке[^\\S\\r\\n]{1,3}россии|банку[^\\S\\r\\n]{1,3}россии|банком[^\\S\\r\\n]{1,3}россии)(?!\\w)",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+                  "field": "original"
+                }
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "финансовый конгресс",
+                  "финансового конгресса"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "НКЦ",
+                "Мосбиржа",
+                "Российские брокеры"
+              ],
+              [
+                "вывод валюты",
+                "вывод долларов и евро",
+                "операции с валютой"
+              ],
+              [
+                "приостановил",
+                "приостановили",
+                "ограничивать",
+                "временно недоступен",
+                "возобновил",
+                "возобновили"
+              ],
+              [
+                "брокеры",
+                "брокеров",
+                "брокерских счетов",
+                "брокер",
+                "БКС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian brokers"
+              ],
+              [
+                "foreign currency withdrawals"
+              ],
+              [
+                "halts",
+                "suspends",
+                "resumes",
+                "restore",
+                "restores"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          119785,
+          119647
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "China visa-free regime (from Sept 15) and prospective opening of China's onshore bond market to large Russian companies: tourism-driven RUB strengthening is expert forecast only, no FX price response attributed; bond access could add outward CNY demand (108956, 118881).",
+      "RUSFAR CNY short-term funding costs spiked with contested readings (pre-holiday yuan stockpiling versus a coming-weakening warning) and exchange CNY turnover is falling — funding/liquidity indicators, not RUB price responses (126548, 126710, 123302)."
+    ]
+  },
+  "retrieval_config": {
+    "version": "usdrub-direct-retrieval-v2-scoped-price-and-identity",
+    "asset": "si",
+    "direct_asset_retrieval": {
+      "version": "usdrub-direct-mention-v2",
+      "asset": "si",
+      "scope": "Private candidate admission for USD/RUB, SI and Russian ruble FX. Interpret the actual benchmark from the original.",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара"
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "курс рубля",
+              "российский рубль",
+              "Russian ruble",
+              "Russian rouble"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "цифровой рубль",
+                "цифрового рубля",
+                "цифровом рубле",
+                "цифровых рублях",
+                "цифровой российский рубль",
+                "цифрового российского рубля",
+                "цифровом российском рубле",
+                "digital ruble",
+                "digital rouble",
+                "digital Russian ruble",
+                "digital Russian rouble",
+                "CBDC"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "USD/RUB",
+                "USDRUB",
+                "USD-RUB",
+                "USDRUB_TOM",
+                "SI1!",
+                "рублей за доллар",
+                "курс доллара"
+              ]
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "ruble",
+              "rouble",
+              "рубль",
+              "рубля",
+              "рублю",
+              "рублем",
+              "рублём"
+            ],
+            [
+              "dollar",
+              "USD",
+              "доллар",
+              "валюта",
+              "валюты",
+              "курс",
+              "ослаб",
+              "укрепление"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "цифровой рубль",
+                "цифрового рубля",
+                "цифровом рубле",
+                "цифровых рублях",
+                "цифровой российский рубль",
+                "цифрового российского рубля",
+                "цифровом российском рубле",
+                "digital ruble",
+                "digital rouble",
+                "digital Russian ruble",
+                "digital Russian rouble",
+                "CBDC"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "USD/RUB",
+                "USDRUB",
+                "USD-RUB",
+                "USDRUB_TOM",
+                "SI1!",
+                "рублей за доллар",
+                "курс доллара"
+              ]
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              {
+                "kind": "regex",
+                "pattern": "\\b(?:рубль|ruble|rouble)\\b",
+                "field": "original"
+              }
+            ],
+            [
+              "падение",
+              "падением",
+              "падает",
+              "упал",
+              "упала",
+              "снижение",
+              "снизился",
+              "обвал",
+              "обвалился",
+              "ослабление",
+              "ослаб",
+              "ослабел",
+              "ослабевает",
+              "укрепление",
+              "укрепился",
+              "укрепляется",
+              "вырос",
+              "выросла",
+              "рост",
+              "подорожал",
+              "подешевел",
+              "rises",
+              "falls",
+              "slumps",
+              "plunges",
+              "weakens",
+              "strengthens"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "цифровой рубль",
+                "цифрового рубля",
+                "цифровом рубле",
+                "цифровых рублях",
+                "цифровой российский рубль",
+                "цифрового российского рубля",
+                "цифровом российском рубле",
+                "digital ruble",
+                "digital rouble",
+                "digital Russian ruble",
+                "digital Russian rouble",
+                "CBDC"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "USD/RUB",
+                "USDRUB",
+                "USD-RUB",
+                "USDRUB_TOM",
+                "SI1!",
+                "рублей за доллар",
+                "курс доллара"
+              ]
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "падение рубля",
+              "обвал рубля",
+              "ослабление рубля",
+              "укрепление рубля",
+              "рост рубля",
+              "слабый рубль",
+              "сильный рубль",
+              "weak ruble",
+              "strong ruble",
+              "weak rouble",
+              "strong rouble",
+              "ruble slump",
+              "ruble plunge",
+              "ruble selloff",
+              "rouble slump",
+              "rouble selloff"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "цифровой рубль",
+                "цифрового рубля",
+                "цифровом рубле",
+                "цифровых рублях",
+                "цифровой российский рубль",
+                "цифрового российского рубля",
+                "цифровом российском рубле",
+                "digital ruble",
+                "digital rouble",
+                "digital Russian ruble",
+                "digital Russian rouble",
+                "CBDC"
+              ]
+            ]
+          ],
+          "unless": [
+            [
+              [
+                "USD/RUB",
+                "USDRUB",
+                "USD-RUB",
+                "USDRUB_TOM",
+                "SI1!",
+                "рублей за доллар",
+                "курс доллара"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

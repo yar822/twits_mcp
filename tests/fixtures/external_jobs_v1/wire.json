@@ -1,0 +1,219 @@
+{
+  "request": {
+    "schema_version": "external-job-v1",
+    "request_id": "fixture-1",
+    "workflow": "worldview_judging",
+    "instrument": "demo",
+    "start_utc": "2026-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-01-02T00:00:00Z",
+    "evidence_cutoff_exclusive_utc": "2026-01-01T00:00:00Z",
+    "expected_configuration_sha256": "0cec540ec09fae118e98624bbb98d03c077b70d705505da39504bb7444e39c5f",
+    "input_bindings": {
+      "resources": {
+        "fixture": "ffbc2dfc402782325da71132100e74ff511d1585dd80e4ea196ed4bcace3fef2"
+      },
+      "sources": {
+        "path": "C:/fixture/project/sources.jsonl",
+        "sha256": "9a60fa030da7a8c56a817b0c072052c1a27a9f97083b5f5bad6c96e2e33ef4ac"
+      }
+    }
+  },
+  "prepare": {
+    "schema_version": "external-job-v1",
+    "operation": "prepare",
+    "result": {
+      "request_id": "fixture-1",
+      "request_sha256": "e5432e19e0dfc90e1129c18a3349acffedacf5575e2646dc8154322a90b84fe5",
+      "workflow": "worldview_judging",
+      "instrument": "demo",
+      "state": "prepared",
+      "run": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run",
+      "configuration_sha256": "0cec540ec09fae118e98624bbb98d03c077b70d705505da39504bb7444e39c5f",
+      "workflow_version": "fixture-v1",
+      "effective_settings": {
+        "backend": "disabled",
+        "model": "fixture",
+        "reasoning": "none",
+        "max_correction_rounds": 3
+      },
+      "computation_complete": false,
+      "counts": {
+        "untouched": 1
+      },
+      "failures": [],
+      "in_flight_or_unknown_deliveries": [],
+      "actions": [],
+      "coverage": {
+        "start_utc": "2026-01-01T00:00:00Z",
+        "end_exclusive_utc": "2026-01-02T00:00:00Z",
+        "evidence_cutoff_exclusive_utc": "2026-01-01T00:00:00Z",
+        "completeness": "local_inputs_only_not_telegram_collection",
+        "total": 1,
+        "accepted": 0
+      },
+      "outputs": [],
+      "diagnostics": [],
+      "preparation_error": null,
+      "publication": {
+        "state": "not_requested_by_interface",
+        "registry_checked": false
+      },
+      "execution_plan": {
+        "runner_version": "fixture-runner-v1",
+        "primary": {
+          "backend": "disabled",
+          "model": "fixture",
+          "reasoning": "none"
+        },
+        "backup": {
+          "backend": "claude_cli",
+          "model": "claude-sonnet-5-5",
+          "reasoning": "low"
+        },
+        "api_transport": null,
+        "worldview_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "worldview_available_at_utc": null
+      }
+    }
+  },
+  "status": {
+    "schema_version": "external-job-v1",
+    "operation": "status",
+    "result": {
+      "request_id": "fixture-1",
+      "request_sha256": "e5432e19e0dfc90e1129c18a3349acffedacf5575e2646dc8154322a90b84fe5",
+      "workflow": "worldview_judging",
+      "instrument": "demo",
+      "state": "prepared",
+      "run": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run",
+      "configuration_sha256": "0cec540ec09fae118e98624bbb98d03c077b70d705505da39504bb7444e39c5f",
+      "workflow_version": "fixture-v1",
+      "effective_settings": {
+        "backend": "disabled",
+        "model": "fixture",
+        "reasoning": "none",
+        "max_correction_rounds": 3
+      },
+      "computation_complete": false,
+      "counts": {
+        "untouched": 1
+      },
+      "failures": [],
+      "in_flight_or_unknown_deliveries": [],
+      "actions": [],
+      "coverage": {
+        "start_utc": "2026-01-01T00:00:00Z",
+        "end_exclusive_utc": "2026-01-02T00:00:00Z",
+        "evidence_cutoff_exclusive_utc": "2026-01-01T00:00:00Z",
+        "completeness": "local_inputs_only_not_telegram_collection",
+        "total": 1,
+        "accepted": 0
+      },
+      "outputs": [],
+      "diagnostics": [],
+      "preparation_error": null,
+      "publication": {
+        "state": "not_requested_by_interface",
+        "registry_checked": false
+      },
+      "execution_plan": {
+        "runner_version": "fixture-runner-v1",
+        "primary": {
+          "backend": "disabled",
+          "model": "fixture",
+          "reasoning": "none"
+        },
+        "backup": {
+          "backend": "claude_cli",
+          "model": "claude-sonnet-5-5",
+          "reasoning": "low"
+        },
+        "api_transport": null,
+        "worldview_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "worldview_available_at_utc": null
+      }
+    }
+  },
+  "outputs": {
+    "schema_version": "external-job-v1",
+    "operation": "outputs",
+    "result": {
+      "request_id": "fixture-1",
+      "request_sha256": "e5432e19e0dfc90e1129c18a3349acffedacf5575e2646dc8154322a90b84fe5",
+      "workflow": "worldview_judging",
+      "instrument": "demo",
+      "state": "completed",
+      "run": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run",
+      "configuration_sha256": "0cec540ec09fae118e98624bbb98d03c077b70d705505da39504bb7444e39c5f",
+      "workflow_version": "fixture-v1",
+      "effective_settings": {
+        "backend": "disabled",
+        "model": "fixture",
+        "reasoning": "none",
+        "max_correction_rounds": 3
+      },
+      "computation_complete": true,
+      "counts": {
+        "accepted": 1
+      },
+      "failures": [],
+      "in_flight_or_unknown_deliveries": [],
+      "actions": [],
+      "coverage": {
+        "start_utc": "2026-01-01T00:00:00Z",
+        "end_exclusive_utc": "2026-01-02T00:00:00Z",
+        "evidence_cutoff_exclusive_utc": "2026-01-01T00:00:00Z",
+        "completeness": "local_inputs_only_not_telegram_collection",
+        "total": 1,
+        "accepted": 1,
+        "complete": true
+      },
+      "outputs": [
+        {
+          "kind": "accepted_judgments",
+          "identity": "sha256:98c96297bc7d913dfd1cc2c2aba9cebeee1a09bd7fc8cb7d85a087fb90074b0c",
+          "path": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run/judgments.jsonl",
+          "sha256": "98c96297bc7d913dfd1cc2c2aba9cebeee1a09bd7fc8cb7d85a087fb90074b0c",
+          "available_at_utc": "2026-12-01T00:01:00Z"
+        },
+        {
+          "kind": "judgment_provenance",
+          "identity": "sha256:989692f19fdd4b9bc41e523c0e9c447613310f4a73fa587e43beadea7edfb0bc",
+          "path": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run/judgment_provenance.jsonl",
+          "sha256": "989692f19fdd4b9bc41e523c0e9c447613310f4a73fa587e43beadea7edfb0bc",
+          "available_at_utc": "2026-12-01T00:01:00Z"
+        }
+      ],
+      "diagnostics": [
+        {
+          "kind": "diagnostic",
+          "identity": "sha256:cc2dea172f2b936c94236f4e7309a6a0e76704d9f44992b966f6cd44e5808204",
+          "path": "C:/fixture/project/registry/042896dc1966b8a6214e5383aba5b8b931cfa049d17aafa37eb8a77c859b95da/run/summary.json",
+          "sha256": "cc2dea172f2b936c94236f4e7309a6a0e76704d9f44992b966f6cd44e5808204",
+          "available_at_utc": null
+        }
+      ],
+      "preparation_error": null,
+      "publication": {
+        "state": "not_requested_by_interface",
+        "registry_checked": false
+      },
+      "execution_plan": {
+        "runner_version": "fixture-runner-v1",
+        "primary": {
+          "backend": "disabled",
+          "model": "fixture",
+          "reasoning": "none"
+        },
+        "backup": {
+          "backend": "claude_cli",
+          "model": "claude-sonnet-5-5",
+          "reasoning": "low"
+        },
+        "api_transport": null,
+        "worldview_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "worldview_available_at_utc": null
+      }
+    }
+  }
+}

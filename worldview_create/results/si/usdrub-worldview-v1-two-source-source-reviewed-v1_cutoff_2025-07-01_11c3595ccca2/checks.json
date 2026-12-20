@@ -1,0 +1,132 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 40,
+  "word_budgets": [
+    {
+      "id": "official-budget-rule-fx-operations",
+      "name": "Official budget-rule FX operations (CBR/Minfin)",
+      "narrative_words": 413,
+      "observed_strength_words": 180,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "geopolitical-risk-premium-repricing",
+      "name": "US-Russia detente and sanctions-easing expectations",
+      "narrative_words": 269,
+      "observed_strength_words": 166,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "exporter-fx-revenue-conversion",
+      "name": "Exporter FX-revenue conversion and mandatory-sale regime",
+      "narrative_words": 272,
+      "observed_strength_words": 142,
+      "over180": true,
+      "evidence_limits_words": 19
+    },
+    {
+      "id": "importer-household-fx-demand",
+      "name": "Importer and household FX demand conditions",
+      "narrative_words": 417,
+      "observed_strength_words": 129,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "cbr-tight-monetary-policy",
+      "name": "CBR tight monetary policy and high ruble rates",
+      "narrative_words": 264,
+      "observed_strength_words": 138,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "oil-export-proceeds",
+      "name": "Oil export prices into FX supply",
+      "narrative_words": 279,
+      "observed_strength_words": 135,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "sanctions-market-adaptation",
+      "name": "Sanctions shocks, controls and market adaptation",
+      "narrative_words": 270,
+      "observed_strength_words": 128,
+      "over180": true,
+      "evidence_limits_words": 18
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "cbr_fx_sales",
+          "event_class": "official_fx",
+          "text": "Банк России увеличит продажу валюты на внутреннем рынке",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "official-budget-rule-fx-operations",
+              "name": "Official budget-rule FX operations (CBR/Minfin)"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "foreign_rate",
+          "event_class": "negative",
+          "text": "Банк Японии сохранил ставку без изменений",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_rub",
+          "event_class": "direct_asset",
+          "text": "USD/RUB FALLS AS EXPORTERS CONVERT FOREIGN CURRENCY REVENUES",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "exporter-fx-revenue-conversion",
+              "name": "Exporter FX-revenue conversion and mandatory-sale regime"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "utility_tariff",
+          "event_class": "negative",
+          "text": "Тарифы на электричество в Бразилии выросли",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "f946e07946884ce137fa0eeeca82b8b51bccfe51bcb4015cc8ca10aa9c08ffbe",
+  "suite_sha256": "5e13bf441ee506dabceeb973f56cb76f927abd45d0501da18e5c78a551995e8f"
+}

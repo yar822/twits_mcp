@@ -1,0 +1,100 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 24,
+  "word_budgets": [
+    {
+      "id": "fed-rate-easing-path",
+      "name": "Fed easing path lifting Nasdaq-100 benchmarks",
+      "narrative_words": 183,
+      "observed_strength_words": 82,
+      "over180": true,
+      "evidence_limits_words": 15
+    },
+    {
+      "id": "mega-cap-constituent-weight",
+      "name": "Mega-cap weight transmission to Nasdaq-100 futures",
+      "narrative_words": 150,
+      "observed_strength_words": 43,
+      "over180": false,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "adp-labor-data-repricing",
+      "name": "ADP employment report repricing Nasdaq-100 futures",
+      "narrative_words": 164,
+      "observed_strength_words": 24,
+      "over180": false,
+      "evidence_limits_words": 10
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_rates",
+          "event_class": "explicit_nq_rates",
+          "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed-rate-easing-path",
+              "name": "Fed easing path lifting Nasdaq-100 benchmarks"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "exchange_only",
+          "event_class": "exchange_only",
+          "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "explicit_nq_guidance",
+          "event_class": "explicit_nq_guidance",
+          "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "mega-cap-constituent-weight",
+              "name": "Mega-cap weight transmission to Nasdaq-100 futures"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "constituent_only",
+          "event_class": "constituent_only",
+          "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "52968623f429182b232302ef73e7ec1b8c03070de09074f2de48419257de0b64",
+  "suite_sha256": "79ef08c8a9f49bb0b52c5735b62a3012499014d7c3c07e0d18a6630085713c9b"
+}

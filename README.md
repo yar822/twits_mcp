@@ -1,5 +1,18 @@
 # MarketTwits MCP
 
+Shared Russian/English normalized search text is stored alongside the archive.
+MCP selects phrase-aware v4: conservative v3 word text plus reviewed original-text
+phrase families. Pinned v3 workflows remain supported. V1/v2 processing is retired;
+its bulk derived-data archive was permanently deleted and must not be recreated.
+`get_messages` and `search_messages` accept `filtered=true, normalized=true` to
+add stored `normalized_text` and its version/hash while preserving originals;
+`get_message_by_id` also accepts `normalized=true` for eligible originals.
+Search defaults to original literal text; use `search_mode="normalized"` with
+`filtered=true` to search Russian/English normalized word forms. Application
+consumers use the [shared message reader](docs/shared_message_reader.md). See also
+[normalization, backfill and incremental maintenance](docs/shared_search_normalization.md).
+See [v4 availability and compatibility](docs/shared_search_normalization_v4.md).
+
 Local SQLite archive and MCP search service for Telegram channels
 [`@markettwits`](https://t.me/markettwits) (`-1001203560567`) and
 [`@marketfeed`](https://t.me/marketfeed) (`-1001263412188`).
@@ -2041,6 +2054,14 @@ paths, with relocation recorded in `research/index.json`.
 Date lookup: `get_worldview({"asset":"gold","as_of":"2025-11-20"})` selects the latest exclusive evidence cutoff at or before the requested UTC day start within the selected construction version. Optional `construction_version` overrides the configured default; missing and ambiguous snapshots are explicit. Actual construction availability remains separate.
 
 ### Active workflow settings
+
+Same-machine clients such as agent-windgate can use the versioned
+[external job CLI contract](docs/agent_windgate_jobs.md) for discovery,
+preparation, status and explicitly authorized frozen execution. Background v1
+support under the unchanged active defaults is candidate preparation only. The
+explicit `windgate-gold-v1` configuration supports Background execution and
+accepted Background → Sol Medium construction → Terra Low judging bindings;
+computation and publication remain separate.
 
 Read [config/active_workflows.json](config/active_workflows.json) for current background, worldview construction and headline judge choices. Use the [promotion and run snapshot commands](docs/workflow_settings.md) before new work; each run freezes its own settings and selected resources. Promotions are recorded in [_journal/WORKFLOW_SETTINGS_CHANGELOG.jsonl](_journal/WORKFLOW_SETTINGS_CHANGELOG.jsonl).
 

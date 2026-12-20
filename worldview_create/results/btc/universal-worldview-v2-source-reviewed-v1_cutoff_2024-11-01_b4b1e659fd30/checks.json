@@ -1,0 +1,208 @@
+{
+  "version": "worldview-structural-lexical-checks-v2",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 57,
+  "word_budgets": [
+    {
+      "id": "institutional_spot_demand",
+      "name": "Institutional spot demand: ETF flows, treasuries, miners",
+      "narrative_words": 203,
+      "observed_strength_words": 94,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "distribution_supply_overhang",
+      "name": "Distribution supply overhang: Mt. Gox, governments",
+      "narrative_words": 194,
+      "observed_strength_words": 75,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "us_election_policy_expectations",
+      "name": "US election odds and crypto policy expectations",
+      "narrative_words": 200,
+      "observed_strength_words": 113,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "fed_monetary_conditions",
+      "name": "Fed policy and rate expectations",
+      "narrative_words": 191,
+      "observed_strength_words": 62,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "geopolitical_risk_off",
+      "name": "Geopolitical escalation risk-off",
+      "narrative_words": 185,
+      "observed_strength_words": 71,
+      "over180": true,
+      "evidence_limits_words": 7
+    },
+    {
+      "id": "regulatory_legal_access",
+      "name": "Regulatory, legal and tax treatment",
+      "narrative_words": 198,
+      "observed_strength_words": 86,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "crypto_infrastructure_stress",
+      "name": "Market infrastructure and stablecoin stress",
+      "narrative_words": 198,
+      "observed_strength_words": 48,
+      "over180": true,
+      "evidence_limits_words": 12
+    },
+    {
+      "id": "unverified_information_shocks",
+      "name": "Spoofed and unverified information shocks",
+      "narrative_words": 196,
+      "observed_strength_words": 56,
+      "over180": true,
+      "evidence_limits_words": 9
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "rates",
+          "event_class": "rates",
+          "text": "FED CUTS INTEREST RATES BY 25 BASIS POINTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed_monetary_conditions",
+              "name": "Fed policy and rate expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "guidance",
+          "event_class": "guidance",
+          "text": "FED EXPECTS RATES TO REMAIN HIGH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed_monetary_conditions",
+              "name": "Fed policy and rate expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "funds",
+          "event_class": "funds",
+          "text": "SPOT BITCOIN ETFS RECORD NET OUTFLOWS",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        },
+        {
+          "case_id": "disposals",
+          "event_class": "disposals",
+          "text": "A BTC TREASURY ANNOUNCES A MATERIAL BITCOIN SALE TO REPAY DEBT",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "distribution_supply_overhang",
+              "name": "Distribution supply overhang: Mt. Gox, governments"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "rules",
+          "event_class": "rules",
+          "text": "EXCHANGE RAISES BITCOIN FUTURES MARGIN REQUIREMENTS",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "regulatory_legal_access",
+              "name": "Regulatory, legal and tax treatment"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "identity",
+          "event_class": "identity",
+          "text": "A MINING COMPANY STOCK RISES WITHOUT A BTC MARKET DEVELOPMENT",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 1,
+      "not_run": 0,
+      "total": 6
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "altcoin",
+          "event_class": "altcoin",
+          "text": "ETHEREUM NETWORK ACTIVITY RISES",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "otherfund",
+          "event_class": "otherfund",
+          "text": "GOLD ETFS RECEIVE INFLOWS",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "paraphrase",
+          "event_class": "paraphrase",
+          "text": "FOMC HOLDS THE POLICY RATE AND SIGNALS A SLOWER EASING PATH",
+          "expected_match": true,
+          "matched_topics": [
+            {
+              "id": "fed_monetary_conditions",
+              "name": "Fed policy and rate expectations"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "regulation",
+          "event_class": "regulation",
+          "text": "A NEW BITCOIN TRADING BAN TAKES EFFECT",
+          "expected_match": true,
+          "matched_topics": [],
+          "passed": false,
+          "status": "fail"
+        }
+      ],
+      "passed": 3,
+      "failed": 1,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "worldview_sha256": "b679e233c5269b34f5349449273b6680bd3df05a60a2c1cdac8a301317754438",
+  "suite_sha256": "cdeae4d647752c160afa52f91b39e00a76e5534b5809f100820a7514888c7094"
+}

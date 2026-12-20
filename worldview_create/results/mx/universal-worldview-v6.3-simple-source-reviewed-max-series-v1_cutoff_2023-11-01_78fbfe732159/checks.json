@@ -1,0 +1,308 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "4a8b3955677c7d7c06f2e70a8589101c69e303258baa82375f032a22b56082ce",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "dividend_demand_0",
+      "text": "Индекс Мосбиржи вырос на ожиданиях дивидендов.",
+      "required_topics": [
+        "dividends"
+      ],
+      "actual_topics": [
+        "dividends"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_1",
+      "text": "Russian equities rise on reinvestment.",
+      "required_topics": [
+        "dividends"
+      ],
+      "actual_topics": [
+        "dividends"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "dividend_demand_2",
+      "text": "Индекс Мосбиржи падает после отмены дивидендов.",
+      "required_topics": [
+        "dividends"
+      ],
+      "actual_topics": [
+        "dividends"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_0",
+      "text": "В акциях РФ маржин-коллы.",
+      "required_topics": [
+        "margin"
+      ],
+      "actual_topics": [
+        "geopolitics",
+        "margin"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_1",
+      "text": "Russian equities fall on margin calls.",
+      "required_topics": [
+        "margin"
+      ],
+      "actual_topics": [
+        "geopolitics",
+        "margin"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "margin_2",
+      "text": "Russian equities recover as margin calls end.",
+      "required_topics": [
+        "margin"
+      ],
+      "actual_topics": [
+        "geopolitics",
+        "margin"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "earnings_0",
+      "text": "Индекс Мосбиржи поддержала корпоративная отчетность.",
+      "required_topics": [
+        "earnings"
+      ],
+      "actual_topics": [
+        "earnings"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "earnings_1",
+      "text": "Russian stocks rise on earnings.",
+      "required_topics": [
+        "earnings"
+      ],
+      "actual_topics": [
+        "earnings"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "earnings_2",
+      "text": "Russian stocks decline on disappointing financial results.",
+      "required_topics": [
+        "earnings"
+      ],
+      "actual_topics": [
+        "earnings"
+      ],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 11,
+  "all_selected_originals": [
+    {
+      "source_id": 52623,
+      "origin_source_id": "markettwits:243029",
+      "source_text_sha256": "b5dca0055567eec8df589db2c4a68e1311480be12918149e235b5a91636af56a",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 53167,
+      "origin_source_id": "markettwits:243653",
+      "source_text_sha256": "188527725c7dc13d7a95e2883b93bdb4f61f7c82877a8c92468a2d858654267b",
+      "candidate": true,
+      "topic_ids": [
+        "dividends"
+      ]
+    },
+    {
+      "source_id": 53507,
+      "origin_source_id": "markettwits:244042",
+      "source_text_sha256": "15c836f6707c57eee742fce3c1d89e1640dbcf7527ddf5b354ee9ba9617a1796",
+      "candidate": true,
+      "topic_ids": [
+        "dividends",
+        "rub",
+        "oil_external"
+      ]
+    },
+    {
+      "source_id": 55685,
+      "origin_source_id": "markettwits:246550",
+      "source_text_sha256": "e8946318681e0d0a9bf2d85f6a38e9aa4c194dc16bfb8cc89eb38cba9d61a2de",
+      "candidate": true,
+      "topic_ids": [
+        "margin"
+      ]
+    },
+    {
+      "source_id": 55803,
+      "origin_source_id": "markettwits:246681",
+      "source_text_sha256": "1a35fc8a179907db6ec63dc815904e3a3efa9c8824c61552b2da6a2a4d43f72c",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 56203,
+      "origin_source_id": "markettwits:247175",
+      "source_text_sha256": "f7a754b6f5cd750f3e57fd3091262ed8093ec5cb9575e647b319f390c989b62b",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 58023,
+      "origin_source_id": "markettwits:249288",
+      "source_text_sha256": "cf9b6852dce8f1c6e33eaa25113862c8ac2e2a87d272a6f9e62c1a94be80f728",
+      "candidate": true,
+      "topic_ids": [
+        "dividends",
+        "rub",
+        "oil_external",
+        "earnings"
+      ]
+    },
+    {
+      "source_id": 61690,
+      "origin_source_id": "markettwits:253521",
+      "source_text_sha256": "ad8994780b33e343d7af23b48a865235b62eb2d83d15196e02ce60286839467b",
+      "candidate": true,
+      "topic_ids": [
+        "rub",
+        "oil_external"
+      ]
+    },
+    {
+      "source_id": 61703,
+      "origin_source_id": "markettwits:253535",
+      "source_text_sha256": "77c6cb4922371421190bb31533c23c5150fe18ef037d0ad744fd17843e29f084",
+      "candidate": true,
+      "topic_ids": [
+        "rub",
+        "oil_external"
+      ]
+    },
+    {
+      "source_id": 61710,
+      "origin_source_id": "markettwits:253542",
+      "source_text_sha256": "0f74aaad47d9d5ef08755e5177ef995d2b2846863a2805290c29b9f1a3fb0ed2",
+      "candidate": true,
+      "topic_ids": [
+        "dividends",
+        "rub",
+        "oil_external"
+      ]
+    },
+    {
+      "source_id": 62982,
+      "origin_source_id": "markettwits:254985",
+      "source_text_sha256": "3f3dc69f85191771f5c423ea46961b3486d2d8d50b4c0e1a5b172ca9793d6305",
+      "candidate": true,
+      "topic_ids": [
+        "earnings"
+      ]
+    },
+    {
+      "source_id": 63717,
+      "origin_source_id": "markettwits:255849",
+      "source_text_sha256": "ffa6e00973481ed74558758a9f057cff87cd78225221f23844d984896a36f6c9",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 65505,
+      "origin_source_id": "markettwits:257861",
+      "source_text_sha256": "4838fe5f318176b678000f37cf5f25fedba7383f615e58998b3a71e94d2e6620",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 67020,
+      "origin_source_id": "markettwits:259552",
+      "source_text_sha256": "66c815536a10aa4ebeb649dfe2a4e631bf21cb2c3a640c5d15847033ce3946bc",
+      "candidate": true,
+      "topic_ids": []
+    }
+  ],
+  "candidate_packet_count": 16,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

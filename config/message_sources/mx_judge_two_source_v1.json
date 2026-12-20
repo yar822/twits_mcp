@@ -1,0 +1,20 @@
+{
+  "version": "mx-two-source-v1",
+  "source": "two_source",
+  "sources": [
+    {
+      "source": "markettwits",
+      "channel_id": -1001203560567,
+      "wire_channel_id": 0,
+      "archive_path": "data/market_twits.sqlite3",
+      "background_resource": "mx_judge_bg_markettwits"
+    },
+    {
+      "source": "marketfeed",
+      "channel_id": -1001263412188,
+      "wire_channel_id": 1,
+      "archive_path": "data/market_twits.sqlite3",
+      "background_resource": "mx_judge_bg_marketfeed"
+    }
+  ]
+}

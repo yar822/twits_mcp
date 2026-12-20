@@ -1,0 +1,1195 @@
+{
+  "version": "worldview-keyword-design-review-v1",
+  "owners_sha256": "44cfb6c89dd3ece19d9f5248cbdaca3ee9c72b09727326330adb8a08c3f339f6",
+  "classes": [
+    {
+      "id": "official_fx_transactions",
+      "owner": "dependency:official_fx_transactions",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russian official FX transactions; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Минфин РФ увеличит покупки валюты",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Банк России сократит продажи юаней",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "RUSSIAN FINANCE MINISTRY DAILY FX BUYS TO DROP",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "RUSSIAN STATE NET FOREIGN EXCHANGE BUYS RESUME",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "ЦБ Японии увеличит покупки валюты",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil finance ministry purchases foreign currency",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Минфин Японии сократит покупки валюты. Российский рубль стабилен.",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Минфин РФ сократит покупки валюты, а Минфин Японии увеличит покупки валюты.",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Минфин возобновляет операции с валютой и золотом по бюджетному правилу в России",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "❗️🇷🇺#fx #россия \n\nСегодня Минфин возобновляет операции с валютой и золотом по бюджетному правилу \n\nmt в max",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Минфин России сократит объем продаж валюты",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Банк России готовится к покупке валюты",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Минфин РФ объявил конвертацию валюты",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "budget_rule_parameters",
+      "owner": "dependency:budget_rule_parameters",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Budget-rule proposals, parameters and reversals; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Заботкин: снижение базовой цены в бюджетном правиле повлияет на рубль",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Минфин РФ не поддержал предложение о бюджетном правиле в рублях",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian Finance Ministry changes fiscal rule parameters",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Bank of Russia rejects budget rule reform",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Минфин РФ увеличил расходы на школы",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil finance ministry rejects fiscal rule changes",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Минфин Японии отклонил предложение о бюджетном правиле. В России рубль стабилен.",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Минфин РФ изменил параметры бюджетного правила, а Минфин Японии отклонил свое предложение.",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "exporter_conversion",
+      "owner": "dependency:exporter_conversion",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Exporter FX receipts, sales and retention; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Российские экспортеры увеличили продажи валютной выручки",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Экспортеры России удерживают валютную выручку",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian exporters sell foreign currency revenues",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian exporters retain FX proceeds",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Компания увеличила рублевую выручку",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil exporters sell foreign currency",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "private_fx_demand",
+      "owner": "dependency:private_fx_demand",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Importer and private FX demand; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Импортеры России увеличили спрос на валюту",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Население России сократило покупки валюты",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian importers increase foreign currency demand",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian households reduce FX purchases",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Российская компания увеличила прибыль в рублях",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil importers increase foreign currency demand",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "cbr_monetary_policy",
+      "owner": "dependency:cbr_monetary_policy",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "CBR policy-rate states and guidance; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Банк России повысил ключевую ставку",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "ЦБ РФ сохранил ставку без изменений",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Bank of Russia raises rates",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian central bank holds rates unchanged",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Банк Японии повысил ставку",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "The Fed holds rates unchanged",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Набиуллина предупредила о жесткой ДКП",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Nabiullina discusses restrictive monetary policy",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Набиуллина обсудила повышение ставок",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "cbr_official_guidance",
+      "owner": "dependency:cbr_official_guidance",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Named CBR official FX and policy guidance; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Банк России: Набиуллина объяснила изменение курса рубля",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "ЦБ РФ: Набиуллиной отмечено снижение инфляции",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Bank of Russia Nabiullina explains ruble guidance",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "CBR Nabiullina discusses lower inflation",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Набиуллиной обсуждалась банковская технология",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Bank of Japan discusses inflation",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Набиуллиной объяснено снижение курса рубля",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Nabiullina discusses ruble guidance",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "settlement_access",
+      "owner": "dependency:settlement_access",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russian FX settlement, access and restrictions; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Банки России ограничили валютные переводы",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Банк России: ограничения на валютные переводы сняты",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian banks halt foreign currency transfers",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian banks restore FX settlement access",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Банки Японии ограничили валютные переводы",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil banks halt foreign currency transfers",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "yuan_liquidity",
+      "owner": "dependency:yuan_liquidity",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Yuan liquidity and funding conditions in Russia; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Российские банки отмечают дефицит юаневой ликвидности",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "В России восстановилась юаневая ликвидность",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian banks report yuan funding shortage",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian yuan liquidity surplus returns",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Рублевая выручка компании выросла",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "China yuan funding shortage returns",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "tax_conversion",
+      "owner": "dependency:tax_conversion",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Tax-calendar conversion and its unwind; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Экспортеры России продают валюту перед налоговыми выплатами",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "После налогового периода России снизились продажи валюты",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian exporters sell FX before tax payments",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian FX sales fall after tax period",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Россия увеличила налоговые выплаты на зарплату",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil exporters sell FX before tax payments",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "geopolitical_risk",
+      "owner": "dependency:geopolitical_risk",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russia-related sanctions and geopolitical resolution; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Против России объявлены новые санкции",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Санкции против России могут отменить после переговоров",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "New sanctions imposed on Russia",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russia peace talks resume after ceasefire",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Санкции против Ирана расширены",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Iran ceasefire talks resume",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "oil_export_proceeds",
+      "owner": "dependency:oil_export_proceeds",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russian oil proceeds and convertible supply; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Цены на российскую нефть повысили экспортную выручку России",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Дисконт российской нефти расширился и сократил выручку России",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian Urals prices lift export proceeds",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian oil export proceeds fall as discount widens",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Brent подорожала после событий в Ливии",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brent prices rise on Libya outage",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "speculative_positioning",
+      "owner": "dependency:speculative_positioning",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 1
+      },
+      "rationale": "Ruble speculation and positioning reversal; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Спекулянты усилили давление на рубль",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "В России снизилась спекулятивная активность против рубля",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Speculators pressure the Russian ruble",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian ruble speculative positioning unwinds",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Спекулянты увеличили позиции в золоте",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Gold speculative positioning unwinds",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "В России сообщили о спекулятивном спросе на рубль",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "global_dollar",
+      "owner": "dependency:global_dollar",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Global dollar transmission, conditional on domestic offsets; positive scope and event meaning must survive adaptation to actual topic IDs.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Индекс доллара DXY вырос",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Индекс доллара снизился",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Global dollar strengthens against world currencies",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Dollar index DXY falls",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Компания получила прибыль в долларах",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Company dollar revenue rises",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "trade_balance",
+      "owner": "dependency:trade_balance",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russian external trade and current-account balance; includes state/proposal reports without requiring a target-price move.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Профицит торгового баланса России снизился из-за сокращения экспорта",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Экспорт России восстановил профицит торгового баланса",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian trade balance surplus declines as exports fall",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian current account surplus recovers with exports",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Компания России улучшила бухгалтерский баланс",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil trade balance surplus rises as exports recover",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "🇷🇺#торговля #россия \nПрофицит торгового баланса в IV квартале 2025 года снизился. В указанный период положительное сальдо торгового баланса было меньше, чем в 2024 году. Это связано с тем, что сократился экспорт товаров, в то время как импорт оставался стабильным. — ЦБ",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "fx_market_structure",
+      "owner": "dependency:fx_market_structure",
+      "branches": [
+        0
+      ],
+      "scope_groups": {
+        "0": 0
+      },
+      "rationale": "Russian FX market access, instruments and fixing methodology; includes state/proposal reports without requiring a target-price move.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "На Мосбирже в стакане USDRUB_TOM появился новый инструмент",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Банк России изменил порядок расчета официального курса евро к рублю",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "MOEX introduces a new USD trading instrument",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Bank of Russia changes euro fixing methodology",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Мосбиржа изменила торги акциями и облигациями",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Bank of Japan changes yen fixing methodology",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "❗️🇷🇺🇺🇸#fx #россия #торги #USD \nна Мосбирже в стакане USDRUB_TOM что-то начало появляться..., сообщают супертрейдеры валютой\n\nвозможно началась подготовка к возвращению доллара США в Россию, предполагают эксперты \n——————-\n12 февраля BBG сообщал, что Россия рассматривает возможность возвращения к доллару США в рамках широкомасштабного экономического партнерства с Трампом\n\n14 февраля Песков заявил ТАСС что расчеты с США в долларах не будут противоречить принципу перехода на нацвалюты в торговле\n\nMT в MAX",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "🇷🇺#fx #россия \nТорги аналогом доллара на Мосбирже упростят расчет курса рубля. Новый инструмент повысит прозрачность и устойчивость нацвалюты — Известия",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "🇷🇺#fx #россия \nБанк России изменил порядок расчета официального курса евро к рублю\n\nС 8 июня 2026 года Банк России будет рассчитывать официальный курс евро к рублю на основе курса доллара США к рублю и курса евро к доллару США Европейского центрального банка по состоянию на 15:30 мск в текущий рабочий день.\n\nподробнее",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "id": "background_exporter_conversion",
+      "owner": "dependency:background_exporter_conversion",
+      "branches": [
+        0,
+        1
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0
+      },
+      "rationale": "Background-derived actor, object and state controls. Keep the existing economic admission gate.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "В России экспортеры сократили конверсионные операции",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Чистые продажи иностранной валюты экспортерами России увеличили предложение",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian exporters cut FX conversion",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian exporters increase net FX sales",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Экспортеры Бразилии сократили конверсионные операции",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazil exporters cut FX conversion",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "background_tax_support",
+      "owner": "dependency:background_tax_support",
+      "branches": [
+        0,
+        1
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0
+      },
+      "rationale": "Background-derived actor, object and state controls. Keep the existing economic admission gate.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Рубль утратит налоговую поддержку",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Спрос на рублевую ликвидность поддержал рубль перед налоговыми выплатами",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Ruble loses tax support",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Tax payments support the ruble",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Евро утратит налоговую поддержку",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Peso loses tax support",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "background_official_sale_pause",
+      "owner": "dependency:background_official_sale_pause",
+      "branches": [
+        0,
+        1
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0
+      },
+      "rationale": "Background-derived actor, object and state controls. Keep the existing economic admission gate.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Банк России не продавал на внутреннем рынке валюту",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Банк России возобновил продажи юаней на внутреннем рынке",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Bank of Russia suspended FX sales",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Bank of Russia resumes yuan sales",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Банк Японии не продавал на внутреннем рынке валюту",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Bank of Japan resumes FX sales",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "background_household_dollar_buying",
+      "owner": "dependency:background_household_dollar_buying",
+      "branches": [
+        0,
+        1
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0
+      },
+      "rationale": "Background-derived actor, object and state controls. Keep the existing economic admission gate.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Россияне начали скупать доллары",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Домохозяйства России сократили покупки валюты",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Russian households buy cash dollars",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian households cut purchases of foreign currency",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Домохозяйства Бразилии сократили покупки валюты",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "Brazilian households buy cash dollars",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "id": "background_fx_market_access",
+      "owner": "dependency:background_fx_market_access",
+      "branches": [
+        0,
+        1,
+        2
+      ],
+      "scope_groups": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "rationale": "Background-derived actor, object and state controls. Keep the existing economic admission gate.",
+      "cases": [
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Московская биржа расширяет время торгов юанем",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "opposite_or_resolution",
+          "text": "Мосбиржа возобновляет валютные торги",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "activation",
+          "text": "Moscow Exchange halts FX trading",
+          "expected": true
+        },
+        {
+          "language": "en",
+          "state": "opposite_or_resolution",
+          "text": "Russian brokers restore foreign currency withdrawals",
+          "expected": true
+        },
+        {
+          "language": "ru",
+          "state": "wrong_actor_or_sense",
+          "text": "Банк Японии расширяет валютные торги",
+          "expected": false
+        },
+        {
+          "language": "en",
+          "state": "wrong_actor_or_sense",
+          "text": "London Stock Exchange halts FX trading",
+          "expected": false
+        },
+        {
+          "language": "ru",
+          "state": "activation",
+          "text": "Российские брокеры приостановили вывод валюты",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "regex_reviews": [
+    {
+      "pattern": "\\b(?:покуп(?:ка|ки|ку|ке|кой|кам|ками|ках|ок|ать|ает|ают|ал|али)|куп(?:ит|ят|ил|или)|продаж(?:а|и|у|е|ей|ам|ами|ах)?|прода(?:ть|ет|ёт|ют|вал|вали|вать|вая|ст|дут)|конверт(?:ировать|ированы|ировал|ировали|ировало|ация|ации|ацию|ацией|ациях|аций))\\b",
+      "reason": "Finite Russian transaction/convert forms, no unrestricted suffix stem. Explicit noun cases include genitive plural; changed stems are separate alternatives.",
+      "positive_examples": [
+        "покупок валюты",
+        "ПРОДАСТ юани",
+        "конвертированы в юани",
+        "объем продаж валюты",
+        "к покупке валюты",
+        "обсуждали конвертацию",
+        "продавать валюту"
+      ],
+      "negative_examples": [
+        "покупатель магазина",
+        "перепродажник",
+        "продажная статья"
+      ]
+    },
+    {
+      "pattern": "\\b(?:ставк(?:а|и|у|е|ой|ам|ами|ах)|ставок)\\b",
+      "reason": "Explicit rate noun cases with word boundaries. Explicit noun cases include genitive plural; changed stems are separate alternatives.",
+      "positive_examples": [
+        "СТАВКИ",
+        "ставкой",
+        "ставках",
+        "повышение ставок"
+      ],
+      "negative_examples": [
+        "доставка",
+        "приставка",
+        "ставочник"
+      ]
+    },
+    {
+      "pattern": "\\bНабиуллин(?:а|ой|у|е)\\b",
+      "reason": "Reviewed official-name cases; normalizer need not recognise the surname.",
+      "positive_examples": [
+        "Набиуллина",
+        "Набиуллиной",
+        "НАБИУЛЛИНУ"
+      ],
+      "negative_examples": [
+        "Набиуллинова",
+        "Набиуллинский"
+      ]
+    },
+    {
+      "pattern": "\\bспекуля(?:нт|нты|нтов|нтам|нтами|нтах|нте|ция|ции|цию|цией|ций|тивная|тивной|тивный|тивного|тивную|тивном|тивным|тивными)\\b",
+      "reason": "Finite speculation noun/adjective family with bounded word senses. Explicit noun cases include genitive plural; changed stems are separate alternatives.",
+      "positive_examples": [
+        "спекулянтов",
+        "спекулятивной",
+        "спекуляций",
+        "о спекулятивном спросе",
+        "к спекулянтам"
+      ],
+      "negative_examples": [
+        "спекулятивность",
+        "псевдоспекулянт"
+      ]
+    },
+    {
+      "pattern": "\\bне[ \\t]{1,3}прода(?:вал|ёт|ет)\\b",
+      "reason": "Finite original Russian negated forms for an official sales pause.",
+      "positive_examples": [
+        "не продавал",
+        "НЕ ПРОДАЁТ",
+        "не продает"
+      ],
+      "negative_examples": [
+        "продавал",
+        "не перепродавал",
+        "не продавали"
+      ]
+    }
+  ]
+}

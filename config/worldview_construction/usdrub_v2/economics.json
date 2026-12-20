@@ -1,0 +1,30 @@
+{
+  "profile_version": "usdrub-mechanism-profile-v1",
+  "asset_key": "si",
+  "instrument": "USDRUB",
+  "target": "USD/RUB, rubles paid for one US dollar",
+  "headline_languages": [
+    "ru",
+    "en"
+  ],
+  "direction_definition": "Positive = USD/RUB UP = RUB weaker. Negative = USD/RUB DOWN = RUB stronger.",
+  "admissible_response_scope": [
+    "Actual explained USD/RUB or dated SI futures changes, preserving venue and quote window.",
+    "An explained broad ruble or other local major FX cross move can establish a shared RUB mechanism, with the original benchmark retained and USD/RUB transfer conditional."
+  ],
+  "benchmark_boundaries": [
+    "Distinguish OTC, exchange spot, cash/offshore, official fixing, SI futures and other RUB crosses.",
+    "CNY/RUB and general RUB moves cannot supply a numeric USD/RUB sensitivity. USD/CNY and basis may change.",
+    "Actual turnover, forecast levels and budget exchange-rate assumptions do not establish price reactions.",
+    "Post-sanctions changes in venue or official methodology do not establish a comparable continuous price series."
+  ],
+  "nonbinding_transmission_considerations": [
+    "Net official FX sales and exporter conversion can support RUB, while purchases or import/capital demand can offset them.",
+    "Separate Ministry gross flows, CBR offsets and the net total. Announced schedules are distinct from executed flows.",
+    "Oil or export revenues affect FX supply only through proceeds, settlement and conversion. Higher Brent alone supplies no domestic conversion evidence.",
+    "Sanctions can reduce export FX supply and also suppress import/private FX demand. Resolution can reopen demand as well as reduce risk premia.",
+    "CBR relative rates and funding can affect carry and domestic demand. Unexpected changes differ from high existing levels.",
+    "Trading access, settlement, liquidity and capital controls can alter supply/demand and benchmark comparability."
+  ],
+  "evidence_rule": "Discover main topics from actual explained price responses. Use specific uncalibrated driver evidence as qualified upstream context. The considerations impose no required topics, count or sign."
+}

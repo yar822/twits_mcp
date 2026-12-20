@@ -1,0 +1,33 @@
+{
+  "version": "nq-lexical-v1",
+  "panels": {
+    "refinement": [
+      {
+        "case_id": "explicit_nq_rates",
+        "event_class": "explicit_nq_rates",
+        "text": "NQ FUTURES FALL AS TREASURY YIELDS JUMP AFTER CPI",
+        "expected_match": true
+      },
+      {
+        "case_id": "exchange_only",
+        "event_class": "exchange_only",
+        "text": "NASDAQ EXCHANGE UPDATES LISTING FEES FOR SMALL COMPANIES",
+        "expected_match": false
+      }
+    ],
+    "confirmation": [
+      {
+        "case_id": "explicit_nq_guidance",
+        "event_class": "explicit_nq_guidance",
+        "text": "NASDAQ-100 FUTURES SLIDE AFTER MEGACAP GUIDANCE CUTS",
+        "expected_match": true
+      },
+      {
+        "case_id": "constituent_only",
+        "event_class": "constituent_only",
+        "text": "LOCAL SOFTWARE STOCK JUMPS ON NEW OFFICE LEASE",
+        "expected_match": false
+      }
+    ]
+  }
+}

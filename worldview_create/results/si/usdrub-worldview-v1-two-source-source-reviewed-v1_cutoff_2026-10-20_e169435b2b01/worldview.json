@@ -1,0 +1,1096 @@
+{
+  "version": "usdrub-worldview-v1-two-source-source-reviewed-v1",
+  "prompt_version": "usdrub-worldview-v1-two-source",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "si",
+  "instrument": "USDRUB",
+  "start_inclusive_utc": "2026-04-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-10-20T00:00:00Z",
+  "available_at_utc": "2026-12-08T21:10:53.756313+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.9-two-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "e3fe6f2c59e8621e68ee858455e948c31dabc67f3863adac39fcf5b444fe57ee",
+  "grouping_review": {
+    "audit_sha256": "1f9ab3fefea379732daa72a7295350b30914fc7bd2e8a2630c675a624940586d",
+    "review_sha256": "81fefbed8cd5bb9ccb18103ec50eea8ebe88b7807df878a0166bb1cc95ccf6d2"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\si\\usdrub_two_source_20261208_v1\\2026-10-20\\run",
+    "protocol_sha256": "63810a495f5ddc669e00700429d723465cff479c3203f2f231bd0ab98e79d18c",
+    "raw_refinement_sha256": "e60899670be0a7929e937c0d73492be64acb7d7dd044b9b9f3e2070109b0d539",
+    "raw_audit_sha256": "1f9ab3fefea379732daa72a7295350b30914fc7bd2e8a2630c675a624940586d",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "fbb7f927cd9db29b975252e3ba4ed828da53de153cb0abf431a73f7bb52b9b7d",
+    "acceptance_component": "universal-worldview-review-acceptance-v10-two-source",
+    "acceptance_component_sha256": "8baa2d3c5e956fd4fb6633aa45487d16bcc6f486337963d5d2437c0eaf52d4da",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "e0b3578be780f0665292d6de4eb54790074375da58c2b99d631ab5d05d9e5600",
+    "source_identity_map_sha256": "ce5e701822186f23c00fa69f754e0db1f0a74ec3331c790d2779863d6c6945a8",
+    "compression_review_sha256": "25e335015dbe2d17e4f5d0d80ae27918ee5821344ba026b915d647c79f0794ef",
+    "upstream_dependencies_sha256": "b049b0dd5c9b2a0d7866a53a68be765a5acd4775f3be129137f2e933815846b7",
+    "dependency_accounting_sha256": "48e2ee8764311e7c91d09590f44877a23d5c59edf3bda8454384914f5311afbe"
+  },
+  "result": {
+    "summary": "Five mechanisms cover net official FX operations, oil-linked exporter supply, domestic FX demand, bank demand around quasi-currency bond offers and Russia–US news. Most reactions are broad-RUB observations with unreported size. USD/RUB transfer is conditional, with an OTC dollar quote identified separately.",
+    "topics": [
+      {
+        "id": "minfin-budget-rule-fx-purchases",
+        "name": "Net official FX operations and budget-rule purchases",
+        "scope": "USD/RUB implications of net state FX demand and supply, retaining gross, offset and net figures and native response benchmarks.",
+        "subtopics": [
+          "monthly schedule releases with volumes (110.3, 208.2, 123.2, 55.6, 279.42 bln RUB periods; daily rates)",
+          "volume increases and cuts (August ~+20%; July and September cuts; October step-up)",
+          "May resumption and first NWF replenishment in almost a year",
+          "gross MinFin vs CBR execution vs net state flow figures",
+          "CNY/RUB as execution and observation benchmark",
+          "cutoff (base) oil price adjustment proposals (Siluanov, Zabotkin)",
+          "H2 2026 sales cut ~8x (4.62 to 0.58 bln RUB/day)",
+          "residual sales framed as operations in MinFin's interest",
+          "joint attribution with CBR tightness, reduced interventions and de-escalation hopes",
+          "tension between naive flow sign and reported reaction"
+        ],
+        "mechanism": "Official FX purchases can absorb supply and lift USD/RUB; compatible net sales can work in the other direction. Exporter supply or private demand may dominate, and changes in purchases, offsets or execution can reverse the balance. Qualified upstream context — Oil-and-gas budget revenue outperformance: Stronger budget oil revenue can increase official FX purchases. Exporter supply may rise too, leaving the net FX effect unresolved. Reported basis (reported link): An analyst tentatively linked the August purchase increase to unexpectedly strong oil-and-gas revenue. Limits: No separate price reaction is attributed to that revenue link. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: mixed, with size unreported. The source reported broad-RUB strengthening on news of an eightfold reduction in a CBR sales component, opposite to the simple supply interpretation. August currency highs were reported alongside higher Ministry purchases, with no isolated causal effect measured. The broad-RUB observations give a conditional USD/RUB implication.",
+        "positive_change": {
+          "scenario": "Net state FX demand rises because compatible purchases increase or offset sales fall",
+          "effect": "Potential upward USD/RUB pressure through the official-flow balance, conditional on private supply and demand",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Compatible net official FX sales increase, or purchases fall",
+          "effect": "Potential downward USD/RUB pressure if added official supply dominates other flows",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Monthly schedules continue; announced state FX demand implies neither executed volumes nor unchanged USD/RUB - exporter supply, demand conditions and CBR operations co-move.",
+        "ambiguity": "The July sales-cut report shows broad-RUB strengthening with no decomposed explanation. August currency highs were reported alongside higher purchases, while other reports separately cite reduced exporter supply and bank FX demand. Gross, offset and net figures use different periods.",
+        "evidence_limits": "Schedules are plans; executed flows and USD/RUB reaction sizes unreported; August response qualitative with separate attributions; netting conventions differ across reports.",
+        "observed_strength": [
+          {
+            "event": "August budget-rule purchase increase (~20%; gross to 6.5 bln RUB/day, CBR net to 5.92 from 4.82)",
+            "reported_response": "Leading world-currency rates vs RUB updated multi-month highs; analysts expect USD 85 by month-end (forecast, not a response)",
+            "limits": "Purchase increase juxtaposed with the highs; reduced exporter sales and bond-related demand separately attributed for the same period; no USD/RUB size",
+            "evidence_ids": [
+              113228,
+              113133,
+              112894
+            ]
+          },
+          {
+            "event": "May resumption (110.3 bln RUB period; 5.8 bln/day gross; net state 1.18 bln/day; first NWF replenishment in almost a year)",
+            "reported_response": "No USD/RUB response attributed; CNY/RUB noted as the benchmark on the resumption",
+            "limits": "Announcement cluster; direction unreported",
+            "evidence_ids": [
+              102681,
+              103143,
+              103164,
+              101872
+            ]
+          },
+          {
+            "event": "July cut (MinFin to 5.4 bln/day; state net 4.82 from 5.28), September cut (2.5), October step-up (12.7)",
+            "reported_response": "No reaction reported in the window",
+            "limits": "Cross-channel schedule reports with differing gross/net/CBR figures; unreported reactions are not measured quiet outcomes",
+            "evidence_ids": [
+              109708,
+              92919,
+              92920,
+              115933,
+              119665
+            ]
+          },
+          {
+            "event": "CBR cuts FX sales outside the budget rule ~8x (4.62 to 0.58 bln RUB/day) from July 1",
+            "reported_response": "The original reports RUB strengthening on the sales-cut news. It gives no size or specific dollar leg.",
+            "limits": "Direction only; no size or benchmark detail; concurrent strength jointly framed with CBR tightness, reduced interventions and de-escalation hopes",
+            "evidence_ids": [
+              109379,
+              109049,
+              109033
+            ]
+          },
+          {
+            "event": "RTRS joint attribution of ruble gains",
+            "reported_response": "Ruble growing attributed to CBR tightness, reduced interventions and de-escalation hopes",
+            "limits": "Shared attribution; no decomposition",
+            "evidence_ids": [
+              109967
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Банк России",
+                "ЦБ РФ",
+                "ЦБР",
+                "Набиуллина",
+                "Bank of Russia",
+                "Russian central bank",
+                "Минфин",
+                "Минфин России",
+                "Russian finance ministry",
+                "Russian state",
+                "RUSSIA TO PURCHASE"
+              ],
+              [
+                "купит валюту",
+                "покупка валюты",
+                "покупки валюты",
+                "покупку валюты",
+                "продажа валюты",
+                "продажи валюты",
+                "продажу валюты",
+                "валютные операции",
+                "FX sales",
+                "FX purchases",
+                "forex",
+                "foreign exchange"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Минфин",
+                "Банк России",
+                "ЦБ РФ",
+                "Russian finance ministry"
+              ],
+              [
+                "бюджетное правило",
+                "бюджетному правилу",
+                "бюджетного правила",
+                "budget rule"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ФНБ",
+                "NWF",
+                "rainy-day fund"
+              ],
+              [
+                "пополнять",
+                "пополнение",
+                "покупками валюты",
+                "replenishes",
+                "forex purchases"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ЦБ"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "российском",
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты"
+              ],
+              [
+                "продажи валюты",
+                "продажу валюты",
+                "покупку валюты",
+                "покупки валюты",
+                "интервенций"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Заботкин",
+                "Zabotkin"
+              ],
+              [
+                "бюджетном правиле",
+                "бюджетное правило",
+                "базовой цены",
+                "budget rule"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "нефтегазовых доходов",
+                "нефтегазовые доходы",
+                "нефтегазовых доходах",
+                "oil and gas revenues",
+                "oil and gas revenue",
+                "oil-and-gas revenue",
+                "Газпромбанк",
+                "Газпромбанк Инвестиции",
+                "Gazprombank"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          109379,
+          113228,
+          103143
+        ]
+      },
+      {
+        "id": "oil-export-fx-supply",
+        "name": "Oil-driven export FX supply",
+        "scope": "USD/RUB and stated benchmarks (OTC dollar rate, broad RUB); oil prices as drivers of export proceeds and realized domestic exporter FX supply.",
+        "subtopics": [
+          "oil price rises and falls (Brent above $90, +8% week-on-week, Iran-war oil gain)",
+          "monthly CBR reviews of company net FX sales (April doubled, June 27.7 bln USD)",
+          "1-2 month revenue settlement and conversion lag",
+          "expectations front-running realized supply",
+          "conversion conditional on exporters' ruble liquidity needs",
+          "tax-period conversion timing"
+        ],
+        "mechanism": "Higher oil receipts can support RUB when exporters convert them domestically. Lower prices, wider discounts or reduced conversion can reverse the effect. Settlement lags, import demand and official purchases can offset it. Qualified upstream context — Tax payment calendar: Tax deadlines can raise ruble liquidity needs and FX conversion. Low funding needs can limit conversion. Reported basis (forecast support): A report forecast tax-period support for RUB. Limits: The expected support has no measured execution or price response in this window. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: two-sided, with return size unreported. An OTC dollar quote rose above 75 RUB as expected export supply fell with oil. Other reports linked broad-RUB strength to abundant exporter sales and August weakness to reduced sales. The 75 quote is a level, and the broader reactions give conditional USD/RUB evidence.",
+        "positive_change": {
+          "scenario": "Oil price fall or declining export revenue (realized or expected) reducing exporter FX sales",
+          "effect": "USD/RUB up (ruble weaker)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Oil price rise increasing export proceeds and exporter FX sales (with 1-2 month lag, or front-run by expectations)",
+          "effect": "USD/RUB down (ruble stronger)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Oil-linked conversion continues with 1-2 month lags; monthly CBR FX-market reviews persist; high ongoing net sales alone do not establish a stable USD/RUB level.",
+        "ambiguity": "Attributions mix realized flows and expectations; the lag decouples oil from same-month sales; conversion depends on ruble liquidity needs and tax calendars; supply effects conditional on demand and state purchases; oil-and-gas revenue can rise even as export prices fall.",
+        "evidence_limits": "Responses qualitative (level crossings, CBR factor attributions); OTC and broad-RUB benchmarks mixed; monthly flow data are not returns; lag and conversion behavior unresolved.",
+        "observed_strength": [
+          {
+            "event": "June-July falling oil and expected export-revenue decline",
+            "reported_response": "OTC dollar rate exceeded 75 RUB/$ for the first time in two months; analysts saw 80 by end-summer (forecast)",
+            "limits": "OTC benchmark; expectation-driven attribution; forecast levels are not responses",
+            "evidence_ids": [
+              108517
+            ]
+          },
+          {
+            "event": "August reduced FX sales on lower oil",
+            "reported_response": "The CBR named reduced exporter FX sales as the main factor of August RUB weakening. The dollar leg and price size are unreported.",
+            "limits": "Direction attributed; size unmeasured; broad-RUB framing",
+            "evidence_ids": [
+              117218
+            ]
+          },
+          {
+            "event": "April-May high oil and doubled company FX sales",
+            "reported_response": "Reports described RUB strengthening with abundant exporter supply, including one explicit comparison against the dollar. Doubled corporate FX sales are a flow quantity.",
+            "limits": "Qualitative; broad-RUB framing; joint with weak demand",
+            "evidence_ids": [
+              103769,
+              104408,
+              104078
+            ]
+          },
+          {
+            "event": "September oil spike expectations",
+            "reported_response": "Ruble strengthening on expected sharp growth of export FX supply; record yuan turnover on higher export-revenue sales",
+            "limits": "Expectation channel; unmeasured; turnover is not a price return",
+            "evidence_ids": [
+              116776,
+              119934
+            ]
+          },
+          {
+            "event": "June net FX sales stayed high despite oil decline",
+            "reported_response": "NFC net sales 27.7 bln USD, comparable to prior two months; households cut net purchases",
+            "limits": "Flow data with 1-2 month lag; not a price response",
+            "evidence_ids": [
+              110261
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "цены на нефть",
+                "цен на нефть",
+                "цен на экспортную нефть",
+                "рост нефти",
+                "нефть подорожала",
+                "oil prices",
+                "oil gain",
+                "Brent",
+                "Urals",
+                "товарно-сырьевых рынках"
+              ],
+              [
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "экспортной выручки",
+                "экспортную выручку",
+                "экспортной валютной выручки",
+                "exporters",
+                "export revenue",
+                "export revenues"
+              ],
+              [
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "exporters",
+                "экспортеры",
+                "экспортёры",
+                "экспортеров",
+                "экспортёров"
+              ],
+              [
+                "FX sales",
+                "foreign currency revenues",
+                "валютной выручки",
+                "валюты",
+                "конверсионные операции"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "нефинансовыми компаниями",
+                "нефинансовые компании"
+              ],
+              [
+                "продаж валюты",
+                "продажи валюты"
+              ],
+              [
+                "Россия",
+                "России",
+                "российский",
+                "ЦБ",
+                "Банк России"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "налоговых выплат",
+                "налоговые выплаты",
+                "налоговых платежей",
+                "налоговые платежи",
+                "налоговых периодах",
+                "налоговые периоды",
+                "tax payments",
+                "tax payment",
+                "tax period",
+                "налоги"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          108517,
+          117218,
+          103769
+        ]
+      },
+      {
+        "id": "domestic-fx-demand-conditions",
+        "name": "Domestic FX demand conditions",
+        "scope": "USD/RUB; demand side - imports, capital movement restrictions, savings behavior, policy tightness; explains strong-ruble persistence rather than isolated dated moves.",
+        "subtopics": [
+          "sanctions-driven import compression (import share of GDP lower)",
+          "capital-movement restrictions",
+          "FX-to-ruble savings substitution (likened to capital inflow)",
+          "repaid external debt removing FX debt-service demand",
+          "CBR policy tightness (jointly cited)",
+          "household dip-buying as offsetting demand",
+          "official previous-day rate microstructure",
+          "strong-ruble side-effects on budget and GDP"
+        ],
+        "mechanism": "Weak imports and constrained capital demand can leave exporter FX supply with fewer buyers, supporting RUB. A recovery in imports, foreign investment or household FX buying can offset or reverse that support. Qualified upstream context — Household FX demand: Retail buying can absorb exporter FX supply. Reduced buying removes the offset. Reported basis (association): Household buying rose after cheaper dollar quotes in May, while later monthly reports gave mixed purchase flows. Limits: The reported direction runs from the price change to household interest; the reverse FX impact is unmeasured. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — CBR monetary tightness: High ruble rates can suppress import and savings FX demand. Easing could reverse the effect. Reported basis (reported link): One report jointly attributed RUB gains to CBR tightness, reduced interventions and de-escalation hopes. Limits: There is no isolated rates episode or calibrated USD/RUB response. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Reaction strength: RUB strength was jointly attributed to ample supply and low demand. Its separate demand contribution is unquantified. Household exchange applications rose after the dollar became cheaper, showing feedback from prices to demand. These broad-RUB reports support a conditional USD/RUB path.",
+        "positive_change": {
+          "scenario": "Recovery of import and capital FX demand (sanctions relief, capital-account reopening) or household purchase surges",
+          "effect": "USD/RUB up (ruble weaker)",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Deeper import compression, tighter capital restrictions, savings substitution or policy tightness",
+          "effect": "USD/RUB down (persistent strong ruble)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Sanctions, capital restrictions and savings behavior persist as described; persistence claims are analytical framings, not price guarantees; household demand varies monthly.",
+        "ambiguity": "Demand effects established only jointly with supply; no isolated demand attribution; reversal sign on sanctions resolution ambiguous (demand reopening vs export/risk-premium channels); household flows lack price attribution.",
+        "evidence_limits": "No demand-only price response; joint attribution and analytical persistence claims; household figures are flows; rates link only jointly cited.",
+        "observed_strength": [
+          {
+            "event": "Spring-summer strong-ruble state",
+            "reported_response": "Explained jointly by excess export FX supply and low demand (importers, population, MinFin); framed as structural, not a temporary anomaly",
+            "limits": "Joint attribution; explanation of a state rather than a dated move; no demand-only magnitude",
+            "evidence_ids": [
+              104078,
+              104696,
+              109624,
+              105069
+            ]
+          },
+          {
+            "event": "Putin's explanation of ruble strength",
+            "reported_response": "Strengthening explained by reduced need for foreign currency",
+            "limits": "Attribution of the state; unmeasured",
+            "evidence_ids": [
+              110861
+            ]
+          },
+          {
+            "event": "May retail dollar-demand surge",
+            "reported_response": "Exchange applications ~5x April and over 12x January after the May rate decline; April household FX purchases 108 bln RUB",
+            "limits": "Flows only; demand followed the cheaper dollar (feedback); no price attribution",
+            "evidence_ids": [
+              108815,
+              103769
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "импорт",
+                "импорта",
+                "импортом",
+                "импортеров",
+                "импортеры",
+                "импортерам",
+                "импортерами",
+                "imports",
+                "importers",
+                "import",
+                "спрос на импорт",
+                "санкционных барьеров",
+                "санкционных барьерах",
+                "санкции",
+                "санкций",
+                "санкциям",
+                "sanctions"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bрубл(?:ь|я|ю|ем|ей|ях|и|ями)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\brubles?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bRUB\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bкурс(?:а|у|ом|е|ы|ов|ам|ами|ах)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bвалют(?:а|ы|у|е|ой|ами|ного|ных)?\\b",
+                  "field": "original"
+                },
+                "валюты",
+                "FX",
+                "давит на рубль"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "движения капитала",
+                "ограничений движения капитала",
+                "capital controls",
+                "capital movement",
+                "сбережения",
+                "сбережений",
+                "сбережениях",
+                "валютные сбережения",
+                "замещать валютные сбережения",
+                "savings",
+                "макроэкономических реалий",
+                "макроэкономическим реалиям",
+                "макроэкономические реалии",
+                "new macroeconomic realities",
+                "аномалия",
+                "аномалией",
+                "аномалии",
+                "anomaly",
+                "долги уже выплатили",
+                "выплатили",
+                "repaid",
+                "официальному курсу",
+                "официальному курсу Банка России",
+                "official rate",
+                "потребности в иностранной валюте",
+                "потребности в валюте",
+                "need for foreign currency"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bрубл(?:ь|я|ю|ем|ей|ях|и|ями)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bRUB\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\brubles?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bвалют(?:а|ы|у|е|ой|ами|ного|ных)?\\b",
+                  "field": "original"
+                },
+                "валюты",
+                "иностранной валюты",
+                "FX"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "спрос на валюту",
+                "спросом на валюту",
+                "внутренним спросом на валюту",
+                "спрос на доллары",
+                "спрос на иностранную валюту",
+                "FX demand",
+                "demand for FX",
+                "demand for foreign currency"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bрубл(?:ь|я|ю|ем|ей|ях|и|ями)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bRUB\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bкурс(?:а|у|ом|е|ы|ов|ам|ами|ах)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bвалют(?:а|ы|у|е|ой|ами|ного|ных)?\\b",
+                  "field": "original"
+                },
+                "FX",
+                "доллара",
+                "доллары"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "физлицами",
+                "физлиц",
+                "физических лиц",
+                "физические лица",
+                "населения",
+                "население",
+                "населению",
+                "заявок на обмен",
+                "заявки на обмен",
+                "households",
+                "household",
+                "retail"
+              ],
+              [
+                "покупки валюты",
+                "покупки иностранной валюты",
+                "нетто-покупки",
+                "нетто-покупок",
+                "спрос на валюту",
+                "спрос на доллары",
+                "спросом на валюту",
+                "net purchases",
+                "FX purchases",
+                "foreign currency purchases"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "жесткости ЦБР",
+                "жесткость ЦБР",
+                "жесткости ЦБ",
+                "жесткость ЦБ",
+                "жесткости Банка России",
+                "CBR tightness"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ЦБ",
+                "ЦБ РФ",
+                "ЦБР",
+                "Банк России",
+                "Банка России",
+                "Центробанк",
+                "центробанк",
+                "CBR",
+                "Bank of Russia",
+                "Набиуллина",
+                "Набиуллиной",
+                "Набиуллину",
+                "Nabiullina"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bставк(?:а|у|и|е|ой|ам|ами|ах)?\\b",
+                  "field": "original"
+                },
+                "ключевой ставки",
+                "ключевую ставку",
+                "ключевая ставка",
+                "ключевой ставкой",
+                "по ключевой ставке",
+                "процентные ставки",
+                "процентных ставок",
+                "процентная ставка",
+                "rate",
+                "rates",
+                "key rate",
+                "policy rate"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          109624,
+          104078,
+          108815
+        ]
+      },
+      {
+        "id": "quasicurrency-bond-fx-demand",
+        "name": "Quasi-currency bond bank FX demand",
+        "scope": "RUB crosses vs leading currencies (CNY observation venue); episodic quasi-currency bond put events; narrow single-source process; USD/RUB transfer conditional.",
+        "subtopics": [
+          "large issuers' quasi-currency bond put (offer) waves",
+          "bank FX demand for FX-indexed obligations",
+          "yuan 'tomorrow' turnover surges"
+        ],
+        "mechanism": "Offers on FX-linked bonds can increase banks’ currency demand. That demand can pressure RUB when exporter supply is insufficient. Completion of the offers or stronger supply could remove the pressure. Reaction strength: one report described a rapid rise in leading foreign currencies against RUB around large issuers’ offers. No price percentage or specific USD leg was given, so USD/RUB transfer remains conditional. The 70% rise in yuan turnover is an activity measure. The source leaves the precise settlement and hedging mechanics unresolved.",
+        "positive_change": {
+          "scenario": "Bond offers increase bank FX demand in the Russian market",
+          "effect": "Local foreign-currency rates can rise against RUB; USD/RUB rises only if the dollar follows the broader move",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Put waves completed and bank FX demand normalizes",
+          "effect": "USD/RUB down (upward pressure fades)",
+          "basis": "inferred"
+        },
+        "business_as_usual": "No put wave reported after August; absence of new episodes is not evidence of channel inactivity.",
+        "ambiguity": "Single source; same August period separately attributed to MinFin purchases and reduced exporter sales; no decomposition, size, venue detail or recurrence; USD/RUB transfer from broad-RUB and CNY observations conditional.",
+        "evidence_limits": "Single source; qualitative rapid rise; turnover is a volume, not a return; no size or recurrence evidence.",
+        "observed_strength": [
+          {
+            "event": "August quasi-currency bond put wave",
+            "reported_response": "Leading currencies' rates vs RUB grew rapidly; yuan 'tomorrow' turnover +70% y/y to 2.8 trln RUB",
+            "limits": "Single source; same August period separately attributed to MinFin purchases and reduced exporter sales; turnover is not a return; no size",
+            "evidence_ids": [
+              116029,
+              113228
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "квазивалютными",
+                "квазивалютных",
+                "квазивалютные",
+                "квазивалютного",
+                "квазивалютному",
+                "quasi-currency",
+                "quasi currency",
+                "квазивалютным",
+                "квазивалютная",
+                "квазивалютной",
+                "FX-linked bonds",
+                "quasi-currency bonds"
+              ],
+              [
+                "оферту",
+                "оферты",
+                "оферта",
+                "оферте",
+                "выходом на оферту",
+                "выход на оферту",
+                "offer",
+                "put",
+                "эмитентов"
+              ],
+              [
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты",
+                "Россия",
+                "России",
+                "российских",
+                "Russian"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          116029
+        ]
+      },
+      {
+        "id": "geopolitics-ruble-risk",
+        "name": "US-Russia de-escalation and the ruble",
+        "scope": "USD/RUB; ruble responses to US-Russia agreements and de-escalation expectations; broad-RUB benchmark, venue unspecified in sources.",
+        "subtopics": [
+          "Russia-US presidential agreements on diesel supplies",
+          "de-escalation hopes as a joint ruble factor",
+          "competing demand-reopening path on resolution"
+        ],
+        "mechanism": "Russia–US agreements may change expected export receipts or geopolitical risk. Renewed disputes could reverse relief, while reopening imports and capital flows could add FX demand and offset RUB support. Reaction strength: a sharp broad-RUB strengthening was reported after presidential diesel-supply agreements, with no move size or venue identified. Another report jointly cited de-escalation hopes, CBR tightness and reduced interventions. The USD/RUB direction is conditional on the broad currency move and the dominant transmission channel.",
+        "positive_change": {
+          "scenario": "Escalation, new sanctions, or a resolution that reopens import and capital FX demand",
+          "effect": "USD/RUB up (ruble weaker)",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "An agreement improves expected export receipts or lowers Russia-related risk",
+          "effect": "Potential USD/RUB decline if the dollar shares the reported broad RUB appreciation and demand reopening does not dominate",
+          "basis": "inferred"
+        },
+        "business_as_usual": "No continuous geopolitical process reported; only episodic agreements and hopes cited.",
+        "ambiguity": "Export-revenue versus risk-premium transmission unspecified; de-escalation factor only jointly attributed; demand-reopening path inferred, not observed; venue and benchmark unspecified.",
+        "evidence_limits": "Two sources; sharp strengthening without size or benchmark; transmission channel unspecified; de-escalation only jointly attributed.",
+        "observed_strength": [
+          {
+            "event": "Russia-US presidential agreements on diesel supplies",
+            "reported_response": "Sharp RUB strengthening was attributed to the diesel-supply agreements, with no benchmark or return size specified.",
+            "limits": "Attributed; size unmeasured; no venue or benchmark specified; transmission channel unspecified",
+            "evidence_ids": [
+              120598
+            ]
+          },
+          {
+            "event": "De-escalation hopes as a joint factor",
+            "reported_response": "Ruble gains listed jointly with CBR tightness and reduced interventions",
+            "limits": "Shared attribution; no isolated effect",
+            "evidence_ids": [
+              109967
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bрубл(?:ь|я|ю|ем|ей|ях|и|ями)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\brubles?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bRUB\\b",
+                  "field": "original"
+                },
+                "укреплением",
+                "укрепление",
+                "укрепления",
+                "укреплению",
+                "strengthening"
+              ],
+              [
+                "деэскалацию",
+                "деэскалации",
+                "деэскалация",
+                "de-escalation",
+                "deescalation",
+                "договоренности президентов",
+                "договоренностей президентов",
+                "президентов России и США",
+                "России и США",
+                "поставках дизельного топлива",
+                "дизельного топлива",
+                "дизель",
+                "diesel",
+                "Russia and the US",
+                "Russia-US",
+                "U.S.-Russia"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "новые санкции",
+                "новых санкций",
+                "ужесточение санкций",
+                "эскалация",
+                "эскалации",
+                "эскалацию",
+                "escalation",
+                "new sanctions"
+              ],
+              [
+                {
+                  "kind": "regex",
+                  "pattern": "\\bрубл(?:ь|я|ю|ем|ей|ях|и|ями)?\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\bRUB\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\brubles?\\b",
+                  "field": "original"
+                },
+                "России",
+                "российской",
+                "Russia",
+                "ruble",
+                "rouble"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "договоренности",
+                "договорённости",
+                "договоренностей",
+                "договорённостей",
+                "соглашение",
+                "agreements"
+              ],
+              [
+                "Россия",
+                "России",
+                "Russia"
+              ],
+              [
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "дизельного топлива",
+                "diesel"
+              ],
+              [
+                "USD/RUB",
+                "USDRUB",
+                "ruble",
+                "rouble",
+                "рубль",
+                "рубля",
+                "рублю",
+                "рублем",
+                "рублём",
+                "рубли",
+                "рублей",
+                "руб./$",
+                "RUB",
+                "курс рубля",
+                "рублевой ликвидности",
+                "российской валюты"
+              ],
+              [
+                "Россия",
+                "России",
+                "Russia",
+                "US",
+                "США"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          120598,
+          109967
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "The sources provide few quantified FX reactions. OTC USD/RUB, broad-RUB moves and CNY/RUB observations have different benchmarks.",
+      "Ministry gross purchases, CBR offsets and state net flows must use compatible periods. Execution is often unreported.",
+      "The reported RUB strengthening on reduced CBR sales has no decomposed causal explanation.",
+      "Household purchases, turnover, tax-support forecasts and changes to official EUR/RUB calculation do not measure separate USD/RUB returns."
+    ]
+  },
+  "retrieval_config": {
+    "version": "usdrub-direct-retrieval-v1",
+    "asset": "si",
+    "direct_asset_retrieval": {
+      "version": "usdrub-direct-mention-v1",
+      "asset": "si",
+      "scope": "Private candidate admission for USD/RUB, SI and Russian ruble FX. Interpret the actual benchmark from the original.",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "USD/RUB",
+              "USDRUB",
+              "USD-RUB",
+              "USDRUB_TOM",
+              "SI1!",
+              "рублей за доллар",
+              "курс доллара",
+              "курс рубля",
+              "российский рубль",
+              "Russian ruble",
+              "Russian rouble"
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "ruble",
+              "rouble",
+              "рубль",
+              "рубля",
+              "рублю",
+              "рублем",
+              "рублём"
+            ],
+            [
+              "dollar",
+              "USD",
+              "доллар",
+              "валюта",
+              "валюты",
+              "курс",
+              "ослаб",
+              "укрепление"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": "universal-worldview-v6.3-simple",
+  "parent": "universal-worldview-v6.2-review-completeness",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "native_schema": "simple-worldview-native-v1",
+  "template_version": "worldview-simple-template-v1-max",
+  "status": "max_one_call_accepted_registered_exact_id",
+  "prompts": {
+    "construction": {
+      "path": "universal_worldview_construction_v6_3_simple.txt",
+      "sha256": "1ff7ce2b9897c7bfbbce22570c60fdadd26ceaf8fcfb2e44135e9695c1bd4f28"
+    },
+    "refinement": {
+      "path": "universal_worldview_refinement_v6_3_simple.txt",
+      "sha256": "71ee0df7601cd0da4bc5978d7cd146eb8234a87938230a311f9c5359d6c40290"
+    }
+  },
+  "diagnostic_suite": {
+    "sha256": "4aa91f6f22571c16dfffcafe98096e578262fcea009bbecda771b31056055dab"
+  },
+  "planned_semantic_calls": 1,
+  "keyword_pack": {
+    "path": "mx_reusable_keyword_pack_v1_1.json",
+    "sha256": "b85a2ebc547792a965c286068b2266b52e3d242ef94298bcb43c2c38f70ba2b0"
+  },
+  "effort_correction": "Endpoint supports low/high/max, not medium. Keep GLM backend and use fast supported low; prior preparation failed before inference.",
+  "execution_note": "Same compact one-call prompt and reusable vocabulary; Max gets a128k completion ceiling to avoid truncating reasoning. This is a ceiling, not a requested long answer."
+}

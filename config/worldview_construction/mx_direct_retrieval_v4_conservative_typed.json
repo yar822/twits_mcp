@@ -1,0 +1,63 @@
+{
+  "version": "mx-direct-admission-v4-conservative-typed",
+  "asset": "mx",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "direct_asset_retrieval": {
+    "asset": "mx",
+    "purpose": "Candidate admission only; no direction or grade.",
+    "keyword_rules": [
+      [
+        [
+          "IMOEX",
+          "MX1!",
+          "MOEX Russia Index",
+          "Russian stock market index",
+          "Russian equities",
+          "Russian stocks",
+          "Russian equity market",
+          "российские акции",
+          "рынок акций РФ",
+          "Russian stock market",
+          "Russian equity index",
+          "акции РФ",
+          "акции России",
+          "фондовый рынок России",
+          "фондовый рынок РФ",
+          "рынок российских акций"
+        ]
+      ],
+      [
+        [
+          "индекс",
+          "index"
+        ],
+        [
+          "Мосбиржа",
+          "Московская биржа",
+          "ММВБ",
+          "Мосбиржи",
+          "Мосбирже",
+          "Мосбиржу",
+          "Мосбиржей",
+          "Московской биржи",
+          "MOEX"
+        ]
+      ],
+      [
+        [
+          "российский рынок",
+          "рынок РФ",
+          "Russian market"
+        ],
+        [
+          "акции",
+          "#акции",
+          "stocks",
+          "equities"
+        ]
+      ]
+    ],
+    "scope": "Shared eligibility first; OR with economic topic hits; fallback-only hits have empty topic IDs and receive no predetermined importance or direction. Ambiguous bare MOEX,MX,RTS and company tickers are not automatic index aliases."
+  },
+  "matcher_version": "shared-typed-keyword-matcher-v2"
+}

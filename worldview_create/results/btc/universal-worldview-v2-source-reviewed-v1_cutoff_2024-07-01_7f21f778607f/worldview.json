@@ -1,0 +1,945 @@
+{
+  "version": "universal-worldview-v2-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v2",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2024-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2024-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T17:01:11.589703+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.0-universal-profile",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "ae56b683fba0aba0902d274d91481f99514723764db387d0e1268cdde0bb2d3c",
+  "grouping_review": {
+    "audit_sha256": "0b25af38cddbc98c43727b32a00abaf868cb2f81a545fc61b3d672b37cff3b88",
+    "review_sha256": "8e52b1efdb2d04743f4537b282f4c846e98d60a1832b7ce8fd197481cfc0d34c"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_universal_v2_glm_max_series_20261203_v1\\runs\\2024-07-01",
+    "protocol_sha256": "983ddd971f6476cbf2076b98b51c6930aad65b18897fb2e00d28a0f5f026f03c",
+    "raw_refinement_sha256": "aa96262c6f79d22e2e124ec872e4303382ddeeda89eb4a996d5653826f07cae8",
+    "raw_audit_sha256": "0b25af38cddbc98c43727b32a00abaf868cb2f81a545fc61b3d672b37cff3b88",
+    "refinement_subdirectory": "semantic_correction_v1",
+    "review_spec_sha256": "e6bf53c5d9d4d28885f1f1624b8a613fb4ecbb873e622d1964ed1e13deeac3e1",
+    "acceptance_component": "universal-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "76e32f95ddde19ff6c113c823c7ea5c5197a0faa296447457feee3fd2a4ab234",
+    "source_identity_map_sha256": "5e9a30a339b7c0658de5a9611bdcbbe19d3ea6e9cb57583e9d542ba6ab938d8e"
+  },
+  "result": {
+    "summary": "January–June 2024 originals support two BTCUSD channels: spot-ETF decision and launch repricing (fast, often self-reversing, muted at actual approval) and ETF net-flow transmission (inflow-attributed advances versus GBTC/FTX redemption pressure). The halving's realized response was explicitly quiet with forecast-only pre-event support; treasury buying, Mt. Gox, seized-coin sales, exchange breach and macro policy remain unattributed gaps.",
+    "topics": [
+      {
+        "id": "spot-btc-etf-decision-repricing",
+        "name": "Spot BTC ETF decision & launch repricing",
+        "scope": "BTCUSD responses to spot-Bitcoin-ETF decisions, approvals, listings, launches and regional variants; ETF-share returns, turnover and AUM are not BTC responses.",
+        "subtopics": [
+          "expectation and timing reports",
+          "rejection report with expert pushback",
+          "fake approval post and disavowal",
+          "SEC approval, accelerated order, exchange listing notices",
+          "first trading day; post-approval digestion and launch drift",
+          "regional approvals and debuts (fund-share benchmarks only)"
+        ],
+        "mechanism": "Perceived spot-ETF access probability reprices BTCUSD. Expectation and optimism reports lifted BTC (+8.7% week); a Matrixport rejection report pushed it lower; a compromised SEC account's fake approval spiked BTC toward $48,000 and round-tripped 3% in moments once disavowed — perceived, not verified, decisions got priced. Actual approval left BTC largely unchanged (priced-in is analyst interpretation, not a verified explanation); after the CBOE listing notice BTC was little changed at $46,270, last up 0.36% on the day. Launch-day accounts conflicted — BTC soared as trading began yet was also reported struggling and sliding — while later recovery headlines credited ETF optimism. Reversal paths: disavowal, saturated expectations, weak adoption, macro dominance. Regional fund-share debut gains are ETF-share returns, not BTC returns. Reaction strength: sharp and often self-reversing — +8.7% week; 3% gained-then-lost in moments; near-$48,000 spike then ~$45,000; muted at actual approval; conflicting launch-day framing; several episodes direction-only or unmeasured.",
+        "positive_change": {
+          "scenario": "Access upgrade expected or actual: filings, approval reports, genuine approval, listing notices, launch participation, ETF-optimism headlines",
+          "effect": "BTC reprices higher; gains can reverse when disavowed or already anticipated",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Rejection or delay reports, disavowed fake approval, post-launch sell-the-news digestion",
+          "effect": "BTC falls or round-trips gains; realized approval can be flat with post-launch drift lower",
+          "basis": "supported"
+        },
+        "business_as_usual": "ETFs are approved and trading; between decisions, net flows, macro conditions and positioning still move BTC; approval status implies neither flat prices nor an inactive channel.",
+        "ambiguity": "Headline framing with truncation; launch-day accounts conflict (soaring vs struggling); priced-in and sell-the-news are analyst readings; equity divergence ran both ways, so macro and positioning plausibly co-determined moves.",
+        "evidence_limits": "Headline-level attribution with truncation; moment-level moves are approximate last marks; launch-day accounts conflict; no event-study isolation of the approval news.",
+        "observed_strength": [
+          {
+            "event": "Pre-decision approval-optimism week",
+            "reported_response": "BTC gained as much as 8.7% this week on optimism of a favorable SEC ruling; a slight Tuesday falter was read as possibly priced in",
+            "limits": "week-to-report window, not an isolated approval-news return; slight falter and morning wick noted; priced-in is an analyst reading",
+            "evidence_ids": [
+              1926
+            ]
+          },
+          {
+            "event": "Fake approval from a compromised SEC X account",
+            "reported_response": "BTC gained then lost 3% in moments; spiked to near $48,000 on the false Tuesday post; traded around $45,000 Wednesday after the disavowal",
+            "limits": "moment-level approximate marks; attribution explicit to the false post; levels are last marks",
+            "evidence_ids": [
+              2088,
+              2230
+            ]
+          },
+          {
+            "event": "Matrixport report claiming January rejection",
+            "reported_response": "BTC down on the news; ETF experts advised not to put too much weight on it",
+            "limits": "direction only; size unmeasured; expert pushback retained",
+            "evidence_ids": [
+              533
+            ]
+          },
+          {
+            "event": "Official SEC approval of 11 spot ETFs and CBOE listing notices",
+            "reported_response": "BTC price largely unchanged since the announcement; muted as traders digested approval; little changed at $46,270, last up 0.36% on the day after the CBOE notice",
+            "limits": "no quantified approval-day move; quiet outcome retained; priced-in framing is interpretation; the +0.36% is the day's move, not an isolated announcement return",
+            "evidence_ids": [
+              2409,
+              2447,
+              2361
+            ]
+          },
+          {
+            "event": "First day of spot ETF trading",
+            "reported_response": "BTC price soared as BlackRock, Fidelity and other ETFs began trading; day-one turnover topped $4.6B while BTC itself struggled; launch called successful but BTC continued to slide",
+            "limits": "conflicting launch-day accounts; turnover is not a BTC response; decline attributed to the launch-phase environment",
+            "evidence_ids": [
+              2729,
+              2896,
+              3321
+            ]
+          },
+          {
+            "event": "Recovery and divergence headline episodes",
+            "reported_response": "BTC rallied on ETF optimism; BTC back in the green after the ETF-fueled craze; stocks down while BTC up on ETF optimism; BTC and ETH diverged after the SEC snafu",
+            "limits": "headline-level attribution; sizes unmeasured; the divergence item does not state the BTC leg's direction",
+            "evidence_ids": [
+              273,
+              871,
+              324,
+              2305
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "spot Bitcoin ETF",
+              "spot bitcoin ETFs",
+              "spot BTC ETF",
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "BTC ETF",
+              "Bitcoin ETP",
+              "Bitcoin exchange-traded",
+              "ETF spot Bitcoin",
+              "спотовый биткоин-ETF",
+              "ETF на биткоин",
+              "биткоин-ETF"
+            ],
+            [
+              "approve",
+              "approves",
+              "approved",
+              "approving",
+              "approval",
+              "approvals",
+              "reject",
+              "rejects",
+              "rejected",
+              "rejecting",
+              "rejection",
+              "denied",
+              "denies",
+              "denial",
+              "decision",
+              "ruling",
+              "rule favorably",
+              "uplist",
+              "uplists",
+              "uplisted",
+              "uplisting",
+              "accelerated",
+              "milestone",
+              "sign-off",
+              "green light",
+              "cleared key hurdle",
+              "одобрение",
+              "одобрил",
+              "одобрила",
+              "отклонил",
+              "отклонение",
+              "решение"
+            ]
+          ],
+          [
+            [
+              "SEC",
+              "SEC's",
+              "SEC’s",
+              "Securities and Exchange Commission"
+            ],
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ],
+            [
+              "ETF",
+              "ETFs",
+              "ETP",
+              "exchange-traded"
+            ],
+            [
+              "approve",
+              "approving",
+              "approval",
+              "reject",
+              "rejection",
+              "decision",
+              "statement",
+              "order",
+              "notify",
+              "notifying",
+              "expected",
+              "ruling",
+              "rule",
+              "19b-4",
+              "8-A",
+              "S-1",
+              "meeting",
+              "meetings"
+            ]
+          ],
+          [
+            [
+              "CBOE",
+              "NYSE Arca",
+              "Nasdaq",
+              "NASDAQ"
+            ],
+            [
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "spot bitcoin",
+              "Bitcoin ETP",
+              "ETF"
+            ],
+            [
+              "approve",
+              "approves",
+              "approved",
+              "approval",
+              "listing",
+              "list",
+              "lists",
+              "trading",
+              "trade",
+              "launch",
+              "launches",
+              "begin",
+              "start",
+              "notice"
+            ]
+          ],
+          [
+            [
+              "CBOE announcement",
+              "after CBOE",
+              "CBOE says",
+              "CBOE approves",
+              "CBOE notice"
+            ],
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ]
+          ],
+          [
+            [
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "BTC ETF"
+            ],
+            [
+              "S-1",
+              "8-A",
+              "19b-4",
+              "filing",
+              "filed",
+              "refile",
+              "re-file",
+              "amendment",
+              "amendments",
+              "authorized participant",
+              "seed capital",
+              "issuer",
+              "issuers",
+              "applicant",
+              "applicants",
+              "hurdle",
+              "expected",
+              "expects",
+              "likely",
+              "timing",
+              "deadline",
+              "optimism",
+              "priced in"
+            ]
+          ],
+          [
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ],
+            [
+              "ETF",
+              "ETFs",
+              "ETP"
+            ],
+            [
+              "optimism",
+              "optimistic",
+              "rally",
+              "rallies",
+              "rallied",
+              "soar",
+              "soars",
+              "soared",
+              "spike",
+              "spikes",
+              "spiked",
+              "surge",
+              "surges",
+              "surged",
+              "back in the green",
+              "in the green",
+              "diverge",
+              "diverges",
+              "diverged",
+              "craze",
+              "fueled",
+              "fuelled"
+            ]
+          ],
+          [
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ],
+            [
+              "SEC decision",
+              "SEC ruling",
+              "SEC's decision",
+              "SEC’s decision",
+              "ahead of SEC",
+              "ETF decision",
+              "ahead of an expected decision"
+            ]
+          ],
+          [
+            [
+              "Matrixport"
+            ],
+            [
+              "ETF",
+              "Bitcoin",
+              "BTC",
+              "reject",
+              "rejection",
+              "report"
+            ]
+          ],
+          [
+            [
+              "compromised",
+              "fake",
+              "false",
+              "falsely",
+              "premature",
+              "snafu",
+              "disavow",
+              "disavowed",
+              "hacked",
+              "hack",
+              "disappear",
+              "disappears",
+              "removed",
+              "incorrectly posted"
+            ],
+            [
+              "SEC account",
+              "SEC X account",
+              "approval post",
+              "ETF approval",
+              "Bitcoin ETF approval",
+              "approval order",
+              "order posted",
+              "posted",
+              "post",
+              "posts",
+              "posting",
+              "ETF snafu",
+              "SEC snafu",
+              "fake news"
+            ]
+          ],
+          [
+            [
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "BTC ETF",
+              "Bitcoin ETP"
+            ],
+            [
+              "begin trading",
+              "begins trading",
+              "began trading",
+              "start trading",
+              "starts trading",
+              "started trading",
+              "launch",
+              "launches",
+              "launched",
+              "debut",
+              "debuts",
+              "listing",
+              "listed",
+              "uplist",
+              "first day",
+              "day-one",
+              "trading day",
+              "начало торгов",
+              "запуск",
+              "листинг"
+            ]
+          ],
+          [
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ],
+            [
+              "ETF",
+              "ETFs",
+              "ETP"
+            ],
+            [
+              "launch",
+              "launches",
+              "launched",
+              "debut",
+              "debuts",
+              "began trading",
+              "begin trading",
+              "start trading",
+              "started trading"
+            ]
+          ],
+          [
+            [
+              "Hong Kong",
+              "HKSFC",
+              "Thailand",
+              "Гонконг",
+              "Таиланд"
+            ],
+            [
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "virtual asset ETF",
+              "spot bitcoin",
+              "биткоин-ETF"
+            ],
+            [
+              "approve",
+              "approves",
+              "approved",
+              "approval",
+              "launch",
+              "launched",
+              "trading",
+              "debut",
+              "start",
+              "started",
+              "green light",
+              "conditional approval"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          1926,
+          2088,
+          2409
+        ]
+      },
+      {
+        "id": "spot-btc-etf-flow-transmission",
+        "name": "Spot BTC ETF net flow transmission",
+        "scope": "BTCUSD responses to spot-Bitcoin-ETF net creations and redemptions and their access/fee modulators; turnover, AUM, holdings and fund-share returns are not BTC responses.",
+        "subtopics": [
+          "new-fund inflow surges and weekly flow reports",
+          "GBTC redemption bleed; FTX estate trust-share disposal",
+          "fees, waivers, closures; platform bans and clearances",
+          "turnover, AUM and volume milestones (context, not responses)",
+          "regional ETP flows; two-way price-flow feedback"
+        ],
+        "mechanism": "Cash creations can support BTC demand and redemptions can create selling pressure (inferred transmission); matched contemporaneous open-market purchases are not established. Attributed advances: a near-$2B inflow week sent the price up; BTC topped $50,000 following ~$1.1B of weekly inflows and on ETF demand; it hit $60,000 as ETF capital fuelled a 42% February rally (ongoing month at report); a forecast-led broker note framed a +13% week as ETF-driven while GBTC outflows slowed and new funds drew ~$1B. Downside: post-approval weakness (~9% since launch, stabilizing near $42K) coincided with GBTC redemption bleed that FTX's reported ~$1B trust-share sale partly explained — a trust-share disposal, not a verified spot sale; the report said FTX had finished selling its holdings, which could ease pressure. Analysts described two-way price/flow feedback. Weakening or reversal: net redemptions and fading hype; macro co-occurrence (a hawkish FOMC shared the biggest outflow week; a post-inflow decline went unattributed as focus shifted to the Fed). Turnover, AUM, milestones and fund-share returns are not BTC responses. Reaction strength: material and bidirectional — inflow advances ($50,000; $60,000; 42% February) attributed; the ~9% since-launch decline partly attributed; outflow-week slippage associational; several flow reports carry no BTC response; magnitudes period-based, partly unmeasured.",
+        "positive_change": {
+          "scenario": "Net creations dominated by new-fund inflows, aided by wider platform access and fee cuts",
+          "effect": "Spot supply absorbed; attributed advances to $50,000 and $60,000 and a 42% February rally (ongoing month)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Net redemptions: GBTC bleed, estate trust-share disposals, fading hype",
+          "effect": "Supply pressure; ~9% since-launch decline; outflow-week slippage",
+          "basis": "supported"
+        },
+        "business_as_usual": "ETFs trade daily with varying net flows; GBTC's asset base keeps shrinking; fee, platform and product competition continues — none of these flow states is itself a price direction.",
+        "ambiguity": "Attribution, association and two-way feedback framing mix; GBTC exits may partly reflect fee arbitrage; the biggest outflow week shared a hawkish FOMC; the post-inflow decline went unattributed.",
+        "evidence_limits": "Issuer and analyst estimates revised over time; gross new-fund flows differ from group net including GBTC; turnover, AUM, share returns and holdings are not BTC responses.",
+        "observed_strength": [
+          {
+            "event": "About $1.1B weekly ETF inflows (mid-February)",
+            "reported_response": "BTC topped $50,000, first time since 2021, following the inflows and on ETF demand",
+            "limits": "weekly attribution explicit; threshold level cited; 'first time since 2021' is a level, not a return size",
+            "evidence_ids": [
+              11081,
+              11213
+            ]
+          },
+          {
+            "event": "February capital flurry into new US spot ETFs",
+            "reported_response": "BTC hit $60,000, first time in more than two years; ETF capital fuelled a 42% February rally",
+            "limits": "monthly attribution; February ongoing at report ('would mark'); 42% is a month-to-date period return",
+            "evidence_ids": [
+              14998
+            ]
+          },
+          {
+            "event": "Near-$2B weekly net inflows (March)",
+            "reported_response": "Inflows sent BTC's price up; it then went down as eyes shifted to the Fed",
+            "limits": "rise attributed to inflows; subsequent decline unattributed; Fed is forward-looking focus",
+            "evidence_ids": [
+              28213
+            ]
+          },
+          {
+            "event": "JPMorgan flow-price reassessment",
+            "reported_response": "Initial sell-the-news turned into meaningful appreciation; appreciation contributing to ETF flows, in turn driving BTC higher and pulling other tokens",
+            "limits": "analyst attribution; two-way feedback not isolated; note accompanies a COIN upgrade",
+            "evidence_ids": [
+              12056
+            ]
+          },
+          {
+            "event": "Forecast-led broker note (February)",
+            "reported_response": "BTC crossed $48,000, +13% over the past week, framed as ETF-driven; GBTC outflows down to ~$50M, new ETFs ~$1B in two days; rally now expected before the halving",
+            "limits": "forecast-led note; weekly period return not isolated to flows; halving re-timing is forecast, not a halving response; flow figures analyst-cited",
+            "evidence_ids": [
+              10992
+            ]
+          },
+          {
+            "event": "FTX estate GBTC disposal and post-approval slide",
+            "reported_response": "BTC price has fallen since ETF approval; FTX's ~$1B trust-share sale explained much of the outflow; selling pressure could ease once complete",
+            "limits": "Direction only; reported trust-share sale, not a verified spot disposal; the source said FTX was done selling its substantial holdings, with pressure relief conditional.",
+            "evidence_ids": [
+              5436
+            ]
+          },
+          {
+            "event": "Post-launch normalization (day 11, January 26)",
+            "reported_response": "BTC down approximately 9.0% since launch per Bloomberg pricing, stabilizing around $42K; Friday inflows reversed a four-day redemption streak",
+            "limits": "since-launch period return across mixed drivers; local stabilization and streak reversal noted",
+            "evidence_ids": [
+              7226
+            ]
+          },
+          {
+            "event": "Outflow episodes (February–April)",
+            "reported_response": "ETFs shed $836M as BTC price slipped; biggest outflow week in three months amid a more-hawkish-than-expected FOMC; highest single-day outflows; daily outflow streak",
+            "limits": "18508 pairs flows with BTC slippage (association); 28836 adds macro co-occurrence; 6551 and 18597 report flows only, without BTC responses",
+            "evidence_ids": [
+              18508,
+              28836,
+              6551,
+              18597
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "Bitcoin ETF",
+              "bitcoin ETFs",
+              "BTC ETF",
+              "spot Bitcoin ETF",
+              "spot bitcoin ETFs",
+              "Bitcoin ETP",
+              "bitcoin ETPs",
+              "Bitcoin exchange traded products",
+              "bitcoin exchange-traded products",
+              "spot bitcoin exchange traded products",
+              "биткоин-ETF",
+              "ETF на биткоин"
+            ],
+            [
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "flow",
+              "flows",
+              "net flow",
+              "net flows",
+              "net inflows",
+              "net outflows",
+              "net sales",
+              "net gains",
+              "redemption",
+              "redemptions",
+              "draw",
+              "draws",
+              "drew",
+              "shed",
+              "sheds",
+              "take in",
+              "takes in",
+              "took in",
+              "pour",
+              "poured",
+              "pull",
+              "pulls",
+              "attract",
+              "attracts",
+              "attracted",
+              "flurry of capital",
+              "capital into",
+              "streak",
+              "bleed",
+              "bleeding",
+              "demand",
+              "cooled",
+              "cooling",
+              "stalled",
+              "abating",
+              "fading",
+              "picking up",
+              "приток",
+              "притоки",
+              "отток",
+              "оттоки",
+              "погашение"
+            ]
+          ],
+          [
+            [
+              "Bitcoin",
+              "BTC",
+              "биткоин"
+            ],
+            [
+              "ETF",
+              "ETFs",
+              "ETP",
+              "ETPs",
+              "exchange traded products",
+              "exchange-traded products"
+            ],
+            [
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "flow",
+              "flows",
+              "net flows",
+              "net inflows",
+              "net outflows",
+              "приток",
+              "отток"
+            ]
+          ],
+          [
+            [
+              "GBPC",
+              "Grayscale Bitcoin Trust",
+              "Grayscale"
+            ],
+            [
+              "outflow",
+              "outflows",
+              "redemption",
+              "redemptions",
+              "bleed",
+              "bleeding",
+              "shed",
+              "sheds",
+              "shrink",
+              "shrinking",
+              "shrunk",
+              "asset base",
+              "assets",
+              "sold",
+              "sell",
+              "selling",
+              "sale",
+              "liquidating",
+              "liquidation",
+              "disposal",
+              "disposals",
+              "explaining",
+              "slowing",
+              "decelerating",
+              "отток",
+              "погашение"
+            ]
+          ],
+          [
+            [
+              "FTX"
+            ],
+            [
+              "GBPC",
+              "Grayscale",
+              "Bitcoin ETF",
+              "ETF",
+              "trust",
+              "estate",
+              "sold",
+              "sale",
+              "selling",
+              "disposal"
+            ]
+          ],
+          [
+            [
+              "Bitcoin ETF",
+              "BTC ETF",
+              "bitcoin ETFs"
+            ],
+            [
+              "platform",
+              "platforms",
+              "ban",
+              "bans",
+              "banning",
+              "barred",
+              "offer",
+              "offering",
+              "available",
+              "purchase",
+              "buy",
+              "buys",
+              "buying",
+              "brokerage",
+              "broker",
+              "wealth management",
+              "pension",
+              "retirement",
+              "state fund",
+              "13F",
+              "clears",
+              "cleared",
+              "clearance",
+              "access",
+              "clients",
+              "advisors",
+              "evaluate",
+              "due diligence"
+            ]
+          ],
+          [
+            [
+              "Vanguard",
+              "Morgan Stanley",
+              "Merrill",
+              "Wells Fargo",
+              "UBS",
+              "Wisconsin",
+              "Fidelity",
+              "Schwab"
+            ],
+            [
+              "Bitcoin ETF",
+              "BTC ETF",
+              "crypto ETF"
+            ]
+          ],
+          [
+            [
+              "Bitcoin ETF",
+              "BTC ETF",
+              "bitcoin ETFs",
+              "Bitcoin ETP",
+              "bitcoin ETPs"
+            ],
+            [
+              "fee",
+              "fees",
+              "waiver",
+              "waiving",
+              "waived",
+              "price war",
+              "fee war",
+              "cut",
+              "cuts",
+              "lowered",
+              "lower",
+              "slash",
+              "slashed",
+              "shut down",
+              "closure",
+              "close",
+              "liquidate",
+              "liquidation",
+              "options",
+              "комиссия",
+              "комиссии",
+              "война комиссий"
+            ]
+          ],
+          [
+            [
+              "Europe",
+              "European",
+              "Australia",
+              "Hong Kong",
+              "Гонконг",
+              "Европа",
+              "Австралия"
+            ],
+            [
+              "Bitcoin ETF",
+              "bitcoin ETP",
+              "bitcoin ETPs",
+              "crypto ETP",
+              "биткоин-ETF"
+            ],
+            [
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "flow",
+              "flows",
+              "приток",
+              "отток"
+            ]
+          ],
+          [
+            [
+              "Bitcoin ETF",
+              "BTC ETF",
+              "bitcoin ETFs"
+            ],
+            [
+              "trading volume",
+              "volume",
+              "turnover",
+              "AUM",
+              "assets under management",
+              "assets",
+              "day-one",
+              "first day",
+              "first hour",
+              "milestone",
+              "объем торгов",
+              "оборот"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          11081,
+          14998,
+          5436
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Corporate and stablecoin treasury accumulation (MicroStrategy purchases and note-funded plans, Tether, Reddit disclosure, Semler, Block DCA, miner buys): completed purchases reported without attributed BTC responses; concurrent rallies attributed elsewhere or unattributed (17405, 29210, 4689, 13970, 28442).",
+      "Mt. Gox creditor repayments: prospective overhang concern explicit (coin volume, coincidence with ETF inflows and halving) but forecast-only; no observed response (29618, 5758, 27175).",
+      "US notice to sell about $130M of Silk Road-seized BTC: announced intent, not execution; no observed response (6594, 6607).",
+      "DMM Bitcoin unauthorized leak of more than $300M / 48B yen: custody-breach channel untested for BTC price in this window (27399, 27411).",
+      "Fed and macro policy: no BTC price response attributed in-window — a hawkish FOMC co-occurred with the biggest ETF-outflow week, rate-cut expectations appeared only in analyst forecasts, and equity-BTC divergence ran both ways (28836, 28213, 15063, 8854, 9328).",
+      "Regulatory posture and political signals (bank custody accounting push, mining-energy scrutiny, CFTC commodity remarks, self-custody law, Trump convention talks, spot ETH ETF pending): no attributed responses (12246, 14823, 16802, 26026, 29726, 4489).",
+      "Derivatives and leverage indicators (CBOE margined BTC futures, record open interest, leveraged/inverse ETF launches): amplification direction unobserved for BTC price (3251, 14686, 13827).",
+      "Celebrity pledges, regional adoption statistics and payments-utility rollouts: hints and non-price metrics only (25639, 22016, 23325).",
+      "Bitcoin halving (April 19, block 840,000): per-block issuance cut 50% — a distinct protocol supply process, but the realized response was explicitly quiet ('sending the price absolutely nowhere'); pre-event scarcity support appeared only in analyst forecasts of further rises (an observed +7.2% carried ETF/halving/rate-cut references solely in its forecast clause), and historical post-halving appreciation is a reported, unverified claim (21896, 21849, 15063, 10992, 22110)."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

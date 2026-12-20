@@ -1,0 +1,208 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 47,
+  "word_budgets": [
+    {
+      "id": "corporate-treasury-btc-demand-monetization",
+      "name": "Corporate treasury BTC demand and monetization",
+      "narrative_words": 467,
+      "observed_strength_words": 172,
+      "over180": true,
+      "evidence_limits_words": 35
+    },
+    {
+      "id": "spot-btc-etf-primary-flows",
+      "name": "US spot Bitcoin ETF primary flows",
+      "narrative_words": 452,
+      "observed_strength_words": 169,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "fed-rate-expectations-debasement-trade",
+      "name": "Fed rate expectations and dollar debasement trade",
+      "narrative_words": 276,
+      "observed_strength_words": 154,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "us-iran-geopolitical-risk",
+      "name": "US-Iran geopolitical escalation cycle",
+      "narrative_words": 237,
+      "observed_strength_words": 97,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "us-crypto-policy-clarity-trump",
+      "name": "US crypto policy and legislation support",
+      "narrative_words": 473,
+      "observed_strength_words": 134,
+      "over180": true,
+      "evidence_limits_words": 18
+    },
+    {
+      "id": "leverage-liquidation-amplification",
+      "name": "Leverage and forced-liquidation amplification",
+      "narrative_words": 377,
+      "observed_strength_words": 153,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "custody-security-incidents",
+      "name": "Custody and wallet security incidents",
+      "narrative_words": 313,
+      "observed_strength_words": 77,
+      "over180": true,
+      "evidence_limits_words": 20
+    },
+    {
+      "id": "long-term-holder-whale-structure",
+      "name": "Long-term holder and whale supply structure",
+      "narrative_words": 284,
+      "observed_strength_words": 93,
+      "over180": true,
+      "evidence_limits_words": 16
+    },
+    {
+      "id": "tech-sentiment-liquidity-rotation",
+      "name": "Tech sentiment and liquidity rotation",
+      "narrative_words": 297,
+      "observed_strength_words": 90,
+      "over180": true,
+      "evidence_limits_words": 17
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "btc_etf_flows",
+          "text": "US SPOT BITCOIN ETFS RECORD NET INFLOWS",
+          "expected_match": true,
+          "event_class": "btc_etf_flows",
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-primary-flows",
+              "name": "US spot Bitcoin ETF primary flows"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "btc_etf_decision",
+          "text": "SEC APPROVES SPOT BITCOIN ETF",
+          "expected_match": true,
+          "event_class": "btc_etf_decision",
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-primary-flows",
+              "name": "US spot Bitcoin ETF primary flows"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "fed_upstream",
+          "text": "FED SIGNALS FEWER RATE CUTS THIS YEAR",
+          "expected_match": true,
+          "event_class": "fed_upstream",
+          "matched_topics": [
+            {
+              "id": "fed-rate-expectations-debasement-trade",
+              "name": "Fed rate expectations and dollar debasement trade"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "company_rate_negative",
+          "text": "A LOCAL BANK CHANGES ITS MORTGAGE INTEREST RATE",
+          "expected_match": false,
+          "event_class": "company_rate_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gold_fund_negative",
+          "text": "GOLD ETFS RECEIVE NET INFLOWS",
+          "expected_match": false,
+          "event_class": "gold_fund_negative",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "not_run": 0,
+      "total": 5
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "fomc_guidance",
+          "text": "FOMC HOLDS THE POLICY RATE AND CHANGES ITS GUIDANCE",
+          "expected_match": true,
+          "event_class": "fomc_guidance",
+          "matched_topics": [
+            {
+              "id": "fed-rate-expectations-debasement-trade",
+              "name": "Fed rate expectations and dollar debasement trade"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gbtc_outflows",
+          "text": "GBTC REPORTS NET OUTFLOWS",
+          "expected_match": true,
+          "event_class": "gbtc_outflows",
+          "matched_topics": [
+            {
+              "id": "spot-btc-etf-primary-flows",
+              "name": "US spot Bitcoin ETF primary flows"
+            }
+          ],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "issuer_without_btc",
+          "text": "AN ETF ISSUER CUTS FEES ON ITS GOLD ETF",
+          "expected_match": false,
+          "event_class": "issuer_without_btc",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "unrelated_tech",
+          "text": "A SCHOOL INTRODUCES AN AI COURSE",
+          "expected_match": false,
+          "event_class": "unrelated_tech",
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "not_run": 0,
+      "total": 4
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "a43068bf3ec3b83967087b8dbff6808ce9c967e478e13cde22a5d738a3bc18a5",
+  "suite_sha256": "ccaf407b6d564dcde2a2c82711475f08bdbf9354187c8901f13db929c52f6334"
+}

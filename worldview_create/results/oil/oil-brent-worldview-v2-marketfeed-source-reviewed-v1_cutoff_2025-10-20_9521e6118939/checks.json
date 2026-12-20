@@ -1,0 +1,146 @@
+{
+  "version": "worldview-normalized-retrieval-v3-typed",
+  "schema_valid": true,
+  "structure_errors": [],
+  "summary_words": 54,
+  "word_budgets": [
+    {
+      "id": "opec-plus-output-policy",
+      "name": "OPEC+ output policy and Saudi supply signals",
+      "narrative_words": 249,
+      "observed_strength_words": 238,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "israel-iran-war-risk-premium",
+      "name": "Israel-Iran war and Middle East escalation premium",
+      "narrative_words": 270,
+      "observed_strength_words": 299,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "iran-nuclear-diplomacy-sanctions",
+      "name": "US-Iran nuclear diplomacy and Iranian oil sanctions",
+      "narrative_words": 238,
+      "observed_strength_words": 164,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "russia-supply-diplomacy-sanctions",
+      "name": "Russia sanctions diplomacy and Ukraine peace track",
+      "narrative_words": 260,
+      "observed_strength_words": 245,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "ukraine-strikes-russian-energy",
+      "name": "Ukrainian strikes on Russian energy infrastructure",
+      "narrative_words": 228,
+      "observed_strength_words": 147,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "us-trade-policy-demand",
+      "name": "US trade policy and oil demand outlook",
+      "narrative_words": 225,
+      "observed_strength_words": 220,
+      "over180": true,
+      "evidence_limits_words": 17
+    },
+    {
+      "id": "us-macro-fed-dollar",
+      "name": "US macro data, Fed policy and dollar transmission",
+      "narrative_words": 238,
+      "observed_strength_words": 184,
+      "over180": true,
+      "evidence_limits_words": 10
+    },
+    {
+      "id": "us-crude-inventory-data",
+      "name": "US weekly crude and fuel inventory releases",
+      "narrative_words": 196,
+      "observed_strength_words": 219,
+      "over180": true,
+      "evidence_limits_words": 14
+    },
+    {
+      "id": "agency-balance-forecasts",
+      "name": "IEA and OPEC balance forecasts and glut revisions",
+      "narrative_words": 351,
+      "observed_strength_words": 122,
+      "over180": true,
+      "evidence_limits_words": 13
+    },
+    {
+      "id": "iraq-kurdistan-export-flows",
+      "name": "Iraq and Kurdistan crude export flows",
+      "narrative_words": 189,
+      "observed_strength_words": 90,
+      "over180": true,
+      "evidence_limits_words": 13
+    }
+  ],
+  "panels": {
+    "refinement": {
+      "cases": [
+        {
+          "case_id": "vegetable_oil",
+          "text": "PALM OIL FUTURES RISE ON LOWER HARVEST ESTIMATES",
+          "event_class": "vegetable_oil",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "generic_bank",
+          "text": "BANK CUTS MORTGAGE RATES",
+          "event_class": "generic_bank",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    },
+    "confirmation": {
+      "cases": [
+        {
+          "case_id": "stock_only",
+          "text": "OIL PRODUCER SHARES RISE AFTER CEO APPOINTMENT",
+          "event_class": "stock_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        },
+        {
+          "case_id": "gas_only",
+          "text": "LNG EXPORT TERMINAL REOPENS",
+          "event_class": "gas_only",
+          "expected_match": false,
+          "matched_topics": [],
+          "passed": true,
+          "status": "pass"
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "not_run": 0,
+      "total": 2
+    }
+  },
+  "limits": "Global lexical retrieval/obvious leakage diagnostics,not semantic topic accuracy or judging precision/recall.180words is a soft target.",
+  "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+  "worldview_sha256": "3950bd3a246a5d51f95a188021cea04787478a7bebcc71a41ff821b6570f88d2",
+  "suite_sha256": "0ca8efa0a6934f2da3fee5eb00041509049b5109db7c21280c2297fbf0f19a28"
+}

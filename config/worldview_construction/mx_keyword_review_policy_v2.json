@@ -1,0 +1,107 @@
+{
+  "version": "mx-review-policy-v2-topic-story",
+  "cases": [
+    {
+      "id": "negative_0",
+      "text": "Palm oil production increased.",
+      "forbidden_topics": [
+        "tp_oil_exporter_headwind"
+      ]
+    },
+    {
+      "id": "negative_1",
+      "text": "Crude palm oil futures rose.",
+      "forbidden_topics": [
+        "tp_oil_exporter_headwind"
+      ]
+    },
+    {
+      "id": "negative_2",
+      "text": "Palm oil output increased.",
+      "forbidden_topics": [
+        "tp_oil_exporter_headwind"
+      ]
+    },
+    {
+      "id": "negative_3",
+      "text": "Bond offer: this oil company pays a coupon of CBR key rate plus five points.",
+      "forbidden_topics": [
+        "tp_oil_exporter_headwind"
+      ]
+    },
+    {
+      "id": "negative_4",
+      "text": "🇧🇷 ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "tp_cbr_monetary_policy"
+      ]
+    },
+    {
+      "id": "negative_5",
+      "text": "🇯🇵 ЦБ сохранил ставку. Банк Японии опубликовал прогноз.",
+      "forbidden_topics": [
+        "tp_cbr_monetary_policy"
+      ]
+    },
+    {
+      "id": "negative_6",
+      "text": "Россия: аналитики обсуждают снижение ставки ФРС.",
+      "forbidden_topics": [
+        "tp_cbr_monetary_policy"
+      ]
+    },
+    {
+      "id": "exchange_state_0",
+      "text": "Брокеры готовят частный обмен заблокированных бумаг.",
+      "required_topics": [
+        "tp_conversion_supply_overhang"
+      ],
+      "expected_candidate": true
+    },
+    {
+      "id": "exchange_state_1",
+      "text": "Частный обмен активами: продажи полученных акций будут ограничены.",
+      "required_topics": [
+        "tp_conversion_supply_overhang"
+      ],
+      "expected_candidate": true
+    },
+    {
+      "id": "exchange_state_2",
+      "text": "Обмен ИЦБ на акции Сбера не создаст навеса из-за ограничений продаж.",
+      "required_topics": [
+        "tp_conversion_supply_overhang"
+      ],
+      "expected_candidate": true
+    },
+    {
+      "id": "eu_exemption",
+      "text": "Российская нефть исключена из предложенных ЕС ограничений.",
+      "required_topics": [
+        "tp_sanctions_expectations"
+      ],
+      "expected_candidate": true
+    },
+    {
+      "id": "mixed_petroleum",
+      "text": "Palm oil futures rose. Brent crude oil production fell.",
+      "required_topics": [
+        "tp_oil_exporter_headwind"
+      ],
+      "expected_candidate": true
+    },
+    {
+      "id": "mixed_policy",
+      "text": "ЦБ Японии сохранил ставку. Банк России снизил ключевую ставку.",
+      "required_topics": [
+        "tp_cbr_monetary_policy"
+      ],
+      "expected_candidate": true
+    }
+  ],
+  "required_story_ids": [
+    "private_share_exchange",
+    "russian_oil_restrictions"
+  ],
+  "limits": "Synthetic development cases; exact user audit IDs pending. Required topics check routing, not economic importance."
+}

@@ -1,0 +1,280 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "a078aaa5ea0e01c3c4786f2dfc9405cc8c1ce3667df53ee7388f2e5b63dbb6bf",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "cbr-easing-liquidity-rotation"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "cbr-easing-liquidity-rotation"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 12,
+  "all_selected_originals": [
+    {
+      "source_id": 103234,
+      "origin_source_id": "markettwits:308571",
+      "source_text_sha256": "633d7537f4600a16beb7a28d9c74f5ed9ec84950db73dd4b775f246ee02c82c4",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations",
+        "sanctions-desensitization",
+        "oil-conditional-passthrough"
+      ]
+    },
+    {
+      "source_id": 103532,
+      "origin_source_id": "markettwits:308902",
+      "source_text_sha256": "86e15792e8835972427b1ba04f83123c7a9ad458954919491d2add000d97b54a",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 103842,
+      "origin_source_id": "markettwits:309252",
+      "source_text_sha256": "8db3a49083ae79f9ab55ddc00f4c33cea5eb3a64461088d3828091a6da0d8bab",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 104104,
+      "origin_source_id": "markettwits:309553",
+      "source_text_sha256": "72cd76236f5b115ab87e5310aaf8f763f1dc1388e12b5080d529c72d43748c2d",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations",
+        "cbr-easing-liquidity-rotation"
+      ]
+    },
+    {
+      "source_id": 104130,
+      "origin_source_id": "markettwits:309581",
+      "source_text_sha256": "2be19f3d69d33b307e42526afdd59822df6dd590c6158da05ee116d2950e22fa",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 104308,
+      "origin_source_id": "markettwits:309769",
+      "source_text_sha256": "ef182ef40fca5be4bc6aecb6f674dbdf394fc06bfd4137a33411e826299533ad",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 106110,
+      "origin_source_id": "markettwits:311793",
+      "source_text_sha256": "8f2da7940a7c14e29356ba1e0c98eb54e9882607d703d63ad318755b95423af7",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 106975,
+      "origin_source_id": "markettwits:312748",
+      "source_text_sha256": "9f5f54b019791172fe23286b7a7367b0334ba333a9603ca186e220e99fc06ae7",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 107723,
+      "origin_source_id": "markettwits:313568",
+      "source_text_sha256": "b0b7815d9a475d4d08c68384b2e4056375ddd389f3ede03afafbdd0f427d9d4c",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-desensitization"
+      ]
+    },
+    {
+      "source_id": 107814,
+      "origin_source_id": "markettwits:313663",
+      "source_text_sha256": "53fd7faaa419371d64c10977b4c14cd680a72d374a9e11cd23d84009e48e9b09",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-desensitization",
+        "oil-conditional-passthrough"
+      ]
+    },
+    {
+      "source_id": 108640,
+      "origin_source_id": "markettwits:314594",
+      "source_text_sha256": "9d7fd5f43301323ee457d020e7292d91a87be737a9ce67b9651825ecd8f4afa2",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-desensitization",
+        "oil-conditional-passthrough"
+      ]
+    },
+    {
+      "source_id": 111559,
+      "origin_source_id": "markettwits:317861",
+      "source_text_sha256": "2c67b334dc024f6418c921815bd6e5e977eac102e8df9b545e95715004f9bba3",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 114351,
+      "origin_source_id": "markettwits:320941",
+      "source_text_sha256": "6866952d8352d97aa2a37bc4c61689ea263d7a6473b915c3eb75760746b0b3ab",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 114531,
+      "origin_source_id": "markettwits:321133",
+      "source_text_sha256": "8aeb30be2ed633693f64820f98920033ff4b9e5863a2f6ef8597ff3a37354ed7",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 114543,
+      "origin_source_id": "markettwits:321151",
+      "source_text_sha256": "3e35f73e303ffc76e7b85f5b3160800e562c7bfdad4e4ed5b9a924d337bf8cc5",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 114845,
+      "origin_source_id": "markettwits:321483",
+      "source_text_sha256": "f058c1acfafdbc22252984cd7a052503c5f7e5d9b7009ec0776ea4f69fc524a6",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 116363,
+      "origin_source_id": "markettwits:323145",
+      "source_text_sha256": "7707dbc097f1cbb146204349b6aff2fccb2064a3c7b1ca70acfe6316e6223241",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations",
+        "oil-conditional-passthrough"
+      ]
+    },
+    {
+      "source_id": 117104,
+      "origin_source_id": "markettwits:323941",
+      "source_text_sha256": "3009cce4d4eb02177649c5fa1c2a7f312346d7ec90e1cab53896a93ff3f51ba3",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 117609,
+      "origin_source_id": "markettwits:324487",
+      "source_text_sha256": "76b2c654c1ede67005537db0063bfc2c667cfa264a8d9945591eb662e41459ec",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 118196,
+      "origin_source_id": "markettwits:325123",
+      "source_text_sha256": "e2308c33e4cafc22b7b553b8e899f48d6588d0216a7138a208b8e2cb7780ba29",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-desensitization"
+      ]
+    },
+    {
+      "source_id": 118909,
+      "origin_source_id": "markettwits:325912",
+      "source_text_sha256": "0ca8986b0140ed663cf43401a7ed47bae6b38824cbe211a415b192db71f872b5",
+      "candidate": true,
+      "topic_ids": [
+        "sanctions-desensitization"
+      ]
+    },
+    {
+      "source_id": 119464,
+      "origin_source_id": "markettwits:326520",
+      "source_text_sha256": "98257cceaf1ded3a3ae4a3d0f1098e7a41133e44ff56514cc984624d22cc536f",
+      "candidate": true,
+      "topic_ids": [
+        "ukraine-settlement-expectations"
+      ]
+    },
+    {
+      "source_id": 120293,
+      "origin_source_id": "markettwits:327432",
+      "source_text_sha256": "640a29deb7fb4b2b36b6c54191faa0fac165d3f4820a3b530c8c29f434234537",
+      "candidate": true,
+      "topic_ids": [
+        "receipt-autoconversion-overhang"
+      ]
+    },
+    {
+      "source_id": 122474,
+      "origin_source_id": "markettwits:329789",
+      "source_text_sha256": "ee4e0ca1fe5cf6f5ade3f9f0b4f4e58bd425fc4f434d2c136f9f9cca1408d5f3",
+      "candidate": true,
+      "topic_ids": []
+    }
+  ],
+  "candidate_packet_count": 26,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

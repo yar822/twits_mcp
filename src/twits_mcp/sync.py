@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import sqlite3
 from datetime import datetime, timezone
 
 from .config import Settings
@@ -56,6 +57,18 @@ class HistorySynchronizer:
         }
         if duplicate_filter['status'] != 'not_enabled':
             result['duplicate_filter'] = duplicate_filter
+        # Optional materialization is installed by the finite historical backfill.
+        # A normalization failure never rolls back acquired originals/filter flags.
+        # It remains pending and normalized reads fail until a successful drain.
+        if ranges:
+            from .message_search_store_v1 import drain as drain_normalization, enabled as normalization_enabled
+            try:
+                if await asyncio.to_thread(normalization_enabled, self.storage.database_path):
+                    normalization = await asyncio.to_thread(drain_normalization, self.storage.database_path,
+                                                           self.settings.channel_id, self.settings.default_channel)
+                    result['normalization'] = normalization
+            except (ValueError, OSError, RuntimeError, ImportError, sqlite3.Error) as error:
+                result['normalization'] = {'status': 'deferred', 'detail': str(error)}
         project = getattr(self.settings, 'project_root', None)
         if project is not None and duplicate_filter['status'] == 'idle' and duplicate_filter.get('processed_total', 0):
             from .gold_story_archive_index import refresh_if_present

@@ -170,6 +170,11 @@ class MessageStorage:
         from .message_filter_pipeline_v1 import enabled, drain as combined_drain
         with self._connect() as connection:
             combined = enabled(connection)
+            from .markettwits_filter_pipeline_v1 import CHANNEL, installed
+            content_only = combined and channel_id == CHANNEL and installed(connection)
+        if content_only:
+            from .markettwits_filter_pipeline_v1 import drain as content_drain
+            return content_drain(self.database_path)
         if combined:
             return combined_drain(self.database_path, channel_id)
         return drain(self.database_path, channel_id)

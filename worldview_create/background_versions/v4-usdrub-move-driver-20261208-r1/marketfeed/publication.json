@@ -1,0 +1,45 @@
+{
+  "schema": "asset-background-publication-v1",
+  "status": "complete",
+  "revision": "v4-usdrub-move-driver-20261208-r1",
+  "instrument": "USDRUB",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "published_at_utc": "2026-12-08T20:24:14.879173Z",
+  "scope": {
+    "start_utc": "2023-01-01T00:00:00Z",
+    "end_exclusive_utc": "2026-12-08T13:35:08.000001Z",
+    "cutoff_exclusive_utc": "2026-12-08T13:35:08.000001Z"
+  },
+  "observed_through_exclusive_utc": "2026-12-08T13:35:08.000001Z",
+  "coverage_note": "Frozen locally cached candidate inventory. Upstream history may be incomplete.",
+  "run_id": "usdrub_v6_move_driver_20261208_v1",
+  "pipeline_version": "usdrub-move-driver-v6-universal-runner-v1.4",
+  "summary": {
+    "path": "worldview_create/background_versions/v4-usdrub-move-driver-20261208-r1/marketfeed/summary.json",
+    "sha256": "323f9be597e9b0f92e15714c11cd4ff0ad18f4939a4451ac8c31ed4213908230"
+  },
+  "decisions": {
+    "path": "worldview_create/background_versions/v4-usdrub-move-driver-20261208-r1/marketfeed/decisions.jsonl",
+    "sha256": "6d10d8656566df38fc96adc852487ea62f04e09119e45bb4c4a95b5e3e14522d"
+  },
+  "message_filter": {
+    "loader_version": "filtered-message-loader-v1",
+    "policy_hash": "7de3167ce371496640e9ab9362bd822263fb6de45ec4c4a9f0fb3f410a19f49d",
+    "build_id": "marketfeed_from20230101_reconciliation_20261202_v1",
+    "digest_version": "marketfeed-digest-v2-structure",
+    "deduplication_enabled": true,
+    "threshold_percent": 80.0,
+    "window_minutes": 120
+  },
+  "lineage": {
+    "recalculation": {
+      "path": "research/background_selection/si/usdrub_v6_move_driver_20261208_v1/summary.json",
+      "sha256": "a5f1b66c6d429fd2318ed85427957f8c2046218f4b241be476948c582f1e1ab7"
+    },
+    "source_review": {
+      "path": "research/background_selection/si/usdrub_v6_move_driver_20261208_v1/source_review_overrides.json",
+      "sha256": "9b5c34b358c0d478139a8bd2e5694ed11ddedab97266152b24f275d569a624d4"
+    }
+  }
+}

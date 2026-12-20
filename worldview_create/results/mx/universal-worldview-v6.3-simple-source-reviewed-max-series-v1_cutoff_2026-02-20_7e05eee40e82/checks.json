@@ -1,0 +1,272 @@
+{
+  "schema_valid": true,
+  "worldview_sha256": "27bf344080c39410dead93ddda18660c0c1b1f6bd8a981f4a4d71455ba4d3b00",
+  "projection": "simple-worldview-projection-v1; explicit supported-role subset and reviewed additions",
+  "canonical_keyword_controls": 42,
+  "new_controls": [
+    {
+      "id": "russian_equity_phrase",
+      "text": "Российский рынок акций растет.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "russian_equity_tags",
+      "text": "#акции #россия Рынок реагирует на новую информацию.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "english_equity_alias",
+      "text": "Russian stocks react to new information.",
+      "expected_candidate": true,
+      "actual_topics": [],
+      "candidate": true,
+      "passed": true
+    },
+    {
+      "id": "bond_index_wrong_asset",
+      "text": "Индекс Мосбиржи государственных облигаций снижается.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "palm_wrong_sense",
+      "text": "Crude palm oil futures rise.",
+      "expected_candidate": false,
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "foreign_cbr",
+      "text": "ЦБ Бразилии снизил ставку.",
+      "forbidden_topics": [
+        "cbr-rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    },
+    {
+      "id": "fed_not_cbr",
+      "text": "Federal Reserve cuts rates.",
+      "forbidden_topics": [
+        "cbr-rates"
+      ],
+      "actual_topics": [],
+      "candidate": false,
+      "passed": true
+    }
+  ],
+  "calibration_originals_retrieved": 13,
+  "all_selected_originals": [
+    {
+      "source_id": 109670,
+      "origin_source_id": "markettwits:339580",
+      "source_text_sha256": "6d42232e21d9fe4835fc558fb6023102646df7daa697daf8601349c5de376fec",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 110251,
+      "origin_source_id": "markettwits:340225",
+      "source_text_sha256": "71a19d04343aee273452c2930a874932e2b488196e01c60d06d262b33bbc84fc",
+      "candidate": true,
+      "topic_ids": [
+        "cbr-rates"
+      ]
+    },
+    {
+      "source_id": 110671,
+      "origin_source_id": "markettwits:340682",
+      "source_text_sha256": "e71ea316e829c4d6cf7de73dd9abcae603c5c7597e9f0b850052df7429255ccb",
+      "candidate": true,
+      "topic_ids": [
+        "us-sanctions"
+      ]
+    },
+    {
+      "source_id": 112318,
+      "origin_source_id": "markettwits:342490",
+      "source_text_sha256": "6001e487b22bb1a3e418ae066638381bef79286dbcff3657dd89dee55243f032",
+      "candidate": true,
+      "topic_ids": [
+        "oil-ruble-terms"
+      ]
+    },
+    {
+      "source_id": 113184,
+      "origin_source_id": "markettwits:343469",
+      "source_text_sha256": "0e33322663d6554c50a21bc1bc82f6e843212faae8e5b09b3ad43a36cde0d0c9",
+      "candidate": true,
+      "topic_ids": [
+        "flows-supply"
+      ]
+    },
+    {
+      "source_id": 113897,
+      "origin_source_id": "markettwits:344240",
+      "source_text_sha256": "1086ced8e67a23d3fa1f3554ba5520e07d186fe14aec55206686acdcf99cfe12",
+      "candidate": true,
+      "topic_ids": [
+        "peace-sentiment"
+      ]
+    },
+    {
+      "source_id": 114949,
+      "origin_source_id": "markettwits:345414",
+      "source_text_sha256": "2519415ced97c7104f45e0be51362e9e0daacfcbaee0be53b58917c3b35aa5fa",
+      "candidate": true,
+      "topic_ids": [
+        "us-sanctions"
+      ]
+    },
+    {
+      "source_id": 115313,
+      "origin_source_id": "markettwits:345808",
+      "source_text_sha256": "d70edf17f79ded8c67635d8b50e4f678536ccabffd50b0b3f2955478524ff8cd",
+      "candidate": true,
+      "topic_ids": [
+        "us-sanctions"
+      ]
+    },
+    {
+      "source_id": 115781,
+      "origin_source_id": "markettwits:346328",
+      "source_text_sha256": "d42bce3791c90769fbe9a5c156b5274a06b72e7f3323391310e18750de0b78c6",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 116442,
+      "origin_source_id": "markettwits:347058",
+      "source_text_sha256": "975ae2e69455acd8845b89956cf7f85f4c3d17270984fad6e298546cae66116c",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 118248,
+      "origin_source_id": "markettwits:349071",
+      "source_text_sha256": "5af28ad84f6b4625547138d4a1c1cd5bbbe41840d2fabdcf434f7af994082ee6",
+      "candidate": true,
+      "topic_ids": [
+        "peace-sentiment"
+      ]
+    },
+    {
+      "source_id": 119204,
+      "origin_source_id": "markettwits:350109",
+      "source_text_sha256": "575030ed2bab4848a1ce07eb63f87a040ccdee05051f084acbf637b09e8844af",
+      "candidate": true,
+      "topic_ids": [
+        "peace-sentiment"
+      ]
+    },
+    {
+      "source_id": 119247,
+      "origin_source_id": "markettwits:350152",
+      "source_text_sha256": "5b0046ab310629ae7e3ec20710c6b2fd581632e898c21acec6d2c7e101ac7185",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 119992,
+      "origin_source_id": "markettwits:350963",
+      "source_text_sha256": "aac72f7c7f59c180039d18c71333f8c5bb465d04769b11c14ca7f641db377a9f",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 120023,
+      "origin_source_id": "markettwits:350997",
+      "source_text_sha256": "9b8ac389cd04f764e0435329136f9aaa9285c6d0e95643df6a6736c018e90142",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 120316,
+      "origin_source_id": "markettwits:351318",
+      "source_text_sha256": "feabc0a759ba69b7d1419efc780cfaf7694e52ba6a1abeb5cec4d05df1461cba",
+      "candidate": true,
+      "topic_ids": [
+        "cbr-rates"
+      ]
+    },
+    {
+      "source_id": 121610,
+      "origin_source_id": "markettwits:352735",
+      "source_text_sha256": "4cc412409ceddc6a32878114ea5acaab79967196133c7de1534f5583edb9d58b",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 121912,
+      "origin_source_id": "markettwits:353083",
+      "source_text_sha256": "9af597ab4ba6077278ff6b13bc3de6b41c4ac1192d3653c4d1d0aeb95f676f62",
+      "candidate": true,
+      "topic_ids": [
+        "peace-sentiment",
+        "cbr-rates"
+      ]
+    },
+    {
+      "source_id": 122448,
+      "origin_source_id": "markettwits:353686",
+      "source_text_sha256": "cc514ae95dcf5ce96239c404612342e769afbe3a5656083859daa06c7c1efeac",
+      "candidate": true,
+      "topic_ids": [
+        "us-sanctions",
+        "oil-ruble-terms"
+      ]
+    },
+    {
+      "source_id": 122725,
+      "origin_source_id": "markettwits:353995",
+      "source_text_sha256": "e45a57c39bf5083433b67287249aa28f76aed0a61f83329fb0c70b2087bba5fd",
+      "candidate": true,
+      "topic_ids": [
+        "us-sanctions"
+      ]
+    },
+    {
+      "source_id": 123471,
+      "origin_source_id": "markettwits:354798",
+      "source_text_sha256": "1bd3eef634dc370db069f09292702d643a7ddff8cdede776b0babc888b231140",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 124514,
+      "origin_source_id": "markettwits:355923",
+      "source_text_sha256": "1b704fd74fe1826fe3b3475d8b949747583e96d417daa27ec8f2b38d4be318a7",
+      "candidate": true,
+      "topic_ids": []
+    },
+    {
+      "source_id": 124802,
+      "origin_source_id": "markettwits:356237",
+      "source_text_sha256": "e62857633c63ffdc1f33801eb463571ef3afb1abd347fda342a5b3a5f97ed23c",
+      "candidate": true,
+      "topic_ids": [
+        "peace-sentiment"
+      ]
+    },
+    {
+      "source_id": 126543,
+      "origin_source_id": "markettwits:358174",
+      "source_text_sha256": "01abb8b9bc56d6039c97c8d7170b4f5bdf1b005cf6d4c274002749469a6d1cde",
+      "candidate": true,
+      "topic_ids": []
+    }
+  ],
+  "candidate_packet_count": 24,
+  "source_window_validated_by_registration": true,
+  "limits": "Targeted development controls and local full-source review; not population precision, recall or independent validation."
+}

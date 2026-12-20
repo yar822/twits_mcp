@@ -1,0 +1,26 @@
+{
+  "version": "worldview-shared-settings-template-v2-bilingual",
+  "effective_settings": {
+    "backend": "zcode_cli",
+    "model": "GLM-5.3",
+    "reasoning": "max",
+    "lookback_calendar_months": 6,
+    "max_output_tokens": 128000,
+    "input_layout": "numeric_evidence_id_channel_fulltext_v3",
+    "evidence_decisions": [
+      "include",
+      "uncertain"
+    ],
+    "provider_slug": "zcode-cli",
+    "provider_response_name": "Z.ai via ZCode CLI",
+    "timeout_seconds": 1200,
+    "max_connect_attempts": 3,
+    "normal_interval_ms": 1000,
+    "transport_recovery_delay_seconds": 10,
+    "transport_cycle_wait_seconds": 600,
+    "transport_no_progress_seconds": 3600,
+    "max_transport_recoveries": 3
+  },
+  "materialization": "Explicit per-asset defaults; no runtime global or Gold fallback",
+  "admission": "Existing shared Relay; no separate asset capacity"
+}

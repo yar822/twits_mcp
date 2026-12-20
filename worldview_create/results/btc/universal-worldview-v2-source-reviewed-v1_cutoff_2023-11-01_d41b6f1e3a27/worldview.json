@@ -1,0 +1,981 @@
+{
+  "version": "universal-worldview-v2-source-reviewed-v1",
+  "prompt_version": "universal-worldview-v2",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "btc",
+  "instrument": "BTCUSD",
+  "start_inclusive_utc": "2023-05-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2023-11-01T00:00:00Z",
+  "available_at_utc": "2026-12-03T16:47:55.493795+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.0-universal-profile",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "a8cd1356c0e5fdb6d2cc756e9fe6058f05cc2a4652a73bf3af4c9f4a23af46ee",
+  "grouping_review": {
+    "audit_sha256": "809dc3b80872d5a380f54e7634fa64ef3d6394624b01463860ab89fbf7719d75",
+    "review_sha256": "ab20842e350ee7c341ad330697b27af1fdcc8c658653801d6734d5dffb479c51"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\btc\\btc_universal_v2_glm_max_series_20261203_v1\\runs\\2023-11-01",
+    "protocol_sha256": "969ebebe13a89066f17590cca21db7ab27ee78c2d5dcf2596936472a26c4bc0e",
+    "raw_refinement_sha256": "a7611c0b2f71ca51bb51f09b0fc26456d794ffe4bebd716c0a05d6c7fdd65c12",
+    "raw_audit_sha256": "fca80ac8f7da21936c41a797a3992589d9dcda9acdaec1f2f72e219905c531ab",
+    "refinement_subdirectory": "clean_scope_v1",
+    "review_spec_sha256": "e2422ab76b5718a4b51179823b1f28d25ffb78ceaa72d91c035c81a804873e30",
+    "acceptance_component": "universal-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "76e32f95ddde19ff6c113c823c7ea5c5197a0faa296447457feee3fd2a4ab234",
+    "source_identity_map_sha256": "3aef50e7bbff2bee7f089cd7be63a69b44f74b4733e9a3c7b1e72aa5e92c571a"
+  },
+  "result": {
+    "summary": "BTCUSD responses center on spot-ETF expectations (Fidelity +1.7%; Grayscale nearly +6%), SEC venue suits (Binance over 5% down; Coinbase as much as 1.5% down), a false-approval price jump, liquidation amplification and a joint yield backdrop. Reversal sizes and several causal contributions remain unmeasured. Purchases, disposals, venue operations and sovereign proposals lack attributed responses.",
+    "topics": [
+      {
+        "id": "us-spot-btc-etf-approval-expectations",
+        "name": "US spot Bitcoin ETF approval expectations",
+        "scope": "BTCUSD spot; changes in the expected probability of a US-listed spot Bitcoin ETF, including filings, court rulings, procedural delays, negative signals and approval-expectation reports.",
+        "subtopics": [
+          "asset-manager filings, refiles and acceptance for review (BlackRock, Fidelity, Invesco, WisdomTree, Franklin Templeton, Hashdex, others)",
+          "court rulings and SEC non-appeal (Grayscale)",
+          "SEC procedural delays, extensions and adequacy commentary",
+          "approval-expectation reports, insider forecasts, prep steps and DTCC listing signals",
+          "inflow, open-interest and proxy-equity context (benchmark boundaries apply)"
+        ],
+        "mechanism": "Asset-manager filings (BlackRock, Fidelity, Invesco, WisdomTree, Franklin Templeton, Hashdex, others), the Grayscale court win forcing SEC reconsideration, and approval-expectation reports raise the perceived probability of a first US-listed spot Bitcoin ETF. Expected brokerage access and anticipated institutional inflows add BTC demand, lifting BTCUSD. Opposing path: SEC delays, 'inadequate filings' commentary or rejection lower expected approval odds and can unwind positioning — observed delays, the no-appeal report and adequacy commentary carried no separately reported price moves, so the downside is inferred. Expectations may be partly priced in, capping gains, though watchers judged approval not fully priced in after the false-report jump. A spot ETF could reallocate existing exposure (for example from GBTC) rather than add net demand. Inflows, open-interest and proxy-equity moves are context, not BTCUSD returns. Reaction strength: predominantly positive and rapid — up 1.7% on Fidelity ETF news (last mark), nearly 6% as Grayscale-ruling news was digested (reported mark, not an isolated ruling return), a climb to $28K on speculation, a 17-month high and rally to about $35K on optimism (attribution partly shared with positioning and yields); delay and negative-signal responses unreported.",
+        "positive_change": {
+          "scenario": "Credible filing, court victory or approval-expectation report raises perceived approval odds",
+          "effect": "anticipated ETF-enabled demand lifts BTCUSD",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "SEC delay, rejection signal or 'inadequate filings' commentary lowers approval odds, or expectations are already priced in",
+          "effect": "expectations unwind pressures BTCUSD lower",
+          "basis": "inferred"
+        },
+        "business_as_usual": "A growing applicant queue with rolling decision deadlines keeps expectations live; quiet stretches imply neither channel inactivity nor full pricing.",
+        "ambiguity": "Rally attribution shared with bond yields and market-maker positioning; inflows, open interest and proxy-equity moves are not BTC returns; GBTC reallocation could offset new demand; no observed response to delays or negative signals.",
+        "evidence_limits": "Headline-level attribution; sizes mixed (percentages, levels, flows); delay responses unreported; scattered headlines, not a continuous record.",
+        "observed_strength": [
+          {
+            "event": "Grayscale court win over SEC",
+            "reported_response": "BTC up nearly 6% Tuesday, extending gains; jumps after ruling",
+            "limits": "day/session framing; attribution explicit",
+            "evidence_ids": [
+              30422,
+              30405
+            ]
+          },
+          {
+            "event": "Fidelity spot ETF news",
+            "reported_response": "BTC rises, last up 1.7% at $30,801.00",
+            "limits": "last mark; filing is not approval",
+            "evidence_ids": [
+              17289
+            ]
+          },
+          {
+            "event": "Approval speculation and optimism",
+            "reported_response": "climbs to $28K; extends gains amid approval reports; 17-month high; optimism helped fuel rally to about $35K",
+            "limits": "levels, not percentages; attribution partly shared",
+            "evidence_ids": [
+              40301,
+              44799,
+              47456,
+              47574
+            ]
+          },
+          {
+            "event": "BlackRock spot ETF filing",
+            "reported_response": "no BTC price move reported; BTC open interest surged to pre-Terra levels",
+            "limits": "positioning response, not a return",
+            "evidence_ids": [
+              14594,
+              18292
+            ]
+          },
+          {
+            "event": "Delays, no-appeal report and 'inadequate filings' commentary",
+            "reported_response": "no price response reported",
+            "limits": "absence of reported move, not absence of effect; no-appeal per a person",
+            "evidence_ids": [
+              26939,
+              31329,
+              44357,
+              17879
+            ]
+          },
+          {
+            "event": "ETF-optimism flows and proxy equities",
+            "reported_response": "crypto product inflows at 15-month high; COIN +7.2%, MSTR +9%, RIOT +13.7%, MARA +13.6%",
+            "limits": "flows and proxy equities, not BTCUSD returns",
+            "evidence_ids": [
+              49282,
+              47410
+            ]
+          },
+          {
+            "event": "GBTC reallocation view",
+            "reported_response": "spot products could spur re-allocation of billions of dollars from GBTC",
+            "limits": "hypothetical; not an observed response",
+            "evidence_ids": [
+              18788
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "spot bitcoin etf",
+              "bitcoin etf",
+              "btc etf",
+              "bitcoin etfs",
+              "spot btc etf",
+              "bitcoin exchange-traded fund",
+              "btc exchange-traded fund",
+              "bitcoin trust",
+              "ishares bitcoin trust",
+              "spot bitcoin fund",
+              "spot bitcoin product"
+            ]
+          ],
+          [
+            [
+              "etf",
+              "etfs",
+              "exchange-traded fund",
+              "etf approval",
+              "etf filing",
+              "etf filings",
+              "etf application",
+              "etf applications",
+              "etf decision",
+              "etf delay",
+              "etf delays",
+              "etf ruling",
+              "etf optimism",
+              "etf race",
+              "etf news",
+              "etf report",
+              "etf inflows",
+              "etf outflows",
+              "etf flows",
+              "etf conversion",
+              "etf launch",
+              "etf listing",
+              "etf ticker",
+              "etf refile",
+              "etf refiling",
+              "net inflows",
+              "net outflows",
+              "fund inflows",
+              "fund outflows",
+              "crypto product inflows",
+              "crypto product outflows"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto"
+            ]
+          ],
+          [
+            [
+              "grayscale",
+              "gray scale",
+              "hashdex",
+              "bitwise",
+              "vaneck",
+              "franklin templeton",
+              "ark invest",
+              "21shares",
+              "valkyrie",
+              "surveillance-sharing",
+              "ishares bitcoin",
+              "blackrock bitcoin",
+              "fidelity bitcoin",
+              "invesco bitcoin",
+              "wisdomtree bitcoin",
+              "dtcc",
+              "ibtc"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "etf",
+              "etfs"
+            ]
+          ],
+          [
+            [
+              "биткоин-etf",
+              "etf на биткоин",
+              "биткоин-этф",
+              "спотовый биткоин-etf",
+              "спотовый etf на биткоин",
+              "фонд на биткоин",
+              "грэйскейл"
+            ]
+          ],
+          [
+            [
+              "etf",
+              "этф",
+              "фонд"
+            ],
+            [
+              "биткоин",
+              "bitcoin",
+              "btc",
+              "крипто"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          30422,
+          17289,
+          47574
+        ]
+      },
+      {
+        "id": "false-etf-approval-report-whipsaw",
+        "name": "False or unconfirmed ETF approval reports",
+        "scope": "BTCUSD spot; false or unconfirmed US spot-ETF approval and listing reports, and their refutation.",
+        "subtopics": [
+          "false SEC approval report",
+          "refutation and reversal",
+          "liquidation amplification of the spike",
+          "unconfirmed DTCC listing-status changes",
+          "post-episode interpretation of un-priced sensitivity"
+        ],
+        "mechanism": "A report claiming spot-ETF approval can reprice expected access before verification. One false iShares report explicitly triggered a BTC jump to about $30K and a $100M liquidation wave; the initial expectation leg overlaps the ETF card, not an independent price confirmation. Another report used $65M pump-and-dump wording without identifying a BTC return or measuring a completed reversal. Refutation could unwind expectations (inferred); supplied texts do not establish the completed round-trip size, net effect or duration. Unconfirmed DTCC ticker appearance/removal had no attributed price response. Genuine approval could support if unexpected, while prior optimism could mute it (inferred competing paths). Reaction strength: reported jump, percentage unreported; reversal power and persistence unestablished; $100M liquidations are a tally, not a return.",
+        "positive_change": {
+          "scenario": "False or unconfirmed approval report is believed",
+          "effect": "Reported BTCUSD jump, accompanied by a liquidation wave whose side was unspecified",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "An approval claim is refuted or a rejection claim is believed",
+          "effect": "Could unwind favorable expectations and pressure BTCUSD; reversal size and duration unestablished",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Approval probability continues to be revised as information arrives; the supplied report does not establish a durable or zero net price effect.",
+        "ambiguity": "Same expectations channel as genuine ETF news; dollar figures are liquidation tallies; one episode with related headlines, not independent returns.",
+        "evidence_limits": "Single false-report episode; percentages unreported; dollar figures are tallies; DTCC changes unattributed.",
+        "observed_strength": [
+          {
+            "event": "False iShares spot ETF approval report",
+            "reported_response": "BTC price jump to $30K and a $100M wave of liquidations",
+            "limits": "level move; liquidation dollars are a tally; report later identified as fake",
+            "evidence_ids": [
+              44828,
+              44802
+            ]
+          },
+          {
+            "event": "Refutation of fake approval",
+            "reported_response": "BTC pumped and dumped $65M on fake news; BlackRock's spot ETF not approved",
+            "limits": "dollar wording; no percentage; not a verified $65M price change",
+            "evidence_ids": [
+              44844
+            ]
+          },
+          {
+            "event": "Post-episode interpretation",
+            "reported_response": "reaction 'totally legit'; Monday jump shows ETF approval not fully priced in",
+            "limits": "commentary, not price data",
+            "evidence_ids": [
+              47520,
+              45408
+            ]
+          },
+          {
+            "event": "DTCC listing status changes (IBTC)",
+            "reported_response": "ticker appeared on DTCC site, then the listing disappeared; unconfirmed",
+            "limits": "no attributed price response",
+            "evidence_ids": [
+              47551,
+              47563,
+              47554
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "fake",
+              "falsified",
+              "false report",
+              "fake news",
+              "unconfirmed",
+              "not confirmed"
+            ],
+            [
+              "etf",
+              "etfs",
+              "exchange-traded fund",
+              "approval",
+              "approved",
+              "approves",
+              "listing",
+              "listed",
+              "dtcc",
+              "ibtc",
+              "blackrock",
+              "ishares",
+              "bitcoin",
+              "btc"
+            ]
+          ],
+          [
+            [
+              "appears on dtcc",
+              "appeared on dtcc",
+              "removed from dtcc",
+              "disappears from dtcc",
+              "no longer listed on the dtcc",
+              "dtcc website",
+              "dtcc listing",
+              "listing disappeared",
+              "ticker ibtc",
+              "added to dtcc",
+              "listed on the dtcc",
+              "delisted from dtcc"
+            ]
+          ],
+          [
+            [
+              "pumped and dumped",
+              "pump and dump",
+              "not fully priced in",
+              "totally legit",
+              "refuted",
+              "debunked",
+              "retracted",
+              "denied the report",
+              "not been approved",
+              "has not been approved"
+            ],
+            [
+              "etf",
+              "etfs",
+              "bitcoin",
+              "btc",
+              "crypto",
+              "approval",
+              "approved"
+            ]
+          ],
+          [
+            [
+              "фейк",
+              "ложная новость",
+              "фейковая новость",
+              "опровергнуто",
+              "не был одобрен",
+              "не одобрен"
+            ],
+            [
+              "etf",
+              "этф",
+              "биткоин",
+              "bitcoin",
+              "крипто"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          44828,
+          44844,
+          45408
+        ]
+      },
+      {
+        "id": "sec-exchange-enforcement-selloff",
+        "name": "SEC enforcement against major exchanges",
+        "scope": "BTCUSD spot; US regulatory enforcement and legal action against major crypto trading venues.",
+        "subtopics": [
+          "SEC lawsuits against Binance and Coinbase",
+          "pre-suit delisting demand with BTC excluded",
+          "post-shock digestion and low volatility",
+          "venue-level premia (Binance US)"
+        ],
+        "mechanism": "SEC lawsuits against Binance and Coinbase raise perceived risk to US venue access, continuity and trading liquidity; risk-off selling hits BTC alongside other tokens. Filing-day pressure: down over 5% to a 10-week low on the Binance suit; down as much as 1.5% to $25,350 (lowest since mid-March) on the Coinbase suit, last down 0.5% at $25,610 — intraday and last marks, not additive. Afterward volatility fell to historic lows while markets digested the actions, and Ripple-ruling digestion left trading fairly muted — quiet, not inactive, states. The SEC's pre-suit demand that Coinbase halt trading in everything except Bitcoin distinguishes BTC within that request, rather than establishing a blanket exemption; BTC still fell, and no response was attributed to the disclosure. BTC and ETH premia on Binance US are venue basis, not USD spot moves. Reversal: favorable rulings, settlements or withdrawn actions would ease access risk (inferred; observed digestion stayed muted). Reaction strength: clearly negative on the two filing days, then muted; future strength may depend on perceived access and liquidity risk; no sensitivity curve is established.",
+        "positive_change": {
+          "scenario": "Enforcement eased by favorable ruling, settlement or withdrawn action",
+          "effect": "relief rally in BTCUSD",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "SEC lawsuit or charges against a major trading venue",
+          "effect": "risk-off selloff pressures BTCUSD down",
+          "basis": "supported"
+        },
+        "business_as_usual": "Ongoing litigation keeps venue-access risk elevated; compressed volatility during digestion is a quiet state, not a closed channel.",
+        "ambiguity": "Selloff shared across BTC and ETH; enforcement versus broad crypto weakness not separated; venue premia confound USD spot reading.",
+        "evidence_limits": "Two filing-day responses quantified; aftermath qualitative; no response attributed to the classification disclosure or venue premia.",
+        "observed_strength": [
+          {
+            "event": "SEC sues Binance",
+            "reported_response": "BTC, ETH take a beating; BTC down over 5% to a 10-week low",
+            "limits": "filing-day move; headline attribution",
+            "evidence_ids": [
+              11246,
+              11226
+            ]
+          },
+          {
+            "event": "SEC sues Coinbase",
+            "reported_response": "drops as much as 1.5% to $25,350, lowest since mid-March; last down 0.5% at $25,610; extends drop",
+            "limits": "intraday and last marks; not additive",
+            "evidence_ids": [
+              11494,
+              11481
+            ]
+          },
+          {
+            "event": "Aftermath digestion",
+            "reported_response": "volatility at historic lows digesting SEC actions; fairly muted digesting the Ripple ruling",
+            "limits": "quiet outcome, not inactivity",
+            "evidence_ids": [
+              12680,
+              21350
+            ]
+          },
+          {
+            "event": "SEC pre-suit delist demand (BTC excluded)",
+            "reported_response": "no price response attributed",
+            "limits": "disclosure context only",
+            "evidence_ids": [
+              24032,
+              24127
+            ]
+          },
+          {
+            "event": "Binance US dislocation",
+            "reported_response": "BTC and ETH trading at premiums on Binance US",
+            "limits": "venue basis, not a USD spot response",
+            "evidence_ids": [
+              2849
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "sec sues",
+              "sues binance",
+              "sues coinbase",
+              "binance lawsuit",
+              "coinbase lawsuit",
+              "sec lawsuit",
+              "sec lawsuits",
+              "sec files suit",
+              "sued by the sec",
+              "sec enforcement",
+              "enforcement action",
+              "sec charges",
+              "files lawsuit against",
+              "unsealed charges",
+              "doj charges",
+              "justice department charges"
+            ],
+            [
+              "binance",
+              "coinbase",
+              "kraken",
+              "crypto exchange",
+              "cryptocurrency exchange",
+              "crypto platform",
+              "trading platform",
+              "crypto firm",
+              "crypto company",
+              "digital asset exchange",
+              "digital-asset exchange",
+              "cryptocurrency trading"
+            ]
+          ],
+          [
+            [
+              "halt trading in everything except bitcoin",
+              "delist everything but bitcoin",
+              "all cryptocurrencies except bitcoin",
+              "all cryptocurrency except bitcoin",
+              "everything other than bitcoin is a security",
+              "stop the trade of all cryptocurrency except bitcoin",
+              "suspend non-bitcoin",
+              "non-bitcoin cryptoasset",
+              "except bitcoin are securities",
+              "told coinbase to delist",
+              "urged coinbase to suspend",
+              "asked coinbase to halt",
+              "delist every asset other than bitcoin"
+            ]
+          ],
+          [
+            [
+              "ripple ruling",
+              "ripple decision",
+              "xrp ruling",
+              "digests sec",
+              "digesting sec actions",
+              "digests latest sec actions",
+              "digests the ripple",
+              "volatility at historic lows",
+              "historic low volatility",
+              "fairly muted",
+              "trading remains muted",
+              "remains fairly muted",
+              "market digests"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "binance",
+              "coinbase",
+              "ripple",
+              "xrp",
+              "sec"
+            ]
+          ],
+          [
+            [
+              "trading at premiums",
+              "premiums on binance",
+              "premium on binance us",
+              "binance us premium",
+              "price premium",
+              "local premium",
+              "premia"
+            ],
+            [
+              "binance us",
+              "binance",
+              "crypto exchange",
+              "bitcoin",
+              "btc"
+            ]
+          ],
+          [
+            [
+              "sec подала иск",
+              "иск к binance",
+              "иск к coinbase",
+              "иск против binance",
+              "иск против coinbase",
+              "иск к криптобирже",
+              "иск к бирже",
+              "иск к криптовалютной бирже",
+              "иск sec",
+              "регулятор подал иск"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          11246,
+          11494,
+          12680
+        ]
+      },
+      {
+        "id": "leverage-liquidation-amplification",
+        "name": "Leverage, liquidations and dealer positioning amplification",
+        "scope": "BTCUSD spot; derivatives leverage, forced liquidations and dealer positioning amplifying moves initiated elsewhere.",
+        "subtopics": [
+          "open-interest build-up on catalysts",
+          "forced-liquidation waves",
+          "market-maker positioning in volatility spikes",
+          "borrowing and margin availability changes"
+        ],
+        "mechanism": "Rising open interest after a catalyst (the BlackRock filing took BTC open interest to pre-Terra levels; CME later saw record crypto-derivatives open interest) increases gross positioning; leverage concentration is not established by open interest alone. When price moves quickly, forced liquidations cascade and amplify the initiating move in either direction; market-maker positioning can also push price through levels during volatility spikes. Changes in borrowing or margin availability (ending BTC-backed borrowing; allowing margin or futures trading on BTC) alter the leverage base with no attributed price response this window. A liquidation tally is an amplifier: it does not identify the initiating cause or prove remaining forced supply. Reversal: easing forced flows could stabilize price (inferred); open-interest contraction alone does not quantify remaining amplification. Reaction strength: amplifying, attribution shared and unmeasured — market-maker positioning reported as helping push BTC past $35K (jointly with ETF optimism, no size); the false-report spike to about $30K carried roughly $100M of liquidations; over $500M was liquidated in a broader slide whose initiator was unidentified; return percentages unreported.",
+        "positive_change": {
+          "scenario": "Catalyst-driven rally with crowded shorts, thin liquidity or dealer positioning",
+          "effect": "amplified upward push, for example past $35K",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Sharp decline triggers a long-liquidation cascade",
+          "effect": "amplified downside",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Elevated open interest persists between events; record derivatives open interest implies neither unchanged prices nor dormant amplification.",
+        "ambiguity": "Amplifier versus initiator not separable from tallies; dealer-positioning versus ETF-optimism contributions to the $35K break unresolved.",
+        "evidence_limits": "No return percentages; tallies are flows; clearest attribution shared; liquidation initiators unidentified.",
+        "observed_strength": [
+          {
+            "event": "False-report spike",
+            "reported_response": "jump to $30K with roughly $100M liquidation wave",
+            "limits": "shared episode; tally, not a return",
+            "evidence_ids": [
+              44828
+            ]
+          },
+          {
+            "event": "Broad crypto slide",
+            "reported_response": "BTC liquidations top $500M amid $1B crypto decimation",
+            "limits": "tally; initiating cause not identified",
+            "evidence_ids": [
+              28209
+            ]
+          },
+          {
+            "event": "Volatility spike at $35K",
+            "reported_response": "market-maker positioning helped push BTC past $35K",
+            "limits": "attribution shared with ETF optimism; no size",
+            "evidence_ids": [
+              47791
+            ]
+          },
+          {
+            "event": "Open-interest build",
+            "reported_response": "BTC open interest surged to pre-Terra levels after the BlackRock filing; CME record crypto-derivatives open interest",
+            "limits": "positioning, not price responses",
+            "evidence_ids": [
+              18292,
+              47578
+            ]
+          },
+          {
+            "event": "Leverage access changes",
+            "reported_response": "no attributed price response: Coinbase ends BTC borrowing; CFTC allows Cboe margin on BTC futures; Coinbase approved for BTC futures",
+            "limits": "leverage-base changes only",
+            "evidence_ids": [
+              1256,
+              11382,
+              27559
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "bitcoin liquidations",
+              "btc liquidations",
+              "crypto liquidations",
+              "liquidation wave",
+              "wave of liquidations",
+              "forced liquidations",
+              "long liquidations",
+              "short liquidations",
+              "liquidation cascade",
+              "liquidations top",
+              "liquidations surge",
+              "liquidations hit"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "cryptocurrency",
+              "futures",
+              "perpetuals"
+            ]
+          ],
+          [
+            [
+              "market maker positioning",
+              "market makers",
+              "dealer positioning",
+              "open interest",
+              "open-interest",
+              "record open interest",
+              "open interest surges",
+              "oi surges",
+              "leveraged",
+              "leverage build",
+              "crowded shorts",
+              "short squeeze",
+              "deleveraging"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "cryptocurrency",
+              "futures",
+              "perpetuals",
+              "derivatives"
+            ]
+          ],
+          [
+            [
+              "margin requirements",
+              "raises margin",
+              "margin hike",
+              "higher margin",
+              "margin increase",
+              "margin change",
+              "futures margin",
+              "bitcoin futures margin",
+              "margin on bitcoin",
+              "margin on bitcoin futures",
+              "bitcoin margin",
+              "maintenance margin",
+              "initial margin",
+              "margin call",
+              "margin trading",
+              "margin availability",
+              "borrowing against bitcoin",
+              "btc borrowing",
+              "bitcoin-backed loan",
+              "ends bitcoin borrowing",
+              "stops bitcoin borrowing",
+              "approved for bitcoin futures",
+              "bitcoin futures trading",
+              "btc futures trading"
+            ],
+            [
+              "bitcoin",
+              "btc",
+              "crypto",
+              "futures"
+            ]
+          ],
+          [
+            [
+              "ликвидации биткоина",
+              "ликвидации btc",
+              "ликвидации на крипторынке",
+              "волна ликвидаций",
+              "открытый интерес",
+              "маркет-мейкеры",
+              "маркетмейкеры",
+              "кредитное плечо",
+              "маржа по фьючерсам"
+            ],
+            [
+              "биткоин",
+              "bitcoin",
+              "btc",
+              "крипто",
+              "фьючерс"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          44828,
+          47791,
+          28209
+        ]
+      },
+      {
+        "id": "macro-rates-risk-appetite-backdrop",
+        "name": "US macro rates and risk-appetite backdrop",
+        "scope": "BTCUSD spot; US yields, macro data and fiscal events as coincident risk-appetite conditions.",
+        "subtopics": [
+          "bond-yield backdrop spurring BTC FOMO (shared with ETF optimism)",
+          "quiet digestion of jobs report and debt-ceiling deal"
+        ],
+        "mechanism": "US macro conditions can shift financing costs and risk appetite for BTC (economic transmission inferred): a supportive yields backdrop can spur buying enthusiasm, while hawkish surprises could pressure it. A headline supplies joint attribution: 'ETF optimism and bond yields spur BTC FOMO' during the rally toward $35K — yields' contribution shared, direction of the yield move unspecified — and BTC holding about $27K while the market digested the May jobs report and a debt-ceiling deal, a quiet rather than inactive transmission. Neither equity-beta nor haven behavior is assumed; the sign must come from evidence. Reversal: yield spikes or hawkish data could reverse a supportive contribution (inferred). Reaction strength: unmeasured; macro never appears as the sole attributed driver in this window, only jointly or as quietly digested context.",
+        "positive_change": {
+          "scenario": "Supportive yields or macro backdrop spurs BTC buying enthusiasm",
+          "effect": "upward pressure alongside other catalysts",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Hawkish macro surprise or yield spike raises opportunity cost",
+          "effect": "downward pressure on BTCUSD",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Macro releases keep arriving; BTC holding $27K around them is a quiet outcome, not a closed channel.",
+        "ambiguity": "Macro is never the sole attributed driver; yields appear only jointly with ETF optimism; yield direction unspecified; steady-price digestion.",
+        "evidence_limits": "Two observations: one shared attribution, one quiet; no sizes; yield direction unspecified.",
+        "observed_strength": [
+          {
+            "event": "Rally toward $35K",
+            "reported_response": "ETF optimism and bond yields spur BTC FOMO",
+            "limits": "shared attribution; no size; yield direction unspecified",
+            "evidence_ids": [
+              47538
+            ]
+          },
+          {
+            "event": "May jobs report and debt-ceiling deal",
+            "reported_response": "BTC holds on to $27K while market digests",
+            "limits": "quiet level; no directional response",
+            "evidence_ids": [
+              10750
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "fed cuts interest rates",
+              "fed raises interest rates",
+              "fed hikes",
+              "fed cuts rates",
+              "interest rates",
+              "rate cut",
+              "rate hike",
+              "rate decision",
+              "rate decisions",
+              "fed decision",
+              "fomc",
+              "basis points",
+              "policy rate",
+              "fed expects",
+              "rates to remain",
+              "remain high",
+              "higher for longer",
+              "rates remain",
+              "forward guidance",
+              "rate path",
+              "monetary policy",
+              "central bank",
+              "fed chair",
+              "fed official"
+            ]
+          ],
+          [
+            [
+              "jobs report",
+              "nonfarm payrolls",
+              "payrolls",
+              "employment report",
+              "jobless claims",
+              "cpi",
+              "inflation data",
+              "inflation report",
+              "inflation",
+              "ppi",
+              "gdp",
+              "debt ceiling",
+              "debt-ceiling deal",
+              "government shutdown",
+              "treasury yields",
+              "bond yields",
+              "yields",
+              "dollar index",
+              "dxy",
+              "risk appetite",
+              "risk-on",
+              "risk-off",
+              "recession",
+              "soft landing",
+              "macro"
+            ]
+          ],
+          [
+            [
+              "доходности",
+              "доходность облигаций",
+              "отчёт по занятости",
+              "отчет по занятости",
+              "данные по занятости",
+              "безработица",
+              "инфляция",
+              "cpi",
+              "ppi",
+              "потолок госдолга",
+              "потолок государственного долга",
+              "ставка фрс",
+              "ставки фрс",
+              "ключевая ставка",
+              "процентная ставка",
+              "повышение ставки",
+              "снижение ставки",
+              "фрс",
+              "фомк",
+              "индекс доллара",
+              "аппетит к риску",
+              "макро"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          47538,
+          10750
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Corporate and retail accumulation (Tether profit-allocation plan, MicroStrategy purchases, Cash App customer turnover) reported without attributed BTCUSD responses; turnover is not net buying.",
+      "Disposals and overhangs (SpaceX sale report, FTX recovered assets, Celsius plan distributions, miner selling, FBI sale warning, hack-linked BTC, Mt. Gox-related charges) lack attributed price responses; transfers, plans, warnings and charges are not verified disposals.",
+      "Exchange and network operations (BTC withdrawal suspension and resumption, Lightning adoption, custodial outages) unattributed in window; congestion evidence is not insolvency.",
+      "Product and market-structure items (leveraged ETFs, ratio futures, custody decisions, staking, ordinals and NFT features, non-US filings, turnover data, pre-launch trading support) without attributed responses.",
+      "Sovereign, political and legislative measures (payment and reserve proposals, state treasury bills, licensing, court recognition, mining tax and ban, ATM KYC bill, seizure-custody plans) unattributed; proposals are not completed acquisitions.",
+      "Downside responses to ETF delays, adequacy commentary or rejection unobserved; reported delays and negative signals carried no price moves.",
+      "Macro transmission evidenced only coincidentally (shared with ETF optimism; steady-$27K digestion); no macro-only attributed move; direction of the yield change unspecified.",
+      "No attributed response to DTCC listing-status changes or to the pre-suit BTC-only delisting demand; retained as context.",
+      "Corporate-treasury BTC sale or debt-repayment disposal events carry no attributed response in this window, so no retrieval topic covers them; recorded as a gap rather than an invented card."
+    ]
+  },
+  "retrieval_config": {
+    "version": "btc-worldview-retrieval-v1",
+    "asset": "btc",
+    "direct_asset_retrieval": {
+      "version": "btc-direct-mention-v1",
+      "asset": "btc",
+      "scope": "Candidate admission after shared message eligibility. OR with model-retained topic matches; deduplicate by exact original identity. Fallback-only candidates retain empty topic IDs. A match establishes neither an economic mechanism nor importance. Ambiguous BTC acronyms, other-token news and backward-looking recaps still require semantic assessment.",
+      "keyword_rules": [
+        [
+          [
+            "bitcoin",
+            "btc",
+            "xbt",
+            "btcusd",
+            "btc/usd",
+            "btc-usd",
+            "btcusdt",
+            "btc/usdt",
+            "btc-usdt",
+            "xbtusd",
+            "xbt/usd",
+            "xbt-usd",
+            "xbtusdt",
+            "₿",
+            "биткоин",
+            "биткойн",
+            "$ibit",
+            "$gbtc",
+            "$fbtc",
+            "$arkb",
+            "$btcw",
+            "$btco",
+            "биткоина",
+            "биткоину",
+            "биткоином",
+            "биткоине",
+            "биткоины",
+            "биткоинов",
+            "биткоинам",
+            "биткоинами",
+            "биткоинах",
+            "биткоиновый",
+            "биткоинового",
+            "биткоиновые",
+            "биткоиновых",
+            "биткойна",
+            "биткойну",
+            "биткойном",
+            "биткойне",
+            "биткойны",
+            "биткойнов",
+            "биткойнам",
+            "биткойнами",
+            "биткойнах",
+            "биткойновый",
+            "биткойнового",
+            "биткойновые",
+            "биткойновых"
+          ]
+        ],
+        [
+          [
+            "crypto market",
+            "crypto-market",
+            "cryptocurrency market",
+            "cryptocurrency-market",
+            "крипторын",
+            "криптовалютный рынок",
+            "криптовалютного рынка"
+          ]
+        ]
+      ]
+    },
+    "status": "Local construction/publication companion; no BTC headline judging workflow activated."
+  }
+}

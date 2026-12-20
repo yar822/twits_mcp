@@ -1,0 +1,309 @@
+{
+  "version": "usdrub-event-vocabulary-v1",
+  "schema_version": "shared-event-vocabulary-catalogue-v1",
+  "status": "source_bound_recommendations",
+  "matcher_version": "shared-typed-keyword-matcher-v2",
+  "normalizer_policy": "conservative-v3",
+  "purpose": "Retrieval recommendations only; no economic evidence, asset relevance, reaction strength or topic quota.",
+  "entries": [
+    {
+      "id": "russian_fx_flows",
+      "label": "Russian official and exporter FX flows",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Минфин",
+              "Минфин России",
+              "Банк России",
+              "ЦБ РФ",
+              "Russian finance ministry",
+              "Bank of Russia"
+            ],
+            [
+              "продажа валюты",
+              "продажи валюты",
+              "продажу валюты",
+              "покупка валюты",
+              "покупки валюты",
+              "валютные операции",
+              "бюджетное правило",
+              "FX sales",
+              "FX purchases",
+              "currency sales"
+            ]
+          ]
+        },
+        {
+          "include": [
+            [
+              "exporters",
+              "экспортеры",
+              "экспортёры",
+              "экспортеров",
+              "экспортёров"
+            ],
+            [
+              "FX sales",
+              "currency sales",
+              "выручка",
+              "выручки",
+              "продажи валюты",
+              "валютной выручки"
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "Банк России увеличит продажу валюты на внутреннем рынке",
+        "EXPORTERS INCREASE FX SALES TO SUPPORT THE RUBLE"
+      ],
+      "negative_examples": [
+        "Банк Японии сохранил ставку",
+        "Корпорация увеличила рублевую выручку"
+      ],
+      "guard": "Separate net and gross operations, announced and realized FX supply."
+    },
+    {
+      "id": "russian_monetary_policy",
+      "label": "Bank of Russia policy and funding",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Банк России",
+              "ЦБ РФ",
+              "Набиуллина",
+              "Bank of Russia",
+              "Russian central bank"
+            ],
+            [
+              "ставка",
+              "ставку",
+              "ставки",
+              "rate",
+              "rates",
+              "инфляция",
+              "inflation"
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "Банк России повысил ключевую ставку",
+        "BANK OF RUSSIA HOLDS RATES"
+      ],
+      "negative_examples": [
+        "Банк Японии повысил ставку",
+        "THE FED CUTS RATES"
+      ],
+      "guard": "Require Bank of Russia actor and retain conditional FX linkage."
+    },
+    {
+      "id": "russian_settlement_controls",
+      "label": "Russian FX settlement and trading access",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Россия",
+              "России",
+              "российский",
+              "рубль",
+              "рубля",
+              "Мосбиржа",
+              "российских",
+              "Russia",
+              "Russian",
+              "ruble",
+              "rouble"
+            ],
+            [
+              "санкции",
+              "санкций",
+              "платежи",
+              "платежей",
+              "валютные ограничения",
+              "репатриация",
+              "расчеты",
+              "расчёты",
+              "settlement",
+              "sanctions",
+              "capital controls",
+              "FX trading"
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "Санкции затруднили платежи российских импортеров",
+        "RUSSIAN FX TRADING CHANGES AFTER SANCTIONS"
+      ],
+      "negative_examples": [
+        "Бразилия повысила тарифы на коммунальные услуги",
+        "Компания выплатила дивиденды в рублях"
+      ],
+      "guard": "Sanctions can suppress FX demand and supply. Distinguish quote regime changes."
+    },
+    {
+      "id": "russian_import_export_demand",
+      "label": "Russian private FX supply and demand",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "рубль",
+              "рубля",
+              "Россия",
+              "России",
+              "российский",
+              "RUB",
+              "ruble",
+              "Russian"
+            ],
+            [
+              "импорт",
+              "импорта",
+              "экспорт",
+              "экспорта",
+              "налоги",
+              "налогов",
+              "currency demand",
+              "imports",
+              "exports",
+              "tax payments"
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "Снижение импорта поддержало рубль",
+        "RUSSIAN EXPORTS AND IMPORTS ALTER CURRENCY DEMAND"
+      ],
+      "negative_examples": [
+        "US IMPORTS RISE",
+        "Российская компания отчиталась о прибыли"
+      ],
+      "guard": "Reported trade or tax figures do not prove realized FX conversion."
+    },
+    {
+      "id": "russian_geopolitical_relief",
+      "label": "Russia-related risk repricing",
+      "keyword_rules": [
+        {
+          "include": [
+            [
+              "Россия",
+              "России",
+              "Russia",
+              "Russian",
+              "Путин",
+              "Putin",
+              "Украина",
+              "Ukraine"
+            ],
+            [
+              "peace talks",
+              "ceasefire",
+              "санкции",
+              "санкций",
+              "переговоры",
+              "переговоров",
+              "мирное соглашение",
+              "прекращение огня"
+            ]
+          ]
+        }
+      ],
+      "positive_examples": [
+        "RUSSIA PEACE TALKS RESUME",
+        "На фоне переговоров России рубль укрепился"
+      ],
+      "negative_examples": [
+        "IRAN CEASEFIRE ANNOUNCED",
+        "Курс доллара опубликован ЦБ"
+      ],
+      "guard": "Risk relief may also reopen import and capital demand."
+    }
+  ],
+  "parent": "shared-event-vocabulary-v2-draft",
+  "scope": "Shared event recognition vocabulary; not an asset topic roster, macro admission feed or price-response evidence.",
+  "asset_scoped_templates": [
+    {
+      "id": "official_reserve_transactions",
+      "vocabulary": [
+        "reserve diversification",
+        "official reserves",
+        "reserve purchases",
+        "reserve sales",
+        "central-bank accumulation",
+        "buying pause",
+        "gold reserves",
+        "Bitcoin reserve"
+      ],
+      "guard": "Official actor AND named reserve asset AND actual/proposed transaction state. Purchases, valuations, transfers and proposals stay distinct."
+    },
+    {
+      "id": "physical_market_supply_demand",
+      "vocabulary": [
+        "physical premium",
+        "discount",
+        "imports",
+        "exports",
+        "import quota",
+        "mine output",
+        "vault inventories",
+        "delivery squeeze",
+        "lease rate",
+        "supply normalization"
+      ],
+      "guard": "Asset/product and venue/region required. Gold bullion vocabulary must not be copied to BTC as physical demand."
+    },
+    {
+      "id": "asset_market_access",
+      "vocabulary": [
+        "ETF approval",
+        "listing",
+        "delisting",
+        "fee cut",
+        "fee waiver",
+        "redemption suspension",
+        "custody access",
+        "import licence",
+        "investment access"
+      ],
+      "guard": "Regulator/provider AND explicit target product. Separate access announcements from realised purchases/flows."
+    }
+  ],
+  "selection_policy": "No asset selection enabled in this draft. Overlapping classes are tags for one original event, not independent evidence. Temporal reuse requires frozen versions and source-bound economic reasoning.",
+  "event_states": {
+    "data": [
+      "scheduled release",
+      "actual versus consensus",
+      "prior/revised value",
+      "revision/correction"
+    ],
+    "policy": [
+      "speculation/proposal",
+      "appointment/announcement",
+      "implementation/effective date",
+      "delay/pause",
+      "withdrawal/reversal"
+    ],
+    "risk": [
+      "threat/escalation",
+      "realised disruption",
+      "containment",
+      "resolution/reopening",
+      "renewed disruption"
+    ],
+    "flows": [
+      "accumulation/inflow",
+      "pause",
+      "outflow/distribution",
+      "forced unwind",
+      "normalization"
+    ]
+  },
+  "language_policy": "English canonical aliases with initial explicit Russian examples; not exhaustive bilingual coverage. No translation or cross-language equivalence inferred by the matcher."
+}

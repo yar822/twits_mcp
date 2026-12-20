@@ -1,0 +1,75 @@
+{
+  "note": "Synthetic wire shapes only; not executable production identities or authorization.",
+  "plan_response": {
+    "schema_version": "external-job-v1",
+    "operation": "recovery_plan",
+    "result": {
+      "recovery_version": "external-background-recovery-v1",
+      "request_id": "fixture-background",
+      "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "parent_protocol_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "run": "fixture/run",
+      "candidate_count": 4,
+      "original_accepted": 3,
+      "recovered_accepted": 0,
+      "unresolved": 1,
+      "protected_stop": false,
+      "tasks": [
+        {
+          "task_id": "correction_1_00006",
+          "source_ids": [
+            "marketfeed:4"
+          ],
+          "source_hashes": {
+            "marketfeed:4": "4444444444444444444444444444444444444444444444444444444444444444"
+          },
+          "original_request_id": "5555555555555555555555555555555555555555555555555555555555555555",
+          "latest_request_id": "5555555555555555555555555555555555555555555555555555555555555555",
+          "request_folder": "fixture/run/execution/requests/requests/5555555555555555555555555555555555555555555555555555555555555555",
+          "original_phase": "correction",
+          "classification": "proven_pre_send",
+          "next_action": "retry_proven_pre_send",
+          "connections_consumed": 3,
+          "connections_reserved": 0,
+          "connection_allowance_remaining": 0,
+          "proposed_additional_connections": 1,
+          "proposed_connection_allowance": 1,
+          "correction_attempts": {
+            "marketfeed:4": 0
+          },
+          "correction_allowance_remaining": {
+            "marketfeed:4": 3
+          },
+          "recoverable_source_ids": []
+        }
+      ],
+      "blockers": [],
+      "history": [],
+      "evidence_sha256": {
+        "fixture/run/protocol.json": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "computation_complete": false,
+      "output": null,
+      "completion_ready": false,
+      "next_allowed_action": "recover",
+      "requires_additional_authorization": true,
+      "adapter_sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "plan_sha256": "7777777777777777777777777777777777777777777777777777777777777777"
+    }
+  },
+  "action": {
+    "schema_version": "external-job-v1",
+    "recovery_version": "external-background-recovery-v1",
+    "action_id": "fixture-recovery-1",
+    "request_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "plan_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+    "additional_connections": {
+      "correction_1_00006": 1
+    },
+    "authorization": {
+      "inference": true,
+      "authorized_by": "fixture only; not authorization",
+      "authorized_at_utc": "2026-12-01T10:00:00Z"
+    }
+  }
+}

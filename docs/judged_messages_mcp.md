@@ -367,3 +367,37 @@ restart; later dataset exposure and default promotion do not.
 Query the default with `start="2025-10-10"` to include warmup. Without as_of, historical ranges can retrieve pre-cutoff warmup. With as_of, the October 20 worldview cutoff remains mandatory: before October 20 there is no eligible worldview; at October 20 the copied warmup can be returned retrospectively. strict_available additionally enforces all actual availability dates. No other future-cutoff exception is allowed. The main segments continue using their dated worldviews.
 
 The finite `judge_promotion add-warmup` command requires asset, a new dataset-id, parent-dataset-id and warmup-dataset-id. It copies validated registered data, preserves source identities and never launches inference. Register then promote using the normal CAS utility. This first reader extension needs one manual MCP restart; later compatible publications do not. Exact pre-warmup dataset `gold_judge294_world257_dated_20261102_v1` remains registered for reproducibility.
+
+
+## MX two-source Judge publication (5 December 2026)
+
+Published dataset `mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1`
+is preferred within configuration `mx-judge-v13-worldv63max-glm53-low`.
+MX has no instrument-wide Judge default; select either exact identifier.
+
+```json
+{"asset":"mx","dataset_id":"mx_judge_v13_worldv63max_glm53low_20250720_20260112_mcp_v1","strength":"high","limit":100}
+```
+
+Coverage is [20 July 2025,12 January 2026) UTC. Results contain9,400valid
+judgments,including314High,with22held cases available via `status="held"`.
+Fifteen policy exclusions remain outside public rows. MarketTwits and MarketFeed
+messages retain original numeric IDs and `channel` names; this publication
+fails closed if original numeric IDs collide across channels. Source-specific
+normalization/dedup policies were frozen upstream and are not rerun by MCP.
+The354retained source judgments preserve actualv1.2prompt provenance (353public
+rows,one exclusion); newer judgments identifyv1.3. Publication validates the
+source checkpoint/pool and exact inherited parent rather than relabeling it.
+
+The exact source-reviewed Max worldview has cutoff20October2025. The earlier
+warmup explicitly accepts look-ahead; historical-cutoff queries require an
+`as_of` at or after20October2025,even for exact dataset selection. Strict
+availability additionally checks actualDecember2026construction/judgment/
+publication dates. The registered postcutoffanchor seals that binding.
+Registry reads hot-load this publication; no MCPreader/tool-schema change or
+service restart is required. No Wind replay or additional inference occurs.
+
+
+## NQ all-cutoff Judge publication, 8 December 2026
+
+Nasdaq-100 uses asset ndx and explicit dataset nq_judge_v11_all_cutoffs_glm53low_20261208_mcp_v1, or configuration nq-judge-v11-worldv1-glm53-low. get_judged_messages returns 21,558 judgments including 1,488 High. Use status held for 127 unresolved sources. The public reader excludes 148 digest entries. The snapshot preserves all eleven dated nq-worldview-v1-marketfeed bindings and 2,438 unchanged test judgments with their actual classification availability. Live MCP queries verified hot-loaded registration.

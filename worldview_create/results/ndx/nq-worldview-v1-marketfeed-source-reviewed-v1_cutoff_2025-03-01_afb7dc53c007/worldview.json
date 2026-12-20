@@ -1,0 +1,862 @@
+{
+  "version": "nq-worldview-v1-marketfeed-source-reviewed-v1",
+  "prompt_version": "nq-worldview-v1-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "ndx",
+  "instrument": "NQ1!",
+  "start_inclusive_utc": "2024-09-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-03-01T00:00:00Z",
+  "available_at_utc": "2026-12-08T09:12:16.289992+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "worldview-construction-runner-v2.8-single-source-vocabulary",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "2cdc67c48d4a573e1bb62a49105d6b1de4085d1562fe874c24e08c8da07d5892",
+  "grouping_review": {
+    "audit_sha256": "e8724b6c9de6beb1805e75c2e39ceefed21890a10d291f36a871cbe9b784b618",
+    "review_sha256": "c0d186a040c6312391ad38c92da14d573b64634f8801f9027fc59a32fe09baa4"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\nq\\nq_marketfeed_20261208_v1\\preflight_20250301",
+    "protocol_sha256": "dfa14581213a5ce5ee3d07bc034f24d519f6f5140fe63f92f4aad763011a7f96",
+    "raw_refinement_sha256": "49cf8253ef273f911c5035a1d607618b87cde36bb9e627dba845862e78390920",
+    "raw_audit_sha256": "e8724b6c9de6beb1805e75c2e39ceefed21890a10d291f36a871cbe9b784b618",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "c04cec08de70d1060d0a4edfb40fb29ac32ed7f40d903ca1fdce07f358840a84",
+    "acceptance_component": "universal-worldview-review-acceptance-v9-event-vocabulary",
+    "acceptance_component_sha256": "8abc4ef17f6cf4aacb97d35d3c31c9f681777c955586045c140195c22b04dc26",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "07941cd3f3818a8a2addefbc018205982cec8e1b4ed322f0a00afac7d345efd8",
+    "source_identity_map_sha256": "907d4ce7694cee5bddb64f53cd7d5823109e9a2ac03df97e2f60c32d028a36c6",
+    "compression_review_sha256": "66e3e7231936f812b37d990e4c109778aa0e16f3bae36ecf64da801fd881a9d1",
+    "upstream_dependencies_sha256": "4242de0999b0318c866948bbe1c19f0f56d2b390268613f3d562e6c2307ca526",
+    "dependency_accounting_sha256": "2046c3788d0b115bdbf56b01aa3be885ce66e9f2d85be88cabb52e9eb378f77e"
+  },
+  "result": {
+    "summary": "Five drivers appear across 13 reports: Fed easing expectations, US macro releases, mega-cap leadership, DeepSeek competition concerns and the US election. Several observations share attribution. Generic Nasdaq futures marks have an unspecified contract.",
+    "topics": [
+      {
+        "id": "fed_rate_path_repricing",
+        "name": "Fed rate path repricing",
+        "scope": "NQ1!/NDX response to Federal Reserve policy actions and the expected rate path; US data releases that shift those expectations are covered in a separate topic.",
+        "subtopics": [
+          "Delivered 50-bp cut episode (cash +1%; futures +2% same episode)",
+          "Anticipation of further cuts after a delivered cut (cash +0.3%)",
+          "Fed-driven rate-concern drag (jointly attributed with tech declines)"
+        ],
+        "mechanism": "Fed easing and expectations of further cuts can lower discount rates; hawkish guidance or stronger inflation can reverse the effect. Growth or earnings news can outweigh it. Reaction strength: positive quantified marks on easing, with an unmeasured negative leg. The Nasdaq-100 rose 1% after a 50 bp cut, while a related report put generic Nasdaq futures up 2%. The index gained 0.3% in a later session as traders expected more cuts.",
+        "positive_change": {
+          "scenario": "Fed delivers a larger-than-expected cut or guides toward further easing",
+          "effect": "Expected discount rates fall and risk appetite improves, lifting NQ/NDX (episode marks: +1% cash, +2% futures; +0.3% follow-through)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Fed path reprices hawkish and rate concerns dominate the tape",
+          "effect": "Index declines; observed only jointly attributed with tech declines over a three-day slide",
+          "basis": "supported"
+        },
+        "business_as_usual": "Between policy events, easing expectations persist as a backdrop; this neither freezes prices nor implies an inactive channel — data and guidance continuously reprice the path.",
+        "ambiguity": "The +1% and +2% marks are the same episode, not independent returns; the negative rate-concern branch cannot be separated from concurrent tech declines; discount-rate transmission is inferred from co-text.",
+        "evidence_limits": "One easing episode with cash and futures marks (not independent); negative branch shared attribution; no yield data to size the rate channel.",
+        "observed_strength": [
+          {
+            "event": "Fed 50-bp interest rate cut",
+            "reported_response": "NASDAQ 100 cash +1%; Nasdaq futures +2% (Europe wrap)",
+            "limits": "Same episode; futures label shorthand; marks not independent",
+            "evidence_ids": [
+              3136,
+              3346
+            ]
+          },
+          {
+            "event": "Week-after session anticipating further Fed cuts",
+            "reported_response": "NASDAQ 100 +0.3%; S&P 500 +0.3% near record",
+            "limits": "Cash session; co-attributed across indices; modest",
+            "evidence_ids": [
+              4563
+            ]
+          },
+          {
+            "event": "Third consecutive day of losses",
+            "reported_response": "NASDAQ 100 extended losses; Fed-driven rate concerns and tech declines cited",
+            "limits": "Shared attribution; no size; rate component not isolated",
+            "evidence_ids": [
+              49110
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "FED",
+                "FED'S",
+                "FED-DRIVEN",
+                "FEDERAL RESERVE",
+                "FOMC",
+                "POWELL",
+                "ФРС",
+                "ФРС США",
+                "ФЕДЕРАЛЬНАЯ РЕЗЕРВНАЯ СИСТЕМА",
+                "ФЕДРЕЗЕРВ",
+                "ПАУЭЛЛ",
+                "ФЕДЕРАЛЬНЫЙ РЕЗЕРВ"
+              ],
+              [
+                "RATE CUT",
+                "RATE CUTS",
+                "INTEREST RATE CUT",
+                "INTEREST RATE CUTS",
+                "FURTHER INTEREST RATE CUTS",
+                "50-BP INTEREST RATE CUT",
+                "FED CUT",
+                "FED CUTS",
+                "BIG FED CUT",
+                "HALF-PERCENTAGE-POINT REDUCTION",
+                "INTEREST RATE CONCERNS",
+                "RATE CONCERNS",
+                "RATE HIKE",
+                "RATE HIKES",
+                "RATE PATH",
+                "GUIDANCE",
+                "FED GUIDANCE",
+                "СТАВКА",
+                "СТАВКИ",
+                "СТАВКУ",
+                "СТАВОК",
+                "СНИЖЕНИЕ СТАВКИ",
+                "СНИЖЕНИЕ СТАВОК",
+                "СНИЖЕНИЕ ПРОЦЕНТНОЙ СТАВКИ",
+                "ПОНИЖЕНИЕ СТАВКИ",
+                "ПОВЫШЕНИЕ СТАВКИ",
+                "ПОВЫШЕНИЕ ПРОЦЕНТНОЙ СТАВКИ",
+                "ОПАСЕНИЯ ПО ПОВОДУ СТАВОК",
+                "ОПАСЕНИЯ ИЗ-ЗА СТАВОК",
+                "СНИЗИЛА СТАВКУ",
+                "ПОВЫСИЛА СТАВКУ",
+                {
+                  "kind": "regex",
+                  "pattern": "\\binterest[^\\S\\r\\n]{1,4}rates?[^\\S\\r\\n]{1,4}(?:cuts?|hikes?)\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\brates?[^\\S\\r\\n]{1,4}(?:cuts?|hikes?)\\b",
+                  "field": "original"
+                },
+                {
+                  "kind": "regex",
+                  "pattern": "\\b(?:cuts?|hikes?)[^\\S\\r\\n]{1,4}rates?\\b",
+                  "field": "original"
+                }
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "FOMC",
+                "FOMC MEETING",
+                "FOMC DECISION",
+                "FEDERAL OPEN MARKET COMMITTEE",
+                "ЗАСЕДАНИЕ ФРС",
+                "РЕШЕНИЕ ФРС",
+                "ЗАЯВЛЕНИЕ ФРС",
+                "ФРС СНИЗИЛА",
+                "ФРС ПОВЫСИЛА",
+                "ФРС СОХРАНИЛА",
+                "ФОМК"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          3136,
+          4563,
+          49110
+        ]
+      },
+      {
+        "id": "us_macro_data_releases",
+        "name": "US macro data releases (CPI, ADP, confidence)",
+        "scope": "NQ1!/NDX response to scheduled US data releases — CPI inflation, ADP employment, consumer confidence; Fed policy actions themselves are a separate topic.",
+        "subtopics": [
+          "CPI release (futures jump above 1%)",
+          "ADP employment report (fall to session low, size unreported)",
+          "Consumer-confidence drag overridden by tech leadership"
+        ],
+        "mechanism": "Inflation, employment and confidence data can shift both the expected Fed path and the earnings outlook. Lower yields may cushion weak demand, while heavyweight tech strength can offset negative data. An opposite surprise can reverse the dominant repricing. Reaction strength: two-sided. Nasdaq-100 futures rose over 1% after CPI and fell to a session low after ADP, with the ADP move unquantified. The reports give no surprise direction for either release.",
+        "positive_change": {
+          "scenario": "Data release read as supportive of the rate path (CPI episode)",
+          "effect": "NQ futures jump — more than 1% in the reported episode",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Data release followed by a negative market read (ADP episode)",
+          "effect": "NQ futures fall to session low; size unreported",
+          "basis": "supported"
+        },
+        "business_as_usual": "Routine scheduled releases pass without a reported index reaction; absence of a reported response is not evidence of insensitivity.",
+        "ambiguity": "Whether CPI/ADP moved the index through rate expectations or growth/earnings views is unresolved; the confidence episode shows the data channel can be overridden by constituent leadership.",
+        "evidence_limits": "Two attributed episodes (CPI, ADP); channel unstated; confidence effect confounded by simultaneous tech rally; no yields or decomposition.",
+        "observed_strength": [
+          {
+            "event": "CPI data release",
+            "reported_response": "S&P 500 and NASDAQ 100 futures jumped more than 1%",
+            "limits": "Futures contract unspecified; co-listed with S&P; channel unstated",
+            "evidence_ids": [
+              54883
+            ]
+          },
+          {
+            "event": "ADP employment report",
+            "reported_response": "NASDAQ 100 futures fell to session low",
+            "limits": "Size unreported; direction only; channel unstated",
+            "evidence_ids": [
+              851
+            ]
+          },
+          {
+            "event": "Weaker consumer-confidence data",
+            "reported_response": "S&P 500 and NASDAQ 100 rebounded, led by Tesla and Nvidia",
+            "limits": "Drag not measured; shared with Mag-7 rally attribution",
+            "evidence_ids": [
+              47681
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "ADP",
+                "ADP REPORT",
+                "ADP EMPLOYMENT REPORT",
+                "ОТЧЕТ ADP",
+                "ОТЧЁТ ADP",
+                "ДАННЫЕ ADP",
+                "ADP США"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CPI",
+                "CPI DATA",
+                "ИПЦ",
+                "ИНДЕКС ПОТРЕБИТЕЛЬСКИХ ЦЕН",
+                "CONSUMER PRICE INDEX",
+                "ИНФЛЯЦИОННЫЕ ДАННЫЕ",
+                "ДАННЫЕ ПО ИНФЛЯЦИИ"
+              ],
+              [
+                "DATA",
+                "REPORT",
+                "RELEASE",
+                "AFTER",
+                "POST",
+                "ACTUAL",
+                "EXPECTED",
+                "FORECAST",
+                "ДАННЫЕ",
+                "ДАННЫХ",
+                "ОТЧЕТ",
+                "ОТЧЁТ",
+                "ПОСЛЕ",
+                "ФАКТ",
+                "ПРОГНОЗ"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "UNITED STATES",
+                "США",
+                "AMERICAN",
+                "AMERICA",
+                "FED",
+                "ФРС",
+                "NASDAQ",
+                "S&P",
+                "WALL STREET",
+                "NQ",
+                "NDX",
+                "TREASURY",
+                "YIELDS",
+                "YIELD"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "CONSUMER CONFIDENCE",
+                "CONSUMER SENTIMENT",
+                "ПОТРЕБИТЕЛЬСКАЯ УВЕРЕННОСТЬ",
+                "УВЕРЕННОСТЬ ПОТРЕБИТЕЛЕЙ",
+                "ИНДЕКС ПОТРЕБИТЕЛЬСКОЙ УВЕРЕННОСТИ",
+                "ПОТРЕБИТЕЛЬСКИЕ НАСТРОЕНИЯ",
+                "ПОТРЕБИТЕЛЬСКИХ НАСТРОЕНИЙ"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "UNITED STATES",
+                "США",
+                "AMERICAN",
+                "AMERICA",
+                "FED",
+                "ФРС",
+                "NASDAQ",
+                "S&P",
+                "WALL STREET",
+                "NQ",
+                "NDX"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "EMPLOYMENT REPORT",
+                "JOBS REPORT",
+                "PAYROLLS",
+                "NONFARM PAYROLLS",
+                "NON-FARM PAYROLLS",
+                "ДАННЫЕ ПО ЗАНЯТОСТИ",
+                "ОТЧЕТ ПО ЗАНЯТОСТИ",
+                "ОТЧЁТ ПО ЗАНЯТОСТИ",
+                "ЗАНЯТОСТЬ В США",
+                "ПОКАЗАТЕЛИ ЗАНЯТОСТИ"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "UNITED STATES",
+                "США",
+                "AMERICAN",
+                "AMERICA",
+                "FED",
+                "ФРС",
+                "NASDAQ",
+                "S&P",
+                "WALL STREET",
+                "NQ",
+                "NDX"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          54883,
+          851,
+          47681
+        ]
+      },
+      {
+        "id": "mega_cap_constituent_transmission",
+        "name": "Mega-cap constituent moves through index weight",
+        "scope": "NQ1!/NDX response to mega-cap constituent moves and news transmitted through index weight (Amazon, Microsoft, Meta, Tesla, Nvidia, Apple, 'Magnificent Seven'); catalysts for the observed heavyweight moves are unspecified in the sources.",
+        "subtopics": [
+          "After-the-bell heavyweight rally (Amazon; catalyst unspecified)",
+          "Heavyweight drag (Microsoft, Meta; catalyst and size unspecified)",
+          "Constituent news pass-through (Tesla self-driving policy reports; +5.6% stock surge)",
+          "Broad Mag-7/technology leadership (Tesla, Nvidia, Apple)",
+          "Tech-decline drag on multi-day losses (shared with rate concerns)",
+          "Offsetting heavyweight decline (Nvidia GPU overheating, absorbed)"
+        ],
+        "mechanism": "Large constituents transmit company and sector news through index weights. Moves in other heavyweights or broader macro repricing can offset the effect. Weak guidance or a reversal in leadership can turn it negative. Qualified upstream context — US self-driving vehicle policy priorities: Favorable self-driving policy can lift Tesla, whose index weight passes the gain into NQ/NDX; policy setbacks, delay or inaction remove the lift, and other heavyweight moves — such as the same-session Nvidia decline — can offset it. Reported basis (reported link): Reports of self-driving vehicle policy priorities drove Tesla +5.6% in a session where the NASDAQ 100 outperformed (index size unreported). Limits: The source links the policy reports to Tesla's surge and the outperforming session, but index-level size, policy specifics and durability are unreported; the NDX attribution is shared with the broader session and an offsetting Nvidia decline. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — Nvidia GPU-overheating product concerns: A product concern could weigh on Nvidia and the index through its weight. Gains in other large constituents could offset any drag. Reported basis (reported link): Nvidia declined due to overheating concerns with a new graphics processing unit, within a session where the NASDAQ 100 outperformed. Limits: No isolated index response to the Nvidia decline is reported; the decline's index-level contribution is unmeasured; concern specifics (which product, severity, scope) are unreported. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: two-sided. The Nasdaq-100 rose 1.1% with Tesla and Apple among the tech leaders. Generic Nasdaq futures rose 0.3% as Amazon rallied and fell by an unreported amount when Microsoft and Meta weakened.",
+        "positive_change": {
+          "scenario": "A heavyweight rallies on results, favorable news or broad leadership rotation into mega caps",
+          "effect": "Index-weight pass-through lifts NQ/NDX (Amazon +0.3% futures; NASDAQ 100 +1.1% tech-led)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Heavyweights decline or leadership narrows",
+          "effect": "Futures dragged down (Microsoft/Meta; three-day tech-decline slide)",
+          "basis": "supported"
+        },
+        "business_as_usual": "Steady heavyweight trading leaves the pass-through dormant without implying index stasis; overnight contracts can hold a cash-session move (US contracts stable after the Tesla-led session).",
+        "ambiguity": "The three-day decline is jointly attributed to tech declines and rate concerns; Nvidia's decline was absorbed within an outperforming session; several futures marks use shorthand without explicit NQ contract identity; company catalysts undisclosed.",
+        "evidence_limits": "Two quantified index moves (+0.3% futures, +1.1% NDX); drag-side sizes unreported; catalysts for heavyweight moves undisclosed; futures labels shorthand.",
+        "observed_strength": [
+          {
+            "event": "Microsoft and Meta drag, Europe wrap",
+            "reported_response": "Nasdaq futures dragged down",
+            "limits": "Size unreported; catalysts unspecified; shorthand futures label",
+            "evidence_ids": [
+              22523
+            ]
+          },
+          {
+            "event": "Amazon after-the-bell rally",
+            "reported_response": "Nasdaq futures +0.3%; S&P 500 eminis +0.1%",
+            "limits": "Overnight window; single-name pass-through; catalyst unspecified",
+            "evidence_ids": [
+              22810
+            ]
+          },
+          {
+            "event": "Self-driving policy reports; Tesla surge",
+            "reported_response": "Tesla +5.6%; NASDAQ 100 outperformed; US contracts stable afterward",
+            "limits": "Index size unreported; 5.6% is constituent-level; Nvidia declined same session",
+            "evidence_ids": [
+              30861
+            ]
+          },
+          {
+            "event": "Tesla/Apple-led technology rally",
+            "reported_response": "NASDAQ 100 +1.1%; Dow slipped 0.3%; S&P 500 record high",
+            "limits": "Cash index; leadership attribution, not a weighted decomposition",
+            "evidence_ids": [
+              37193
+            ]
+          },
+          {
+            "event": "Mag-7 rebound led by Tesla and Nvidia",
+            "reported_response": "S&P 500 and NASDAQ 100 boosted despite weaker confidence",
+            "limits": "Size unreported; co-attributed to leadership",
+            "evidence_ids": [
+              47681
+            ]
+          },
+          {
+            "event": "Third-day slide with tech declines",
+            "reported_response": "NASDAQ 100 extended losses for a third day, weighed by tech declines and rate concerns",
+            "limits": "Shared attribution; unmeasured",
+            "evidence_ids": [
+              49110
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "MICROSOFT",
+                "MSFT",
+                "META",
+                "FACEBOOK",
+                "AMAZON",
+                "AMZN",
+                "TESLA",
+                "TSLA",
+                "NVIDIA",
+                "NVDA",
+                "APPLE",
+                "AAPL",
+                "МАЙКРОСОФТ",
+                "МЕТА",
+                "ФЕЙСБУК",
+                "АМАЗОН",
+                "ТЕСЛА",
+                "НВИДИА",
+                "ЭНВИДИА",
+                "ЭПЛ"
+              ],
+              [
+                "NASDAQ 100",
+                "NASDAQ FUTURES",
+                "NASDAQ 100 FUT",
+                "NASDAQ FUT",
+                "NQ",
+                "NQ1",
+                "NDX",
+                "E-MINI NASDAQ",
+                "НАСДАК 100",
+                "НАСДАК-100",
+                "ФЬЮЧЕРСЫ НА НАСДАК",
+                "ФЬЮЧЕРС НА НАСДАК",
+                "ИНДЕКС НАСДАК"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "NASDAQ COMPOSITE",
+                  "IXIC",
+                  "НАСДАК КОМПОЗИТ",
+                  "СВОДНЫЙ ИНДЕКС НАСДАК",
+                  "QQQ"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "MAGNIFICENT SEVEN",
+                "MAGNIFICENT 7",
+                "MAG-7",
+                "MAG 7",
+                "BIG TECH",
+                "TECH SECTOR",
+                "TECHNOLOGY COMPANIES",
+                "TECH STOCKS",
+                "TECH RALLY",
+                "MAJOR TECHNOLOGY COMPANIES",
+                "ВЕЛИКОЛЕПНАЯ СЕМЕРКА",
+                "ВЕЛИКОЛЕПНУЮ СЕМЕРКУ",
+                "ВЕЛИКОЛЕПНОЙ СЕМЕРКИ",
+                "КРУПНЫЕ ТЕХНОЛОГИЧЕСКИЕ КОМПАНИИ",
+                "ТЕХНОЛОГИЧЕСКИЕ КОМПАНИИ",
+                "ТЕХСЕКТОР",
+                "ТЕХНОЛОГИЧЕСКИЙ СЕКТОР"
+              ],
+              [
+                "NASDAQ 100",
+                "NASDAQ FUTURES",
+                "NASDAQ 100 FUT",
+                "NASDAQ FUT",
+                "NQ",
+                "NQ1",
+                "NDX",
+                "E-MINI NASDAQ",
+                "НАСДАК 100",
+                "НАСДАК-100",
+                "ФЬЮЧЕРСЫ НА НАСДАК",
+                "ФЬЮЧЕРС НА НАСДАК",
+                "ИНДЕКС НАСДАК"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "NASDAQ COMPOSITE",
+                  "IXIC",
+                  "НАСДАК КОМПОЗИТ",
+                  "СВОДНЫЙ ИНДЕКС НАСДАК",
+                  "QQQ"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NASDAQ 100",
+                "NASDAQ FUTURES",
+                "NASDAQ 100 FUT",
+                "NASDAQ FUT",
+                "NQ",
+                "NQ1",
+                "NDX",
+                "E-MINI NASDAQ",
+                "НАСДАК 100",
+                "НАСДАК-100",
+                "ФЬЮЧЕРСЫ НА НАСДАК",
+                "ФЬЮЧЕРС НА НАСДАК"
+              ],
+              [
+                "EARNINGS",
+                "GUIDANCE",
+                "QUARTERLY RESULTS",
+                "RESULTS",
+                "REVENUE OUTLOOK",
+                "ОТЧЕТНОСТЬ",
+                "КВАРТАЛЬНАЯ ОТЧЕТНОСТЬ",
+                "ОТЧЕТ",
+                "ОТЧЁТ",
+                "ПРОГНОЗ ВЫРУЧКИ",
+                "РЕЗУЛЬТАТЫ КВАРТАЛА"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "NASDAQ COMPOSITE",
+                  "IXIC",
+                  "НАСДАК КОМПОЗИТ",
+                  "СВОДНЫЙ ИНДЕКС НАСДАК",
+                  "QQQ"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Nasdaq-100",
+                "Nasdaq 100",
+                "NQ futures",
+                "NDX",
+                "Nasdaq futures"
+              ],
+              [
+                "megacap",
+                "mega-cap",
+                "big tech",
+                "tech giants"
+              ],
+              [
+                "guidance",
+                "earnings",
+                "outlook",
+                "forecast"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "SELF-DRIVING",
+                "SELF DRIVING",
+                "AUTONOMOUS VEHICLE",
+                "AUTONOMOUS VEHICLES",
+                "AUTONOMOUS DRIVING",
+                "ROBOTAXI",
+                "ROBOTAXIS",
+                "БЕСПИЛОТНЫЙ АВТОМОБИЛЬ",
+                "БЕСПИЛОТНЫЕ АВТОМОБИЛИ",
+                "БЕСПИЛОТНОГО АВТОМОБИЛЯ",
+                "БЕСПИЛОТНЫХ АВТОМОБИЛЕЙ",
+                "БЕСПИЛОТНОЕ ВОЖДЕНИЕ",
+                "БЕСПИЛОТНОГО ВОЖДЕНИЯ",
+                "АВТОНОМНОЕ ВОЖДЕНИЕ",
+                "АВТОНОМНЫЕ АВТОМОБИЛИ",
+                "АВТОНОМНЫХ АВТОМОБИЛЕЙ",
+                "РОБОТАКСИ"
+              ],
+              [
+                "TESLA",
+                "TSLA",
+                "US",
+                "U.S.",
+                "USA",
+                "UNITED STATES",
+                "DEPARTMENT OF TRANSPORTATION",
+                "NHTSA",
+                "ТЕСЛА",
+                "США",
+                "ТРАМП",
+                "ТРАМПА"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "NVIDIA",
+                "NVDA",
+                "НВИДИА",
+                "ЭНВИДИА"
+              ],
+              [
+                "overheating",
+                "overheat",
+                "overheats",
+                "thermal issue",
+                "перегрев",
+                "перегрева"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          22810,
+          37193,
+          22523
+        ]
+      },
+      {
+        "id": "deepseek_concern_shock",
+        "name": "DeepSeek concern shock to index heavyweights",
+        "scope": "NQ1! response to DeepSeek-related concern shocks; cross-constituent repricing of AI-linked heavyweights (channel inferred; source names no constituents).",
+        "subtopics": [
+          "DeepSeek concern shock (accumulated 3% futures drop)"
+        ],
+        "mechanism": "A competing AI model can prompt investors to reassess spending, pricing power and earnings for US AI companies. Evidence of broader demand or stronger earnings can offset the concern, while more competitive advances could reinforce it. Reaction strength: sizable negative in one report. Nasdaq-100 futures extended their decline to 3% on DeepSeek concerns. The headline gives neither the incremental move nor how long it lasted.",
+        "positive_change": {
+          "scenario": "DeepSeek-related concerns dispelled or heavyweight AI reassurance",
+          "effect": "Recovery of the shock-related decline",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Renewed or extending DeepSeek-type concerns",
+          "effect": "Further NQ futures declines (episode: extended drop to 3%)",
+          "basis": "supported"
+        },
+        "business_as_usual": "No ongoing DeepSeek state is reported beyond the episode; resolution would leave the channel dormant, not prices unchanged.",
+        "ambiguity": "The repriced constituents and the specific competitive concern are not named; same-day co-drivers are unreported; the AI-heavyweight channel is inferred from index composition.",
+        "evidence_limits": "Single episode; 3% accumulated futures drop; constituent channel inferred; no follow-up, offset or recovery in window.",
+        "observed_strength": [
+          {
+            "event": "DeepSeek concerns",
+            "reported_response": "NASDAQ 100 futures extended drop to 3%",
+            "limits": "Single episode; accumulated decline, no isolated increment; contract label 'FUT'; no follow-up",
+            "evidence_ids": [
+              59911
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "DEEPSEEK",
+                "DEEP SEEK",
+                "DEEPSEEK AI",
+                "DEEPSEEK'S",
+                "ДИПСИК",
+                "ДИП СИК",
+                "ДЕЕПСИК"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          59911
+        ]
+      },
+      {
+        "id": "us_election_outcome_rally",
+        "name": "US election outcome futures rally",
+        "scope": "NQ1! response to US presidential election outcomes (Trump victory episode); post-election policy developments enter as reversal conditions.",
+        "subtopics": [
+          "Trump victory broad overnight futures rally"
+        ],
+        "mechanism": "An election result can reduce uncertainty or change expectations for policy and earnings. If expected policy raises yields, that can offset risk-on gains, and a contested outcome or policy disappointment could reverse them. Reaction strength: positive in one report. Unspecified Nasdaq futures gained 1.7% as Trump's victory was reported, alongside gains in Dow and S&P 500 futures. The specific policy channel remains inferred.",
+        "positive_change": {
+          "scenario": "Decisive, market-favorable presidential election outcome",
+          "effect": "Broad futures rally including NQ (+1.7% in the Trump victory episode)",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Contested or reversed outcome, or post-election policy disappointment",
+          "effect": "Unwind of the rally; not observed in the window",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Post-election follow-through is unreported in the window; a delivered rally establishes no persistent drift.",
+        "ambiguity": "Whether the NQ futures gain tracked broad risk appetite or tech-specific policy expectations is unresolved; yield-side offsets are unreported.",
+        "evidence_limits": "Single overnight episode; 1.7% futures mark; cross-index breadth shared support; policy-expectation channel inferred.",
+        "observed_strength": [
+          {
+            "event": "Trump secures US election victory",
+            "reported_response": "Nasdaq futures +1.7%; Dow futures nearly +2%; S&P 500 futures over +1.8%",
+            "limits": "Single overnight episode; co-listed benchmarks are the same rally; shorthand futures label",
+            "evidence_ids": [
+              24984
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "TRUMP",
+                "DONALD TRUMP",
+                "ТРАМП",
+                "ТРАМПА",
+                "ТРАМПОМ",
+                "ТРАМПУ",
+                "ТРАМПЕ",
+                "ДОНАЛЬД ТРАМП"
+              ],
+              [
+                "ELECTION",
+                "ELECTIONS",
+                "ELECTION VICTORY",
+                "VICTORY",
+                "WINS",
+                "WON",
+                "SECURES",
+                "SECURED",
+                "ВЫБОРЫ",
+                "ВЫБОРОВ",
+                "ПОБЕДА",
+                "ПОБЕДУ",
+                "ПОБЕДИЛ",
+                "ПОБЕДА НА ВЫБОРАХ",
+                "ИТОГИ ВЫБОРОВ"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "PRESIDENTIAL ELECTION",
+                "PRESIDENTIAL ELECTIONS",
+                "US ELECTION",
+                "U.S. ELECTION",
+                "USA ELECTION",
+                "ELECTION RESULTS",
+                "ПРЕЗИДЕНТСКИЕ ВЫБОРЫ",
+                "ПРЕЗИДЕНТСКИХ ВЫБОРОВ",
+                "ВЫБОРЫ В США",
+                "ВЫБОРАХ В США",
+                "ВЫБОРЫ США",
+                "ИТОГИ ВЫБОРОВ В США"
+              ],
+              [
+                "US",
+                "U.S.",
+                "USA",
+                "UNITED STATES",
+                "США",
+                "AMERICAN",
+                "AMERICA"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "ELECTION RESULTS",
+                "PRESIDENTIAL TRANSITION",
+                "EXECUTIVE ORDER",
+                "POLICY AGENDA",
+                "CABINET NOMINATION",
+                "ИТОГИ ВЫБОРОВ",
+                "ПЕРЕХОДНЫЙ ПЕРИОД"
+              ],
+              [
+                "TRUMP",
+                "DONALD TRUMP",
+                "ТРАМП",
+                "ТРАМПА",
+                "NEW ADMINISTRATION",
+                "WHITE HOUSE",
+                "БЕЛЫЙ ДОМ"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          24984
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Several futures headlines do not identify their contract or response window.",
+      "The sources rarely separate discount-rate effects from earnings, positioning or sector leadership.",
+      "Tesla's policy-led gain and Nvidia's product-related decline do not give independent index reaction sizes."
+    ]
+  },
+  "retrieval_config": {
+    "version": "nq-direct-retrieval-v1",
+    "asset": "ndx",
+    "direct_asset_retrieval": {
+      "version": "nq-direct-mention-v1",
+      "asset": "ndx",
+      "scope": "Private candidate admission for explicit Nasdaq-100 references. Determine relevance and instrument from the original.",
+      "keyword_rules": [
+        [
+          [
+            "Nasdaq-100",
+            "Nasdaq 100",
+            "NDX",
+            "NQ futures",
+            "E-mini Nasdaq-100",
+            "NQ1!",
+            "Nasdaq-100 futures",
+            "индекс Nasdaq 100"
+          ]
+        ]
+      ]
+    }
+  }
+}

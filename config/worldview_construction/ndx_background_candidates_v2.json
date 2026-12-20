@@ -1,0 +1,19 @@
+{
+  "version": "ndx-marketfeed-frozen-price-move-v2",
+  "asset": "ndx",
+  "instrument": "NDX",
+  "channel": "marketfeed",
+  "channel_id": -1001263412188,
+  "selected_records_resource": "ndx_selected_originals",
+  "expansion_route": "nasdaq100_additional_price_move",
+  "candidate_groups": [
+    {
+      "name": "nasdaq100_additional_price_move",
+      "pattern": "\\b(?:nasdaq[\\s\\-‐‑–—]*100(?:[ -]+index)?(?:[ -]+futures)?|nasdaq[ -]+futs?)\\b(?:['’]s)?\\s+(?:turns?\\s+(?:positive|negative)|spik\\w*|best\\s+run)\\b"
+    },
+    {
+      "name": "frozen_nasdaq100_price_move",
+      "pattern": "\\b(?:nasdaq[\\s\\-‑–]*100|ndx|nq1!|e-mini nasdaq(?:-100)?|nasdaq(?:[ -]+100)?(?:[ -]+(?:index|e-mini))?[ -]+futures?)(?!\\w)"
+    }
+  ]
+}

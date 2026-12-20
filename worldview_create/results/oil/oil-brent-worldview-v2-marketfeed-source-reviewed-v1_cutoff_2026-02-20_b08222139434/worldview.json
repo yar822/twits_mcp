@@ -1,0 +1,2194 @@
+{
+  "version": "oil-brent-worldview-v2-marketfeed-source-reviewed-v1",
+  "prompt_version": "oil-brent-worldview-v2-marketfeed",
+  "schema_version": "light-worldview-v2.5.4-typed-retrieval-v1",
+  "asset": "oil",
+  "instrument": "BRN1!",
+  "start_inclusive_utc": "2025-08-20T00:00:00Z",
+  "cutoff_exclusive_utc": "2026-02-20T00:00:00Z",
+  "available_at_utc": "2026-12-07T19:17:02.594480+00:00",
+  "backend": "zcode_cli",
+  "model": "GLM-5.3",
+  "reasoning_effort": "max",
+  "harness": "oil-worldview-runner-v1-marketfeed",
+  "application": "retrospective_source_bounded",
+  "source_payload_sha256": "641febaddd5b4f3f1ebd335e43bf3c2d1eb694a018698fee721595286841b314",
+  "grouping_review": {
+    "audit_sha256": "c697c43cc09475aa71bf084af8eca216390c1187bd8be04478cc14f28e8b1490",
+    "review_sha256": "abe80ea5c260d4654950f81af99625fd511ac3f013efbbda87f1a68e828d0279"
+  },
+  "provenance": {
+    "run": "D:\\PY\\202607_algo_mcp\\twits_mcp\\research\\worldview_construction\\oil\\oil_brent_worldview_gold_series_20261207_v2\\2026-02-20\\run",
+    "protocol_sha256": "b0898d2e19ea48f5f556db7a97523a53eb5c77131514dba1dd418d3f88509e72",
+    "raw_refinement_sha256": "4669036ae010aa36a3d9d32a14bc7c220cbe208b23976b58cb56edb3ad83233c",
+    "raw_audit_sha256": "c697c43cc09475aa71bf084af8eca216390c1187bd8be04478cc14f28e8b1490",
+    "refinement_subdirectory": "local_review_v1",
+    "review_spec_sha256": "b84faaf094ce422f94997e543d2580368c9ebaa106540c3e11e8e32ffa9e6838",
+    "acceptance_component": "oil-worldview-review-acceptance-v1",
+    "acceptance_component_sha256": "a713437f7130ed4d076549fd37dd3b5e6fc86085ebced1aadc2919fb33cecd60",
+    "normalizer_id": "ru-en-search-normalization-v3-conservative:fa5ed869b09f17255f10489df2c9af26112dc20c3d90fb0d94a766cff9c9a92f",
+    "compiled_rules_sha256": "9eb375d089a76946c9e40ec44bb9d61798a6f3a31e641c39c3f9d0201f85f475",
+    "source_identity_map_sha256": "26a729bbbd25808c52c7a7c3a9fe5687ca50a56a29f27159abf0684187ef287b",
+    "compression_review_sha256": "78a3906178740efbfca707e71a03d3fd5ba4881b9aa6f8d7f6d53f1ae19feeb3",
+    "upstream_dependencies_sha256": "8d76b67137e19560e06269d80522d1c0c46e29f49bbf4ecabc6d10d1a8c6ddad",
+    "dependency_accounting_sha256": "1958fd5423f3d78202b4815883a65b448c9da6aa31876cc091976fa7a90284a8"
+  },
+  "result": {
+    "summary": "Brent is pulled between geopolitical supply-risk premia — Middle East conflict (US-Iran, Israel-Hamas/Qatar), the Russia-Ukraine war, Western sanctions on Russian oil and Venezuela — and bearish supply forces: OPEC+ output decisions, agency glut forecasts, US inventory surprises and Kurdistan restarts, with US-China trade and Fed/dollar macro channels shaping demand.",
+    "topics": [
+      {
+        "id": "mideast-conflict-risk-premium",
+        "name": "Middle East Conflict Risk Premium",
+        "scope": "Brent outright price pressure from Middle East armed-conflict escalation and de-escalation (US-Iran tensions and talks, Iranian unrest, Hormuz incidents, Israel-Hamas/Qatar strikes and ceasefire)",
+        "subtopics": [
+          "US-Iran military threats, warnings and possible intervention",
+          "Iranian domestic unrest",
+          "US-Iran nuclear/diplomatic talks (progress bearish, collapse bullish)",
+          "Strait of Hormuz warnings, naval incidents and drills",
+          "US tariffs on countries trading with Iran",
+          "Israel-Hamas/Qatar strikes and ceasefire"
+        ],
+        "mechanism": "Military threats or spillover can raise expected risk to Middle East oil flows. Credible diplomacy or signs that attacks will be avoided can unwind the premium. Other supply fears can offset relief. Reaction strength: strong and two-sided. Brent rose 5% on US attack concerns in one report and fell 4.2% as US action appeared delayed in another. The cutoff evidence does not establish a realized Hormuz closure.",
+        "positive_change": {
+          "scenario": "US-Iran escalation (military threats, naval incidents, unrest, drills, talks collapse) or an Israel-Hamas/Qatar strike",
+          "effect": "Regional conflict risk premium lifts Brent",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Talks confirmed or progressing, US military action deferred, or Israel-Hamas ceasefire",
+          "effect": "Premium unwinds; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Inconclusive talks or persistent low-level tension hold an embedded premium; prices trade range-bound as the premium balances glut concerns, pausing after sharp rallies (95502).",
+        "ambiguity": "Unrest largely avoided key oil regions (86427); some moves share attribution with inventory draws or position unwinds (98035, 97216); Hormuz disruption was feared, never verified; BofA calls recent Brent gains largely short-term Iran moves (103167).",
+        "evidence_limits": "Many large attributed Brent/WTI moves; some share attribution with inventories, positioning or the dollar; Hormuz flows unverified; Qatar sequence unmeasured and tariff-shared.",
+        "observed_strength": [
+          {
+            "event": "Easing concerns about US intervention in Iran over protests",
+            "reported_response": "Brent fell over $3 to $63.46/barrel",
+            "limits": "Single-session move attributed to intervention fears easing",
+            "evidence_ids": [
+              87124
+            ]
+          },
+          {
+            "event": "US delays military action on Iran",
+            "reported_response": "WTI -4.3% to $59.36; Brent -4.2% to $63.77",
+            "limits": "Attributed to easing intervention expectations",
+            "evidence_ids": [
+              87234
+            ]
+          },
+          {
+            "event": "Rising concerns about possible US military attack on Iran",
+            "reported_response": "Brent +5% to its highest since August 2024. US oil was separately reported up 5% in the same rally.",
+            "limits": "Peak of a multi-day rally",
+            "evidence_ids": [
+              95164,
+              95139
+            ]
+          },
+          {
+            "event": "Trump's Iran talks erase geopolitical risk premia",
+            "reported_response": "Oil plunged nearly 5%",
+            "limits": "Benchmark unspecified; heavy position unwinds and commodities selloff amplified",
+            "evidence_ids": [
+              97216
+            ]
+          },
+          {
+            "event": "Hormuz conflict risk with inconclusive talks",
+            "reported_response": "WTI +4.16% to $64.92; Brent rose to $70",
+            "limits": "Brent figure is a level, not a percentage",
+            "evidence_ids": [
+              106020
+            ]
+          },
+          {
+            "event": "Iranian drone incident with US Navy",
+            "reported_response": "US and Brent crude jump over $1/barrel",
+            "limits": "Immediate reaction; follow-through unreported",
+            "evidence_ids": [
+              97855
+            ]
+          },
+          {
+            "event": "Trump announces 25% tariff on countries doing business with Iran",
+            "reported_response": "Crude futures climbed; risk premia on Brent and WTI lifted",
+            "limits": "Short-covering and broader uncertainty also cited",
+            "evidence_ids": [
+              85636
+            ]
+          },
+          {
+            "event": "Israel's strike on Hamas leadership in Qatar",
+            "reported_response": "Oil extended gains; WTI near $63, Brent above $66",
+            "limits": "Unmeasured; shared attribution with Trump tariff threats on India/China over Russia",
+            "evidence_ids": [
+              12871,
+              12895
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Iran",
+                "Iranian",
+                "Tehran",
+                "Khamenei",
+                "Hormuz",
+                "Иран",
+                "иранск",
+                "Тегеран",
+                "Хаменеи",
+                "Ормуз"
+              ],
+              [
+                "tension",
+                "tensions",
+                "threat",
+                "threats",
+                "attack",
+                "attacks",
+                "military",
+                "war",
+                "drone",
+                "drones",
+                "strike",
+                "strikes",
+                "protest",
+                "protests",
+                "unrest",
+                "talks",
+                "talk",
+                "nuclear",
+                "drills",
+                "warning",
+                "warn",
+                "warns",
+                "sanctions",
+                "intervention",
+                "response",
+                "on hold",
+                "hold off",
+                "delays",
+                "action",
+                "напряженност",
+                "угроз",
+                "атак",
+                "военн",
+                "дрон",
+                "удар",
+                "протест",
+                "беспорядк",
+                "переговор",
+                "ядерн",
+                "учени",
+                "предупрежд",
+                "санкции",
+                "интервенц"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Israel",
+                "Israeli",
+                "Qatar",
+                "Doha",
+                "Hamas",
+                "Израиль",
+                "израильск",
+                "Катар",
+                "Доха",
+                "Хамас"
+              ],
+              [
+                "strike",
+                "strikes",
+                "attack",
+                "attacks",
+                "blast",
+                "blasts",
+                "ceasefire",
+                "truce",
+                "war",
+                "tension",
+                "tensions",
+                "удар",
+                "удары",
+                "атак",
+                "взрыв",
+                "прекращение огня",
+                "перемирие",
+                "военн",
+                "напряженност"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Trump",
+                "США",
+                "Трамп"
+              ],
+              [
+                "Iran",
+                "Iranian",
+                "Тегеран",
+                "Иран"
+              ],
+              [
+                "tariff",
+                "tariffs",
+                "threat",
+                "threats",
+                "warn",
+                "warning",
+                "military",
+                "пошлин",
+                "угроз",
+                "предупрежд",
+                "военн"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          95164,
+          87124,
+          12871
+        ]
+      },
+      {
+        "id": "russia-ukraine-conflict-supply-risk",
+        "name": "Russia-Ukraine War and Peace Repricing",
+        "scope": "Brent outright price pressure from Ukrainian strikes on Russian energy infrastructure and from peace-negotiation progress",
+        "subtopics": [
+          "Drone strikes on Russian refineries (Kinef) and export hubs",
+          "Loading halts at Primorsk and Novorossiysk; port resumption",
+          "US proposal to arm Ukraine",
+          "Peace-talks progress, frameworks and US proposals",
+          "Russian fuel-export restrictions (qualified dependency)",
+          "Russia-NATO airspace escalation (qualified dependency)"
+        ],
+        "mechanism": "Physical loading interruptions can tighten accessible crude. Refinery outages can instead reduce crude purchases even as products tighten. Repairs loosen the physical constraint, while credible peace talks can separately reduce the expected disruption premium. Qualified upstream context — Russia-NATO Airspace Violations: Direct Russia-NATO escalation would raise the conflict premium beyond Ukraine's scope and threaten broader supply routes; de-escalation reverses it; glut forecasts can outweigh the premium. Reported basis (reported link): European leaders warned airspace violations could trigger a forceful response; Brent edged up to $69.42 with WTI near $65 (23613); Trump's remarks on Russia's incursion into Poland fuelled speculation of new US penalties on Russian energy, with WTI $63.67 and Brent $67.49 (13530); an IEA-surplus retreat later outweighed these tensions (14396). Limits: Amplifier of the parent conflict rather than an independent trigger; attribution shared; 14396 shows the premium outweighed by the IEA forecast. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — Russian Fuel Export Restrictions: Fuel export restrictions tighten product markets and support crude indirectly via refining margins; lifting them eases that support. A refinery shock can tighten products while reducing crude demand. Reported basis (reported link): Russia considered diesel export restrictions after Ukrainian drone attacks, with WTI pushed toward $64 and Brent above $67 alongside a 3.8M-barrel inventory draw (22174); fuel export cuts pushed oil toward its largest weekly rise in three months (23775). Limits: Product-to-crude transmission is indirect; 22174 shares attribution with an inventory draw; the weekly rise may include concurrent escalation. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Reaction strength: material and two-sided. Brent rose over $1/bbl on the Primorsk loading halt. Brent and WTI extended declines to nearly 3% after a US peace proposal report.",
+        "positive_change": {
+          "scenario": "Strikes on Russian energy infrastructure, port loading halts, arms-escalation signals, or stalled talks",
+          "effect": "Disruption premium and tighter availability lift Brent",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Peace talks progress, framework agreed, or ports resume operations",
+          "effect": "Premium unwinds and expected Russian supply weighs on an oversupplied market",
+          "basis": "supported"
+        },
+        "business_as_usual": "Ongoing strikes without new major targets keep an embedded premium; prices stay range-bound as glut caps escalation upside; crude fell ahead of anticipated Trump-Putin meetings (38024).",
+        "ambiguity": "Refinery strikes may tighten products more than crude; peace headlines co-cite sanctions relief and glut (59499, 58085 shared episode); analysts warn of falls toward $50 if tensions ease (39173); strikes left prices steady at times (17364).",
+        "evidence_limits": "Many attributed moves; several share attribution with sanctions relief, inventories or glut forecasts; physical loss sizes unreported beyond halt/resumption headlines.",
+        "observed_strength": [
+          {
+            "event": "Oil loading halt at Primorsk after drone attack",
+            "reported_response": "Brent climbed over $1 to $67.40/barrel",
+            "limits": "Direct supply-disruption attribution",
+            "evidence_ids": [
+              14848
+            ]
+          },
+          {
+            "event": "Trump considers providing arms to Ukraine",
+            "reported_response": "Crude prices rise sharply",
+            "limits": "Qualitative size only; escalation-signal attribution",
+            "evidence_ids": [
+              34786
+            ]
+          },
+          {
+            "event": "Ukraine refinery strikes plus low US stockpiles",
+            "reported_response": "WTI +2.5% to $65.59/barrel, biggest gain since July",
+            "limits": "Dual attribution: strikes plus inventories",
+            "evidence_ids": [
+              8113
+            ]
+          },
+          {
+            "event": "Report of US proposal to end the war; Russia says sanctions have not affected output",
+            "reported_response": "Brent and WTI extend drop to nearly 3%",
+            "limits": "Shared attribution across war and sanctions channels; counted once here",
+            "evidence_ids": [
+              58085
+            ]
+          },
+          {
+            "event": "Increased expectations of peace agreement",
+            "reported_response": "Oil prices slide 1.5%",
+            "limits": "Attributed to peace expectations adding supply",
+            "evidence_ids": [
+              59456
+            ]
+          },
+          {
+            "event": "Progress in peace talks",
+            "reported_response": "One-month low; WTI settled $57.95, Brent $62.48",
+            "limits": "Key issues unresolved; volatility warning",
+            "evidence_ids": [
+              61991
+            ]
+          },
+          {
+            "event": "Novorossiysk resumed operations after strike",
+            "reported_response": "Oil slipped; Brent below $64, WTI near $59",
+            "limits": "Oversupply also capping gains",
+            "evidence_ids": [
+              56278
+            ]
+          },
+          {
+            "event": "Stalled peace talks",
+            "reported_response": "Oil prices climb on re-emerged supply concerns",
+            "limits": "Direction clear, size unmeasured",
+            "evidence_ids": [
+              163,
+              173
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Ukraine",
+                "Ukrainian",
+                "Украина",
+                "украинск"
+              ],
+              [
+                "Russia",
+                "Russian",
+                "Россия",
+                "российск"
+              ],
+              [
+                "strike",
+                "strikes",
+                "attack",
+                "attacks",
+                "drone",
+                "drones",
+                "refinery",
+                "refineries",
+                "energy",
+                "port",
+                "ports",
+                "loading",
+                "удар",
+                "удары",
+                "атак",
+                "дрон",
+                "нефтеперераб",
+                "порт",
+                "энергет",
+                "погрузк"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Ukraine",
+                "Россия",
+                "Украина"
+              ],
+              [
+                "peace",
+                "talks",
+                "talk",
+                "negotiations",
+                "ceasefire",
+                "deal",
+                "agreement",
+                "framework",
+                "proposal",
+                "мир",
+                "переговор",
+                "прекращение огня",
+                "соглашен",
+                "рамочн",
+                "предложен"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Primorsk",
+                "Novorossiysk",
+                "Kinef",
+                "Приморск",
+                "Новороссийск",
+                "Кинеф"
+              ],
+              [
+                "halt",
+                "halted",
+                "resumption",
+                "resume",
+                "resumed",
+                "resumes",
+                "strike",
+                "attack",
+                "drone",
+                "loading",
+                "operations",
+                "останов",
+                "возобнов",
+                "удар",
+                "атак",
+                "дрон",
+                "погрузк",
+                "операци"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Ukraine",
+                "Украина"
+              ],
+              [
+                "arms",
+                "weapons",
+                "provide",
+                "providing",
+                "поставк",
+                "оруж"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Россия",
+                "NATO",
+                "НАТО",
+                "Poland",
+                "Польша",
+                "airspace"
+              ],
+              [
+                "incursion",
+                "violation",
+                "violations",
+                "airspace",
+                "forceful response",
+                "вторж",
+                "нарушен",
+                "ответ",
+                "воздушное пространство"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russia",
+                "Россия",
+                "Russian",
+                "российск",
+                "diesel",
+                "дизель",
+                "fuel export",
+                "экспорт топлива"
+              ],
+              [
+                "export restrictions",
+                "restrictions",
+                "export ban",
+                "export cuts",
+                "cut",
+                "ограничен",
+                "запрет",
+                "сокращен"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          14848,
+          58085,
+          61991
+        ]
+      },
+      {
+        "id": "western-sanctions-russian-oil-flows",
+        "name": "Western Sanctions on Russian Oil Flows",
+        "scope": "Brent outright price pressure from US/EU sanctions on Russian producers, buyer pressure and relief expectations",
+        "subtopics": [
+          "US/EU sanctions on Rosneft and Lukoil",
+          "Reported potential suspension of purchases by China's majors",
+          "US tariff threats versus implemented increases on India over Russian crude",
+          "India's pledge to halt Russian oil purchases",
+          "Push for Europe to halt Russian crude purchases",
+          "Sanctions-relief expectations tied to peace plans",
+          "Rhetoric favouring low prices over sanctions"
+        ],
+        "mechanism": "Enforcement or buyer withdrawal can make Russian barrels harder to access. Waivers, alternate buyers or a credible peace settlement can unwind that expectation. Demand and tariffs can counter the price effect. Reaction strength: strong in one sanctions escalation sequence. Brent and WTI gained over 4% on US/EU sanctions. WTI later extended gains to 6% after a report of possible Chinese buyer suspensions, within the same sequence.",
+        "positive_change": {
+          "scenario": "New producer sanctions, reported buyer suspensions, or India pledging to halt purchases",
+          "effect": "Flow-disruption fear lifts Brent sharply",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Sanctions relief expected, sanctions proven ineffective, or implemented tariff increases hitting demand",
+          "effect": "Premium unwinds; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Sanctions in place without new measures or relief leave an embedded premium; prices held steady near $67 despite purchase-halt pushes (15776); glut forecasts offset the bullish impact.",
+        "ambiguity": "Peace headlines co-cite relief and supply return (59256, 59499); the India-tariff channel shows both signs (1329 bullish threat, 4497 bearish increase); uneven enforcement (Hungary carve-out, India defiance) and steady sessions show offsets (52017, 7375).",
+        "evidence_limits": "Imposition attribution very clear but reports overlap within one sequence; buyer moves are expectation-stage; no documented lost barrels; some sessions show muted net effect.",
+        "observed_strength": [
+          {
+            "event": "US/EU sanctions on Rosneft and Lukoil (imposition sequence)",
+            "reported_response": "Brent and WTI up over 4%; oil +5% in London; futures up over $3; open jump of 2.5%",
+            "limits": "Overlapping reports of one sequence; largest single-event moves in the window",
+            "evidence_ids": [
+              41487,
+              41504,
+              41512,
+              41213
+            ]
+          },
+          {
+            "event": "Weekly follow-through on sanctions",
+            "reported_response": "Oil surged 5.4%; WTI near $62, futures up over 7% for the week",
+            "limits": "Cumulative weekly effect including follow-through",
+            "evidence_ids": [
+              41931,
+              42009
+            ]
+          },
+          {
+            "event": "Reuters report of China's majors potentially suspending Russian purchases",
+            "reported_response": "WTI rose 6%",
+            "limits": "Expectation-stage report ('potentially'), not confirmed flows",
+            "evidence_ids": [
+              41624
+            ]
+          },
+          {
+            "event": "Trump says India vows to halt Russian oil purchases",
+            "reported_response": "Brent jumped nearly 1% to $62.51; oil +1%; rebound from five-month low despite a 7.4M-barrel build",
+            "limits": "Pledge, not observed purchases; inventory build offset",
+            "evidence_ids": [
+              36915,
+              36955,
+              36898
+            ]
+          },
+          {
+            "event": "US tariff threats on India over Russian crude",
+            "reported_response": "Crude futures gained; gains capped by Cushing builds and oversupply",
+            "limits": "Direction-only; bearish caps co-cited",
+            "evidence_ids": [
+              1329
+            ]
+          },
+          {
+            "event": "US tariff increase on India",
+            "reported_response": "Oil prices drop sharply",
+            "limits": "Qualitative size; demand/risk channel opposite to the threat-phase sign",
+            "evidence_ids": [
+              4497
+            ]
+          },
+          {
+            "event": "Trump: low oil prices, not sanctions, could pressure Russia",
+            "reported_response": "Crude lower; WTI closed $63.57, Brent $67.44",
+            "limits": "Policy-signal attribution",
+            "evidence_ids": [
+              18987
+            ]
+          },
+          {
+            "event": "Zelenskiy peace plan raising possibility sanctions are lifted",
+            "reported_response": "Oil dipped",
+            "limits": "Shared with peace-progress attribution",
+            "evidence_ids": [
+              59256
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Rosneft",
+                "Lukoil",
+                "Роснефть",
+                "Лукойл"
+              ],
+              [
+                "sanctions",
+                "sanction",
+                "санкции",
+                "санкци"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sanctions",
+                "sanction",
+                "санкции",
+                "санкци"
+              ],
+              [
+                "Russia",
+                "Russian",
+                "Россия",
+                "российск"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "India",
+                "Индия"
+              ],
+              [
+                "Russian oil",
+                "Russian crude",
+                "российская нефть",
+                "российской нефти"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "India",
+                "Индия"
+              ],
+              [
+                "tariff",
+                "tariffs",
+                "пошлин"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "India",
+                "Indian",
+                "Индия"
+              ],
+              [
+                "halt",
+                "stop",
+                "suspend",
+                "suspension",
+                "pledge",
+                "vows",
+                "purchase",
+                "purchases",
+                "buy",
+                "buying",
+                "приостанов",
+                "останов",
+                "закуп",
+                "покуп",
+                "обещан",
+                "прекрат"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "China",
+                "Chinese",
+                "Китай",
+                "китайск"
+              ],
+              [
+                "Russian oil",
+                "Russian crude",
+                "российская нефть"
+              ],
+              [
+                "suspend",
+                "suspending",
+                "suspension",
+                "purchase",
+                "purchases",
+                "приостанов",
+                "закуп"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "sanctions",
+                "sanction",
+                "санкции"
+              ],
+              [
+                "relief",
+                "lift",
+                "lifted",
+                "lifting",
+                "ease",
+                "eased",
+                "removed",
+                "carve-out",
+                "снятие",
+                "смягч",
+                "отмен",
+                "исключен"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Russian crude",
+                "Russian oil",
+                "российская нефть"
+              ],
+              [
+                "imports",
+                "import",
+                "purchases",
+                "curb",
+                "halt",
+                "покупк",
+                "ограничен"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Trump",
+                "США",
+                "Трамп"
+              ],
+              [
+                "low oil prices",
+                "not sanctions",
+                "pressure Russia",
+                "низкие цены на нефть",
+                "давление на Россию"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          41487,
+          41504,
+          36915
+        ]
+      },
+      {
+        "id": "venezuela-supply-disruption-risk",
+        "name": "Venezuela Geopolitical Supply Risk",
+        "scope": "Brent outright price pressure from US actions against Venezuela and Venezuela supply-normalization prospects",
+        "subtopics": [
+          "Tanker seizures and blockade orders",
+          "US strikes on Venezuela and Maduro capture/ouster",
+          "Venezuela oil-supply statements (50M barrels to the US)",
+          "Sanctions-relief prospects",
+          "Engagement on restarting Venezuelan output"
+        ],
+        "mechanism": "Seizures and blockade orders can tighten expected supply. Credible easing or delivery commitments can reverse that pressure before physical barrels move. Existing oversupply can cap gains. Reaction strength: mixed and measured in two episodes. Brent rose $0.40/bbl on a blockade order. US crude fell 1.3% on a later statement that Venezuela would send oil to the US.",
+        "positive_change": {
+          "scenario": "Blockade, seizure or strike headlines read as supply disruption",
+          "effect": "Risk premium lifts Brent modestly",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Strikes or capture read as normalization, supply-to-US statements, or sanctions-relief prospects",
+          "effect": "Expected added supply pressures Brent",
+          "basis": "supported"
+        },
+        "business_as_usual": "Tensions without new action keep a small premium (66593); oversupply caps gains; prices steadied after the initial jump while the US engaged companies on restarting output (80748).",
+        "ambiguity": "The same ouster sequence produced an initial slip then choppy gains (79815, 80420, 79997); one tanker-seizure advance reversed as equities dropped (70680); reports co-cite Iran risks and Rosneft/Lukoil sanctions (84575, 83309).",
+        "evidence_limits": "Clear attribution but smaller moves than Russia/Iran channels; conflicting same-day reactions; delivered volumes never documented; one forecast-based entry (Rystad).",
+        "observed_strength": [
+          {
+            "event": "Trump orders blockade on Venezuelan oil tankers",
+            "reported_response": "Brent rose 40 cents to $59.30",
+            "limits": "Modest, clear attribution to the blockade order",
+            "evidence_ids": [
+              73769
+            ]
+          },
+          {
+            "event": "US seizes sanctioned Venezuelan tanker",
+            "reported_response": "Oil rose; gains capped by oversupply",
+            "limits": "Direction clear; one advance reversed as equities dropped",
+            "evidence_ids": [
+              70471,
+              70501,
+              70680
+            ]
+          },
+          {
+            "event": "US strikes Venezuela; Maduro captured",
+            "reported_response": "Brent slipped at open; then oil futures rose over $1 in choppy trade; oil swings",
+            "limits": "Conflicting initial and subsequent reactions within one sequence",
+            "evidence_ids": [
+              79815,
+              80420,
+              79997
+            ]
+          },
+          {
+            "event": "Trump says Venezuela will send 50M barrels to the US",
+            "reported_response": "US crude futures -1.3% to $56.39; Brent -1% at open",
+            "limits": "Statement of expected access; no delivered barrels documented",
+            "evidence_ids": [
+              81690,
+              81706
+            ]
+          },
+          {
+            "event": "Prospects for relief of Venezuela-related sanctions",
+            "reported_response": "Oil edges lower",
+            "limits": "Direction clear, unmeasured",
+            "evidence_ids": [
+              80785
+            ]
+          },
+          {
+            "event": "US-Venezuela military tensions",
+            "reported_response": "WTI futures +1.6% to $59.89",
+            "limits": "Rystad expectation reported alongside the concurrent move",
+            "evidence_ids": [
+              67135
+            ]
+          },
+          {
+            "event": "Ukraine ceasefire talks and US-Venezuela tensions",
+            "reported_response": "Oil holds steady near recent highs; a small risk premium despite rising inventories",
+            "limits": "Quiet outcome with explicit small premium",
+            "evidence_ids": [
+              66593
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Venezuela",
+                "Venezuelan",
+                "Maduro",
+                "Венесуэла",
+                "венесуэльск",
+                "Мадуро"
+              ],
+              [
+                "tanker",
+                "tankers",
+                "blockade",
+                "seizure",
+                "seize",
+                "seized",
+                "strike",
+                "strikes",
+                "sanctions",
+                "oil",
+                "crude",
+                "capture",
+                "captured",
+                "ouster",
+                "танкер",
+                "блокад",
+                "захват",
+                "удар",
+                "санкции",
+                "нефт"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Venezuela",
+                "Венесуэла"
+              ],
+              [
+                "barrels",
+                "supply",
+                "send",
+                "sends",
+                "restarting",
+                "restart",
+                "relief",
+                "normalization",
+                "баррел",
+                "поставк",
+                "отправ",
+                "возобнов",
+                "смягч",
+                "нормализац"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          73769,
+          81690,
+          80420
+        ]
+      },
+      {
+        "id": "opec-production-policy-decisions",
+        "name": "OPEC+ Output Policy Decisions",
+        "scope": "Brent outright price pressure from OPEC+ output decisions, expectations and Saudi advocacy",
+        "subtopics": [
+          "Smaller-than-expected or gradual hike decisions (bullish)",
+          "Larger-than-expected hike signals or approvals (bearish)",
+          "Pause or freeze decisions",
+          "Saudi push for accelerated output increases",
+          "Pre-meeting expectations and completed restoration of cut volumes"
+        ],
+        "mechanism": "Producer decisions can change expected supply. Larger increases can pressure prices, while a smaller-than-feared increase or pause can unwind the pressure. Actual compliance, non-OPEC supply and demand can alter the response. Qualified upstream context — Saudi Aramco Official Selling Prices: OSP cuts add a bearish demand-side overlay to quota decisions; OSP increases would signal demand confidence and soften the overlay. Reported basis (reported link): Aramco cut crude prices for Asia, reinforcing demand concerns and capping gains (12059); a deeper-than-expected Arab Light cut was read as a bearish demand signal (12109); weaker Saudi pricing signals weighed alongside the modest hike (30292). Limits: OSP is a demand signal from the largest producer, distinct from quotas; no isolated price response — 12059 co-occurs with the 137,000 bpd decision. Target price response: not reported; the parent's reaction strength does not calibrate this dependency. Reaction strength: about +1% in unspecified oil at the open on a modest hike. Larger-hike reports had declines of unreported size.",
+        "positive_change": {
+          "scenario": "Smaller-than-expected hike, gradual easing, or pause approved",
+          "effect": "Flood fears ease; Brent rises",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Larger-than-expected hike signalled or approved, or Saudi pushes acceleration",
+          "effect": "Glut concerns intensify; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Gradual restoration without surprise keeps ranges; glut forecasts cap upside even after modest decisions (29574 temporary support); the pause left WTI stuck near $61 after a 9% three-month slide (48537).",
+        "ambiguity": "Some decisions co-cite Russian supply concerns or inventory data, sharing attribution (12894, 27667); expectations versus outcomes can move prices oppositely (11475); Saudi OSP cuts act as a separate bearish demand signal (dependency).",
+        "evidence_limits": "Mostly clear attribution; some decisions co-cite geopolitics, inventories or glut; quota decisions distinct from delivered exports; expectation-relative responses complicate signs.",
+        "observed_strength": [
+          {
+            "event": "OPEC+ approves modest 137,000 bpd hike",
+            "reported_response": "Oil up about 1% at Monday open; WTI above $61.50; crude benchmarks gain",
+            "limits": "Smaller-than-expected hike calming flood fears; overlapping reports of one decision",
+            "evidence_ids": [
+              29567,
+              29666,
+              29854
+            ]
+          },
+          {
+            "event": "OPEC+ agrees to ease supply curbs more gradually from October",
+            "reported_response": "Crude climbs; modest increase pushes oil higher",
+            "limits": "Some reports co-cite Russian supply concerns",
+            "evidence_ids": [
+              11592,
+              12201,
+              12894
+            ]
+          },
+          {
+            "event": "OPEC+ agrees to speed up return of supply",
+            "reported_response": "Oil rises",
+            "limits": "Uncertain-class source; rise implies less aggressive than feared",
+            "evidence_ids": [
+              11475
+            ]
+          },
+          {
+            "event": "OPEC+ signals likely November increase; considers bigger hike; announces boost",
+            "reported_response": "Oil fell; WTI settled $63.45, Brent $67.97; dropped on consideration; fell on announced boost",
+            "limits": "Shared with IEA surplus and glut concerns",
+            "evidence_ids": [
+              25895,
+              25078,
+              25983
+            ]
+          },
+          {
+            "event": "Saudi production-hike reporting and a separate price-increase headline",
+            "reported_response": "Brent fell to a session low; oil extends drop",
+            "limits": "The output proposal was unconfirmed. The session-low report explicitly says price increases and does not verify output implementation.",
+            "evidence_ids": [
+              10538,
+              10813
+            ]
+          },
+          {
+            "event": "OPEC+ agrees to pause output hikes in Q1 2026",
+            "reported_response": "Brent and WTI open higher",
+            "limits": "Pause decision; glut still looming; WTI stuck near $61 after a 9% three-month slide",
+            "evidence_ids": [
+              47971,
+              48537
+            ]
+          },
+          {
+            "event": "OPEC+ weighing additional production increase",
+            "reported_response": "Crude declines further; oil prices drop",
+            "limits": "Attribution to hike expectations",
+            "evidence_ids": [
+              9297,
+              9380
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "OPEC",
+                "OPEC+",
+                "ОПЕК",
+                "ОПЕК+"
+              ],
+              [
+                "output",
+                "production",
+                "supply",
+                "hike",
+                "hikes",
+                "increase",
+                "increases",
+                "cut",
+                "cuts",
+                "quota",
+                "quotas",
+                "pause",
+                "freeze",
+                "boost",
+                "boosts",
+                "restore",
+                "restoring",
+                "easing",
+                "добыч",
+                "производств",
+                "поставк",
+                "увеличен",
+                "сокращен",
+                "квот",
+                "пауз",
+                "замороз",
+                "восстановлен",
+                "смягч"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "OPEC",
+                "ОПЕК"
+              ],
+              [
+                "meeting",
+                "meetings",
+                "decision",
+                "decisions",
+                "approve",
+                "approved",
+                "approves",
+                "agree",
+                "agreed",
+                "agrees",
+                "announce",
+                "announces",
+                "announced",
+                "встреч",
+                "решен",
+                "одобр",
+                "соглас",
+                "объявля"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Saudi",
+                "Saudis",
+                "Saudi Arabia",
+                "Саудовская Аравия",
+                "Саудовск"
+              ],
+              [
+                "output",
+                "production",
+                "hike",
+                "hikes",
+                "increase",
+                "accelerate",
+                "acceleration",
+                "price",
+                "prices",
+                "cut",
+                "cuts",
+                "добыч",
+                "производств",
+                "увеличен",
+                "ускор",
+                "цен",
+                "сокращен"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Saudi Aramco",
+                "Арамко",
+                "Aramco",
+                "Saudi",
+                "Саудовск"
+              ],
+              [
+                "official selling price",
+                "price cut",
+                "price cuts",
+                "cut prices",
+                "cutting prices",
+                "prices for Asia",
+                "Arab Light",
+                "официальная продажная цена",
+                "цены для Азии",
+                "Арабская легкая"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          29567,
+          25078,
+          47971
+        ]
+      },
+      {
+        "id": "global-oversupply-agency-forecasts",
+        "name": "Agency Oversupply Forecasts and Glut Signals",
+        "scope": "Brent outright price pressure from IEA/OPEC surplus projections, glut warnings and market surplus indicators",
+        "subtopics": [
+          "IEA record 2026 surplus projections and demand forecast cuts",
+          "OPEC report glut adjustments",
+          "Trafigura super-glut warning",
+          "Record tanker-storage surplus",
+          "Narrowing prompt spreads (qualified dependency)",
+          "Non-OPEC supply growth (US, Brazil, Kazakhstan dependency)"
+        ],
+        "mechanism": "Agency revisions can change the expected global balance. A larger surplus can weigh on crude and cap risk rallies. Supply disruption or stronger demand can reverse that pressure. Qualified upstream context — Kazakhstan Crude Supply Changes: Kazakh halts tighten non-OPEC output and support prices against the parent glut narrative; restarts add barrels and reinforce the bearish anchor. Geopolitical premia can overwhelm Kazakh supply signals. Reported basis (reported link): Diminishing Kazakhstan output-halt fears weakened prices (90008); Kazakh supply issues supported prices (90884); a Kazakhstan-linked Black Sea export restart capped gains (92690); rising Kazakh supply weighed alongside Venezuela (90915). Limits: Only 90008 attributes a direction to Kazakhstan alone (unmeasured); other reports co-cite broader supply factors; isolated sensitivity unknown. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Qualified upstream context — Prompt-Spread Tightness Signals: Spread narrowing evidences a loosening physical balance and reinforces the parent bearish anchor; re-widening would signal tightening and weaken the anchor. Reported basis (reported link): Oil retreated as narrowing prompt spreads pointed toward softer conditions (52881); oil held steady with WTI near $60 and Brent near $64 as narrowing spreads signalled easing tightness ahead of OPEC and IEA reports (52698). Limits: Spreads are market-structure indicators, not physical supply events; one attributed unmeasured retreat and one steady state; the spread itself is not an outright crude reaction. Target price response: unmeasured attributed; the parent's reaction strength does not calibrate this dependency. Reaction strength: material on observed declines, with shared attribution. Brent fell 1.7% in the IEA surplus report sequence that also cited weaker US data. Brent and WTI fell over 2% in a separate OPEC report and oversupply session.",
+        "positive_change": {
+          "scenario": "Surplus revised down, demand upgraded, or tightness indicators emerge",
+          "effect": "Bearish anchor weakens; Brent may find support",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Surplus estimates raised, glut warnings issued, or surplus signals intensify",
+          "effect": "Bearish sentiment deepens; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Unrevised surplus projections keep the bearish anchor; geopolitical bounces stay capped, though tensions from Sudan to Hormuz prevented a deeper slide (56995); record tanker surplus left prices steady (39845).",
+        "ambiguity": "Forecast releases coincide with jobless claims, OPEC reports or peace headlines, sharing attribution (14397, 53717, 37966); BofA sees recent Brent gains as largely short-term Iran moves within oversupply (103167); glut tumbles can stabilize once priced in (54412).",
+        "evidence_limits": "Clear attribution on major forecast moves; some shared with macro or OPEC factors; spreads and tanker storage are indicators, not triggers; several moves are period-framed.",
+        "observed_strength": [
+          {
+            "event": "IEA forecasts record oil surplus in 2026",
+            "reported_response": "WTI -2% to $62.37; Brent -1.7% to $66.37; three-day winning streak snapped",
+            "limits": "Jobless-claims surge co-cited as demand concern",
+            "evidence_ids": [
+              14396,
+              14397
+            ]
+          },
+          {
+            "event": "IEA's higher oil surplus estimate",
+            "reported_response": "Crude prices tumbling",
+            "limits": "Direction clear; size detailed in companion reports",
+            "evidence_ids": [
+              14497
+            ]
+          },
+          {
+            "event": "Oversupply concerns and OPEC report",
+            "reported_response": "Brent and WTI extend losses, drop over 2%",
+            "limits": "Dual attribution: oversupply plus OPEC report",
+            "evidence_ids": [
+              53717
+            ]
+          },
+          {
+            "event": "IEA demand forecast",
+            "reported_response": "Oil prices fall more than $1/barrel",
+            "limits": "Attributed to the IEA demand outlook",
+            "evidence_ids": [
+              103197
+            ]
+          },
+          {
+            "event": "IEA upward revision with OPEC+ expectations and Trump-Putin talks",
+            "reported_response": "Third straight weekly decline; WTI around $57, Brent near $61",
+            "limits": "Shared attribution; weekly period framing",
+            "evidence_ids": [
+              37966
+            ]
+          },
+          {
+            "event": "August period",
+            "reported_response": "WTI fell over 7% in the month to around $64; Brent held modest gains",
+            "limits": "Month-period framing with mixed drivers, not an event reaction",
+            "evidence_ids": [
+              5717
+            ]
+          },
+          {
+            "event": "Signs global glut has arrived",
+            "reported_response": "Oil steadies after a 4% tumble",
+            "limits": "Post-decline stabilization",
+            "evidence_ids": [
+              54412
+            ]
+          },
+          {
+            "event": "Year-end glut state",
+            "reported_response": "WTI down about 20% near $58; worst yearly drop since 2020",
+            "limits": "Annual period framing; OPEC+ pause expected Jan 4",
+            "evidence_ids": [
+              78552
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "IEA",
+                "International Energy Agency",
+                "МЭА",
+                "Международное энергетическое агентство"
+              ],
+              [
+                "surplus",
+                "glut",
+                "oversupply",
+                "forecast",
+                "forecasts",
+                "report",
+                "demand",
+                "избыток",
+                "перепроизводств",
+                "прогноз",
+                "отчет",
+                "спрос"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "OPEC",
+                "ОПЕК"
+              ],
+              [
+                "report",
+                "forecast",
+                "surplus",
+                "glut",
+                "outlook",
+                "отчет",
+                "прогноз",
+                "избыток",
+                "перепроизводств",
+                "перспектив"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "surplus",
+                "glut",
+                "oversupply",
+                "избыток",
+                "перепроизводств",
+                "перепроизводство"
+              ],
+              [
+                "oil",
+                "crude",
+                "barrels",
+                "barrel",
+                "supply",
+                "stocks",
+                "inventories",
+                "нефт",
+                "баррел",
+                "поставк",
+                "запас"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Trafigura",
+                "Трафигура"
+              ],
+              [
+                "glut",
+                "surplus",
+                "supply",
+                "избыток",
+                "поставк"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "tanker",
+                "tankers",
+                "танкер"
+              ],
+              [
+                "storage",
+                "surplus",
+                "stored",
+                "хранен",
+                "избыток"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Kazakhstan",
+                "Казахстан",
+                "Kazakh",
+                "казахстанск"
+              ],
+              [
+                "output",
+                "supply",
+                "halt",
+                "restart",
+                "export",
+                "exports",
+                "Black Sea",
+                "добыч",
+                "поставк",
+                "останов",
+                "возобнов",
+                "экспорт",
+                "Черное море"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "prompt spread",
+                "prompt spreads",
+                "спред"
+              ],
+              [
+                "narrowing",
+                "narrow",
+                "narrowed",
+                "widening",
+                "tightness",
+                "easing",
+                "softer",
+                "сужен",
+                "сузил",
+                "напряжен",
+                "ослабл",
+                "мягч"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          14396,
+          14497,
+          53717
+        ]
+      },
+      {
+        "id": "us-crude-inventory-data-releases",
+        "name": "US Crude Inventory Reports",
+        "scope": "Brent outright price pressure from weekly EIA/API US crude and product inventory surprises",
+        "subtopics": [
+          "EIA weekly crude stocks versus expectations",
+          "API preliminary signals",
+          "Cushing hub stockpile trends",
+          "Gasoline and distillate offsets",
+          "Crude export levels"
+        ],
+        "mechanism": "Unexpected draws can raise near-term tightness, and a build can reverse it. Supplier developments or geopolitical risk can outweigh either signal. Reaction strength: material and two-sided in the cited reports. Unspecified oil rose 1.3% on larger-than-expected crude and fuel draws. Brent and US crude each fell 1% in a different EIA release.",
+        "positive_change": {
+          "scenario": "Larger-than-expected crude or product draw",
+          "effect": "Tighter-balance signal; Brent rises",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Larger-than-expected build",
+          "effect": "Oversupply reinforced; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "In-line or mixed data leave prices to broader narratives; draws co-occurred with bearish IEA forecasts (540); builds offset by gasoline drops left prices steady (50091).",
+        "ambiguity": "Draws co-cited with demand strength or geopolitics (716, 22174); builds offset by product drops or geopolitical headlines (50091, 102020); crude and product moves can diverge; Cushing specifics are WTI-focused.",
+        "evidence_limits": "Clear EIA attribution; API data preliminary; frequent co-drivers limit isolated sensitivity; quiet outcomes despite large draws observed.",
+        "observed_strength": [
+          {
+            "event": "US crude and fuel inventories fell more than expected",
+            "reported_response": "Oil rose 1.3%, settling above $64/barrel",
+            "limits": "Attributed to easing glut fears; India tariffs and IEA warning co-cited",
+            "evidence_ids": [
+              4810
+            ]
+          },
+          {
+            "event": "6-million-barrel drawdown",
+            "reported_response": "Oil prices rose; WTI around $63, Brent near $67",
+            "limits": "IEA glut forecast and Cushing builds co-cited as counterweights",
+            "evidence_ids": [
+              540
+            ]
+          },
+          {
+            "event": "EIA storage data (bearish)",
+            "reported_response": "US crude futures -1.0%; Brent futures -1.0%",
+            "limits": "Direct EIA attribution",
+            "evidence_ids": [
+              27418,
+              27420
+            ]
+          },
+          {
+            "event": "EIA surprise drop in weekly crude stocks",
+            "reported_response": "US and Brent crude futures extend gains",
+            "limits": "Attributed to the EIA surprise",
+            "evidence_ids": [
+              106483
+            ]
+          },
+          {
+            "event": "EIA larger-than-expected build",
+            "reported_response": "US and Brent crude futures pare gains",
+            "limits": "Reversal of prior gains on the build surprise",
+            "evidence_ids": [
+              102483
+            ]
+          },
+          {
+            "event": "API signals 6.5M-barrel jump, biggest in over three months",
+            "reported_response": "Oil continued to slide; WTI near $60, Brent around $64",
+            "limits": "Preliminary API data; stronger dollar and equity weakness co-cited",
+            "evidence_ids": [
+              49335
+            ]
+          },
+          {
+            "event": "7.4M-barrel inventory surge",
+            "reported_response": "Oil rebounded from a five-month low on the India pledge",
+            "limits": "Build fully offset by a sanctions headline",
+            "evidence_ids": [
+              36898
+            ]
+          },
+          {
+            "event": "Biggest stockpile draw in a month",
+            "reported_response": "Oil steadied near $65, trapped in a $5 band",
+            "limits": "Quiet outcome despite a large draw",
+            "evidence_ids": [
+              17364
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "EIA",
+                "API"
+              ],
+              [
+                "crude",
+                "oil",
+                "Brent",
+                "WTI",
+                "petroleum",
+                "gasoline",
+                "distillates",
+                "нефть",
+                "нефти",
+                "бензин"
+              ]
+            ],
+            "exclude": [
+              [
+                [
+                  "software",
+                  "программн"
+                ]
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Cushing",
+                "Кушинг"
+              ],
+              [
+                "stock",
+                "stocks",
+                "stockpile",
+                "stockpiles",
+                "build",
+                "builds",
+                "draw",
+                "draws",
+                "запас",
+                "рост",
+                "сокращен"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US",
+                "U.S.",
+                "США"
+              ],
+              [
+                "crude inventories",
+                "oil inventories",
+                "crude stocks",
+                "oil stocks",
+                "crude stockpiles",
+                "fuel inventories",
+                "gasoline stocks",
+                "crude and fuel inventories",
+                "запасы нефти",
+                "запасы нефтепродуктов"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          4810,
+          27420,
+          49335
+        ]
+      },
+      {
+        "id": "us-china-trade-tensions-oil-demand",
+        "name": "US-China Trade Tensions and Oil Demand",
+        "scope": "Brent outright price pressure from US-China trade relations shaping global demand expectations",
+        "subtopics": [
+          "Trade-deal signals and de-escalation",
+          "Tariff threats and trade-war escalation",
+          "Cooking-oil trade-halt threats",
+          "Chinese economic weakness",
+          "China's growth pledges and truce durability"
+        ],
+        "mechanism": "Escalation can lower expected oil demand through trade and growth, while credible relief can reverse the effect. Tariffs on buyers of sanctioned oil can raise expected supply risk and offset weaker demand. Reaction strength: two-sided with size unreported in the cited reports. Oil rebounded on trade-talk signals and fell sharply on renewed tensions in a report that also cited the IEA.",
+        "positive_change": {
+          "scenario": "Deal signals, truce, or China's growth pledge",
+          "effect": "Demand outlook improves; Brent rises",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Tariff escalation, trade-halt threats, or Chinese economic weakness",
+          "effect": "Demand outlook weakens; Brent falls",
+          "basis": "supported"
+        },
+        "business_as_usual": "Unresolved tensions keep cautious demand expectations and a mild discount; deal readiness held prices below $60 with ceasefire and OPEC+ caveats (34828).",
+        "ambiguity": "Headlines co-cite glut, peace talks or risk-off (36003, 37966, 73256); government shutdown and delayed data add macro noise (25080); truce durability doubted (34108).",
+        "evidence_limits": "Attribution mostly shared with IEA reports, oversupply or geopolitics; no isolated sensitivity; sizes mostly unreported except one qualitative 'sharply'.",
+        "observed_strength": [
+          {
+            "event": "Trump signals willingness to negotiate a China trade deal",
+            "reported_response": "Oil rebounded; US equity futures jumped over 1%",
+            "limits": "Shared with broad risk-appetite improvement",
+            "evidence_ids": [
+              34108
+            ]
+          },
+          {
+            "event": "Signs of easing US-China trade tensions",
+            "reported_response": "Oil rises; rises slightly",
+            "limits": "Direction clear, magnitude modest or unmeasured",
+            "evidence_ids": [
+              34885,
+              34920
+            ]
+          },
+          {
+            "event": "Rising China-US trade tensions and new IEA report",
+            "reported_response": "Crude oil prices drop sharply",
+            "limits": "Dual attribution; 'sharply' is a qualitative size",
+            "evidence_ids": [
+              35834
+            ]
+          },
+          {
+            "event": "Trump remarks on halting cooking-oil trade with China",
+            "reported_response": "Oil fell alongside stocks and crypto",
+            "limits": "Shared with Powell-driven rate-cut bets",
+            "evidence_ids": [
+              35891
+            ]
+          },
+          {
+            "event": "US-China tensions and oversupply concerns",
+            "reported_response": "Oil falls",
+            "limits": "Dual attribution",
+            "evidence_ids": [
+              36101
+            ]
+          },
+          {
+            "event": "China's economy falters",
+            "reported_response": "Crude prices dip",
+            "limits": "Co-cited with advancing Ukraine talks",
+            "evidence_ids": [
+              73256,
+              73336
+            ]
+          },
+          {
+            "event": "Stalled Ukraine talks and China's growth pledge",
+            "reported_response": "Oil rose despite glut fears",
+            "limits": "Growth pledge offsetting demand concerns",
+            "evidence_ids": [
+              78165
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Trump",
+                "US",
+                "U.S.",
+                "Washington",
+                "США",
+                "Трамп",
+                "Вашингтон"
+              ],
+              [
+                "China",
+                "Chinese",
+                "Beijing",
+                "Китай",
+                "китайск"
+              ],
+              [
+                "tariff",
+                "tariffs",
+                "trade war",
+                "trade deal",
+                "trade agreement",
+                "trade tensions",
+                "negotiate",
+                "negotiations",
+                "truce",
+                "talks",
+                "пошлин",
+                "торговая война",
+                "торговое соглашение",
+                "торговая напряжённость",
+                "переговор",
+                "перемири"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "China",
+                "Chinese",
+                "Китай"
+              ],
+              [
+                "economy",
+                "economic",
+                "growth",
+                "slowdown",
+                "faltering",
+                "falter",
+                "weak",
+                "weakness",
+                "pledge",
+                "stimulus",
+                "deflation",
+                "экономик",
+                "экономическ",
+                "рост",
+                "замедл",
+                "слаб",
+                "обещан",
+                "стимул",
+                "дефляц"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "cooking oil",
+                "растительное масло"
+              ],
+              [
+                "trade",
+                "halt",
+                "China",
+                "торгов",
+                "Китай",
+                "приостанов"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          34108,
+          35834,
+          35891
+        ]
+      },
+      {
+        "id": "macro-fx-fed-dollar-oil-effects",
+        "name": "Fed Policy, Dollar and US Macro Effects",
+        "scope": "Brent outright price pressure from Fed policy signals, US dollar valuation, US data and government-funding states",
+        "subtopics": [
+          "Fed rate-cut signals and delivered decisions",
+          "Fed-governance confidence shocks (Cook ouster bid)",
+          "US dollar strength and weakness",
+          "Strong or weak US data (two-sided)",
+          "Government shutdown and reopening"
+        ],
+        "mechanism": "US data can move demand, rates and the dollar in opposing ways. Easier expected policy or a weaker dollar can support crude. A weak demand outlook or firmer dollar can reverse the response. Reaction strength: material and two-sided. WTI rose 1.8% in a Powell rate-cut signaling report. Brent fell 2.3% amid a Fed governance shock with India tariffs also cited.",
+        "positive_change": {
+          "scenario": "Rate-cut signals, dollar weakness, shutdown resolution, or strong data read as demand support",
+          "effect": "Demand and valuation channels support Brent",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Dollar strength, Fed-governance confidence shocks, or hawkish repricing",
+          "effect": "Brent pressured",
+          "basis": "supported"
+        },
+        "business_as_usual": "Stable policy and a range-bound dollar leave oil to supply and geopolitical drivers; the macro channel is dormant without new signals.",
+        "ambiguity": "Fed signals coincide with geopolitical rallies (3376); strong data is two-sided — demand optimism (77017) versus scaled-back cut bets with oil rising on tariffs anyway (1426); dollar moves can follow other shocks (93919); weak data revives demand concerns while boosting cut bets (99465).",
+        "evidence_limits": "Dollar attribution clearest; Fed signals frequently co-drive with geopolitics; isolated sensitivity rarely separable; shutdown entries direction-only.",
+        "observed_strength": [
+          {
+            "event": "Powell signals a September rate cut is possible",
+            "reported_response": "WTI climbed 1.8% to $64.80; Brent rose to $68.80",
+            "limits": "Extended a prior rally; Ukraine strikes and India tariffs co-cited",
+            "evidence_ids": [
+              3376
+            ]
+          },
+          {
+            "event": "Trump's bid to oust Fed Governor Lisa Cook",
+            "reported_response": "WTI -2.4% to $63; Brent -2.3% to $67.22",
+            "limits": "Confidence shock primary; India tariffs co-cited; snapped a four-day rally",
+            "evidence_ids": [
+              4260
+            ]
+          },
+          {
+            "event": "Weaker US dollar",
+            "reported_response": "WTI drifts higher above $59.50; US and Brent crude up $1/barrel",
+            "limits": "Dollar attribution; glut cap noted",
+            "evidence_ids": [
+              50864,
+              89721
+            ]
+          },
+          {
+            "event": "Firmer US dollar",
+            "reported_response": "WTI declines below $60.00; oil dips",
+            "limits": "Co-cited broad market weakness",
+            "evidence_ids": [
+              52745,
+              49539
+            ]
+          },
+          {
+            "event": "Dollar slumps to a near four-year low",
+            "reported_response": "Oil rallied; held near a four-month high",
+            "limits": "Dollar weakness alongside Iran-related risks",
+            "evidence_ids": [
+              93900,
+              93919
+            ]
+          },
+          {
+            "event": "Fed rate cut delivered",
+            "reported_response": "Oil steadied; WTI holding $64.13, Brent settled $67.95",
+            "limits": "Weaker labor signals; deeper-cut bets unwound",
+            "evidence_ids": [
+              18204
+            ]
+          },
+          {
+            "event": "Shutdown-end hopes; government reopening",
+            "reported_response": "Crude gains; WTI nears $58.50",
+            "limits": "Direction-only attribution",
+            "evidence_ids": [
+              52135,
+              54283
+            ]
+          },
+          {
+            "event": "Strong US economic data",
+            "reported_response": "Oil prices pushed up",
+            "limits": "Shared with supply uncertainties",
+            "evidence_ids": [
+              77017
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Fed",
+                "Federal Reserve",
+                "FOMC",
+                "Powell",
+                "ФРС",
+                "Федеральная резервная система",
+                "Пауэлл"
+              ],
+              [
+                "rate cut",
+                "rate cuts",
+                "rate-cut",
+                "rate hike",
+                "rate hikes",
+                "easing",
+                "policy",
+                "governor",
+                "cut rates",
+                "ставк",
+                "смягчени",
+                "политик",
+                "председател"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Lisa Cook",
+                "Лиза Кук"
+              ],
+              [
+                "Fed",
+                "governor",
+                "oust",
+                "ФРС"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "dollar",
+                "USD",
+                "DXY",
+                "доллар"
+              ],
+              [
+                "weaker",
+                "weakened",
+                "weakens",
+                "weakening",
+                "stronger",
+                "strengthened",
+                "strengthens",
+                "rallies",
+                "rallied",
+                "rally",
+                "slides",
+                "slid",
+                "slumps",
+                "slumped",
+                "slump",
+                "firmer",
+                "soared",
+                "four-year low",
+                "ослабл",
+                "укрепл",
+                "силен",
+                "слаб",
+                "паден",
+                "рост",
+                "минимум"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "shutdown",
+                "reopening",
+                "reopens",
+                "шатдаун",
+                "возобновление работы правительства"
+              ],
+              [
+                "oil",
+                "crude",
+                "WTI",
+                "Brent",
+                "end",
+                "ends",
+                "hopes",
+                "нефт",
+                "заверш",
+                "надежд"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "government shutdown",
+                "federal shutdown",
+                "government funding",
+                "закрытие правительства"
+              ],
+              [
+                "US",
+                "U.S.",
+                "США",
+                "government",
+                "правительств"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "US",
+                "U.S.",
+                "США"
+              ],
+              [
+                "jobs report",
+                "jobless claims",
+                "payrolls",
+                "payroll",
+                "jobs data",
+                "economic data",
+                "manufacturing PMI",
+                "ISM",
+                "NFP",
+                "данные по занятост",
+                "заявки на пособие",
+                "экономические данные"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          3376,
+          4260,
+          18204
+        ]
+      },
+      {
+        "id": "iraq-kurdistan-pipeline-supply-resumption",
+        "name": "Iraq-Kurdistan Pipeline Export Resumption",
+        "scope": "Brent outright price pressure from the restart of Kurdish crude exports through the Iraq pipeline",
+        "subtopics": [
+          "Iraq-Kurdish authorities restart agreement (expectation stage)",
+          "Kurdistan crude export resumption",
+          "Rising Kurdistan exports as a standing bearish factor"
+        ],
+        "mechanism": "A restart agreement can reprice expected Iraqi crude access. Actual restored exports can add supply. Renewed disruption can reverse that pressure, and producer policy may dominate. Reaction strength: −1% in an unnamed oil futures contract on reported Kurdistan export resumption. A prior agreement was followed by unmeasured declines. Total delivered volumes were unreported.",
+        "positive_change": {
+          "scenario": "Kurdistan pipeline disrupted or halted",
+          "effect": "Supply tightens; Brent supported",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Pipeline restarts or exports resume and rise",
+          "effect": "Additional barrels pressure Brent",
+          "basis": "supported"
+        },
+        "business_as_usual": "Once exports flow they become baseline supply; no new direction without disruption or expansion; the restart agreement preceded observed resumption.",
+        "ambiguity": "Resumption co-cited with OPEC+ output plans (25097, 25895); the bearish factor was offset when Russia-NATO tension dominated, leaving Brent higher (23613).",
+        "evidence_limits": "Bearish attribution clear; opposite direction inferred and unobserved; one move is unnamed oil futures; co-citation shares attribution.",
+        "observed_strength": [
+          {
+            "event": "Iraq Kurdistan crude exports resume",
+            "reported_response": "Oil futures drop 1 percent",
+            "limits": "Benchmark unspecified (outright oil futures)",
+            "evidence_ids": [
+              25070
+            ]
+          },
+          {
+            "event": "Iraq and Kurdish authorities agree to restart key pipeline",
+            "reported_response": "Oil declines further",
+            "limits": "Expectation-stage agreement; direction clear, unmeasured",
+            "evidence_ids": [
+              21519
+            ]
+          },
+          {
+            "event": "Kurdistan supply resumption and OPEC+ output plans",
+            "reported_response": "Crude slips",
+            "limits": "Dual attribution with OPEC+ supply concerns",
+            "evidence_ids": [
+              25097
+            ]
+          },
+          {
+            "event": "Rising exports from Iraq's Kurdistan region",
+            "reported_response": "Weighed as a bearish factor; Brent edged up to $69.42",
+            "limits": "Offset by Russia-NATO tensions; net move positive",
+            "evidence_ids": [
+              23613
+            ]
+          }
+        ],
+        "keyword_rules": [
+          {
+            "include": [
+              [
+                "Kurdistan",
+                "Kurdish",
+                "Курдистан",
+                "курдск"
+              ],
+              [
+                "pipeline",
+                "export",
+                "exports",
+                "restart",
+                "restarts",
+                "resumes",
+                "resumption",
+                "resumed",
+                "restarted",
+                "oil",
+                "crude",
+                "трубопровод",
+                "экспорт",
+                "возобнов",
+                "нефт"
+              ]
+            ]
+          },
+          {
+            "include": [
+              [
+                "Iraq",
+                "Ирак"
+              ],
+              [
+                "pipeline",
+                "Kurdistan",
+                "Kurdish",
+                "exports",
+                "restart",
+                "трубопровод",
+                "Курдистан",
+                "экспорт",
+                "возобнов"
+              ]
+            ]
+          }
+        ],
+        "evidence_ids": [
+          25070,
+          21519,
+          23613
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Greenland tensions: Trump's Greenland ambitions weakened risk appetite and moved oil lower (89991, 91751); a framework deal and cold weather gave modest support (90884). General risk-off channel, not oil-specific supply or demand; no standalone or dependency.",
+      "US Strategic Petroleum Reserve purchases: single attributed unmeasured rise on SPR purchase plans (40563); no recurring process or reversal evidence.",
+      "US winter storm disruptions: single mention weighing lower demand against geopolitical risks (93246).",
+      "China port fees on US vessels: single mention adding near-term oil demand uncertainty (34828).",
+      "US driving-season end: single unmeasured dip with India supply issues (5074).",
+      "Russian Urals below the European cap: downstream consequence of weak Brent (37531); no reverse channel evidenced."
+    ]
+  },
+  "retrieval_config": {
+    "version": "oil-direct-retrieval-v2",
+    "asset": "oil",
+    "direct_asset_retrieval": {
+      "version": "oil-direct-mention-v2",
+      "asset": "oil",
+      "scope": "Candidate admission only. A narrow crude branch remains eligible in MarketFeed wraps that also discuss vegetable oils. Generic oil prices or futures require food-oil exclusions.",
+      "keyword_rules": [
+        [
+          [
+            "Brent crude",
+            "Brent oil",
+            "Brent futures",
+            "Brent",
+            "WTI",
+            "crude oil",
+            "crude futures",
+            "West Texas Intermediate",
+            "BRN1!",
+            "BR1!",
+            "CL1!",
+            "USOIL",
+            "UKOIL",
+            "нефть",
+            "нефти",
+            "нефть марки Brent",
+            "цены на нефть"
+          ]
+        ],
+        {
+          "include": [
+            [
+              "oil prices",
+              "oil futures"
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                "palm oil",
+                "soybean oil",
+                "sunflower oil",
+                "vegetable oil",
+                "cooking oil",
+                "olive oil",
+                "coconut oil",
+                "rapeseed oil"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1188 @@
+{
+  "version": "gold-light-worldview-v2.5.13-glm-sol-reviewed-v2",
+  "prompt_version": "light-worldview-v2.5.13",
+  "schema_version": "light-worldview-v2.5.4",
+  "asset": "Gold",
+  "instrument": "GC1!",
+  "start_inclusive_utc": "2025-01-01T00:00:00Z",
+  "cutoff_exclusive_utc": "2025-07-01T00:00:00Z",
+  "available_at_utc": "2026-12-02T21:31:49.412016Z",
+  "harness": "construction-sol-stage-recovery-v1",
+  "backend": "zcode_cli + codex_cli",
+  "model": "GLM-5.3 (construction); gpt-6.1-sol (refinement)",
+  "reasoning_effort": "max (GLM); medium (Sol)",
+  "source_payload_sha256": "250c4f8bca50aee8277af9845d032c74e94c59b23574158b39012a25229c60c0",
+  "application": "retrospective_source_bounded",
+  "provenance": {
+    "run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20250701_max_r2_20261202_v1",
+    "protocol_sha256": "850f246156ce2204e90a6ff6ac723dab8e500a58e785f483b97fbc66f9641dd0",
+    "raw_refinement_sha256": "5043c13a124f5547ec2dc6a298d79b8e904388b91cd2f9428d8839477f48086c",
+    "review_spec_sha256": "dd334cfffd5f209eeb08285bbdf347f2f553f20505230e7598fc80757927feba",
+    "recovery_artifacts": {},
+    "parent_run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20250701_max_r2_20261202_v1",
+    "continuation_manifest_sha256": "1cc391bbb3a2e117e08a0eaa73008f3188dab5a7dedfc31dbf97884ec70acf07",
+    "stage_result_run": "research/worldview_construction/gold/gold_light_worldview_v2_5_13_20250701_max_r2_20261202_v1/recoveries/sol_refinement_v5"
+  },
+  "result": {
+    "summary": "Seven mechanisms connect supplied developments to possible USD Gold pressure: trade policy, physical delivery conditions, official purchases, private investment demand, monetary expectations, US institutional confidence and armed conflict. Reported reactions remain separate from conditional transmission. Shared episodes, mixed outcomes, local benchmarks and incomplete attribution limit interpretation.",
+    "topics": [
+      {
+        "id": "us_trade_policy",
+        "name": "Trade-policy escalation and resolution",
+        "scope": "US-linked tariffs, retaliation, negotiations and legal outcomes.",
+        "subtopics": [
+          "escalation and retaliation",
+          "deals, pauses and rulings"
+        ],
+        "mechanism": "Tariff threats or implementation can increase disruption fears and haven demand, lifting USD Gold. Deals, pauses or credible rollback expectations can reduce that demand. Tariff inflation may instead sustain higher rates; broad derisking can also accompany falling Gold. These competing paths need not disappear together: resolution can reduce haven demand while inflation concerns persist. Bullion exemptions separately affect delivery arbitrage. Reaction strength: pronounced but mixed; Gold fell 1.6% on talks optimism, while spot was last up 3.1% after paring gains following an announcement and last down 3% after a deal. Those last marks are not isolated announcement returns; escalation also produced a flat close amid derisking.",
+        "positive_change": {
+          "scenario": "Tariff escalation increases disruption fears.",
+          "effect": "Haven demand could lift Gold despite rate or derisking offsets.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Negotiations credibly reduce trade tensions.",
+          "effect": "Reduced haven demand could pressure Gold.",
+          "basis": "supported"
+        },
+        "business_as_usual": "Threats, negotiations and implementation continue.",
+        "ambiguity": "Haven, inflation and derisking paths can diverge.",
+        "evidence_limits": "Last marks do not measure announcement effects. Legal decisions and expectations of reversal are separate observations. Shared macroeconomic catalysts limit attribution.",
+        "observed_strength": [
+          {
+            "event": "Gold pared gains following a Trump tariff announcement.",
+            "reported_response": "Spot last up 3.1% at $3,072.80/oz.",
+            "limits": "The announcement-related change is unmeasured; the reported last mark remained positive.",
+            "evidence_ids": [
+              639789
+            ]
+          },
+          {
+            "event": "Optimism increased over upcoming US-China negotiations.",
+            "reported_response": "Gold dropped 1.6%, following a strong two-day rally.",
+            "limits": "Exact instrument and measurement window are unspecified.",
+            "evidence_ids": [
+              658773
+            ]
+          },
+          {
+            "event": "US and China reached a deal to slash tariffs.",
+            "reported_response": "Spot extended declines, last down 3%.",
+            "limits": "The incremental decline after the deal is unmeasured.",
+            "evidence_ids": [
+              662811
+            ]
+          },
+          {
+            "event": "Sweeping China tariffs rattled markets and prompted broad derisking.",
+            "reported_response": "Gold erased early gains to close flat.",
+            "limits": "Competing haven and derisking effects are not separately measured.",
+            "evidence_ids": [
+              638744
+            ]
+          },
+          {
+            "event": "A US court blocked Trump tariffs; a separate report described expectations of overturning.",
+            "reported_response": "Spot fell 1% to $3,257.57/oz after the block; the separate report placed Gold at a session high.",
+            "limits": "The reports do not establish a common session or a measured reversal between them.",
+            "evidence_ids": [
+              675163,
+              675540
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "us",
+              "u.s.",
+              "united states",
+              "trump",
+              "american"
+            ],
+            [
+              "tariff",
+              "tariffs",
+              "import duty",
+              "import duties",
+              "import levy",
+              "import levies",
+              "trade terms",
+              "trade agreement",
+              "trade deal",
+              "trade pact",
+              "trade talks",
+              "trade negotiations",
+              "trade policy"
+            ]
+          ],
+          [
+            [
+              "trade war",
+              "trade-war",
+              "tariff tensions",
+              "tariff threats",
+              "tariff escalation",
+              "tariff retaliation",
+              "retaliatory tariffs",
+              "trade truce",
+              "tariff truce",
+              "trade detente",
+              "trade de-escalation"
+            ]
+          ],
+          [
+            [
+              "tariff",
+              "tariffs",
+              "trade court"
+            ],
+            [
+              "announce",
+              "announced",
+              "threaten",
+              "threatened",
+              "impose",
+              "imposed",
+              "implement",
+              "implemented",
+              "increase",
+              "raised",
+              "retaliate",
+              "retaliation",
+              "pause",
+              "paused",
+              "delay",
+              "delayed",
+              "exempt",
+              "exemption",
+              "rollback",
+              "roll back",
+              "slash",
+              "slashed",
+              "block",
+              "blocked",
+              "ruling",
+              "overturn",
+              "overturned",
+              "targeted"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          639789,
+          658773,
+          662811
+        ]
+      },
+      {
+        "id": "physical_delivery_conditions",
+        "name": "Physical delivery demand and market dislocation",
+        "scope": "Gold stockpiling, delivery access, borrowing costs and cross-market arbitrage.",
+        "subtopics": [
+          "delivery demand and availability",
+          "premia, lease costs and arbitrage"
+        ],
+        "mechanism": "Reports link physical stockpiling with rising Gold. Inferred transmission: urgency to obtain deliverable bullion increases bids; constrained delivery access or lending can raise borrowing costs and regional premia. Transfers redistribute stocks rather than establish consumption or global scarcity. Bullion tariff exemptions and narrowing spreads can unwind arbitrage without ending unrelated investment demand. Improved delivery access could ease urgency; the global-price effect remains uncertain. Reaction strength: conspicuous rises but substantial contrary moves; Gold reportedly rose 1.3% to a record during continued deliveries, yet fell 2.5% during a stock rout while vault accumulation continued. Windows and price instruments are unspecified; tariff and other catalysts overlap.",
+        "positive_change": {
+          "scenario": "Delivery demand intensifies relative to accessible bullion.",
+          "effect": "Urgent bidding could support Gold; regional dislocation may dominate.",
+          "basis": "inferred"
+        },
+        "negative_change": {
+          "scenario": "Delivery access improves and arbitrage spreads narrow.",
+          "effect": "Urgency and premia could ease; global Gold need not fall.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Deliveries, lending constraints and regional transfers continue.",
+        "ambiguity": "Vault growth can coexist with falling prices.",
+        "evidence_limits": "Repeated vault digests overlap. Custody changes, borrowing rates and premia are not global returns. Claims of imminent defaults or exhausted global supply are unverified.",
+        "observed_strength": [
+          {
+            "event": "Continued physical deliveries accompanied a new Gold record.",
+            "reported_response": "Gold rose 1.3% to above $2,971.",
+            "limits": "Window and instrument unspecified; the report associates deliveries with the rally without isolating their contribution.",
+            "evidence_ids": [
+              619915
+            ]
+          },
+          {
+            "event": "A stock rout spilled into Gold while physical accumulation continued.",
+            "reported_response": "Gold tumbled 2.5%, described as its biggest drop since November.",
+            "limits": "Instrument and precise window unspecified; continued accumulation did not prevent the decline.",
+            "evidence_ids": [
+              635815
+            ]
+          },
+          {
+            "event": "Bullion tariff exemption and narrowing spreads ended a reported US arbitrage trade.",
+            "reported_response": "No global Gold price response reported; COMEX experienced a reported $700 million outflow last Friday.",
+            "limits": "The outflow is a vault-related measurement, not an asset return; this observation qualifies the reversal mechanism.",
+            "evidence_ids": [
+              643630
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "stockpiling",
+              "stockpile",
+              "hoarding",
+              "physical demand",
+              "physical shortage",
+              "delivery demand",
+              "delivery slots",
+              "delivery delays",
+              "deliveries",
+              "delivered",
+              "vault inflows",
+              "vault outflows",
+              "vault holdings",
+              "vault stocks",
+              "vaulted",
+              "withdrawals",
+              "registered stocks",
+              "eligible stocks",
+              "deliverable supply"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "lease rate",
+              "lease rates",
+              "leasing costs",
+              "borrowing costs",
+              "lending",
+              "premium",
+              "premia",
+              "discount",
+              "basis",
+              "price spread",
+              "price spreads",
+              "arbitrage"
+            ]
+          ],
+          [
+            [
+              "comex",
+              "lbma",
+              "bank of england",
+              "boe"
+            ],
+            [
+              "gold delivery",
+              "gold deliveries",
+              "gold stocks",
+              "gold inventory",
+              "gold inventories",
+              "bullion delivery"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "tariff exemption",
+              "exempt from tariffs",
+              "exempts gold",
+              "exempts bullion",
+              "storage costs",
+              "spreads narrow",
+              "narrowing spreads",
+              "arbitrage ends",
+              "arbitrage ended"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          619915,
+          635815,
+          643630
+        ]
+      },
+      {
+        "id": "official_gold_demand",
+        "name": "Official-sector Gold accumulation",
+        "scope": "Central-bank purchases and reserve diversification into Gold.",
+        "subtopics": [
+          "purchases and reserve quantities",
+          "diversification intentions"
+        ],
+        "mechanism": "Official Gold purchases add demand and can support prices. Diversification announcements may raise expected purchases before execution; that expectations link is inferred. Slower buying could weaken support, but valuation gains or a higher reserve share do not establish purchases. Private selling or currency changes can offset official demand; diversification intentions may persist after immediate uncertainty recedes. Reaction strength: reports describe Gold climbing $25 as China accumulated reserves and rising for a fourth consecutive day amid buying. Another report records gains on eight of ten days alongside dollar weakness. No isolated percentage response is supplied; these associations do not establish purchase sensitivity.",
+        "positive_change": {
+          "scenario": "Central banks increase actual Gold purchases.",
+          "effect": "Additional demand could support Gold.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Official purchases slow or reverse.",
+          "effect": "Reduced demand could weaken support; a decline is not assured.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Official accumulation and diversification discussions continue.",
+        "ambiguity": "Intentions, purchases and valuation changes differ.",
+        "evidence_limits": "Buying attribution overlaps currency and technical commentary. Official and analyst estimates differ. Some reserve reports contain inconsistent quantities; reserve values and survey intentions cannot resolve actual transactions.",
+        "observed_strength": [
+          {
+            "event": "China continued accumulating Gold reserves.",
+            "reported_response": "Gold climbed $25.",
+            "limits": "Instrument and window unspecified; no isolated contribution from purchases is measured.",
+            "evidence_ids": [
+              579845
+            ]
+          },
+          {
+            "event": "Continued central-bank buying accompanied a technical breakout.",
+            "reported_response": "Gold rose for a fourth consecutive day.",
+            "limits": "No move size supplied; technical conditions share attribution.",
+            "evidence_ids": [
+              581466
+            ]
+          },
+          {
+            "event": "A report cited surging November central-bank demand and a sliding dollar.",
+            "reported_response": "Gold traded at $2,722, up on eight of the preceding ten days.",
+            "limits": "The price level and frequency are not a purchase-event return; dollar weakness is an explicit competing catalyst.",
+            "evidence_ids": [
+              586702
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "central bank",
+              "central banks",
+              "monetary authority",
+              "monetary authorities",
+              "reserve manager",
+              "reserve managers",
+              "pboc",
+              "people's bank of china",
+              "official sector",
+              "state reserves"
+            ],
+            [
+              "gold"
+            ],
+            [
+              "buy",
+              "buys",
+              "buying",
+              "bought",
+              "purchase",
+              "purchases",
+              "purchased",
+              "accumulate",
+              "accumulates",
+              "accumulation",
+              "add",
+              "adds",
+              "increase",
+              "increases",
+              "reduce",
+              "reduces",
+              "sell",
+              "selling",
+              "allocation",
+              "allocations",
+              "diversify",
+              "diversification",
+              "plan",
+              "plans",
+              "intend",
+              "intention"
+            ]
+          ],
+          [
+            [
+              "gold reserves",
+              "gold holdings"
+            ],
+            [
+              "central bank",
+              "central banks",
+              "pboc",
+              "state",
+              "official",
+              "reserve managers"
+            ],
+            [
+              "rise",
+              "rises",
+              "rose",
+              "increase",
+              "increases",
+              "increased",
+              "fall",
+              "falls",
+              "fell",
+              "ounces",
+              "oz",
+              "tonnes",
+              "tons",
+              "reserve share",
+              "valuation"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          579845,
+          581466,
+          586702
+        ]
+      },
+      {
+        "id": "private_gold_investment",
+        "name": "Private investment demand, flows and liquidation",
+        "scope": "Gold funds, retail investment and supported changes in investor access.",
+        "subtopics": [
+          "ETF and investment flows",
+          "physical investment and regional offsets",
+          "investment access and financing requirements"
+        ],
+        "mechanism": "Gold investment inflows can increase buying demand; ETF liquidation or retail selling can pressure prices. Regional buying can offset selling elsewhere, and rising prices can coexist with fund outflows. Announced insurer access or import capacity may increase expected demand before purchases; higher margins inferentially raise financing needs for affected contracts, without establishing liquidation or a uniform global effect. Reversing flows or access can change these paths. Reaction strength: reports attribute a historic mid-April meltup partly to Chinese ETF inflows, a selloff to near-record ETF liquidation, and tumbles to Chinese liquidations. Other reports show buying reversed by later ETF selling. No event percentage is supplied; motivations and other catalysts remain unresolved.",
+        "positive_change": {
+          "scenario": "Gold investment inflows increase.",
+          "effect": "Buying could lift prices despite selling elsewhere.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Gold ETF liquidation increases.",
+          "effect": "Selling could pressure Gold; regional buying may offset it.",
+          "basis": "supported"
+        },
+        "business_as_usual": "Investment flows and regional demand remain uneven.",
+        "ambiguity": "Access is capacity, not executed investment.",
+        "evidence_limits": "Flows, holdings and turnover differ. Liquidation causes are incompletely identified. Insurer pilots, import quotas and exchange margin changes lack isolated global-price responses; their transmission remains conditional.",
+        "observed_strength": [
+          {
+            "event": "Record Chinese Gold ETF inflows accompanied the mid-April rally.",
+            "reported_response": "A historic meltup was attributed partly to those inflows; Gold subsequently stabilized around $3,300.",
+            "limits": "No event return or precise rally window supplied; attribution is explicitly partial.",
+            "evidence_ids": [
+              654078
+            ]
+          },
+          {
+            "event": "Near-record ETF liquidation was reported behind the previous day's Gold selloff.",
+            "reported_response": "Gold sold off.",
+            "limits": "Magnitude and instrument unspecified; the headline does not establish why liquidation occurred.",
+            "evidence_ids": [
+              650108
+            ]
+          },
+          {
+            "event": "Early China-hours physical and ETF buying was followed by ETF selling in Europe and the US.",
+            "reported_response": "The earlier buying burst was reported as more than reversed.",
+            "limits": "No percentage or benchmark supplied; regional flow and price contributions are not separately quantified.",
+            "evidence_ids": [
+              671837
+            ]
+          },
+          {
+            "event": "GLD and IAU experienced $782 million of outflows since the year's beginning.",
+            "reported_response": "Gold nevertheless rose just shy of a record on Friday.",
+            "limits": "Cumulative fund outflows and a Friday price observation have different windows; the outflow amount is not a return.",
+            "evidence_ids": [
+              589803
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "gold",
+              "bullion",
+              "gld",
+              "iau"
+            ],
+            [
+              "etf",
+              "etfs",
+              "fund",
+              "funds",
+              "investment"
+            ],
+            [
+              "inflow",
+              "inflows",
+              "outflow",
+              "outflows",
+              "buying",
+              "selling",
+              "liquidation",
+              "liquidations",
+              "redeem",
+              "redemptions",
+              "subscriptions",
+              "holdings",
+              "profit-taking",
+              "profit taking"
+            ]
+          ],
+          [
+            [
+              "gold",
+              "bullion"
+            ],
+            [
+              "retail",
+              "investor",
+              "investors",
+              "investment",
+              "bars",
+              "coins",
+              "physical"
+            ],
+            [
+              "demand",
+              "buy",
+              "buys",
+              "buying",
+              "purchase",
+              "purchases",
+              "sell",
+              "selling",
+              "liquidation",
+              "liquidations",
+              "profit-taking",
+              "profit taking"
+            ]
+          ],
+          [
+            [
+              "gold"
+            ],
+            [
+              "insurer",
+              "insurers",
+              "insurance funds",
+              "insurance companies"
+            ],
+            [
+              "pilot",
+              "access",
+              "allowed",
+              "permit",
+              "permitted",
+              "invest",
+              "investing",
+              "investment"
+            ]
+          ],
+          [
+            [
+              "gold"
+            ],
+            [
+              "import quota",
+              "import quotas",
+              "import allocation",
+              "import allocations",
+              "dollar funding",
+              "fund imports"
+            ]
+          ],
+          [
+            [
+              "shanghai gold exchange",
+              "sge"
+            ],
+            [
+              "gold"
+            ],
+            [
+              "margin",
+              "margins",
+              "margin rate",
+              "margin requirement",
+              "margin requirements",
+              "price limit",
+              "price limits"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          654078,
+          650108,
+          671837
+        ]
+      },
+      {
+        "id": "monetary_expectations",
+        "name": "Monetary expectations and opportunity cost",
+        "scope": "Rate decisions, guidance and economic data affecting Gold's monetary backdrop.",
+        "subtopics": [
+          "policy decisions versus guidance",
+          "inflation, activity and employment data"
+        ],
+        "mechanism": "Weak US activity or softer inflation can increase expected Fed cuts, lowering yields and the opportunity cost of non-yielding Gold. Persistent inflation or restrictive guidance can reverse this path, potentially strengthening the dollar and pressuring Gold. Decisions and guidance can differ; unchanged rates do not establish unchanged expectations. Haven demand can outweigh rate pressure. Reaction strength: Gold rose over 1% on weaker inflation and cut expectations, but was steady when the Fed held rates. A separate report records a 0.4% decline after inflation-risk remarks, with a questionable quoted price level. Shared risk and currency catalysts prevent a clean rate sensitivity estimate.",
+        "positive_change": {
+          "scenario": "Softer inflation or activity increases expected easing.",
+          "effect": "Lower yields could support Gold.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Inflation risks reduce expected cuts.",
+          "effect": "Higher opportunity cost or dollar strength could pressure Gold.",
+          "basis": "supported"
+        },
+        "business_as_usual": "Data and guidance continually update policy expectations.",
+        "ambiguity": "Risk demand can outweigh the rate channel.",
+        "evidence_limits": "Nominal yields do not establish real yields. Decision and guidance effects are not isolated. One negative-response source contains an inconsistent-looking price level that cannot be corrected from supplied evidence.",
+        "observed_strength": [
+          {
+            "event": "Weaker US inflation increased expectations of Fed cuts later in the year.",
+            "reported_response": "Gold surged over 1%.",
+            "limits": "Instrument and measurement window unspecified; the headline does not isolate all concurrent catalysts.",
+            "evidence_ids": [
+              686794
+            ]
+          },
+          {
+            "event": "The Fed left rates on hold.",
+            "reported_response": "Gold was steady.",
+            "limits": "No numerical change or window supplied; accompanying guidance is not detailed.",
+            "evidence_ids": [
+              624108
+            ]
+          },
+          {
+            "event": "Powell highlighted persistent inflation risks and potentially durable tariff-related price increases.",
+            "reported_response": "The source reports Gold down 0.4% to $1,373.10/oz as the dollar strengthened.",
+            "limits": "The quoted price level conflicts with surrounding supplied reports; it remains unverified. Instrument and window unspecified.",
+            "evidence_ids": [
+              692565
+            ]
+          },
+          {
+            "event": "Weak producer prices and retail sales strengthened cut expectations and lowered Treasury yields.",
+            "reported_response": "Gold prices rose.",
+            "limits": "No magnitude or precise window reported; this supports transmission rather than measured sensitivity.",
+            "evidence_ids": [
+              666380
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "fed",
+              "fomc",
+              "federal reserve",
+              "powell",
+              "fed chair",
+              "ecb",
+              "european central bank"
+            ],
+            [
+              "rate",
+              "rates",
+              "policy",
+              "easing",
+              "tightening",
+              "inflation risks",
+              "inflation risk"
+            ],
+            [
+              "cut",
+              "cuts",
+              "cutting",
+              "raise",
+              "raises",
+              "hike",
+              "hikes",
+              "hold",
+              "holds",
+              "unchanged",
+              "steady",
+              "remain",
+              "higher",
+              "lower",
+              "expects",
+              "signals",
+              "guidance",
+              "warns",
+              "persistent"
+            ]
+          ],
+          [
+            [
+              "us",
+              "u.s.",
+              "united states",
+              "american"
+            ],
+            [
+              "cpi",
+              "consumer price",
+              "consumer prices",
+              "consumer inflation",
+              "ppi",
+              "producer price",
+              "producer prices",
+              "pce",
+              "personal consumption expenditures",
+              "retail sales",
+              "pmi",
+              "purchasing managers",
+              "services activity",
+              "job growth",
+              "payrolls",
+              "employment",
+              "jobless claims",
+              "unemployment claims"
+            ],
+            [
+              "rise",
+              "rises",
+              "rose",
+              "fall",
+              "falls",
+              "fell",
+              "drop",
+              "drops",
+              "weak",
+              "weaker",
+              "soft",
+              "strong",
+              "stronger",
+              "contract",
+              "contracting",
+              "slow",
+              "slowing",
+              "forecast",
+              "expectations",
+              "expected"
+            ]
+          ],
+          [
+            [
+              "treasury yields",
+              "us yields",
+              "u.s. yields"
+            ],
+            [
+              "rise",
+              "rises",
+              "rose",
+              "fall",
+              "falls",
+              "fell",
+              "jump",
+              "drop",
+              "lower",
+              "higher"
+            ]
+          ],
+          [
+            [
+              "Fed",
+              "Federal Reserve",
+              "FOMC",
+              "Federal Open Market Committee",
+              "Fed chair"
+            ],
+            [
+              "rate",
+              "rates",
+              "policy rate",
+              "monetary policy",
+              "easing",
+              "tightening",
+              "guidance",
+              "inflation risks"
+            ]
+          ],
+          [
+            [
+              "US",
+              "U.S.",
+              "United States",
+              "American"
+            ],
+            [
+              "CPI",
+              "consumer price index",
+              "consumer prices",
+              "PCE",
+              "personal consumption expenditures",
+              "PPI",
+              "producer price index",
+              "producer prices",
+              "payrolls",
+              "nonfarm payrolls",
+              "non-farm payrolls",
+              "NFP",
+              "jobless claims",
+              "employment report",
+              "jobs report",
+              "retail sales"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          686794,
+          624108,
+          692565
+        ]
+      },
+      {
+        "id": "us_institutional_confidence",
+        "name": "US monetary independence and sovereign confidence",
+        "scope": "Confidence shocks involving Fed independence or US sovereign funding.",
+        "subtopics": [
+          "Fed independence",
+          "sovereign credit and funding"
+        ],
+        "mechanism": "Political attacks on Fed independence have driven haven demand and higher Gold. US credit or funding stress can also prompt diversification toward Gold, inferred from reported jumps after a downgrade and weak auction. This confidence path can coexist with rising yields, whose opportunity-cost effect points downward. Credible institutional reassurance or improved funding could reduce diversification pressure; unresolved fiscal concerns may persist after a personnel dispute eases. Reaction strength: Gold futures rose over 3% during attacks on Powell; Gold also jumped after a sovereign downgrade and an ugly auction, without reported percentages. These episodes do not isolate confidence from dollar, tariff or yield changes.",
+        "positive_change": {
+          "scenario": "Threats to monetary independence intensify.",
+          "effect": "Haven demand could lift Gold despite yield offsets.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "Credible reassurance restores institutional confidence.",
+          "effect": "Diversification pressure could ease; fiscal concerns may remain.",
+          "basis": "inferred"
+        },
+        "business_as_usual": "Institutional disputes and funding concerns remain active.",
+        "ambiguity": "Higher yields can oppose confidence-driven demand.",
+        "evidence_limits": "Downgrade and auction headlines establish qualitative co-reactions, not the precise confidence channel. No general bank-stress or data-delay transmission is established.",
+        "observed_strength": [
+          {
+            "event": "Trump attacked Powell amid concerns over Fed independence.",
+            "reported_response": "Gold futures rose over 3%, topping $3,400 per troy ounce for the first time.",
+            "limits": "Window unspecified; the source attributes haven demand to the attacks but does not isolate concurrent catalysts.",
+            "evidence_ids": [
+              647925
+            ]
+          },
+          {
+            "event": "Markets reacted to Moody's downgrade.",
+            "reported_response": "Gold and yields jumped while generic futures slid.",
+            "limits": "Gold instrument, magnitude and window unspecified; generic futures are not identified as Gold futures.",
+            "evidence_ids": [
+              668188
+            ]
+          },
+          {
+            "event": "An ugly auction accompanied a bond selloff.",
+            "reported_response": "Bullion jumped while bonds and technology shares fell.",
+            "limits": "Unquantified headline association; the diversification mechanism is inferred rather than directly demonstrated.",
+            "evidence_ids": [
+              670623
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "fed",
+              "federal reserve",
+              "fomc",
+              "powell",
+              "fed chair",
+              "central bank independence"
+            ],
+            [
+              "independence",
+              "political pressure",
+              "interference",
+              "attack",
+              "attacks",
+              "attacked",
+              "fire",
+              "firing",
+              "dismiss",
+              "dismissal",
+              "remove",
+              "removal",
+              "reassurance"
+            ]
+          ],
+          [
+            [
+              "us",
+              "u.s.",
+              "united states",
+              "treasury",
+              "america"
+            ],
+            [
+              "sovereign risk",
+              "sovereign credit",
+              "credit rating",
+              "downgrade",
+              "downgraded",
+              "fiscal concerns",
+              "fiscal position",
+              "debt concerns",
+              "funding stress",
+              "borrowing costs"
+            ]
+          ],
+          [
+            [
+              "treasury auction",
+              "us auction",
+              "u.s. auction"
+            ],
+            [
+              "weak demand",
+              "poor demand",
+              "weak",
+              "ugly",
+              "tail",
+              "tails",
+              "tailed",
+              "strong demand"
+            ]
+          ],
+          [
+            [
+              "sell america",
+              "fed independence concerns",
+              "threats to fed independence"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          647925,
+          668188,
+          670623
+        ]
+      },
+      {
+        "id": "armed_conflict",
+        "name": "Armed conflict and ceasefire prospects",
+        "scope": "Military escalation, conflict consequences and credible de-escalation.",
+        "subtopics": [
+          "strikes and escalation",
+          "ceasefires and negotiations"
+        ],
+        "mechanism": "Military escalation can increase perceived danger and haven demand, supporting Gold. Ceasefire prospects or de-escalation can reduce that demand before hostilities end; renewed attacks can reverse the relief. Other monetary or currency forces may persist after conflict risk subsides, so de-escalation does not ensure falling Gold. Reaction strength: Gold rose up to 0.8% following Russia-Ukraine escalation, spot rose nearly 1% as Israel struck Iran, and Gold fell 2% on the Iran-Israel ceasefire. Instruments or windows are partly unspecified. A separate de-escalatory retaliation episode saw Gold rise as the dollar fell, preserving a contrary reaction with shared attribution.",
+        "positive_change": {
+          "scenario": "Military escalation increases perceived danger.",
+          "effect": "Haven demand could lift Gold.",
+          "basis": "supported"
+        },
+        "negative_change": {
+          "scenario": "A credible ceasefire reduces conflict fears.",
+          "effect": "Reduced haven demand could pressure Gold despite other support.",
+          "basis": "supported"
+        },
+        "business_as_usual": "Conflict and diplomacy continue with changing perceived risks.",
+        "ambiguity": "Currency and rate developments can outweigh conflict relief.",
+        "evidence_limits": "Conflict episodes overlap monetary, currency and trade catalysts. Reported associations do not measure isolated military-event effects; contemplated attacks are not completed operations.",
+        "observed_strength": [
+          {
+            "event": "Ukrainian drone strikes in Russia and increased attacks on Kyiv heightened tensions.",
+            "reported_response": "Gold rose up to 0.8%.",
+            "limits": "Instrument and measurement window unspecified; the source attributes the move to haven demand.",
+            "evidence_ids": [
+              677751
+            ]
+          },
+          {
+            "event": "Israel struck Iran.",
+            "reported_response": "Spot Gold rose nearly 1% to $3,416.73/oz.",
+            "limits": "Precise measurement window unspecified; concurrent catalysts are not isolated.",
+            "evidence_ids": [
+              686913
+            ]
+          },
+          {
+            "event": "An Iran-Israel ceasefire reduced haven appeal.",
+            "reported_response": "Gold fell 2%.",
+            "limits": "Instrument and measurement window unspecified.",
+            "evidence_ids": [
+              698161
+            ]
+          },
+          {
+            "event": "A report described Iranian retaliation as scripted and markets reacted with relief.",
+            "reported_response": "Gold rose as the dollar fell, while oil crashed and stocks rose.",
+            "limits": "Qualitative multi-asset headline; the characterization is source wording and does not establish the retaliation's actual coordination or Gold's isolated cause.",
+            "evidence_ids": [
+              696896
+            ]
+          }
+        ],
+        "keyword_rules": [
+          [
+            [
+              "israel",
+              "iran",
+              "russia",
+              "ukraine",
+              "hamas",
+              "middle east",
+              "mideast",
+              "military",
+              "armed forces"
+            ],
+            [
+              "strike",
+              "strikes",
+              "struck",
+              "airstrike",
+              "airstrikes",
+              "attack",
+              "attacks",
+              "attacked",
+              "bombing",
+              "bombardment",
+              "offensive",
+              "invasion",
+              "retaliation",
+              "escalation",
+              "escalates",
+              "military buildup",
+              "attack plans"
+            ]
+          ],
+          [
+            [
+              "israel",
+              "iran",
+              "russia",
+              "ukraine",
+              "middle east",
+              "mideast"
+            ],
+            [
+              "energy infrastructure",
+              "energy grid",
+              "power grid",
+              "nuclear site",
+              "nuclear sites",
+              "civilian casualties",
+              "evacuation"
+            ],
+            [
+              "attack",
+              "attacks",
+              "strike",
+              "strikes",
+              "damage",
+              "damaged",
+              "destroyed",
+              "threat",
+              "warn",
+              "orders",
+              "urges"
+            ]
+          ],
+          [
+            [
+              "israel",
+              "iran",
+              "russia",
+              "ukraine",
+              "middle east",
+              "mideast",
+              "war",
+              "conflict"
+            ],
+            [
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "peace talks",
+              "peace negotiations",
+              "peace agreement",
+              "peace push",
+              "de-escalation",
+              "deescalation",
+              "hostilities end",
+              "end hostilities",
+              "ceasefire breach",
+              "ceasefire violation"
+            ]
+          ],
+          [
+            [
+              "Russia",
+              "Russian",
+              "Ukraine",
+              "Ukrainian",
+              "Israel",
+              "Israeli",
+              "Iran",
+              "Iranian",
+              "Middle East",
+              "military",
+              "armed conflict",
+              "war"
+            ],
+            [
+              "attack",
+              "attacks",
+              "attacked",
+              "strike",
+              "strikes",
+              "struck",
+              "missile",
+              "missiles",
+              "drone",
+              "drones",
+              "retaliation",
+              "escalation",
+              "ceasefire",
+              "cease-fire",
+              "truce",
+              "peace negotiations"
+            ]
+          ]
+        ],
+        "evidence_ids": [
+          677751,
+          686913,
+          698161
+        ]
+      }
+    ],
+    "coverage_gaps": [
+      "Physical delivery conditions are retained because sources explicitly associate pronounced Gold moves with stockpiling, not because vault quantities or basis changes alone establish a global reaction. Falling Gold during continued accumulation materially limits that attribution.",
+      "Official demand is retained on the reported $25 rise and repeated directional buying attribution. Reserve valuation, reserve shares and tonnage alone are not response evidence. Conflicting purchase estimates and inconsistent reserve reports remain unresolved.",
+      "Private investment demand combines fund flows and retail buying because both alter investment demand, while preserving regional offsets. Jewelry consumption, industrial use and mine supply lack sufficiently clear distinct global Gold reaction evidence for standalone cards in this sample.",
+      "Insurer pilots, import quotas and Shanghai Gold Exchange margin changes qualify private investment access and financing conditions. The supplied reports do not establish resulting purchases, forced selling or isolated global price effects. They do not support a standalone rules driver.",
+      "Hong Kong vault plans, trading-center proposals and offshore contracts concern infrastructure and access. Their organizational or prospective status and lack of an attributable global Gold response prevent a separate infrastructure card.",
+      "Fort Knox audit and revaluation speculation has only an unquantified Gold slip when revaluation rumors were downplayed. An audit is not a sale, revaluation or missing-reserve finding; prospective Gold-for-Bitcoin discussions do not establish transactions.",
+      "Independent currency depreciation and reserve-valuation drivers are not retained: dollar and devaluation observations materially overlap trade, monetary and confidence episodes. Yuan-fixing and currency-war reports lack enough distinct reaction attribution to resolve an additional mechanism.",
+      "Sovereign confidence coverage is limited to Fed-independence attacks, downgrade reactions and funding-auction observations. Government shutdown headlines show mixed Gold reactions; supplied evidence does not establish a shutdown-to-delayed-data mechanism or a regional-bank funding-stress driver.",
+      "No supplied crowded-trade survey establishes concentrated private Gold exposure or a crowding-amplification mechanism. The reserve-manager survey measures intentions, not portfolio allocations or purchases. Speculative-position reductions do not establish forced selling.",
+      "Local premia, China commodity-opening changes, reserve values, import values, custody totals and turnover are not interchangeable with USD Gold returns. Conflicting production and export figures remain unresolved; none supplies a missing event response.",
+      "Reported demand and supply developments without qualifying standalone reaction evidence remain coverage gaps rather than proof of no possible effect. Selected headlines cannot establish typical reaction magnitudes, duration or rankings."
+    ]
+  },
+  "stage_models": [
+    {
+      "stage": "initial_construction",
+      "backend": "zcode_cli",
+      "model": "GLM-5.3",
+      "reasoning": "max",
+      "result": "output_limited_partial"
+    },
+    {
+      "stage": "final_refinement_or_correction",
+      "backend": "codex_cli",
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "result": "completed_and_source_reviewed"
+    }
+  ]
+}

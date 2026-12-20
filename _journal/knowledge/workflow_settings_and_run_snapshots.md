@@ -1,5 +1,92 @@
 # Active workflow settings and immutable run snapshots
 
+## 2026-12-01T10:46:12Z — Selected Background partial runs need explicit recovery
+
+Verified frozen runner v2.0 returns any existing summary, including partial;
+ordinary resume and saved held outcomes do not recover those sources. Use the
+standalone `external-background-recovery-v1` extension's read-only plan, then an
+explicitly authorized finite action. A retryable timeout alone is insufficient:
+require exact frozen request/source hashes, every child outbound body/audit,
+connect-phase safePreSend proof, and no response evidence. Empty response
+metadata may be `{}` or null; nonempty metadata/content contradicts pre-send.
+
+Consumed connections remain cumulative, separately from submitted corrections.
+The observed two-batch case exhausted 3/3 connections per batch; propose one
+additional connection each but never infer its authorization. Preserve partial
+summaries, requests, accepted rows, holds and protected stops. Crash intents
+without conclusive records stay held; fully saved responses may be adopted
+locally under exact source/request bindings. Genuine unknown delivery still
+requires a future verified source-bound reconciliation adapter. Only complete
+original-cohort coverage yields a new unpublished accepted descriptor with
+actual finalization availability and original/recovery lineage. Reuse the same
+Background request identity and new output hash for downstream Terra Low
+preparation; no construction rebuild or MCP restart.
+[Guide](../../docs/agent_windgate_background_recovery.md),
+[read-only plan](../../research/mcp_checks/background_recovery_20261201_v1/production_plan.json).
+
+## 2026-12-01T06:35:00Z — Published accepted inputs can bypass construction
+
+For `windgate-gold-v1` judging, `input_bindings.worldview` may be an exact
+`worldview_id`/`worldview_sha256` published pin instead of a construction-job pin.
+Keep the accepted Background-job binding and Terra Low/backup off. The source
+model is verified from its original accepted artifact/protocol, not forced to
+the recipe's Sol construction model. Requested June GLM `4afc61f3edbe` source
+availability remains 2026-11-18T11:36:15.640837Z, separately from its June cutoff.
+
+The new read-only adapter verifies original acceptance/evidence and canonical
+reference seals, then freezes copies plus model/cutoff/availability provenance.
+Do not fabricate a construction job or alter approval flags. Resume never
+re-resolves publication/source files; holds and budgets remain source-owned.
+Original payload files may use CRLF: compare original byte hashes and separately
+validate their JSON content, without reserializing to claim byte identity.
+Legacy/unsealed publication layouts fail closed. Existing named recipe identity,
+active defaults and original construction-job resolver remain unchanged.
+[Contract](../../docs/agent_windgate_jobs.md),
+[audit](../../research/mcp_checks/published_worldview_binding_20261201_v1/verification.json).
+
+## 2026-12-01T00:10:00Z — Opt-in Wind Gate prerequisite chain
+
+Supersedes the Background preparation-only limitation **for explicitly selected
+`windgate-gold-v1` jobs**. Active defaults remain unchanged. Discover that named
+configuration, assert its complete resource/configuration hashes, and pin prior
+accepted request/output hashes for Background → construction → judging. The
+recipe uses GLM Low / Sol Medium / Terra Low and disables backup. Standard
+settings snapshots are produced from an isolated configuration/resource projection;
+no global settings are temporarily replaced. Runs seal the applied binding and
+resumes ignore the later selectable file/active choices.
+
+Background runner v2.0 supports current v6.2.9 preparation/execution/resume using
+shared Relay, exact-ID recovery, preserved histories/correction budgets and held
+unknown intents. Request-specific seed rejection may advance untouched sources;
+protected stops cannot be cleared by resume. Accepted local descriptors expose
+availability without pretending to be published. Construction v1.15 and judge
+v2.17 consume those exact inputs; source acceptance reviews remain explicit.
+New bound registries must be inside the checkout. No inference, promotion,
+publication or service startup follows selecting/preparing a recipe.
+[Contract](../../docs/agent_windgate_jobs.md),
+[recipe](../../config/workflow_configurations/windgate_gold_v1.json),
+[isolated tests](../../tests/test_external_job_pipeline.py).
+
+## 2026-11-30T22:59:00Z — External callers use the versioned job CLI
+
+`python -m twits_mcp.external_jobs` is the same-machine boundary for agent-windgate.
+Discover current settings and assert their configuration identity plus complete
+resource hash map during preparation. Persist one registry and stable request/
+action IDs. Status/output reads verify frozen inputs; execution requires a
+request-bound authorization receipt and an explicit inference flag. Lost action
+results require inspection and a distinct explicit resume identity, never replay
+of the initial launch. Existing runners retain recovery, holds, cumulative
+budgets, shared Relay and real usage marking. Final model identities, including
+runner-selected backup, are in prepared `execution_plan`.
+
+Background supports candidate preparation only: current active prompt v6.2.9 has
+no settings-selected execution runner; historical recovery v1 accepts v6.2.5.
+Publication is separate through existing promotion helpers. No legacy adoption,
+arbitrary binding overrides or active-settings changes are implicit. Verified
+22 isolated tests with all delivery disabled; broader checks exposed unchanged
+stale judge/settings fixtures. [Contract](../../docs/agent_windgate_jobs.md),
+[fixture](../../tests/fixtures/external_jobs_v1/wire.json).
+
 2026-11-04T21:44:57.279590+00:00 — Supersedes the earlier downstream source-path gap: new Gold preparations now use shared message_loader, candidatev3.3/constructor1.13/headline runner2.9; settings102/98. SQL digest/Fuzzy eligibility gates saved include+uncertain evidence and frozen full archive refinement/retrieval examples; original/raw audit sources remain intact. Active Backgroundreader pins nowr5. Resume uses frozen inputs, no SQL reread/legacy digest reclassification. Reader needs no scorer package.114tests and actualfinitepreps pass,0calls; no MCP restart needed. [Guide](../../docs/shared_message_loader.md), [evidence](../../research/filters/shared_message_loader_20261105_v1/REPORT.md).
 
 

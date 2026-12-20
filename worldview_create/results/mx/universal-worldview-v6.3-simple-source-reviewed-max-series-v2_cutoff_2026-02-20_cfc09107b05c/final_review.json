@@ -1,0 +1,44 @@
+{
+  "decision": "accept",
+  "blocking_issues": [],
+  "reviewed_at_utc": "2026-12-06T11:56:34.595979+00:00",
+  "accepted_sha256": "e1b4ff456dbfe298fa66dd3efbb9499232eccbe476f33489a44b3a88c8611b34",
+  "diagnostics_sha256": "67119130e87993c771e976412964f37a08808e7c76811b5e887d2167c0b57f69",
+  "reviewer": "Local assistant full-source review; not independent human validation",
+  "source_review_sha256": "8ca4957ed5db76182c4aae4412663f16e76e6376eaf4dfbc607d0d76daf92ea3",
+  "source_corrections_sha256": "249dcb6509b0ceb20e5029f57b32e450490fd02e11063dafbdad7cee3ab96ba9",
+  "native_reconciliation_sha256": "46e1698b3e2cdc9d9bb1f419c01a518c6cde5f767bc8dc6c1fe82b7557ded60c",
+  "role_bindings": {
+    "tp_geopolitics_diplomacy": [
+      "peace-sentiment"
+    ],
+    "tp_sanctions_expectations": [
+      "us-sanctions"
+    ],
+    "tp_oil_exporter_headwind": [
+      "oil-ruble-terms"
+    ],
+    "tp_cbr_monetary_policy": [
+      "cbr-rates"
+    ],
+    "tp_conversion_supply_overhang": [
+      "flows-supply"
+    ]
+  },
+  "uncalibrated_roles": [
+    "tp_ex_dividend_adjustment"
+  ],
+  "acceptance_component": "mx-series-local-acceptance-v1",
+  "acceptance_component_sha256": "3ba960af81b54be03e034ae82f574e401ddb56b2b8520cda994300f3e44e0f68",
+  "findings": [
+    "Same frozen v6.3 prompt, GLM-5.3 Max; one completed model request. Local source qualifications are separately audited.",
+    "No independent sensitivity inferred from level crossings, shared attributions or descriptive flows; no fixed topic count.",
+    "Originals and paired weakening states reviewed; keyword candidates are not relevance-cleared.",
+    "A local asset-identity supplement adds explicit Russian equity phrases and paired Russian equity/Russia hashtags; it admits candidates without forcing economic topic assignment.",
+    "Unsupported pack roles remain candidate-only; refinery vocabulary is scoped separately from uncalibrated generic oil where applicable.",
+    "All changes are local review revisions; native JSON, original prompts, frozen inputs and Max requests are preserved."
+  ],
+  "publication_authorized": true,
+  "parent_review_sha256": "e1638bed6dd3cd62be06cccaee9bc200ae2c46392dbda6a66f35fc515a0d6991",
+  "final_qualifications_sha256": "43fd1e11e92b767733165acb7ab4451b3bb31bd83d7dedecd8ed5494bc945082"
+}

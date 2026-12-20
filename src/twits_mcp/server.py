@@ -12,7 +12,7 @@ from .http_runtime import run_http
 from .mapping import InstrumentMapping
 from .service import TwitsService
 from .storage import MessageStorage
-from .sync import HistorySynchronizer
+from .sync_v2 import HistorySynchronizer
 from .telegram_provider import TelegramHistoryProvider
 from . import worldview_store
 from . import judged_messages
@@ -24,7 +24,7 @@ settings = load_settings()
 storage = MessageStorage(settings.database_path)
 provider = TelegramHistoryProvider(settings)
 synchronizer = HistorySynchronizer(settings, provider, storage)
-service = TwitsService(settings, storage, synchronizer, InstrumentMapping(settings.mapping_path))
+service = TwitsService(settings, storage, synchronizer, InstrumentMapping(settings.mapping_path), normalization_version="v4")
 services = {settings.default_channel: service}
 for channel in settings.channels:
     if channel == settings.default_channel:
@@ -33,7 +33,7 @@ for channel in settings.channels:
     services[channel] = TwitsService(
         configured, storage,
         HistorySynchronizer(configured, provider.for_channel(configured), storage),
-        InstrumentMapping(settings.mapping_path),
+        InstrumentMapping(settings.mapping_path), normalization_version="v4",
     )
 for item in services.values():
     item.channel_services = services
@@ -50,16 +50,17 @@ mcp = FastMCP(
     instructions=(
         "Search configured Telegram news archives. Use list_channels for sources. "
         "Use get_message_by_id with an exact source key and numeric message_id to read the original local archived message, without fetching, filtering or judging. Missing messages return found=false. "
-        "Use get_asset_background for source price explanations: omitted version reads the configured Gold/marketfeed publication. v4 serves the current sealed dataset and hot-loads publication updates. Explicit v3 preserves the v6.2.1 snapshot. Original text, saved LLM summaries and provenance are returned; all other assets/sources default to v1 local patterns. Explicit v1/v2 remain available; v2 is the partial Aug24–30,2026 Gold extraction. All versions are read-only, use inclusive start/end and exclusive publication as_of, never fetch or invoke models, and report coverage gaps. V3 has no exact-quote spans. Judgment availability is separate from publication as_of; saved results are retrospective. "
+        "Use get_asset_background for saved source explanations: omitted version uses each instrument/source publication default. v4 serves sealed Gold, BTC and Nasdaq-100 (NQ1!) MarketFeed datasets and two-source MX and USD/RUB datasets. Publication updates hot-load. MX1! and USDRUB accept channel=all to combine sources. Explicit v3 preserves Gold's v6.2.1 snapshot. Unconfigured assets/sources default to v1 local patterns. All versions are read-only, use inclusive start/end and exclusive publication as_of, never fetch or invoke models, and report coverage gaps. Judgment availability is separate; saved results are retrospective. "
         "Use list_worldviews and get_worldview to inspect saved worldview frameworks, versions, historical evidence and UTC evidence cutoffs. These tools never fetch headlines or invoke models. Evidence cutoff and actual worldview availability are distinct; a retrospective reconstruction is not proof of historical availability. "
         "Use list_judge_datasets to discover published judging configurations, defaults and dated worldview segments. get_judged_messages hot-loads the explicitly selected dataset/default; optional configuration_version and dataset_id preserve older versions. as_of means UTC day start: historical_cutoff admits retrospective judgments using eligible cutoffs, while strict_available also enforces actual publication/availability. Headline dates use their own eligible worldview segment. Held/technical sources are opt-in via status. No filtering, fetching or inference is rerun. "
         "Time policy: use UTC for all query periods and returned timestamps, including publication, classification availability and context cutoff. "
         "Normalize explicit source/input offsets to UTC (for example 03:00+03:00 becomes 00:00Z); structured timestamps use ISO-8601 Z and text timestamps identify UTC. "
         "Do not shift timestamps already in UTC or infer a source offset from the Telegram client's display timezone. Offset-free query dates are interpreted as UTC. "
         "Use get_messages for a complete channel/date range and search_messages for literal case-insensitive text search, including untagged messages. "
-        "Both download missing history first. Set filtered=true for eligible headlines using accepted SQL digest/duplicate flags: MarketFeed structural digests then RapidFuzz 80% within 120 minutes. Other channels use their own policy. "
+        "Both download missing history first. Set filtered=true for eligible headlines using accepted SQL digest/duplicate flags: MarketFeed structural digests then RapidFuzz 80% within 120 minutes. MarketTwits applies content-only exclusions with deduplication disabled; other channels use their own policy. "
         "Filtering preserves complete original text, happens before pagination and fails if flags are missing, stale or incomplete. Raw filtered=false remains the default. total_matches counts the selected mode; message_filter reports settings and exclusions when enabled. "
-        "Cursor pages must keep channel, query, filtered and limit unchanged. Filtered cursors bind the policy/build and matching result inventory; restart pagination if these change. "
+        "Set normalized=true with filtered=true to add precomputed Russian/English normalized_text, normalizer_id and source_text_sha256; originals remain intact. Search defaults to original literal substrings. search_mode=normalized requires filtered=true and matches conservative normalized literals with reviewed v4 original-text phrase families; normalized controls output separately. Exact get_message_by_id also supports normalized=true for eligible originals. Missing/stale normalization fails explicitly and requires a finite backfill/drain. "
+        "Cursor pages must keep channel, query, filtered, normalized, search_mode and limit unchanged. Filtered cursors bind the policy/build and matching result inventory; normalized cursors also bind normalizer identity, and normalized search binds matcher version. Restart pagination if these change. "
         "get_messages returns up to 1000 messages per page; search_messages returns up to 50. Use next_cursor to retrieve every page. "
         "asset_twits is temporarily disabled and is not an MCP tool. Use list_topics to inspect source topic mappings. "
         "Saved Background and judged snapshots remain separate immutable outputs. Current raw-message flags do not silently rewrite published results."
@@ -156,15 +157,15 @@ async def asset_twits(
 @mcp.tool()
 def get_asset_background(
     instrument: Annotated[str, Field(description="GC1!, BTCUSD, BRN1!, NQ1!, MX1!, USDRUB (SI1! alias); exchange prefixes accepted")],
-    channel: Annotated[str, Field(description="Exact configured source key, e.g. marketfeed")],
+    channel: Annotated[str, Field(description="Configured source key, e.g. marketfeed or markettwits. MX1! and USDRUB also accept all to combine both published sources.")],
     start: Annotated[str, Field(description="Inclusive ISO-8601 publication start; offset-free means UTC")],
     end: Annotated[str, Field(description="Inclusive ISO-8601 publication end; offset-free means UTC")],
     as_of: Annotated[str, Field(description="Exclusive publication cutoff; does not reconstruct historical text edits")],
-    version: Annotated[Literal['v1', 'v2', 'v3', 'v4'] | None, Field(description="Omitted/null: configured Gold/marketfeed publication, v1 otherwise. v1: local patterns. v2: partial saved Gold extraction. v3: preserved v6.2.1 snapshot. v4: current sealed Gold Background, including material demand, supply and trading developments.")] = None,
+    version: Annotated[Literal['v1', 'v2', 'v3', 'v4'] | None, Field(description="Omitted/null uses the instrument/source publication default, or v1 when unconfigured. V1 uses local patterns. V2 and v3 preserve Gold snapshots. V4 includes sealed Gold, BTC, Nasdaq-100, MX and USD/RUB Background.")] = None,
 ) -> dict:
-    """Read saved Gold price explanations and mechanism evidence, newest first.
+    """Read saved asset price explanations and mechanism evidence, newest first.
 
-    V3 and V4 use frozen MarketFeed eligibility. V4 hot-loads the published dataset pointer.
+    V3 and V4 use frozen source eligibility. V4 hot-loads the published dataset pointer.
     V4 adds duplicate_count for processed reprints published strictly before as_of.
     Counts are null if the published filter build cannot be read from the current archive.
     Single-story analysis is retained regardless of length or
@@ -195,9 +196,10 @@ def list_channels() -> dict:
 def get_message_by_id(
     source: Annotated[str, Field(description="Exact configured source key, e.g. marketfeed or markettwits; use list_channels")],
     message_id: Annotated[int, Field(gt=0, le=2**63-1, strict=True, description="Original numeric Telegram message ID within that source")],
+    normalized: Annotated[bool, Field(strict=True, description="Add stored RU/EN normalized_text and its version/hash for an eligible original. Fails if excluded, stale or not backfilled. Original text is preserved; no normalization is computed by this lookup.")] = False,
 ) -> dict:
     """Get one original archived message by source and ID. Missing: found=false/message=null. No Telegram fetches or model calls."""
-    return service.get_message_by_id(source, message_id)
+    return service.get_message_by_id(source, message_id, normalized)
 
 
 @mcp.tool()
@@ -319,8 +321,9 @@ async def get_messages(
     end: Annotated[str | None, Field(description="Inclusive ISO-8601 end; required on first page. Date-only means UTC midnight, not end of day")] = None,
     limit: Annotated[int, Field(ge=1, le=1000)] = 1000,
     cursor: Annotated[str | None, Field(description="next_cursor from previous page; keep channel unchanged; omit dates to reuse the frozen period")] = None,
-    filtered: Annotated[bool, Field(strict=True, description="False: raw archive (default). True: exclude digests and later duplicates using accepted SQL flags; preserves complete original text. Keep this option and limit unchanged across cursor pages.")] = False,
+    filtered: Annotated[bool, Field(strict=True, description="False: raw archive (default). True: apply accepted source eligibility; MarketFeed excludes digests/later duplicates, MarketTwits uses content-only rules without deduplication; preserves original text. Keep this option and limit unchanged across cursor pages.")] = False,
     as_of: Annotated[str | None, Field(description="With filtered=true, optional inclusive ISO-8601 publication cutoff for duplicate_count only. Omit for all currently linked reprints. Cursor pages inherit this cutoff.")] = None,
+    normalized: Annotated[bool, Field(strict=True, description="Requires filtered=true. Add precomputed RU/EN normalized_text plus normalizer_id/source_text_sha256, preserving original text. Fails for missing/stale normalization. Keep normalized and limit unchanged across cursor pages.")] = False,
 ) -> dict:
     """Get raw messages for a period, downloading missing Telegram history first.
 
@@ -330,7 +333,7 @@ async def get_messages(
     has_more/next_cursor report remaining pages; sync reports download and coverage.
     Downloads are not capped by limit. Uses no model calls.
     """
-    return await service.get_messages(channel, start, end, limit, cursor, filtered, as_of)
+    return await service.get_messages(channel, start, end, limit, cursor, filtered, as_of, normalized)
 
 
 @mcp.tool()
@@ -342,10 +345,12 @@ async def search_messages(
     days: Annotated[int, Field(ge=1, le=3650)] = 5,
     limit: Annotated[int, Field(ge=1, le=50)] = 50,
     cursor: Annotated[str | None, Field(description="next_cursor from the previous page; keep channel and query unchanged")] = None,
-    filtered: Annotated[bool, Field(strict=True, description="False: search raw text (default). True: return only SQL-eligible headlines, excluding digests and later duplicates. Full original text is preserved; keep filtered and limit unchanged across pages.")] = False,
+    filtered: Annotated[bool, Field(strict=True, description="False: search raw text (default). True: return source-eligible headlines: MarketFeed digest/duplicate rules; MarketTwits content-only rules with deduplication disabled. Full original text is preserved; keep filtered and limit unchanged across pages.")] = False,
     as_of: Annotated[str | None, Field(description="With filtered=true, optional inclusive ISO-8601 publication cutoff for duplicate_count only. Omit for all currently linked reprints. Cursor pages inherit this cutoff.")] = None,
+    normalized: Annotated[bool, Field(strict=True, description="Requires filtered=true. Add stored RU/EN normalized_text plus version/hash. This selects output; search_mode selects the matching representation. Keep normalized and limit unchanged across cursor pages; missing/stale normalization fails explicitly.")] = False,
+    search_mode: Annotated[Literal['original', 'normalized'], Field(description="original: existing literal substring search (default). normalized: requires filtered=true; normalize the query with the same version and match an ordered whole-word literal phrase against stored RU/EN normalized text. Keep mode unchanged across cursor pages.")] = 'original',
 ) -> dict:
-    """Search raw archived text independently of instrument classification.
+    """Search original or normalized archived text independently of instrument classification.
 
     filtered=true uses accepted SQL eligibility before pagination and fails if
     filtering is incomplete. Pages contain at most 50 messages. total_matches counts all
@@ -354,8 +359,10 @@ async def search_messages(
     has_more and next_cursor explicitly report remaining results.
     All timestamps and windows use UTC; explicit input/source offsets are
     converted to UTC once. Structured timestamps end in Z.
+    search_mode=normalized matches the query and stored messages using the same
+    RU/EN normalizer; it requires filtered=true and complete window coverage.
     """
-    return await service.search_messages(channel, query, start, end, days, limit, cursor, filtered, as_of)
+    return await service.search_messages(channel, query, start, end, days, limit, cursor, filtered, as_of, normalized, search_mode)
 
 
 def main() -> None:
